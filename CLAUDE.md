@@ -14,6 +14,7 @@ analytics và bộ nhớ tự học. Ứng dụng đầu tư giả lập là rep
   `assets/manifest.json` bằng `scripts/storage/`.
 - Không lưu khóa, token trong repo. Chỉ `.env` (không commit) theo `.env.example`.
 - Script có tác động (upload, xóa, đăng bài) luôn mặc định dry-run; chạy thật phải có `--apply` và người dùng đồng ý.
+- Từ 15/12/2026 audio trong `public/` chỉ nằm trên R2 (bucket `paper2pro-studio`): clone mới hoặc trước khi render một tập, chạy `restore_assets.py --apply --only <thư mục tập>`.
 - Không xóa asset nguồn chưa sao lưu. `cleanup_local.py` chỉ xóa bản trên máy khi R2 đã xác minh sha256.
 - Code, comment, tài liệu viết tiếng Việt; thuật ngữ Wyckoff giữ tiếng Anh. Máy chạy Windows.
 
@@ -38,7 +39,8 @@ python pipeline/cartoon_images.py co-ban-1-1 --dry-run  # tranh cho video Tranh 
 python scripts/characters/cut_minh.py [--preview F]  # cắt, tách nền 15 ảnh Minh từ bảng thiết kế, thay logo trên áo
 python scripts/storage/build_manifest.py [--dry-run]   # quét file lớn -> assets/manifest.json
 python scripts/storage/upload_assets.py [--apply]      # lên R2 (mặc định dry-run)
-python scripts/storage/cleanup_local.py [--apply] [--scope renders|all]  # xóa bản trên máy đã sao lưu (mặc định dry-run)
+python scripts/storage/cleanup_local.py [--apply] [--scope renders|all] [--only P]  # xóa bản trên máy đã sao lưu (mặc định dry-run)
+python scripts/storage/restore_assets.py [--apply] [--only public/mxh/<tập>/]  # tải lại từ R2 trước khi render (mặc định dry-run)
 ```
 
 ## Cấu trúc

@@ -31,7 +31,9 @@ Copy-Item .env.example .env   # rồi điền khóa riêng của Studio
    (cần `P2P_APP_COURSE_DIR`). Thêm `--doc` để có bản 9:16 cho TikTok.
 4. Trong repo app: `python scripts/sync_course.py --host <server>` đẩy video lên server như trước.
 5. Sao lưu: `python scripts/storage/build_manifest.py`, `python scripts/storage/upload_assets.py` (xem), rồi `--apply`.
-6. Giải phóng ổ đĩa: `python scripts/storage/cleanup_local.py` (xem), rồi `--apply`.
+6. Giải phóng ổ đĩa: `python scripts/storage/cleanup_local.py` (xem), rồi `--apply`; `--scope all` xóa cả audio nguồn.
+7. Render lại tập đã dọn: `python scripts/storage/restore_assets.py --apply --only public/mxh/<tập>/` (tải về, kiểm tra sha256),
+   rồi render như thường. Không có tham số `--only` thì tải đủ 853 file (khoảng 515 MB).
 
 ## Video hướng dẫn Đầu tư giả lập
 

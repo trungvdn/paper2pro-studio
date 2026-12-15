@@ -48,3 +48,16 @@ def test_cleanup_khong_xoa_file_chua_sao_luu_hoac_da_doi(tmp_path):
     a.write_bytes(b"sua")
     ok, _ = cleanup_local.candidates(doc, "renders", tmp_path)
     assert ok == []
+
+
+def test_restore_missing_lists_only_verified_absent(tmp_path):
+    import restore_assets
+    (tmp_path / "public").mkdir()
+    (tmp_path / "public/a.mp3").write_bytes(b"abc")
+    doc = {"assets": {
+        "public/a.mp3": {"status": "verified", "size": 3},       # có trên máy
+        "public/b.mp3": {"status": "verified", "size": 5},       # đã dọn -> cần tải
+        "public/c.mp3": {"status": "local", "size": 5},          # chưa sao lưu -> không tải được
+        "out/d.mp4": {"status": "verified", "size": 9},          # ngoài --only
+    }}
+    assert restore_assets.missing(doc, "public/", tmp_path) == ["public/b.mp3"]

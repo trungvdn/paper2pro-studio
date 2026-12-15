@@ -3,6 +3,8 @@
     python scripts/storage/cleanup_local.py                     # dry-run, phạm vi out/ (video render)
     python scripts/storage/cleanup_local.py --scope all         # dry-run, gồm cả audio, ảnh nguồn trong public/
     python scripts/storage/cleanup_local.py --apply             # xóa thật sau khi kiểm tra lại R2 từng file
+    python scripts/storage/cleanup_local.py --scope all --only public/mxh/fpt/   # chỉ một thư mục
+Tải lại bằng scripts/storage/restore_assets.py.
 
 Điều kiện xóa một file (đủ cả bốn):
   1. Có trong assets/manifest.json với trạng thái `verified`.
@@ -43,10 +45,13 @@ def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--apply", action="store_true", help="xóa thật (mặc định chỉ in)")
     ap.add_argument("--scope", choices=list(SCOPES), default="renders")
+    ap.add_argument("--only", default="", help="chỉ đường dẫn bắt đầu bằng chuỗi này (trong phạm vi)")
     args = ap.parse_args()
 
     doc = load_manifest()
     ok, keep = candidates(doc, args.scope)
+    ok = [r for r in ok if r.startswith(args.only)]
+    keep = [k for k in keep if k.startswith(args.only)]
     for k in keep:
         print(f"  GIỮ {k}")
     size = sum(doc["assets"][r]["size"] for r in ok)
