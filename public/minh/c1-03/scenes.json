@@ -1,0 +1,15 @@
+{
+ "course": "minh",
+ "lesson": "c1-03",
+ "title": "Cơn sốt vàng (tập thử A)",
+ "scenes": [
+  {"id": "scene1", "title": "Anh Hùng rủ mua vàng"},
+  {"id": "scene2", "title": "Minh sắp bấm mua"},
+  {"id": "scene3", "title": "Chị Lan hỏi"},
+  {"id": "scene4", "title": "Giá quay đầu"},
+  {"id": "scene5", "title": "Vì sao chuộng vàng"},
+  {"id": "scene6", "title": "Ba rủi ro"},
+  {"id": "scene7", "title": "Minh ghi sổ"},
+  {"id": "scene8", "title": "Hẹn Tập 4", "padAfter": 2.0}
+ ]
+}

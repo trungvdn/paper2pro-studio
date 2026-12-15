@@ -507,6 +507,17 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ lessonDir: "cartoon/co-ban-1-1", timeline: null }}
       calculateMetadata={calculateCartoonMetadata}
     />
+    {/* Series "Hành trình của Minh", tập thử A (episodes/minh-hanh-trinh/c1-03) */}
+    <Composition
+      id="Minh-C1-03"
+      component={CartoonVideo}
+      width={CARTOON_VIDEO.width}
+      height={CARTOON_VIDEO.height}
+      fps={CARTOON_VIDEO.fps}
+      durationInFrames={70 * CARTOON_VIDEO.fps}
+      defaultProps={{ lessonDir: "cartoon/minh-c1-03", timeline: null }}
+      calculateMetadata={calculateCartoonMetadata}
+    />
   </Folder>
   <Folder name="Khoa-hoc-Nhap-mon-doc">
     {/* Khổ dọc 9:16 cho mạng xã hội: cùng audio, kịch bản và cảnh với bản ngang, chỉ đổi bố cục */}
