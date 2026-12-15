@@ -129,6 +129,9 @@ def connect_r2() -> R2:
         aws_access_key_id=os.environ["R2_ACCESS_KEY_ID"],
         aws_secret_access_key=os.environ["R2_SECRET_ACCESS_KEY"],
         region_name="auto",
+        # mạng chập chờn khi tải video lớn: thử lại nhiều lần, chờ lâu hơn
+        config=__import__("botocore.config", fromlist=["Config"]).Config(
+            retries={"max_attempts": 10, "mode": "adaptive"}, connect_timeout=30, read_timeout=120),
     )
     return R2(client, os.environ["R2_BUCKET"], os.environ.get("R2_PUBLIC_BASE_URL", ""))
 

@@ -70,11 +70,16 @@ def main() -> int:
             print(f"  BỎ QUA {rel}: nội dung đổi sau khi ghi manifest, chạy lại build_manifest.py", file=sys.stderr)
             failed += 1
             continue
-        if not r2.verified(it["remote_key"], it["size"], it["sha256"]):
-            r2.client.upload_file(str(path), r2.bucket, it["remote_key"], ExtraArgs={
-                "Metadata": {"sha256": it["sha256"], "source": rel},
-                "ContentType": CONTENT_TYPES.get(path.suffix.lower(), "application/octet-stream")})
-        if r2.verified(it["remote_key"], it["size"], it["sha256"]):
+        try:
+            if not r2.verified(it["remote_key"], it["size"], it["sha256"]):
+                r2.client.upload_file(str(path), r2.bucket, it["remote_key"], ExtraArgs={
+                    "Metadata": {"sha256": it["sha256"], "source": rel},
+                    "ContentType": CONTENT_TYPES.get(path.suffix.lower(), "application/octet-stream")})
+            ok = r2.verified(it["remote_key"], it["size"], it["sha256"])
+        except Exception as e:  # noqa: BLE001 - một file lỗi mạng không dừng cả lượt; chạy lại sẽ tải tiếp
+            print(f"  LỖI {rel}: {type(e).__name__}", file=sys.stderr)
+            ok = False
+        if ok:
             it.update(status="verified", url=r2.url(it["remote_key"]), uploaded_at=now_iso())
             print(f"  OK {rel}")
         else:

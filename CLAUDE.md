@@ -3,6 +3,11 @@
 Repo sản xuất và phân phối nội dung của Paper2Pro: video Remotion, nhân vật Minh, giọng đọc, phụ đề, TikTok,
 analytics và bộ nhớ tự học. Ứng dụng đầu tư giả lập là repo riêng (`C:\Backend Engineer\wyckoff_agent`, GitHub `trungvdn/wyckoff-agent`).
 
+## Định vị
+
+Series hoạt hình ngắn về hành trình trưởng thành tài chính của Minh (từ chưa biết đầu tư đến chuyên nghiệp), không phải
+kênh giảng. Truyện là lớp bọc, bài học là lõi, không hứa kết quả. Chi tiết: `docs/dinh-vi.md`, Mùa 1: `episodes/mua-1.md`.
+
 ## Nguyên tắc
 
 - Studio **không import code** của ứng dụng. Giao tiếp duy nhất:
