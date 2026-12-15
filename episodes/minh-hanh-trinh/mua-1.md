@@ -1,6 +1,6 @@
 # Mùa 1: Hành trình của Minh
 
-Dàn ý nháp, chờ người sáng lập duyệt. Định vị: [docs/dinh-vi.md](../docs/dinh-vi.md). Nhịp và khuôn tập: [docs/tiktok-series.md](../docs/tiktok-series.md).
+Dàn ý nháp, chờ người sáng lập duyệt. Định vị: [docs/series-minh.md](../../docs/series-minh.md). Nhịp và khuôn tập: [docs/tiktok-series.md](../../docs/tiktok-series.md).
 
 Mùa 1 gồm 3 chặng, tương ứng 3 seri đã lập (24 tập). Mỗi tập: một tình huống của Minh, một sai lầm hoặc khoảnh khắc hiểu ra, một bài học gắn với khóa trong app.
 
@@ -28,7 +28,7 @@ Thêm nhân vật phải ghi vào `assets/characters/` và `src/characters/` tr�
 
 ## Chặng 2: Tập đọc thị trường (Seri 2, 8 tập, Nhập môn + Cơ bản)
 
-Minh vào app, mua bán trên giấy. Danh sách tập chi tiết ở [tiktok-series.md](../docs/tiktok-series.md#seri-2--nhập-môn-đầu-tư-cổ-phiếu-thực-chiến-8-tập). Thêm lớp truyện:
+Minh vào app, mua bán trên giấy. Danh sách tập chi tiết ở [tiktok-series.md](../../docs/tiktok-series.md#seri-2--nhập-môn-đầu-tư-cổ-phiếu-thực-chiến-8-tập). Thêm lớp truyện:
 
 - Lệnh đầu tiên của Minh: đặt nhầm loại lệnh.
 - Mua theo tin đồn của anh Hùng, lỗ, không cắt lỗ.
@@ -37,7 +37,7 @@ Minh vào app, mua bán trên giấy. Danh sách tập chi tiết ở [tiktok-se
 
 ## Chặng 3: Kỷ luật (Seri 3, 10 tập, Wyckoff)
 
-Danh sách tập chi tiết ở [tiktok-series.md](../docs/tiktok-series.md). Lớp truyện:
+Danh sách tập chi tiết ở [tiktok-series.md](../../docs/tiktok-series.md). Lớp truyện:
 
 - Thầy Bảo giới thiệu bức tranh lớn: tích lũy, tăng giá, phân phối, giảm giá.
 - Minh đoán đáy, thua; học chờ tín hiệu.
@@ -59,11 +59,11 @@ Tiêu chí tiếp tục (đề xuất, điền số khi có dữ liệu nền): 
 
 ## Cấu trúc thư mục khi dựng
 
-Theo [episodes/README.md](README.md): mỗi tập ở `episodes/mua-1/<mã tập>/` gồm `script.md` và `episode.yaml` (composition, giọng, nền tảng, hashtag). Mã tập: `c1-01`, `c2-03`, `c3-05`...
+Theo [episodes/README.md](../README.md): mỗi tập ở `episodes/minh-hanh-trinh/<mã tập>/` gồm `script.md` và `episode.yaml` (composition, giọng, nền tảng, hashtag). Mã tập: `c1-01`, `c2-03`, `c3-05`...
 
 ## Chờ quyết định
 
-1. Khẩu hiệu chính thức (xem dinh-vi.md).
+1. ~~Khẩu hiệu~~: đã chốt "Từ trang giấy đầu tiên đến nhà đầu tư chuyên nghiệp" (15/12/2026).
 2. ~~Phong cách hình~~: đã chốt **Tranh kể chuyện** (15/12/2026).
 3. Duyệt nhân vật phụ: chưa duyệt; chỉ thiết kế hình sau khi duyệt.
 4. Duyệt 3 tập thử: chưa duyệt; chỉ dựng sau khi duyệt.
