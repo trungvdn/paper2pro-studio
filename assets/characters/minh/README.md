@@ -17,5 +17,14 @@ Tên file khớp khóa trong `src/characters/minh/profile.ts`:
 - Biểu cảm: `thac_mac`, `vui`, `ngac_nhien`, `lo_lang`, `quyet_tam`, `dong_y`
 - Hoạt cảnh: `hero`, `doc_sach`, `laptop`, `phan_tich`, `y_tuong`, `vang`
 
-Khi đã có `public/characters/minh/hero.png`, render intro với ảnh thật:
-`npx remotion render Paper2Pro-Intro out/paper2pro-intro.mp4 --props='{"minhReady":true}'`.
+## Ảnh đã cắt (15/12/2026)
+
+Cả 15 ảnh trong `public/characters/minh/` sinh bằng `python scripts/characters/cut_minh.py` từ bảng thiết kế: cắt theo
+khung, tách nền (không dùng AI: loang nền từ mép, nét viền đen chặn), làm mềm mép, và **thay logo ba cột bằng logo ngôi
+sao chính thức** trên ngực áo hero (kèm chữ Paper2Pro), lưng áo (`view_back`), nắp laptop (`hero`, `laptop`).
+Thêm `--preview <file.png>` để xem lưới trên nền sáng và nền tối. Ảnh phóng 3 lần (hero 1,4 lần để dưới 1 MB) nên hơi mềm.
+
+Giới hạn đã biết:
+- Ảnh bán thân (biểu cảm) có mép thẳng ở chỗ hình bên cạnh chạm nhau trên bảng gốc.
+- Logo nhỏ trên bìa sách (`doc_sach`) chưa thay.
+- Bản vẽ lại ở độ phân giải cao (nền trong suốt sẵn) sẽ đẹp hơn; khi có thì đặt đè cùng tên file.

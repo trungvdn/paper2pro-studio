@@ -35,6 +35,7 @@ python scripts/record_paper_demo.py --creds <file> --base http://localhost:3000 
 python pipeline/marketing_week.py --dry-run   # gói nội dung đăng tay hằng tuần (video 9:16, caption) -> output/marketing/ (docs/marketing.md)
 python pipeline/cartoon_images.py co-ban-1-1 --dry-run  # tranh cho video Tranh kể chuyện, Gemini tốn phí
 
+python scripts/characters/cut_minh.py [--preview F]  # cắt, tách nền 15 ảnh Minh từ bảng thiết kế, thay logo trên áo
 python scripts/storage/build_manifest.py [--dry-run]   # quét file lớn -> assets/manifest.json
 python scripts/storage/upload_assets.py [--apply]      # lên R2 (mặc định dry-run)
 python scripts/storage/cleanup_local.py [--apply] [--scope renders|all]  # xóa bản trên máy đã sao lưu (mặc định dry-run)

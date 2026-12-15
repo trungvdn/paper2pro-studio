@@ -9,7 +9,7 @@ import { FONT_FAMILY } from "../theme";
 export const BRAND_INTRO = { width: 1080, height: 1920, fps: 30, seconds: 3 } as const;
 
 export type BrandIntroProps = { minhReady: boolean };
-export const brandIntroDefaultProps: BrandIntroProps = { minhReady: false };
+export const brandIntroDefaultProps: BrandIntroProps = { minhReady: true };
 
 export const BrandIntro: React.FC<BrandIntroProps> = ({ minhReady }) => {
   const frame = useCurrentFrame();
