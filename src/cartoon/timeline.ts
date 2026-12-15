@@ -9,7 +9,10 @@ import { CalculateMetadataFunction, staticFile } from "remotion";
 
 export const CARTOON_VIDEO = { width: 1080, height: 1920, fps: 30 } as const;
 
-export type ShotSpec = { scene: string; cue: string; img: string; prompt: string };
+/** Chuyển động máy quay của một tranh (xem `Picture` trong CartoonVideo.tsx). Không khai báo thì dùng zoom nhẹ cũ. */
+export type Motion = "pushIn" | "pullOut" | "panLeft" | "panRight" | "tiltUp" | "tiltDown";
+
+export type ShotSpec = { scene: string; cue: string; img: string; prompt: string; motion?: Motion; focus?: [number, number] };
 export type CartoonSpec = { audioDir: string; title: string; shots: ShotSpec[] };
 
 type RawWord = { text: string; startMs: number; endMs: number };
@@ -17,7 +20,7 @@ type SceneSpec = { id: string; title: string; padAfter?: number };
 
 export type Word = { text: string; from: number; to: number };
 export type Clip = { src: string; from: number; frames: number };
-export type Shot = { img: string; exists: boolean; from: number; frames: number; prompt: string };
+export type Shot = { img: string; exists: boolean; from: number; frames: number; prompt: string; motion?: Motion; focus?: [number, number] };
 
 export type CartoonProps = {
   lessonDir: string;
@@ -93,7 +96,7 @@ export const calculateCartoonMetadata: CalculateMetadataFunction<CartoonProps> =
   for (let i = 0; i < spec.shots.length; i++) {
     const end = i + 1 < starts.length ? starts[i + 1] : total;
     const img = `${props.lessonDir}/${spec.shots[i].img}`;
-    shots.push({ img, exists: await exists(staticFile(img)), from: starts[i], frames: Math.max(1, end - starts[i]), prompt: spec.shots[i].prompt });
+    shots.push({ img, exists: await exists(staticFile(img)), from: starts[i], frames: Math.max(1, end - starts[i]), prompt: spec.shots[i].prompt, motion: spec.shots[i].motion, focus: spec.shots[i].focus });
   }
   return { durationInFrames: total, props: { ...props, timeline: { title: spec.title, shots, words, clips, total } } };
 };
