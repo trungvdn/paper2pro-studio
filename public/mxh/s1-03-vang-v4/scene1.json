@@ -2,66 +2,66 @@
  {
   "text": "Giá",
   "startMs": 0,
-  "endMs": 286
+  "endMs": 260
  },
  {
   "text": "vàng",
-  "startMs": 286,
-  "endMs": 572
+  "startMs": 260,
+  "endMs": 520
  },
  {
   "text": "chưa",
-  "startMs": 572,
-  "endMs": 858
+  "startMs": 520,
+  "endMs": 780
  },
  {
   "text": "giảm.",
-  "startMs": 858,
-  "endMs": 1144
+  "startMs": 780,
+  "endMs": 1040
  },
  {
   "text": "Tại",
-  "startMs": 1561,
-  "endMs": 1768
+  "startMs": 1419,
+  "endMs": 1607
  },
  {
   "text": "sao",
-  "startMs": 1768,
-  "endMs": 1974
+  "startMs": 1607,
+  "endMs": 1795
  },
  {
   "text": "Minh",
-  "startMs": 1974,
-  "endMs": 2181
+  "startMs": 1795,
+  "endMs": 1983
  },
  {
   "text": "vừa",
-  "startMs": 2181,
-  "endMs": 2388
+  "startMs": 1983,
+  "endMs": 2171
  },
  {
   "text": "mua",
-  "startMs": 2388,
-  "endMs": 2595
+  "startMs": 2171,
+  "endMs": 2359
  },
  {
   "text": "đã",
-  "startMs": 2595,
-  "endMs": 2801
+  "startMs": 2359,
+  "endMs": 2546
  },
  {
   "text": "lỗ",
-  "startMs": 2801,
-  "endMs": 3008
+  "startMs": 2546,
+  "endMs": 2735
  },
  {
   "text": "ba",
-  "startMs": 3008,
-  "endMs": 3215
+  "startMs": 2735,
+  "endMs": 2923
  },
  {
   "text": "triệu?",
-  "startMs": 3215,
-  "endMs": 3422
+  "startMs": 2923,
+  "endMs": 3111
  }
 ]
