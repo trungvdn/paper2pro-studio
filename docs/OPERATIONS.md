@@ -16,7 +16,7 @@ paper2pro-studio (repo này)                  C:\Backend Engineer\wyckoff_agent 
 ## Cài đặt lần đầu (Studio)
 
 ```powershell
-cd C:\Users\Admin\Documents\ChatGPT\paper2pro-studio
+cd "C:\Backend Engineer\paper2pro-studio"
 npm ci
 pip install -r requirements.txt
 Copy-Item .env.example .env   # rồi điền khóa riêng của Studio

@@ -45,7 +45,7 @@ CPU, RAM của máy phát triển trong lúc render.
 Trước: một repo; `remotion/` là project npm con; script điều phối ở `scripts/`, cấu hình `config/video.yaml`,
 `config/marketing.yaml`, skill `dung-video`, `gemini-tts`, `video-so-tay`.
 
-Sau (giai đoạn 1): `paper2pro-studio` là repo Git riêng ở `C:\Users\Admin\Documents\ChatGPT\paper2pro-studio`, chưa có
+Sau (giai đoạn 1): `paper2pro-studio` là repo Git riêng ở `C:\Users\Admin\Documents\ChatGPT\paper2pro-studio` (15/12/2026 chuyển sang `C:\Backend Engineer\paper2pro-studio`, cạnh `wyckoff_agent`), chưa có
 remote. App giữ nguyên tên, deploy và `remotion/` cho tới khi bạn duyệt giai đoạn 3.
 
 ## 3. File đã sao chép sang Studio
