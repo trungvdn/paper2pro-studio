@@ -51,9 +51,9 @@ Danh sách tập chi tiết ở [tiktok-series.md](../../docs/tiktok-series.md).
 
 | Tập thử | Chọn | Lý do |
 |---|---|---|
-| A | Seri 1 tập 3 (vàng) dựng lại có Minh và anh Hùng | Đã có kịch bản và số liệu; thử phần truyện |
-| B | Chặng 2: lệnh đầu tiên của Minh | Thử nối truyện với app giả lập |
-| C | Chặng 3: Minh đoán đáy, thua | Thử cảm xúc và bài học Wyckoff |
+| A | [c1-03](c1-03/script.md): Seri 1 tập 3 (vàng) dựng lại có Minh và anh Hùng | Đã có kịch bản và số liệu; thử phần truyện |
+| B | [c2-04](c2-04/script.md): Chặng 2, lệnh đầu tiên của Minh | Thử nối truyện với app giả lập |
+| C | [c3-05](c3-05/script.md): Chặng 3, Minh đoán đáy, thua | Thử cảm xúc và bài học Wyckoff |
 
 Tiêu chí tiếp tục (đề xuất, điền số khi có dữ liệu nền): tỷ lệ xem hết, số theo dõi mới mỗi tập, so với các video kiến thức cùng nhịp.
 
@@ -66,4 +66,4 @@ Theo [episodes/README.md](../README.md): mỗi tập ở `episodes/minh-hanh-tri
 1. ~~Khẩu hiệu~~: đã chốt "Từ trang giấy đầu tiên đến nhà đầu tư chuyên nghiệp" (15/12/2026).
 2. ~~Phong cách hình~~: đã chốt **Tranh kể chuyện** (15/12/2026).
 3. ~~Nhân vật phụ~~: đã duyệt (15/12/2026); bước tiếp theo là thiết kế hình, tranh Gemini tốn phí nên chạy `--dry-run` trước.
-4. ~~Ba tập thử~~: đã duyệt (15/12/2026); bước tiếp theo là viết kịch bản `script.md` từng tập, chờ duyệt kịch bản rồi mới dựng.
+4. ~~Ba tập thử~~: đã duyệt (15/12/2026); kịch bản đã viết (`c1-03`, `c2-04`, `c3-05`, chờ duyệt), duyệt xong mới dựng.
