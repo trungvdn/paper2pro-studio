@@ -20,12 +20,34 @@ CONTENT_TYPES = {".mp4": "video/mp4", ".webm": "video/webm", ".mov": "video/quic
                  ".jpeg": "image/jpeg", ".webp": "image/webp"}
 
 
+def create_bucket() -> int:
+    """Tạo bucket một lần; bucket đã có thì chỉ báo. Không đổi quyền công khai (bucket R2 mặc định riêng tư)."""
+    from botocore.exceptions import ClientError
+    r2 = connect_r2()
+    try:
+        r2.client.head_bucket(Bucket=r2.bucket)
+        print(f"Bucket {r2.bucket} đã có")
+        return 0
+    except ClientError as e:
+        if e.response.get("Error", {}).get("Code") not in ("404", "NoSuchBucket", "NotFound"):
+            print(f"Không kiểm tra được bucket: {e.response.get('Error', {}).get('Code')}", file=sys.stderr)
+            return 1
+    r2.client.create_bucket(Bucket=r2.bucket)
+    print(f"Đã tạo bucket {r2.bucket} (riêng tư)")
+    return 0
+
+
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8")
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--apply", action="store_true", help="tải lên thật (mặc định chỉ in)")
     ap.add_argument("--only", default="", help="chỉ đường dẫn bắt đầu bằng chuỗi này")
+    ap.add_argument("--create-bucket", action="store_true",
+                    help="tạo bucket R2_BUCKET nếu chưa có (cần token R2 quyền Admin Read & Write), rồi dừng")
     args = ap.parse_args()
+
+    if args.create_bucket:
+        return create_bucket()
 
     doc = load_manifest()
     todo = [(rel, it) for rel, it in doc["assets"].items()
