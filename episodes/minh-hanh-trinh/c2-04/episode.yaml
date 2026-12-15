@@ -1,0 +1,10 @@
+# Cấu hình tập thử, chờ duyệt kịch bản (script.md)
+ma_tap: c2-04
+tieu_de: "Lệnh đầu tiên"
+mua: 1
+trang_thai: kich_ban_cho_duyet
+phong_cach: tranh-ke-chuyen   # src/cartoon, pipeline/cartoon_images.py
+composition: null             # điền khi dựng
+giong: gemini-aoede           # một giọng kể
+nen_tang: [tiktok]
+hashtag: []

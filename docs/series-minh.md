@@ -1,6 +1,6 @@
-# Định vị dài hạn của Paper2Pro Studio
+# Series "Hành trình của Minh": định vị
 
-Chốt ngày 15/12/2026 (người sáng lập đề xuất, đã đồng ý).
+Chốt ngày 15/12/2026 (người sáng lập đề xuất, đã đồng ý). Tài liệu này chỉ áp dụng cho series Minh, một dòng nội dung trong nhiều dòng của Studio (xem CLAUDE.md, mục Phạm vi nội dung).
 
 ## Định vị
 
@@ -25,7 +25,7 @@ Phương án thay thế, giữ ý gốc:
 | Học trên giấy. Vững khi vào đời thật. | Ngắn, nhấn mạnh an toàn |
 | Từ đồng tiền đầu tiên đến nhà đầu tư chuyên nghiệp | Bản gốc, chỉ dùng nếu chấp nhận hai điểm trên |
 
-**Trạng thái: chờ người sáng lập chọn.** Chọn xong thì ghi vào đây và vào `config/`.
+**Đã chốt (15/12/2026): "Từ trang giấy đầu tiên đến nhà đầu tư chuyên nghiệp".**
 
 ## Nguyên tắc nội dung
 
@@ -46,6 +46,6 @@ Phương án thay thế, giữ ý gốc:
 
 ## Quan hệ với nội dung đã có
 
-- Ba seri trong [tiktok-series.md](tiktok-series.md) trở thành ba chặng của Mùa 1 (xem [episodes/mua-1.md](../episodes/mua-1.md)). Các tập đã dựng (Seri 1 tập 1–3) giữ nguyên làm nội dung nền; Minh xuất hiện thêm ở mở và kết tập.
+- Ba seri trong [tiktok-series.md](tiktok-series.md) trở thành ba chặng của Mùa 1 (xem [episodes/minh-hanh-trinh/mua-1.md](../episodes/minh-hanh-trinh/mua-1.md)). Các tập đã dựng (Seri 1 tập 1–3) giữ nguyên làm nội dung nền; Minh xuất hiện thêm ở mở và kết tập.
 - Khóa học trong app (`P2P_APP_COURSE_DIR`) không đổi: video bài giảng vẫn theo `pipeline/app_contract.py`.
 - Phong cách hình ảnh: **Tranh kể chuyện** (`src/cartoon/`, tranh sinh bằng `pipeline/cartoon_images.py`, Gemini tốn phí nên luôn `--dry-run` trước). Chốt 15/12/2026. Sổ tay giấy (`src/paper/`) vẫn dùng cho video kiến thức đã có.

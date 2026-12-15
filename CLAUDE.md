@@ -1,12 +1,19 @@
 # CLAUDE.md: Paper2Pro Studio
 
-Repo sản xuất và phân phối nội dung của Paper2Pro: video Remotion, nhân vật Minh, giọng đọc, phụ đề, TikTok,
+Repo sản xuất và phân phối nội dung của Paper2Pro: video Remotion, nhân vật, giọng đọc, phụ đề, TikTok,
 analytics và bộ nhớ tự học. Ứng dụng đầu tư giả lập là repo riêng (`C:\Backend Engineer\wyckoff_agent`, GitHub `trungvdn/wyckoff-agent`).
 
-## Định vị
+## Phạm vi nội dung
 
-Series hoạt hình ngắn về hành trình trưởng thành tài chính của Minh (từ chưa biết đầu tư đến chuyên nghiệp), không phải
-kênh giảng. Truyện là lớp bọc, bài học là lõi, không hứa kết quả. Chi tiết: `docs/dinh-vi.md`, Mùa 1: `episodes/mua-1.md`.
+Studio là xưởng sản xuất đa dạng: video mạng xã hội, video khóa học và nội dung cho bất kỳ chủ đề tài chính nào, với nhiều
+phong cách hình ảnh (Sổ tay giấy, Tranh kể chuyện, Remotion bài học...). Mỗi series hoặc dòng nội dung có định vị riêng
+trong `docs/` và kịch bản trong `episodes/<series>/`; không có nhân vật hay phong cách nào là mặc định của cả repo.
+
+| Dòng nội dung | Tài liệu |
+|---|---|
+| Series hoạt hình hành trình của Minh (Tranh kể chuyện) | `docs/series-minh.md`, `episodes/minh-hanh-trinh/mua-1.md` |
+| Seri TikTok kiến thức (Sổ tay giấy) | `docs/tiktok-series.md` |
+| Gói marketing tuần | `docs/marketing.md` |
 
 ## Nguyên tắc
 

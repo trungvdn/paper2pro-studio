@@ -1,5 +1,5 @@
 import React from "react";
-import { AbsoluteFill, Html5Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { AbsoluteFill, Easing, Html5Audio, Img, Sequence, interpolate, spring, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
 import { LOOK } from "./look";
 import { CartoonProps, Shot, Word } from "./timeline";
 
@@ -13,17 +13,66 @@ const STROKE = (w: number) => ({ WebkitTextStroke: `${w}px ${LOOK.ink}`, paintOr
 
 // ---------- Tranh ----------
 
-/** Tranh toàn khung, zoom chậm vào hoặc ra xen kẽ, lệch nhẹ để có cảm giác máy quay. */
+const EASE = Easing.bezier(0.33, 0, 0.2, 1);
+
+/** Rung tay rất nhẹ (tổng các sóng sin tần số thấp, lệch pha theo số tranh) cho cảm giác máy quay cầm tay. */
+const handheld = (frame: number, seed: number) => {
+  const t = frame / 30;
+  const p = seed * 1.7;
+  return {
+    x: 4 * Math.sin(t * 1.3 + p) + 2 * Math.sin(t * 2.9 + p * 2),
+    y: 3.5 * Math.sin(t * 1.1 + p + 1) + 1.5 * Math.sin(t * 3.3 + p),
+    r: 0.18 * Math.sin(t * 0.9 + p + 2),
+  };
+};
+
+/**
+ * Tranh toàn khung. Có `motion` thì máy quay chuyển động theo kiểu phim (đẩy vào, lùi ra, lia ngang, nghiêng dọc) với
+ * easing và điểm nhìn `focus` (0..1), cộng rung tay nhẹ và vignette. Không có `motion` thì zoom chậm lệch nhẹ như cũ.
+ */
 const Picture: React.FC<{ shot: Shot; index: number }> = ({ shot, index }) => {
   const frame = useCurrentFrame();
-  const t = interpolate(frame, [0, shot.frames], [0, 1], { extrapolateRight: "clamp" });
-  const zoomIn = index % 2 === 0;
-  const scale = zoomIn ? 1 + 0.07 * t : 1.07 - 0.07 * t;
-  const dx = (index % 3 === 0 ? -1 : index % 3 === 1 ? 1 : 0) * 14 * t;
+  const raw = interpolate(frame, [0, shot.frames], [0, 1], { extrapolateRight: "clamp" });
   if (!shot.exists) return <Placeholder shot={shot} index={index} />;
+
+  if (!shot.motion) {
+    const zoomIn = index % 2 === 0;
+    const scale = zoomIn ? 1 + 0.07 * raw : 1.07 - 0.07 * raw;
+    const dx = (index % 3 === 0 ? -1 : index % 3 === 1 ? 1 : 0) * 14 * raw;
+    return (
+      <AbsoluteFill style={{ backgroundColor: LOOK.sky, overflow: "hidden" }}>
+        <Img src={staticFile(shot.img)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `translateX(${dx}px) scale(${scale})` }} />
+      </AbsoluteFill>
+    );
+  }
+
+  const t = EASE(raw);
+  const [fx, fy] = shot.focus ?? [0.5, 0.5];
+  let scale = 1.12;
+  let tx = 0;
+  let ty = 0;
+  switch (shot.motion) {
+    case "pushIn": scale = 1.04 + 0.14 * t; break;
+    case "pullOut": scale = 1.18 - 0.14 * t; break;
+    case "panLeft": scale = 1.14; tx = 40 - 80 * t; break;
+    case "panRight": scale = 1.14; tx = -40 + 80 * t; break;
+    case "tiltUp": scale = 1.14; ty = 50 - 100 * t; break;
+    case "tiltDown": scale = 1.14; ty = -50 + 100 * t; break;
+  }
+  const h = handheld(frame, index);
   return (
     <AbsoluteFill style={{ backgroundColor: LOOK.sky, overflow: "hidden" }}>
-      <Img src={staticFile(shot.img)} style={{ width: "100%", height: "100%", objectFit: "cover", transform: `translateX(${dx}px) scale(${scale})` }} />
+      <Img
+        src={staticFile(shot.img)}
+        style={{
+          width: "100%",
+          height: "100%",
+          objectFit: "cover",
+          transformOrigin: `${fx * 100}% ${fy * 100}%`,
+          transform: `translate(${tx + h.x}px, ${ty + h.y}px) rotate(${h.r}deg) scale(${scale})`,
+        }}
+      />
+      <AbsoluteFill style={{ background: "radial-gradient(ellipse at 50% 45%, rgba(0,0,0,0) 55%, rgba(20,10,0,0.28) 100%)" }} />
     </AbsoluteFill>
   );
 };

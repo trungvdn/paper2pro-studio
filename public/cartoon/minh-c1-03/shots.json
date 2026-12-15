@@ -1,0 +1,128 @@
+{
+ "audioDir": "minh/c1-03",
+ "title": "MUA VÀNG ĐẦU NĂM 2026, GIỜ LỜI HAY LỖ?",
+ "style": "Flat 2D cartoon illustration in the style of a classic mid-century TV cartoon: clean thick black ink outlines, flat colors with soft cel shading, warm friendly look. Background: plain pale dusty sky-blue (#A9C1D3) or a simple cozy interior in muted colors. Vertical 9:16 frame. Keep the upper 30 percent mostly empty, place the subject in the middle and lower part. ABSOLUTELY NO text, letters, numbers, words, signs with writing, or logos anywhere. Recurring cast, all young Vietnamese people, keep them consistent in every image: (1) MINH = Vietnamese man about 22, short neat black hair, friendly face, dark navy-blue hoodie (plain, no print), light grey trousers, white sneakers, small backpack; (2) HUNG = Vietnamese man about 24, messy spiky black hair, cheeky grin, bright orange T-shirt; (3) LAN = Vietnamese woman about 30, long black hair in a ponytail, light grey blazer over a white top, calm smile. Gold is drawn as simple gold bars and coins. Do not draw banknotes.",
+ "shots": [
+  {
+   "scene": "scene1",
+   "cue": "Tháng Một",
+   "img": "img/01.png",
+   "prompt": "A small cozy rented room with two beds. On a wall TV a green line chart climbs steeply next to a gold bar icon. HUNG bursts through the door waving his arms, eyes sparkling; MINH sits on a bed with a laptop, surprised.",
+   "motion": "pushIn",
+   "focus": [
+    0.35,
+    0.6
+   ]
+  },
+  {
+   "scene": "scene2",
+   "cue": "Minh nhìn",
+   "img": "img/02.png",
+   "prompt": "Close-up of MINH holding a smartphone, nervous worried face with a bead of sweat; on the phone screen a glowing gold bar and a big green button; his thumb hovers just above the button.",
+   "motion": "pushIn",
+   "focus": [
+    0.45,
+    0.45
+   ]
+  },
+  {
+   "scene": "scene3",
+   "cue": "Tối đó",
+   "img": "img/03.png",
+   "prompt": "Evening in the room. LAN sits across from MINH holding a cup of tea, head tilted, asking a question; MINH scratches his head, a big question mark floats above him.",
+   "motion": "panRight",
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "scene": "scene4",
+   "cue": "Rồi giá",
+   "img": "img/04.png",
+   "prompt": "A big line chart (no numbers) rising to a sharp peak then sliding down like a slope; HUNG sits at the bottom of the slope hugging a gold bar, miserable, tears and a thin, flat pocket turned inside out.",
+   "motion": "tiltDown",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "scene": "scene5",
+   "cue": "Chị Lan giải thích",
+   "img": "img/05.png",
+   "prompt": "Split scene. Left: a printing machine endlessly spitting out stacks of plain blank paper sheets, the stack growing huge. Right: one single gold bar sitting safe behind a padlock inside a family safe box. LAN stands in the middle pointing, MINH listening.",
+   "motion": "panLeft",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "scene": "scene6",
+   "cue": "Nhưng vàng không phải",
+   "img": "img/06.png",
+   "prompt": "MINH holds a golden magic wand that snaps in half and fizzles with a tiny puff of smoke; he looks disappointed but amused.",
+   "motion": "pushIn",
+   "focus": [
+    0.5,
+    0.5
+   ]
+  },
+  {
+   "scene": "scene6",
+   "cue": "tiệm bán giá cao",
+   "img": "img/07.png",
+   "prompt": "A gold jewelry shop counter. MINH leaves the shop through the door holding a small box, pockets visibly lighter, a small sad rain cloud above him; the shopkeeper behind the counter smiles.",
+   "motion": "panRight",
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "scene": "scene6",
+   "cue": "thấy báo đưa tin",
+   "img": "img/08.png",
+   "prompt": "A crowd of people rushing toward a gold shop, a man in front holding up a newspaper with only blurry scribbles, dust clouds behind their feet; MINH watches from the side, arms crossed.",
+   "motion": "pullOut",
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "scene": "scene6",
+   "cue": "vàng không sinh lãi",
+   "img": "img/09.png",
+   "prompt": "A single gold bar sitting still on a wooden shelf while a wall calendar flips its pages fast (pages flying off); next to it a small plant keeps growing into a leafy sapling, but the gold bar is unchanged.",
+   "motion": "tiltUp",
+   "focus": [
+    0.5,
+    0.55
+   ]
+  },
+  {
+   "scene": "scene7",
+   "cue": "Minh gật đầu",
+   "img": "img/10.png",
+   "prompt": "MINH sits at a desk by a lamp writing in a notebook with a determined smile, a check mark drawn on the page; a gold bar rests calmly on the desk corner.",
+   "motion": "pushIn",
+   "focus": [
+    0.5,
+    0.6
+   ]
+  },
+  {
+   "scene": "scene8",
+   "cue": "nhà đất",
+   "img": "img/11.png",
+   "prompt": "MINH smiling and waving; behind him a gold bar slides off to the left while a cute little house slides in from the right, like a slideshow transition.",
+   "motion": "pullOut",
+   "focus": [
+    0.5,
+    0.55
+   ]
+  }
+ ]
+}

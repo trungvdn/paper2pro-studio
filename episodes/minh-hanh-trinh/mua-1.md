@@ -1,10 +1,10 @@
 # Mùa 1: Hành trình của Minh
 
-Dàn ý nháp, chờ người sáng lập duyệt. Định vị: [docs/dinh-vi.md](../docs/dinh-vi.md). Nhịp và khuôn tập: [docs/tiktok-series.md](../docs/tiktok-series.md).
+Dàn ý Mùa 1; nhân vật phụ và ba tập thử đã được duyệt 15/12/2026. Định vị: [docs/series-minh.md](../../docs/series-minh.md). Nhịp và khuôn tập: [docs/tiktok-series.md](../../docs/tiktok-series.md).
 
 Mùa 1 gồm 3 chặng, tương ứng 3 seri đã lập (24 tập). Mỗi tập: một tình huống của Minh, một sai lầm hoặc khoảnh khắc hiểu ra, một bài học gắn với khóa trong app.
 
-## Mentor và nhân vật phụ (đề xuất, chưa thiết kế hình)
+## Mentor và nhân vật phụ (đã duyệt 15/12/2026, chưa thiết kế hình)
 
 | Nhân vật | Vai | Xuất hiện |
 |---|---|---|
@@ -28,7 +28,7 @@ Thêm nhân vật phải ghi vào `assets/characters/` và `src/characters/` tr�
 
 ## Chặng 2: Tập đọc thị trường (Seri 2, 8 tập, Nhập môn + Cơ bản)
 
-Minh vào app, mua bán trên giấy. Danh sách tập chi tiết ở [tiktok-series.md](../docs/tiktok-series.md#seri-2--nhập-môn-đầu-tư-cổ-phiếu-thực-chiến-8-tập). Thêm lớp truyện:
+Minh vào app, mua bán trên giấy. Danh sách tập chi tiết ở [tiktok-series.md](../../docs/tiktok-series.md#seri-2--nhập-môn-đầu-tư-cổ-phiếu-thực-chiến-8-tập). Thêm lớp truyện:
 
 - Lệnh đầu tiên của Minh: đặt nhầm loại lệnh.
 - Mua theo tin đồn của anh Hùng, lỗ, không cắt lỗ.
@@ -37,7 +37,7 @@ Minh vào app, mua bán trên giấy. Danh sách tập chi tiết ở [tiktok-se
 
 ## Chặng 3: Kỷ luật (Seri 3, 10 tập, Wyckoff)
 
-Danh sách tập chi tiết ở [tiktok-series.md](../docs/tiktok-series.md). Lớp truyện:
+Danh sách tập chi tiết ở [tiktok-series.md](../../docs/tiktok-series.md). Lớp truyện:
 
 - Thầy Bảo giới thiệu bức tranh lớn: tích lũy, tăng giá, phân phối, giảm giá.
 - Minh đoán đáy, thua; học chờ tín hiệu.
@@ -51,19 +51,19 @@ Danh sách tập chi tiết ở [tiktok-series.md](../docs/tiktok-series.md). L�
 
 | Tập thử | Chọn | Lý do |
 |---|---|---|
-| A | Seri 1 tập 3 (vàng) dựng lại có Minh và anh Hùng | Đã có kịch bản và số liệu; thử phần truyện |
-| B | Chặng 2: lệnh đầu tiên của Minh | Thử nối truyện với app giả lập |
-| C | Chặng 3: Minh đoán đáy, thua | Thử cảm xúc và bài học Wyckoff |
+| A | [c1-03](c1-03/script.md): Seri 1 tập 3 (vàng) dựng lại có Minh và anh Hùng | Đã có kịch bản và số liệu; thử phần truyện |
+| B | [c2-04](c2-04/script.md): Chặng 2, lệnh đầu tiên của Minh | Thử nối truyện với app giả lập |
+| C | [c3-05](c3-05/script.md): Chặng 3, Minh đoán đáy, thua | Thử cảm xúc và bài học Wyckoff |
 
 Tiêu chí tiếp tục (đề xuất, điền số khi có dữ liệu nền): tỷ lệ xem hết, số theo dõi mới mỗi tập, so với các video kiến thức cùng nhịp.
 
 ## Cấu trúc thư mục khi dựng
 
-Theo [episodes/README.md](README.md): mỗi tập ở `episodes/mua-1/<mã tập>/` gồm `script.md` và `episode.yaml` (composition, giọng, nền tảng, hashtag). Mã tập: `c1-01`, `c2-03`, `c3-05`...
+Theo [episodes/README.md](../README.md): mỗi tập ở `episodes/minh-hanh-trinh/<mã tập>/` gồm `script.md` và `episode.yaml` (composition, giọng, nền tảng, hashtag). Mã tập: `c1-01`, `c2-03`, `c3-05`...
 
 ## Chờ quyết định
 
-1. Khẩu hiệu chính thức (xem dinh-vi.md).
+1. ~~Khẩu hiệu~~: đã chốt "Từ trang giấy đầu tiên đến nhà đầu tư chuyên nghiệp" (15/12/2026).
 2. ~~Phong cách hình~~: đã chốt **Tranh kể chuyện** (15/12/2026).
-3. Duyệt nhân vật phụ: chưa duyệt; chỉ thiết kế hình sau khi duyệt.
-4. Duyệt 3 tập thử: chưa duyệt; chỉ dựng sau khi duyệt.
+3. ~~Nhân vật phụ~~: đã duyệt (15/12/2026); bước tiếp theo là thiết kế hình, tranh Gemini tốn phí nên chạy `--dry-run` trước.
+4. ~~Ba tập thử~~: đã duyệt (15/12/2026); kịch bản đã viết (`c1-03`, `c2-04`, `c3-05`, chờ duyệt), duyệt xong mới dựng.
