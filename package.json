@@ -1,0 +1,40 @@
+{
+  "name": "paper2pro-studio",
+  "private": true,
+  "version": "0.2.0",
+  "description": "Paper2Pro Studio: sản xuất và phân phối video (Remotion, nhân vật Minh, giọng đọc, mạng xã hội, analytics)",
+  "scripts": {
+    "dev": "remotion studio",
+    "typecheck": "tsc --noEmit",
+    "render:intro": "remotion render Paper2Pro-Intro out/paper2pro-intro.mp4",
+    "render:tap1": "remotion render Tap1-CoPhieuLaGi out/tap-1.mp4 --timeout=120000",
+    "render:tap2": "remotion render Tap2-CoTucLaGi out/tap-2.mp4 --timeout=120000",
+    "render:tap3": "remotion render Tap3-QuyTacLo100 out/tap-3.mp4 --timeout=120000",
+    "render:tap4": "remotion render Tap4-DocBangGia out/tap-4.mp4 --timeout=120000",
+    "render:tap5": "remotion render Tap5-CacLoaiLenh out/tap-5.mp4 --timeout=120000",
+    "render:tap6": "remotion render Tap6-QuyTacGiaoDich out/tap-6.mp4 --timeout=120000",
+    "render:tap8": "remotion render Tap8-PhiVaThue out/tap-8.mp4 --timeout=120000",
+    "render:tap9": "remotion render Tap9-LaiKep out/tap-9.mp4 --timeout=120000",
+    "render:dau-tu-gia-lap": "remotion render PaperTradingTutorial out/huong-dan-dau-tu-gia-lap.mp4 --timeout=120000",
+    "assets:manifest": "python scripts/storage/build_manifest.py",
+    "assets:upload": "python scripts/storage/upload_assets.py",
+    "assets:cleanup": "python scripts/storage/cleanup_local.py",
+    "test:py": "python -m pytest -q tests"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.547",
+    "@remotion/google-fonts": "4.0.547",
+    "@remotion/media-utils": "4.0.547",
+    "lucide-react": "1.80.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "remotion": "4.0.547"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.2",
+    "typescript": "5.9.3"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

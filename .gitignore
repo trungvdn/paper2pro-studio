@@ -1,0 +1,58 @@
+# --- Phụ thuộc và build
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+*.tsbuildinfo
+
+# --- Render, file tạm, gói tuần: lưu R2, quản lý bằng assets/manifest.json
+out/
+output/
+**/.work/
+*.tmp
+
+# --- Video, audio: không commit, sao lưu bằng scripts/storage/
+*.mp4
+*.mov
+*.webm
+*.mp3
+*.wav
+*.m4a
+*.aac
+*.flac
+# Ngoại lệ có chủ đích: giọng mẫu nhỏ (184 KB) dùng để chọn bản đọc gần giọng nhất (config/video.yaml)
+!scripts/wyckoff/giong-mau.mp3
+
+# --- Ảnh >= 1 MB (danh sách do scripts/storage/build_manifest.py báo): lên R2
+public/mxh/dong-yen/anh/hansatsu.jpg
+public/mxh/dong-yen/anh/plaza.jpg
+public/mxh/s1-01-lam-phat/anh/tien.jpg
+*.psd
+*.kra
+*.clip
+assets/characters/**/source/
+assets/illustrations/**/source/
+
+# --- Bản giọng đọc cũ để so sánh, chỉ trên máy
+public/mxh/nguoi-moi/zephyr/
+public/mxh/nguoi-moi/aoede-v1/
+
+# --- Bí mật: chỉ dùng biến môi trường
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+creds*.json
+**/secrets/
+
+# --- Dữ liệu cục bộ
+analytics/*.db
+analytics/*.sqlite*
+memory/*.db
+
+# --- Hệ điều hành, editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

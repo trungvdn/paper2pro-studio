@@ -1,0 +1,28 @@
+name: studio-ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install pyyaml pytest
+      - run: python -m pytest -q tests
+      # Render thử intro thương hiệu (không cần âm thanh, không cần khóa)
+      - run: npx remotion render Paper2Pro-Intro out/paper2pro-intro.mp4
+      - uses: actions/upload-artifact@v4
+        with:
+          name: paper2pro-intro
+          path: out/paper2pro-intro.mp4
+          retention-days: 7
