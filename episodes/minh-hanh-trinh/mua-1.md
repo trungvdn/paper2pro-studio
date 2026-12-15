@@ -1,10 +1,10 @@
 # Mùa 1: Hành trình của Minh
 
-Dàn ý nháp, chờ người sáng lập duyệt. Định vị: [docs/series-minh.md](../../docs/series-minh.md). Nhịp và khuôn tập: [docs/tiktok-series.md](../../docs/tiktok-series.md).
+Dàn ý Mùa 1; nhân vật phụ và ba tập thử đã được duyệt 15/12/2026. Định vị: [docs/series-minh.md](../../docs/series-minh.md). Nhịp và khuôn tập: [docs/tiktok-series.md](../../docs/tiktok-series.md).
 
 Mùa 1 gồm 3 chặng, tương ứng 3 seri đã lập (24 tập). Mỗi tập: một tình huống của Minh, một sai lầm hoặc khoảnh khắc hiểu ra, một bài học gắn với khóa trong app.
 
-## Mentor và nhân vật phụ (đề xuất, chưa thiết kế hình)
+## Mentor và nhân vật phụ (đã duyệt 15/12/2026, chưa thiết kế hình)
 
 | Nhân vật | Vai | Xuất hiện |
 |---|---|---|
@@ -65,5 +65,5 @@ Theo [episodes/README.md](../README.md): mỗi tập ở `episodes/minh-hanh-tri
 
 1. ~~Khẩu hiệu~~: đã chốt "Từ trang giấy đầu tiên đến nhà đầu tư chuyên nghiệp" (15/12/2026).
 2. ~~Phong cách hình~~: đã chốt **Tranh kể chuyện** (15/12/2026).
-3. Duyệt nhân vật phụ: chưa duyệt; chỉ thiết kế hình sau khi duyệt.
-4. Duyệt 3 tập thử: chưa duyệt; chỉ dựng sau khi duyệt.
+3. ~~Nhân vật phụ~~: đã duyệt (15/12/2026); bước tiếp theo là thiết kế hình, tranh Gemini tốn phí nên chạy `--dry-run` trước.
+4. ~~Ba tập thử~~: đã duyệt (15/12/2026); bước tiếp theo là viết kịch bản `script.md` từng tập, chờ duyệt kịch bản rồi mới dựng.
