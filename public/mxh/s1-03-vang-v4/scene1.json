@@ -1,0 +1,67 @@
+[
+ {
+  "text": "Giá",
+  "startMs": 0,
+  "endMs": 286
+ },
+ {
+  "text": "vàng",
+  "startMs": 286,
+  "endMs": 572
+ },
+ {
+  "text": "chưa",
+  "startMs": 572,
+  "endMs": 858
+ },
+ {
+  "text": "giảm.",
+  "startMs": 858,
+  "endMs": 1144
+ },
+ {
+  "text": "Tại",
+  "startMs": 1561,
+  "endMs": 1768
+ },
+ {
+  "text": "sao",
+  "startMs": 1768,
+  "endMs": 1974
+ },
+ {
+  "text": "Minh",
+  "startMs": 1974,
+  "endMs": 2181
+ },
+ {
+  "text": "vừa",
+  "startMs": 2181,
+  "endMs": 2388
+ },
+ {
+  "text": "mua",
+  "startMs": 2388,
+  "endMs": 2595
+ },
+ {
+  "text": "đã",
+  "startMs": 2595,
+  "endMs": 2801
+ },
+ {
+  "text": "lỗ",
+  "startMs": 2801,
+  "endMs": 3008
+ },
+ {
+  "text": "ba",
+  "startMs": 3008,
+  "endMs": 3215
+ },
+ {
+  "text": "triệu?",
+  "startMs": 3215,
+  "endMs": 3422
+ }
+]
