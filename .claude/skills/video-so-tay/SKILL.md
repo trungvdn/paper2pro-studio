@@ -9,6 +9,8 @@ Mẫu chuẩn: `src/compositions/mxh/LamPhat.tsx` (13 trang, có biểu đồ, t
 `NguoiMoi.tsx`. Bộ dựng dùng chung ở `src/paper/` (`look.ts` màu, font; `kit.tsx` trang, giấy, mực;
 `scene.tsx` mốc theo lời đọc, phụ đề, âm thanh). Video mới thì chép cấu trúc `LamPhat.tsx`, không viết lại bộ dựng.
 
+Tập thuộc Seri 1 TikTok: theo thêm khuôn `templates/seri1-viral-story.md` (3 hook, Minh, 7 trang, chấm 100 điểm trước render, component `src/compositions/mxh/s1story.tsx`, mẫu `S1Tap4.tsx`).
+
 Người dùng chỉ cần đưa chủ đề. Mọi thứ khác theo mặc định dưới đây, trừ khi người dùng nói khác.
 
 ## Quy trình

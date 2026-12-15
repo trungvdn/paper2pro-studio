@@ -29,6 +29,9 @@ import { PnjNgan } from "./compositions/mxh/PnjNgan";
 import { S1Tap1 } from "./compositions/mxh/S1Tap1";
 import { S1Tap2 } from "./compositions/mxh/S1Tap2";
 import { S1Tap3 } from "./compositions/mxh/S1Tap3";
+import { S1Tap4 } from "./compositions/mxh/S1Tap4";
+import { S1Tap3V4, S1Tap3V4HookA, S1Tap3V4HookB, S1Tap3V4Thumb } from "./compositions/mxh/S1Tap3V4";
+import type { V4VideoProps } from "./compositions/mxh/v4/kit";
 import { DongEuro1 } from "./compositions/mxh/DongEuro1";
 import { DongEuro2 } from "./compositions/mxh/DongEuro2";
 import { DongYen } from "./compositions/mxh/DongYen";
@@ -337,6 +340,63 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={90 * PAPER.fps}
       defaultProps={{ scenes: null } as SeriesVideoProps}
       calculateMetadata={S1Tap3.calculate}
+    />
+      <Composition
+      id="MXH-S1Tap4-Mau"
+      component={S1Tap4.Preview}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={700}
+      defaultProps={{ scene: "hook" } as SeriesPreviewProps}
+    />
+      <Composition
+      id="MXH-S1Tap4"
+      component={S1Tap4.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={95 * PAPER.fps}
+      defaultProps={{ scenes: null } as SeriesVideoProps}
+      calculateMetadata={S1Tap4.calculate}
+    />
+      <Composition
+      id="MXH-S1Tap3V4"
+      component={S1Tap3V4.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={70 * PAPER.fps}
+      defaultProps={{ scenes: null } as V4VideoProps}
+      calculateMetadata={S1Tap3V4.calculate}
+    />
+      <Composition
+      id="MXH-S1Tap3V4-HookB"
+      component={S1Tap3V4HookB.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={70 * PAPER.fps}
+      defaultProps={{ scenes: null } as V4VideoProps}
+      calculateMetadata={S1Tap3V4HookB.calculate}
+    />
+      <Composition
+      id="MXH-S1Tap3V4-HookA"
+      component={S1Tap3V4HookA.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={70 * PAPER.fps}
+      defaultProps={{ scenes: null } as V4VideoProps}
+      calculateMetadata={S1Tap3V4HookA.calculate}
+    />
+      <Composition
+      id="MXH-S1Tap3V4-Thumb"
+      component={S1Tap3V4Thumb}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={1}
     />
       <Composition
       id="MXH-Pnj-Mau"
