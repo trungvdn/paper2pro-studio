@@ -1848,8 +1848,9 @@ const BangChung: React.FC = () => {
   const g2 = useGrow(20, 10);
   const replay = interpolate(
     frame,
-    [hayNhin - 4, hayNhin + 8, klLon - 2, manhMoi + 6, manhMoi + 30],
-    [6, 12, EIX + 1, EIX + 1, EBARS.length],
+    // nến hình thành từng phiên, khoảng 3–4 khung mỗi phiên
+    [hayNhin - 4, klLon - 2, manhMoi + 6, manhMoi + 30],
+    [3, EIX + 1, EIX + 1, EBARS.length],
     clamp,
   );
   const ring = useGrow(klLon + 6, 12);
@@ -2012,6 +2013,8 @@ const BangChung: React.FC = () => {
                 to={EBARS.length + 1}
                 headroom={90}
                 symbol="DEMO · 1D"
+                band={0.07}
+                note="Dữ liệu mô phỏng"
                 highlight={{ [EIX]: ring }}
                 annotate={annotate}
               />
@@ -2043,7 +2046,7 @@ const BangChung: React.FC = () => {
         </Stamp>
       </AbsoluteFill>
       <SafeSource>
-        Dữ liệu minh họa (mã DEMO), không phải giá thật · Wyckoff: nỗ lực và kết
+        Dữ liệu mô phỏng (mã DEMO), không phải giá thật · Wyckoff: nỗ lực và kết
         quả (Effort vs Result)
       </SafeSource>
       <SafeCaption />
@@ -2133,9 +2136,13 @@ const CauHoi: React.FC = () => {
   const b = cue("b", 64);
   const c = cue("c", 100);
   const binhLuan = cue("bình luận", 140);
-  const replay = interpolate(frame, [2, a - 2], [28, QBARS.length], clamp);
+  // nến hình thành từng phiên (khoảng 3–4 khung mỗi phiên); khoanh phiên xuyên đáy khi nó vừa đóng cửa
+  const R0 = 30;
+  const replayEnd = c + 10;
+  const replay = interpolate(frame, [0, replayEnd], [R0, QBARS.length], clamp);
+  const springDone = ((QIX.spring + 1 - R0) / (QBARS.length - R0)) * replayEnd;
   const zone = useGrow(18, 12);
-  const ring = useGrow(a - 4, 12);
+  const ring = useGrow(springDone + 2, 12);
   const invite = useGrow(binhLuan, 10);
   const mark = useGrow(10, 12);
   const annotate = (s: Scales) => {
@@ -2191,6 +2198,8 @@ const CauHoi: React.FC = () => {
             to={QBARS.length + 1}
             headroom={84}
             symbol="DEMO · 1D"
+            band={0.07}
+            note="Dữ liệu mô phỏng"
             zones={[
               {
                 lo: QIX.lo,
@@ -2227,11 +2236,11 @@ const CauHoi: React.FC = () => {
         </div>
       </AbsoluteFill>
       <SafeSource>
-        Dữ liệu minh họa (mã DEMO) · Giọng đọc AI · Nội dung giáo dục, không
+        Dữ liệu mô phỏng (mã DEMO) · Giọng đọc AI · Nội dung giáo dục, không
         phải khuyến nghị đầu tư
       </SafeSource>
       <SafeCaption />
-      <Sfx name="khoanh.wav" at={a - 4} volume={0.3} />
+      <Sfx name="khoanh.wav" at={springDone + 2} volume={0.3} />
       {[a, b, c].map((f, i) => (
         <Sfx key={i} name={`buoc-${i + 1}.wav`} at={f - 3} volume={0.3} />
       ))}

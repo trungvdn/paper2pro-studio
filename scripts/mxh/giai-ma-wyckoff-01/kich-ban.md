@@ -14,6 +14,8 @@ Bản V4 trước đó (đã thay) không có dải xanh tiêu đề và bị gi
 Giọng: `tts_series.py` (Gemini Aoede, `--reference public/mxh/wyckoff-chuong-1-v4/scene1.wav --candidates 3 --speed 1.1`),
 rồi `rut_khoang_lang.py` rút khoảng lặng giữa câu (68,6 → 58,1 giây; bản gốc `sceneN.orig.*`). Dữ liệu biểu đồ: `ohlcv.py`.
 
+Biểu đồ cảnh 7, 8 (16/12/2026): dữ liệu dựng lại theo mục "Biểu đồ nến mô phỏng" của skill (`ohlcv.py` tự kiểm tra, thử hạt giống): nhịp hồi trong đợt giảm, khối lượng theo diễn biến, một phiên trần tô tím, nến hình thành 3–4 khung mỗi phiên, nhãn "Dữ liệu mô phỏng".
+
 | Cảnh | Lời đọc | Hình |
 |---|---|---|
 | 1 Hook | Có một vấn đề mà người có 10 triệu không gặp, nhưng người có 10.000 tỷ lại rất đau đầu. | Khung 0: hai thẻ "10 triệu" vs "10.000 tỷ", dải xanh tiêu đề. Lệnh 10 triệu "Khớp ngay" 100%, "không gặp ✓"; lệnh 10.000 tỷ "Chờ khớp… 0%", mộc "ĐAU ĐẦU" |

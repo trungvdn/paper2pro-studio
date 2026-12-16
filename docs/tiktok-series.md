@@ -22,7 +22,7 @@ Rút từ bản thử TikTok của PNJ (`scripts/mxh/pnj-ngan/kich-ban.md`, 13/1
 - Phụ đề và nội dung trong vùng an toàn: bỏ 25% dưới, 15% mép phải (chỗ nút, caption của TikTok).
 - Góc trên phải ghi `Seri <tên ngắn> · Tập n/N`.
 - Không nêu mã cổ phiếu, không khuyến nghị mua bán, không xếp hạng "kênh tốt nhất". Quan điểm cá nhân chỉ ghi chữ trên hình "Quan điểm cá nhân, không phải khuyến nghị", không đọc thành lời.
-- Biểu đồ số thật chỉ vẽ mốc có nguồn. Sơ đồ Wyckoff ghi rõ "sơ đồ minh họa", hoặc dùng nến mã `DEMO` (dữ liệu tổng hợp, `wyckoff/synthetic.py`) kèm nhãn của engine.
+- Biểu đồ số thật chỉ vẽ mốc có nguồn. Sơ đồ Wyckoff ghi rõ "sơ đồ minh họa", hoặc dùng nến mã `DEMO` (dữ liệu tổng hợp, `wyckoff/synthetic.py`) kèm nhãn của engine. Nến tự dựng theo mục "Biểu đồ nến mô phỏng" của skill `/video-so-tay`: có nhịp hồi, khối lượng theo diễn biến, nến hình thành dần, giá trần tô tím, nhãn "Dữ liệu mô phỏng", không răng cưa.
 - Ví dụ định giá dùng quán phở, tiệm bánh mì tự đặt số, ghi "ví dụ tự đặt".
 
 ## Seri 1 – Tiền của bạn nên đi đâu? (6 tập)
@@ -95,7 +95,7 @@ Lập ngày 16/12/2026 theo danh sách của người sáng lập. Đào sâu ch
 ([chapter-02-composite-man.md](wyckoff/chapter-02-composite-man.md)), mỗi tập một câu hỏi đời thường dẫn tới một ý của
 chương; khác Seri 3 (mỗi tập một chương). Mã tập `02.n` = chương 2, tập n. Phong cách Sổ tay giấy theo khuôn chung ở
 trên (khung 0 có dải xanh ngọc, vùng an toàn, `SafeCaption`), dựng theo mẫu `src/compositions/mxh/GiaiMaWyckoff01.tsx`;
-góc trên phải `Giải mã Wyckoff · Tập n`. Nến minh họa dùng mã `DEMO`.
+góc trên phải `Giải mã Wyckoff · Tập n`. Nến mô phỏng mã `DEMO` theo mục "Biểu đồ nến mô phỏng" của skill `/video-so-tay`.
 
 | Tập | Tiêu đề TikTok | Nội dung nguồn | Mục trong chương 2 | Trạng thái |
 |---|---|---|---|---|

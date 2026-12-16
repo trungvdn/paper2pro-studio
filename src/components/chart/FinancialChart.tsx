@@ -10,6 +10,10 @@ import { PAPER } from "../../paper/look";
  * trong phiên (mở → râu → râu → đóng), thân, râu và khối lượng lớn dần và kết thúc đúng OHLCV. Không phiên nào sau
  * `replay` được vẽ hay dùng để co giãn trục, nên không lộ dữ liệu tương lai.
  *
+ * Biên độ (`band`, ví dụ 0,07 của HOSE): phiên đóng cửa đúng giá trần (giá đóng phiên trước × (1 + band), làm tròn
+ * xuống theo bước giá) tô tím như bảng giá chứng khoán Việt Nam. Không truyền `band` thì không tô (giữ các video cũ).
+ * `note` (ví dụ "Dữ liệu mô phỏng") là chú thích nhỏ ở góc trên phải vùng giá.
+ *
  * Phong cách giấy Paper2Pro (giấy ngà, mực), không dùng logo hay giao diện của nền tảng biểu đồ nào.
  */
 
@@ -55,10 +59,25 @@ export type FinancialChartProps = {
   legend?: boolean;
   /** Làm nổi các phiên (tô nền cột) theo chỉ số → độ đậm 0..1. */
   highlight?: Record<number, number>;
+  /** Biên độ dao động (0,07 của HOSE): tô tím phiên đóng cửa ở giá trần. Bỏ trống thì không tô. */
+  band?: number;
+  /** Chú thích nhỏ góc trên phải vùng giá, ví dụ "Dữ liệu mô phỏng". */
+  note?: string;
 };
 
 export const UP = "#0F9F74";
 export const DOWN = "#D2362B";
+/** Màu giá trần trên bảng giá Việt Nam. */
+export const CEIL = "#A21CAF";
+const CEIL_EDGE = "#7E1587";
+
+/** Bước giá HOSE theo nghìn đồng: 0,01 dưới 10; 0,05 từ 10 tới dưới 50; 0,1 từ 50. */
+export const priceStep = (p: number) => (p < 10 ? 0.01 : p < 50 ? 0.05 : 0.1);
+/** Giá trần: giá tham chiếu × (1 + band), làm tròn xuống theo bước giá. */
+export const ceilingPrice = (ref: number, band = 0.07) => {
+  const st = priceStep(ref);
+  return Math.round(Math.floor((ref * (1 + band)) / st + 1e-9) * st * 100) / 100;
+};
 const GRID = "rgba(31,27,22,0.075)";
 const AXIS_W = 118;
 const DATE_H = 46;
@@ -137,6 +156,8 @@ export const FinancialChart: React.FC<FinancialChartProps> = ({
   annotate,
   highlight = {},
   legend = true,
+  band,
+  note,
 }) => {
   const shown = revealed(bars, replay);
   const last = shown[shown.length - 1];
@@ -182,6 +203,9 @@ export const FinancialChart: React.FC<FinancialChartProps> = ({
   };
   const maPts = vis.map(({ i }) => ({ i, m: ma(i) })).filter((p) => p.m !== null) as { i: number; m: number }[];
 
+  /** Màu phiên thứ i: tím nếu đóng cửa ở giá trần (khi có `band`), xanh tăng, đỏ giảm. */
+  const isCeil = (i: number) => band !== undefined && i > 0 && i < shown.length && shown[i].c >= ceilingPrice(shown[i - 1].c, band) - 1e-6;
+  const colorOf = (b: Bar, i: number) => (isCeil(i) ? CEIL : b.c >= b.o ? UP : DOWN);
   const prevClose = shown.length > 1 ? shown[shown.length - 2].c : last?.o;
   const lastUp = last ? last.c >= (prevClose ?? last.o) : true;
   const font = PAPER.body;
@@ -228,13 +252,14 @@ export const FinancialChart: React.FC<FinancialChartProps> = ({
         {/* nến */}
         {vis.map(({ b, i }) => {
           const up = b.c >= b.o;
-          const col = up ? UP : DOWN;
+          const col = colorOf(b, i);
+          const edge = col === CEIL ? CEIL_EDGE : up ? "#0B7A59" : "#A82A21";
           const top = y(Math.max(b.o, b.c));
           const h = Math.max(2, y(Math.min(b.o, b.c)) - top);
           return (
             <g key={i}>
               <line x1={x(i)} x2={x(i)} y1={y(b.h)} y2={y(b.l)} stroke={col} strokeWidth={Math.max(2, bw * 0.14)} strokeLinecap="round" />
-              <rect x={x(i) - bw / 2} y={top} width={bw} height={h} fill={col} stroke={up ? "#0B7A59" : "#A82A21"} strokeWidth={1.5} rx={1.5} />
+              <rect x={x(i) - bw / 2} y={top} width={bw} height={h} fill={col} stroke={edge} strokeWidth={1.5} rx={1.5} />
             </g>
           );
         })}
@@ -250,7 +275,7 @@ export const FinancialChart: React.FC<FinancialChartProps> = ({
       {/* khối lượng */}
       <g clipPath="url(#fc-vol)">
         {vis.map(({ b, i }) => (
-          <rect key={i} x={x(i) - bw / 2} y={yv(b.v)} width={bw} height={plot.volTop + plot.volHeight - yv(b.v)} fill={b.c >= b.o ? UP : DOWN} opacity={0.5} />
+          <rect key={i} x={x(i) - bw / 2} y={yv(b.v)} width={bw} height={plot.volTop + plot.volHeight - yv(b.v)} fill={colorOf(b, i)} opacity={0.5} />
         ))}
         {ma20 && maPts.length > 1 ? <polyline points={maPts.map((p) => `${x(p.i)},${yv(p.m)}`).join(" ")} fill="none" stroke={PAPER.blue} strokeWidth={3} opacity={0.85} /> : null}
       </g>
@@ -295,7 +320,7 @@ export const FinancialChart: React.FC<FinancialChartProps> = ({
       {/* nhãn giá hiện tại */}
       {last ? (
         <g>
-          <rect x={plot.width + 2} y={y(last.c) - 21} width={AXIS_W - 4} height={42} rx={6} fill={lastUp ? UP : DOWN} />
+          <rect x={plot.width + 2} y={y(last.c) - 21} width={AXIS_W - 4} height={42} rx={6} fill={isCeil(shown.length - 1) ? CEIL : lastUp ? UP : DOWN} />
           <text x={plot.width + AXIS_W / 2} y={y(last.c) + 10} textAnchor="middle" fontSize={27} fontWeight={800} fill="#fff" style={{ fontVariantNumeric: "tabular-nums" }}>
             {fmtPrice(last.c)}
           </text>
@@ -331,6 +356,11 @@ export const FinancialChart: React.FC<FinancialChartProps> = ({
             <tspan dx={14}>{fmtDate(legendBar.t)}</tspan>
           </text>
         </g>
+      ) : null}
+      {note ? (
+        <text x={plot.width - 12} y={plot.top + 32} textAnchor="end" fontSize={22} fontWeight={600} fontStyle="italic" fill={PAPER.inkSoft} stroke={PAPER.sheet} strokeWidth={6} paintOrder="stroke">
+          {note}
+        </text>
       ) : null}
       {/* lãi / lỗ theo giá vốn */}
       {pnl !== null && cost ? (
