@@ -20,6 +20,11 @@ CREATE TABLE IF NOT EXISTS post_metric (
   captured_at  TEXT NOT NULL,
   views        INTEGER, likes INTEGER, comments INTEGER, shares INTEGER, saves INTEGER,
   avg_watch_s  REAL, completion_rate REAL,
+  duration_s   REAL,                     -- độ dài video, để tính tỉ lệ xem trung bình
+  new_followers INTEGER,
+  drop_at_s    REAL,                     -- "Most viewers stopped watching at" trên TikTok Studio
+  traffic_json TEXT,                     -- nguồn traffic (%), ví dụ {"for_you": 78.8, "profile": 17.8}
+  search_json  TEXT,                     -- từ khóa tìm kiếm dẫn tới video (%), nếu TikTok có
   PRIMARY KEY (post_id, captured_at)
 );
 CREATE TABLE IF NOT EXISTS learning (    -- AI Learning Engine: bài học rút ra, có bằng chứng

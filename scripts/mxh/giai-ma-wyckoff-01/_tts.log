@@ -1,0 +1,23 @@
+scene1: Tôi cho bạn mười nghìn tỷ đồng. Bạn có chắc mình mua được cổ phiếu mình muốn?
+scene2: Giờ bạn là nhà quản lý quỹ. Nhiệm vụ: mua tám mươi triệu cổ phiếu.
+scene3: Nhưng mỗi phiên, mã này chỉ giao dịch khoảng hai triệu cổ phiếu. Kể cả mua trọn khối lượng mỗi phiên, và khối lượng giữ nguyên, bạn vẫn cần bốn mươi phiên. Gần hai tháng.
+scene4: Vậy mua thật nhanh thì sao? Một lệnh lớn quét qua bảng giá. Hết mức giá này, khớp lên mức cao hơn. Giá vốn bị chính bạn đẩy lên.
+scene5: Và đây là điều vỡ lẽ. Muốn mua tám mươi triệu cổ phiếu, phải có người chịu bán tám mươi triệu cổ phiếu. Người bán cần thoát hàng. Tổ chức cần thanh khoản để mua.
+scene6: oai cóp gộp những tay chơi lớn ấy thành một nhân vật tưởng tượng: câm pó dít men. Không phải kẻ thao túng. Mà là một cách nghĩ: nếu mình cầm vốn lớn, mình sẽ làm gì?
+scene7: Nhưng đừng đoán họ nghĩ gì. Hãy nhìn bằng chứng: giá, khối lượng, và kết quả. Khối lượng lớn mà giá không đi đâu, đó là manh mối. Bằng chứng quan trọng hơn suy đoán.
+scene8: Còn biểu đồ này thì sao? a, đang gom. bê, đang xả. xê, chưa đủ dữ liệu. Bình luận đáp án của bạn nhé.
+  token Gemini: vào 305, ra 1932, tổng 2237
+bản 1: 70.6 giây, f0 186 Hz, iqr 51, d 2.98
+  token Gemini: vào 305, ra 1777, tổng 2082
+bản 2: 64.9 giây, f0 180 Hz, iqr 46, d 4.14
+  token Gemini: vào 305, ra 1658, tổng 1963
+bản 3: 60.6 giây, f0 180 Hz, iqr 51, d 3.73
+chọn _series_0.wav (d 2.98)
+public\mxh\giai-ma-wyckoff-01\scene1.mp3 4.91 giây, 3.73 từ/giây
+public\mxh\giai-ma-wyckoff-01\scene2.mp3 4.61 giây, 3.52 từ/giây
+public\mxh\giai-ma-wyckoff-01\scene3.mp3 10.26 giây, 3.53 từ/giây
+public\mxh\giai-ma-wyckoff-01\scene4.mp3 8.30 giây, 3.65 từ/giây
+public\mxh\giai-ma-wyckoff-01\scene5.mp3 10.73 giây, 3.37 từ/giây
+public\mxh\giai-ma-wyckoff-01\scene6.mp3 10.41 giây, 3.68 từ/giây
+public\mxh\giai-ma-wyckoff-01\scene7.mp3 11.74 giây, 3.07 từ/giây
+public\mxh\giai-ma-wyckoff-01\scene8.mp3 7.65 giây, 3.29 từ/giây

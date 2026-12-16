@@ -56,3 +56,4 @@ memory/*.db
 Thumbs.db
 .vscode/
 .idea/
+analytics/studio.db

@@ -111,3 +111,7 @@ Sửa theo nhận xét hook của ChatGPT ("hook giống ảnh bìa chuyển đ�
 - Tiêu đề hook C cỡ 80 để giữ hai dòng, không đè con số.
 
 Lưu ý: hook C nói "bạn có thể lỗ" (có "có thể"), con số −3 triệu có nhãn "Số liệu minh họa". Thumbnail đã làm lại khớp hook C: "MUA VÀNG CHỐNG LẠM PHÁT / LỖ NGAY NGÀY ĐẦU?", Minh sốc, lịch "Ngày 1", thỏi vàng, −3.000.000đ có nhãn "Số liệu minh họa". Bản thumbnail hook A cũ lưu ở `review/thumbnail-hook-a.png`.
+
+## Tăng tốc giọng đọc lên 1,1 (15/12/2026)
+
+Người dùng thấy giọng đọc chậm. Giọng gốc tạo ở tốc độ 1,0. Không tạo lại giọng (tránh lệch giọng giữa các cảnh): kéo nhanh 1,1 lần bằng ffmpeg `atempo` (giữ cao độ), chia thời gian từng từ trong json cho 1,1 nên mốc hình và phụ đề tự khớp. Video còn 52,6 giây (trước 57,6). Bản giọng 1,0 sao lưu ở `out/s1-03-vang-v4/giong-goc-1.0/`.

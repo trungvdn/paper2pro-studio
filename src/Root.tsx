@@ -36,6 +36,9 @@ import { DongEuro1 } from "./compositions/mxh/DongEuro1";
 import { DongEuro2 } from "./compositions/mxh/DongEuro2";
 import { DongYen } from "./compositions/mxh/DongYen";
 import { WyckoffChuong1 } from "./compositions/mxh/WyckoffChuong1";
+import { V4C1Props, WyckoffChuong1V4 } from "./compositions/mxh/WyckoffChuong1V4";
+import { WyckoffV4HaiDay } from "./compositions/mxh/WyckoffV4HaiDay";
+import { GiaiMaWyckoff01 } from "./compositions/mxh/GiaiMaWyckoff01";
 import type { SeriesPreviewProps, SeriesVideoProps } from "./compositions/mxh/dola/kit";
 import { PAPER } from "./paper/look";
 import { CARTOON_VIDEO, calculateCartoonMetadata } from "./cartoon/timeline";
@@ -553,6 +556,46 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={400 * PAPER.fps}
       defaultProps={{ scenes: null } as SeriesVideoProps}
       calculateMetadata={WyckoffChuong1.calculate}
+    />
+    <Composition
+      id="MXH-WyckoffChuong1V4"
+      component={WyckoffChuong1V4.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={70 * PAPER.fps}
+      defaultProps={{ parts: null } as V4C1Props}
+      calculateMetadata={WyckoffChuong1V4.calculate}
+    />
+    <Composition
+      id="MXH-WyckoffChuong1V4-HaiDay"
+      component={WyckoffV4HaiDay.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={11 * PAPER.fps}
+      defaultProps={{ parts: null } as V4C1Props}
+      calculateMetadata={WyckoffV4HaiDay.calculate}
+    />
+    {/* Giải mã Wyckoff tập 01: Composite Man (Sổ tay giấy, khuôn TikTok an toàn của Seri 1) */}
+    <Composition
+      id="MXH-GiaiMaWyckoff01-Mau"
+      component={GiaiMaWyckoff01.Preview}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={300}
+      defaultProps={{ scene: "hook" } as SeriesPreviewProps}
+    />
+    <Composition
+      id="MXH-GiaiMaWyckoff01"
+      component={GiaiMaWyckoff01.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={63 * PAPER.fps}
+      defaultProps={{ scenes: null } as SeriesVideoProps}
+      calculateMetadata={GiaiMaWyckoff01.calculate}
     />
   </Folder>
   <Folder name="Tranh-ke-chuyen">
