@@ -66,6 +66,23 @@ Người dùng chỉ cần đưa chủ đề. Mọi thứ khác theo mặc đị
   **Biểu đồ, cột, chỉ số giá chạy thì để im:** không dùng `giam-gia.wav` (tiếng "èo" trượt giọng), không `but-chi`, `ke-thuoc`
   khi đường giá hay cột chạy (người dùng yêu cầu 14/12/2026).
 
+## Biểu đồ nến mô phỏng
+
+Yêu cầu của người dùng (16/12/2026) cho mọi biểu đồ nến dữ liệu tự dựng (mã `DEMO`). Mẫu sinh dữ liệu:
+`scripts/mxh/giai-ma-wyckoff-01/ohlcv.py`; vẽ bằng `FinancialChart` (`src/components/chart/`).
+
+- Dựng OHLCV có cấu trúc: chia thành các nhịp (giảm, hồi, đi ngang...), lợi suất ngày có quán tính và biến động theo
+  cụm; giá theo bước giá HOSE, mỗi phiên trong biên độ ±7%. Không nội suy tuyến tính cộng nhiễu.
+- Nến có thân, râu, biên độ tự nhiên: giá mở lệch nhẹ khỏi giá đóng phiên trước, râu dài ngắn khác nhau, có phiên râu dài.
+- Xu hướng giảm phải có các nhịp hồi nhỏ (2–3 phiên tăng), không giảm đều.
+- Khối lượng theo diễn biến: phiên biến động mạnh, phiên giảm trong xu hướng giảm, phiên bất thường có khối lượng lớn;
+  nhịp hồi và vùng đi ngang khối lượng thấp dần.
+- Nến hình thành theo thời gian: `replay` tăng dần, khoảng 3–4 khung mỗi phiên, để thấy thân, râu, khối lượng lớn dần.
+- Giá trần tô tím theo bảng giá Việt Nam: truyền `band={0.07}` cho `FinancialChart`.
+- Tránh biểu đồ tăng giảm đều như răng cưa. Script sinh dữ liệu phải tự kiểm tra (tỷ lệ đổi chiều, có chuỗi giảm, có
+  nhịp hồi, độ lệch biến động, tương quan khối lượng với biến động) và thử hạt giống khác nếu không đạt.
+- Gắn chú thích nhỏ "Dữ liệu mô phỏng": `note="Dữ liệu mô phỏng"` trên biểu đồ và ghi trong dòng nguồn.
+
 ## Nội dung
 
 - Hook mở đầu chạm túi tiền hoặc gây tò mò bằng ví dụ đời thường có giá thật năm nay (bát phở, ổ bánh mì).

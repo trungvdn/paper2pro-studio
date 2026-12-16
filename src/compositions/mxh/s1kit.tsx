@@ -18,10 +18,10 @@ export const TOTAL = 6; // số tập của seri
 const HEADER_TOP = 214;
 const SHIFT = 190;
 
-/** Trang sổ tay có logo và nhãn "Seri Tiền đi đâu · Tập N/6". */
-export const makePage = (ep: number): React.FC<{ n: number; children: React.ReactNode }> => {
+/** Trang sổ tay có logo và nhãn "Seri Tiền đi đâu · Tập N/6" (seri khác truyền `label`, ví dụ "Giải mã Wyckoff · Tập 1"). */
+export const makePage = (ep: number, label?: string): React.FC<{ n: number; children: React.ReactNode }> => {
   const Page: React.FC<{ n: number; children: React.ReactNode }> = ({ children }) => (
-    <PaperPage logo={staticFile("brand/logo-paper2pro-mark.png")} page={`Seri Tiền đi đâu · Tập ${ep}/${TOTAL}`} headerTop={HEADER_TOP}>
+    <PaperPage logo={staticFile("brand/logo-paper2pro-mark.png")} page={label ?? `Seri Tiền đi đâu · Tập ${ep}/${TOTAL}`} headerTop={HEADER_TOP}>
       <AbsoluteFill style={{ transform: `translateY(${SHIFT}px)` }}>{children}</AbsoluteFill>
     </PaperPage>
   );

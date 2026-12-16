@@ -1,0 +1,17 @@
+scene1: Vừa mua xong thì cổ phiếu sập. Quen không? Mô hình hai đáy, đẹp y như sách. Điểm mua chuẩn chỉnh. Vậy mà, giá thủng luôn cả hai đáy. Mua đúng mô hình, sao vẫn thua?
+scene2: Thử đoán nhé. Đây là hai cây nến đỏ giống hệt nhau. Cùng giảm mạnh. Cùng khối lượng lớn. Nhưng chúng có thể kể hai câu chuyện trái ngược. Cây nào đáng lo hơn, a hay bê? Chọn trước, rồi xem tiếp.
+scene3: Sự thật là, nhìn riêng một cây nến, không ai biết được. Lùi ra xa một chút. Cây a nằm cuối một đợt giảm dài. Có thể đó là lúc người bán hoảng loạn tháo chạy. Cây bê nằm trên đỉnh một đợt tăng dài. Có thể đó là lúc nguồn cung bắt đầu tràn ra. Nếu đang cầm cổ phiếu, cây bê đáng để cảnh giác hơn. Cùng một cây nến, hai bối cảnh, hai câu chuyện.
+scene4: Giờ quay lại lệnh mua lúc nãy. Bạn chỉ nhìn hình hai đáy, mà quên hỏi hai câu. Lần thử đáy thứ hai, lực bán có yếu đi không? Lúc giá bật lên, khối lượng có tăng theo không? Mô hình chỉ là giả thuyết, chưa phải kết luận.
+scene5: Nên trước khi bấm mua, hãy hỏi thêm một câu: điều gì xảy ra thì chứng minh mình sai? Ví dụ, giá thủng đáy mà không có lực cầu đỡ. Còn bạn, từng mắc bẫy mô hình nào? Kể mình nghe dưới bình luận nhé.
+  token Gemini: vào 337, ra 1831, tổng 2168
+bản 1: 66.9 giây, f0 187 Hz, iqr 56, d 2.46
+  token Gemini: vào 337, ra 1853, tổng 2190
+bản 2: 67.7 giây, f0 187 Hz, iqr 56, d 1.73
+  token Gemini: vào 337, ra 1859, tổng 2196
+bản 3: 67.9 giây, f0 186 Hz, iqr 54, d 1.97
+chọn _series_1.wav (d 1.73)
+public\mxh\wyckoff-chuong-1-v4\scene1.mp3 10.52 giây, 3.54 từ/giây
+public\mxh\wyckoff-chuong-1-v4\scene2.mp3 11.55 giây, 3.75 từ/giây
+public\mxh\wyckoff-chuong-1-v4\scene3.mp3 20.54 giây, 3.86 từ/giây
+public\mxh\wyckoff-chuong-1-v4\scene4.mp3 13.27 giây, 3.79 từ/giây
+public\mxh\wyckoff-chuong-1-v4\scene5.mp3 11.27 giây, 4.12 từ/giây

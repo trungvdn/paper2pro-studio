@@ -22,7 +22,7 @@
       "remote_key": "studio/out/app-remotion/co-ban-1-1-doc.7108a87e40fc.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/co-ban-1-1-doc.7108a87e40fc.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:57+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:49:29+00:00"
@@ -35,7 +35,7 @@
       "remote_key": "studio/out/app-remotion/co-ban-1-1.5a21f77af834.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/co-ban-1-1.5a21f77af834.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:57+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:49:49+00:00"
@@ -48,7 +48,7 @@
       "remote_key": "studio/out/app-remotion/co-ban-1-2-doc.a6b6c26c84b2.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/co-ban-1-2-doc.a6b6c26c84b2.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:57+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:50:00+00:00"
@@ -61,7 +61,7 @@
       "remote_key": "studio/out/app-remotion/co-ban-1-2.0dc3454934bf.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/co-ban-1-2.0dc3454934bf.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:57+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:50:14+00:00"
@@ -74,7 +74,7 @@
       "remote_key": "studio/out/app-remotion/co-ban-1-3-doc.3c17a92d50e2.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/co-ban-1-3-doc.3c17a92d50e2.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:57+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:50:32+00:00"
@@ -87,7 +87,7 @@
       "remote_key": "studio/out/app-remotion/co-ban-1-3.65461555eea6.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/co-ban-1-3.65461555eea6.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:57+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:50:45+00:00"
@@ -100,7 +100,7 @@
       "remote_key": "studio/out/app-remotion/co-ban-1-4-doc.d7ecd2233018.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/co-ban-1-4-doc.d7ecd2233018.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:57+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:50:54+00:00"
@@ -113,7 +113,7 @@
       "remote_key": "studio/out/app-remotion/co-ban-1-4.394f718bbb9f.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/co-ban-1-4.394f718bbb9f.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:57+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:51:03+00:00"
@@ -126,7 +126,7 @@
       "remote_key": "studio/out/app-remotion/do-la-my-1/do-la-my-1-v2.7a4f59ac8745.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/do-la-my-1/do-la-my-1-v2.7a4f59ac8745.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:51:25+00:00"
@@ -139,7 +139,7 @@
       "remote_key": "studio/out/app-remotion/do-la-my-1/do-la-my-1-v3.bd1e76758f77.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/do-la-my-1/do-la-my-1-v3.bd1e76758f77.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:52:01+00:00"
@@ -152,7 +152,7 @@
       "remote_key": "studio/out/app-remotion/do-la-my-1/do-la-my-1-v4.84587ffc7d5c.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/do-la-my-1/do-la-my-1-v4.84587ffc7d5c.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:52:22+00:00"
@@ -165,7 +165,7 @@
       "remote_key": "studio/out/app-remotion/do-la-my-1/do-la-my-1.c55af75ebd18.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/do-la-my-1/do-la-my-1.c55af75ebd18.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:52:44+00:00"
@@ -178,7 +178,7 @@
       "remote_key": "studio/out/app-remotion/do-la-my-2/do-la-my-2-v2.248f794a7602.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/do-la-my-2/do-la-my-2-v2.248f794a7602.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:52:56+00:00"
@@ -191,7 +191,7 @@
       "remote_key": "studio/out/app-remotion/do-la-my-2/do-la-my-2-v3.2cb4bfdc2b0b.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/do-la-my-2/do-la-my-2-v3.2cb4bfdc2b0b.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:53:11+00:00"
@@ -204,7 +204,7 @@
       "remote_key": "studio/out/app-remotion/do-la-my-2/do-la-my-2.d408af52b0d6.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/do-la-my-2/do-la-my-2.d408af52b0d6.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:53:24+00:00"
@@ -217,7 +217,7 @@
       "remote_key": "studio/out/app-remotion/dong-euro-1/dong-euro-1.b9b896adb872.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/dong-euro-1/dong-euro-1.b9b896adb872.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:53:38+00:00"
@@ -230,7 +230,7 @@
       "remote_key": "studio/out/app-remotion/dong-euro-2/dong-euro-2.e4358c85ff30.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/dong-euro-2/dong-euro-2.e4358c85ff30.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:53:53+00:00"
@@ -243,7 +243,7 @@
       "remote_key": "studio/out/app-remotion/dong-yen/dong-yen-v2.57ec186e2853.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/dong-yen/dong-yen-v2.57ec186e2853.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:54:12+00:00"
@@ -256,7 +256,7 @@
       "remote_key": "studio/out/app-remotion/dong-yen/dong-yen.aa29d80a6072.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/dong-yen/dong-yen.aa29d80a6072.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:54:28+00:00"
@@ -269,7 +269,7 @@
       "remote_key": "studio/out/app-remotion/fpt/fpt-v2.3fd8ffb0bcaa.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/fpt/fpt-v2.3fd8ffb0bcaa.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:54:46+00:00"
@@ -282,7 +282,7 @@
       "remote_key": "studio/out/app-remotion/fpt/fpt-v3.f903b4b0e4fe.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/fpt/fpt-v3.f903b4b0e4fe.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:55:01+00:00"
@@ -295,7 +295,7 @@
       "remote_key": "studio/out/app-remotion/fpt/fpt.63172fb7bba6.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/fpt/fpt.63172fb7bba6.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:55:20+00:00"
@@ -308,7 +308,7 @@
       "remote_key": "studio/out/app-remotion/fpt/tts-tam/scene1.07630deef275.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/fpt/tts-tam/scene1.07630deef275.mp3",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:55:21+00:00"
@@ -321,7 +321,7 @@
       "remote_key": "studio/out/app-remotion/fpt/tts-tam/scene1.6e0a50b7903d.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/fpt/tts-tam/scene1.6e0a50b7903d.wav",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:55:22+00:00"
@@ -334,7 +334,7 @@
       "remote_key": "studio/out/app-remotion/fpt/tts-tam/scene2.b3cd9e715fe5.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/fpt/tts-tam/scene2.b3cd9e715fe5.mp3",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:55:22+00:00"
@@ -347,7 +347,7 @@
       "remote_key": "studio/out/app-remotion/fpt/tts-tam/scene2.9f02986000ea.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/fpt/tts-tam/scene2.9f02986000ea.wav",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:55:23+00:00"
@@ -360,7 +360,7 @@
       "remote_key": "studio/out/app-remotion/huong-dan-dau-tu-gia-lap.d68f38e3de71.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/huong-dan-dau-tu-gia-lap.d68f38e3de71.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:57:40+00:00"
@@ -373,7 +373,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/giong-nghe-thu.3c30ace15d1e.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/giong-nghe-thu.3c30ace15d1e.mp3",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:57:45+00:00"
@@ -386,7 +386,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/kinh-te-viet-nam-v2.c50eda8e0a35.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/kinh-te-viet-nam-v2.c50eda8e0a35.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:58:11+00:00"
@@ -399,7 +399,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/kinh-te-viet-nam-v3.bd3379568013.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/kinh-te-viet-nam-v3.bd3379568013.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:58:32+00:00"
@@ -412,7 +412,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/kinh-te-viet-nam.4e809e6b445f.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/kinh-te-viet-nam.4e809e6b445f.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:58:52+00:00"
@@ -425,7 +425,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s1/scene1.75fe6d810ac1.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s1/scene1.75fe6d810ac1.mp3",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:58:53+00:00"
@@ -438,7 +438,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s1/scene1.eef4a3a80d1f.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s1/scene1.eef4a3a80d1f.wav",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:58:54+00:00"
@@ -451,7 +451,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s1/scene2.816616b61f08.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s1/scene2.816616b61f08.mp3",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:58:55+00:00"
@@ -464,7 +464,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s1/scene2.c42e4b7c619e.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s1/scene2.c42e4b7c619e.wav",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:58:56+00:00"
@@ -477,7 +477,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s15/ref.806a0551943c.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s15/ref.806a0551943c.wav",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:58:57+00:00"
@@ -490,7 +490,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s15/scene14.3cf55da6ae84.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s15/scene14.3cf55da6ae84.mp3",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:58:58+00:00"
@@ -503,7 +503,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s15/scene14.23be1f2dcd65.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s15/scene14.23be1f2dcd65.wav",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:58:59+00:00"
@@ -516,7 +516,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s15/scene15.861fc1f3b7cf.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s15/scene15.861fc1f3b7cf.mp3",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:59:00+00:00"
@@ -529,7 +529,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s15/scene15.d0081799d3f3.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s15/scene15.d0081799d3f3.wav",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:59:02+00:00"
@@ -542,7 +542,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s15/scene16.5b853e0d2ec6.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s15/scene16.5b853e0d2ec6.mp3",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:59:02+00:00"
@@ -555,7 +555,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s15/scene16.fcc4a51efafd.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s15/scene16.fcc4a51efafd.wav",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:59:04+00:00"
@@ -568,7 +568,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s3/ref.d2f09c6cea36.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s3/ref.d2f09c6cea36.wav",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:59:05+00:00"
@@ -581,7 +581,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s3/scene2.8fcd64723fc3.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s3/scene2.8fcd64723fc3.mp3",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:59:06+00:00"
@@ -594,7 +594,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s3/scene2.0421e07a6e72.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s3/scene2.0421e07a6e72.wav",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:59:07+00:00"
@@ -607,7 +607,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s3/scene3.a8cdaa2ad6a5.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s3/scene3.a8cdaa2ad6a5.mp3",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:59:08+00:00"
@@ -620,7 +620,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s3/scene3.17eb67cfdf86.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s3/scene3.17eb67cfdf86.wav",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:59:10+00:00"
@@ -633,7 +633,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s3/scene4.eea7bf0843c2.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s3/scene4.eea7bf0843c2.mp3",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:58+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:59:11+00:00"
@@ -646,7 +646,7 @@
       "remote_key": "studio/out/app-remotion/kinh-te-viet-nam/tts-s3/scene4.2f3ea6126a0b.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/kinh-te-viet-nam/tts-s3/scene4.2f3ea6126a0b.wav",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:59:12+00:00"
@@ -659,7 +659,7 @@
       "remote_key": "studio/out/app-remotion/lam-phat/lam-phat.ee7094796095.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/lam-phat/lam-phat.ee7094796095.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:59:25+00:00"
@@ -672,7 +672,7 @@
       "remote_key": "studio/out/app-remotion/mxh-co-ban-1-1.cfefe27b23e5.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/mxh-co-ban-1-1.cfefe27b23e5.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:00:08+00:00"
@@ -685,7 +685,7 @@
       "remote_key": "studio/out/app-remotion/nguoi-moi-mau/xem-truoc-1-6-7.64132e119f8f.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nguoi-moi-mau/xem-truoc-1-6-7.64132e119f8f.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:00:11+00:00"
@@ -698,7 +698,7 @@
       "remote_key": "studio/out/app-remotion/nguoi-moi/nha-dau-tu-moi.fdeb802218b1.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nguoi-moi/nha-dau-tu-moi.fdeb802218b1.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:00:18+00:00"
@@ -711,7 +711,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-1-1-logo.0910348d75b9.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-1-1-logo.0910348d75b9.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:00:32+00:00"
@@ -724,7 +724,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-1-1.f56a9db6e9fb.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-1-1.f56a9db6e9fb.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:00:46+00:00"
@@ -737,7 +737,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-1-2.2b60fc8f2170.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-1-2.2b60fc8f2170.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:00:58+00:00"
@@ -750,7 +750,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-1-3.578f86fdfa6d.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-1-3.578f86fdfa6d.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:01:08+00:00"
@@ -763,7 +763,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-1-4.9ecafc7f796a.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-1-4.9ecafc7f796a.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:01:25+00:00"
@@ -776,7 +776,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-2-1.e88a4c3895ca.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-2-1.e88a4c3895ca.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:01:36+00:00"
@@ -789,7 +789,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-2-2.f11ca666735a.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-2-2.f11ca666735a.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:01:49+00:00"
@@ -802,7 +802,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-2-3.9370510b6b53.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-2-3.9370510b6b53.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:02:02+00:00"
@@ -815,7 +815,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-2-4.c86a65dad2b2.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-2-4.c86a65dad2b2.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:02:14+00:00"
@@ -828,7 +828,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-2-5.607e100dcaf5.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-2-5.607e100dcaf5.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:02:24+00:00"
@@ -841,7 +841,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-3-1.bc38e66869e3.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-3-1.bc38e66869e3.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:02:34+00:00"
@@ -854,7 +854,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-3-2.abb0afe4ba31.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-3-2.abb0afe4ba31.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:02:45+00:00"
@@ -867,7 +867,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-3-3.6b7d6905e450.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-3-3.6b7d6905e450.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:02:56+00:00"
@@ -880,7 +880,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-3-4.b0d865289c6e.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-3-4.b0d865289c6e.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:03:07+00:00"
@@ -893,7 +893,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-4-1.ddef5e6a424e.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-4-1.ddef5e6a424e.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:03:18+00:00"
@@ -906,7 +906,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-4-2.34e7d1812fcb.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-4-2.34e7d1812fcb.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:03:29+00:00"
@@ -919,7 +919,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-4-3.97381acd0104.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-4-3.97381acd0104.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:03:37+00:00"
@@ -932,7 +932,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-4-4.c5ca0914be47.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-4-4.c5ca0914be47.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:03:47+00:00"
@@ -945,7 +945,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-5-1.82a8790dae5f.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-5-1.82a8790dae5f.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:03:58+00:00"
@@ -958,7 +958,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-5-2.33563a365b2a.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-5-2.33563a365b2a.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:04:10+00:00"
@@ -971,7 +971,7 @@
       "remote_key": "studio/out/app-remotion/nhap-mon-5-3.f0f958e8cfb8.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/nhap-mon-5-3.f0f958e8cfb8.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:04:21+00:00"
@@ -984,7 +984,7 @@
       "remote_key": "studio/out/app-remotion/pnj-ngan/pnj-ngan-p1.5f81660aa839.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/pnj-ngan/pnj-ngan-p1.5f81660aa839.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:04:28+00:00"
@@ -997,7 +997,7 @@
       "remote_key": "studio/out/app-remotion/pnj/pnj-v2.ef9dafeeb90e.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/pnj/pnj-v2.ef9dafeeb90e.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:04:45+00:00"
@@ -1010,7 +1010,7 @@
       "remote_key": "studio/out/app-remotion/pnj/pnj.7070a78b4d38.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/pnj/pnj.7070a78b4d38.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:05:01+00:00"
@@ -1023,7 +1023,7 @@
       "remote_key": "studio/out/app-remotion/pnj/tts-tam/scene13.832e63f5b27b.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/pnj/tts-tam/scene13.832e63f5b27b.mp3",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:05:02+00:00"
@@ -1036,7 +1036,7 @@
       "remote_key": "studio/out/app-remotion/pnj/tts-tam/scene13.17840bf61b2f.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/pnj/tts-tam/scene13.17840bf61b2f.wav",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:05:03+00:00"
@@ -1049,7 +1049,7 @@
       "remote_key": "studio/out/app-remotion/pnj/tts-tam/scene14.5ec17eede135.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/pnj/tts-tam/scene14.5ec17eede135.mp3",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:05:05+00:00"
@@ -1062,7 +1062,7 @@
       "remote_key": "studio/out/app-remotion/pnj/tts-tam/scene14.59e1204e5609.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/pnj/tts-tam/scene14.59e1204e5609.wav",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:05:06+00:00"
@@ -1075,7 +1075,7 @@
       "remote_key": "studio/out/app-remotion/s1tap1/s1-tap1-lam-phat-v2.64dc709792f3.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/s1tap1/s1-tap1-lam-phat-v2.64dc709792f3.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:48:59+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:05:15+00:00"
@@ -1088,7 +1088,7 @@
       "remote_key": "studio/out/app-remotion/s1tap1/s1-tap1-lam-phat-v3.079150271cd3.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/s1tap1/s1-tap1-lam-phat-v3.079150271cd3.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:05:27+00:00"
@@ -1101,7 +1101,7 @@
       "remote_key": "studio/out/app-remotion/s1tap1/s1-tap1-lam-phat-v4.b8cffb7695cc.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/s1tap1/s1-tap1-lam-phat-v4.b8cffb7695cc.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:05:37+00:00"
@@ -1114,7 +1114,7 @@
       "remote_key": "studio/out/app-remotion/s1tap1/s1-tap1-lam-phat-v5.ac22ac8e84d0.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/s1tap1/s1-tap1-lam-phat-v5.ac22ac8e84d0.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:05:45+00:00"
@@ -1127,7 +1127,7 @@
       "remote_key": "studio/out/app-remotion/s1tap1/s1-tap1-lam-phat-v6.842c304fa23c.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/s1tap1/s1-tap1-lam-phat-v6.842c304fa23c.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:05:55+00:00"
@@ -1140,7 +1140,7 @@
       "remote_key": "studio/out/app-remotion/s1tap1/s1-tap1-lam-phat-v7.fca74326a700.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/s1tap1/s1-tap1-lam-phat-v7.fca74326a700.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:06:03+00:00"
@@ -1153,7 +1153,7 @@
       "remote_key": "studio/out/app-remotion/s1tap1/s1-tap1-lam-phat.83b6be321019.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/s1tap1/s1-tap1-lam-phat.83b6be321019.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:06:12+00:00"
@@ -1166,7 +1166,7 @@
       "remote_key": "studio/out/app-remotion/s1tap2/s1-tap2-tiet-kiem-v2.eda125a73b72.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/s1tap2/s1-tap2-tiet-kiem-v2.eda125a73b72.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:06:21+00:00"
@@ -1179,7 +1179,7 @@
       "remote_key": "studio/out/app-remotion/s1tap2/s1-tap2-tiet-kiem-v3.f6710e8e2536.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/s1tap2/s1-tap2-tiet-kiem-v3.f6710e8e2536.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:06:32+00:00"
@@ -1192,7 +1192,7 @@
       "remote_key": "studio/out/app-remotion/s1tap2/s1-tap2-tiet-kiem.6bc7dd2651c2.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/s1tap2/s1-tap2-tiet-kiem.6bc7dd2651c2.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:06:41+00:00"
@@ -1205,7 +1205,7 @@
       "remote_key": "studio/out/app-remotion/s1tap3/s1-tap3-vang-v3.017a97043c8d.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/s1tap3/s1-tap3-vang-v3.017a97043c8d.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:06:53+00:00"
@@ -1218,7 +1218,7 @@
       "remote_key": "studio/out/app-remotion/s1tap3/s1-tap3-vang.2fea38ceea3a.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/s1tap3/s1-tap3-vang.2fea38ceea3a.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:07:02+00:00"
@@ -1231,7 +1231,7 @@
       "remote_key": "studio/out/app-remotion/tap-1.fa5b5ad1ee71.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/tap-1.fa5b5ad1ee71.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:07:12+00:00"
@@ -1244,7 +1244,7 @@
       "remote_key": "studio/out/app-remotion/tap-2.025647ea3bdc.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/tap-2.025647ea3bdc.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:07:20+00:00"
@@ -1257,7 +1257,7 @@
       "remote_key": "studio/out/app-remotion/tap-3.36d4685083b9.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/tap-3.36d4685083b9.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:07:26+00:00"
@@ -1270,7 +1270,7 @@
       "remote_key": "studio/out/app-remotion/tap-4.42fbf4b4973d.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/tap-4.42fbf4b4973d.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:07:34+00:00"
@@ -1283,7 +1283,7 @@
       "remote_key": "studio/out/app-remotion/tap-5.102e1b1cab85.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/tap-5.102e1b1cab85.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:07:40+00:00"
@@ -1296,7 +1296,7 @@
       "remote_key": "studio/out/app-remotion/tap-6.088f4a83fe6b.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/tap-6.088f4a83fe6b.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:07:48+00:00"
@@ -1309,7 +1309,7 @@
       "remote_key": "studio/out/app-remotion/tap-8.75df3eb1a63a.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/tap-8.75df3eb1a63a.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:07:55+00:00"
@@ -1322,7 +1322,7 @@
       "remote_key": "studio/out/app-remotion/tap-9.485355d07455.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/tap-9.485355d07455.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:08:37+00:00"
@@ -1335,7 +1335,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-1-doc.41ef7345a19a.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-1-doc.41ef7345a19a.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:08:54+00:00"
@@ -1348,7 +1348,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-1.fd7004950a05.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-1.fd7004950a05.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:09:08+00:00"
@@ -1361,7 +1361,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-2-doc.0ede71604fea.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-2-doc.0ede71604fea.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:09:25+00:00"
@@ -1374,7 +1374,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-2.703b63d5f76b.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-2.703b63d5f76b.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:09:40+00:00"
@@ -1387,7 +1387,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-3-doc.8bb1835dfbee.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-3-doc.8bb1835dfbee.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:09:54+00:00"
@@ -1400,7 +1400,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-3.7ca24154e359.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-3.7ca24154e359.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:10:08+00:00"
@@ -1413,7 +1413,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-4-doc-sang.820c4fe01af7.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-4-doc-sang.820c4fe01af7.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:10:47+00:00"
@@ -1426,7 +1426,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-4-doc.7fa2e2a6aa8e.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-4-doc.7fa2e2a6aa8e.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:11:55+00:00"
@@ -1439,7 +1439,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-4-sang.79da824684ed.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-4-sang.79da824684ed.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:12:41+00:00"
@@ -1452,7 +1452,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-4.4476cfdcf219.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-4.4476cfdcf219.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:13:23+00:00"
@@ -1465,7 +1465,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-5-doc.f5bd52afc17c.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-5-doc.f5bd52afc17c.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:14:02+00:00"
@@ -1478,7 +1478,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-5.aa1dc4c2b498.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-5.aa1dc4c2b498.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:14:43+00:00"
@@ -1491,7 +1491,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-6-doc.88df1bf077aa.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-6-doc.88df1bf077aa.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:16:35+00:00"
@@ -1504,7 +1504,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-6.45d857bb6dd2.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-6.45d857bb6dd2.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:17:17+00:00"
@@ -1517,7 +1517,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-7-doc.b7b585fa8fdb.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-7-doc.b7b585fa8fdb.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:17:38+00:00"
@@ -1530,7 +1530,7 @@
       "remote_key": "studio/out/app-remotion/wyckoff-1-7.4fb0b9997488.mp4",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/out/app-remotion/wyckoff-1-7.4fb0b9997488.mp4",
-      "local": true,
+      "local": false,
       "updated_at": "2026-12-15T05:49:00+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T06:18:03+00:00"
@@ -5840,7 +5840,7 @@
       "remote_key": "studio/public/mxh/lam-phat/sfx/bop.f0fd8215d010.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/lam-phat/sfx/bop.f0fd8215d010.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:10:51+00:00"
@@ -5853,7 +5853,7 @@
       "remote_key": "studio/public/mxh/lam-phat/sfx/go-1.870953e05dca.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/lam-phat/sfx/go-1.870953e05dca.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:10:51+00:00"
@@ -5866,7 +5866,7 @@
       "remote_key": "studio/public/mxh/lam-phat/sfx/go-2.09e32070d464.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/lam-phat/sfx/go-2.09e32070d464.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:10:52+00:00"
@@ -5879,7 +5879,7 @@
       "remote_key": "studio/public/mxh/lam-phat/sfx/go-3.9df799db9f0a.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/lam-phat/sfx/go-3.9df799db9f0a.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:10:53+00:00"
@@ -5892,7 +5892,7 @@
       "remote_key": "studio/public/mxh/lam-phat/sfx/go-4.9e560b601d40.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/lam-phat/sfx/go-4.9e560b601d40.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:10:54+00:00"
@@ -5905,7 +5905,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/aoede-v1/scene1.113184c76244.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/aoede-v1/scene1.113184c76244.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:10:54+00:00"
@@ -5918,7 +5918,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/aoede-v1/scene1.3cf60b5748fe.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/aoede-v1/scene1.3cf60b5748fe.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:10:55+00:00"
@@ -5931,7 +5931,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/aoede-v1/scene2.8f5cf1bce4c0.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/aoede-v1/scene2.8f5cf1bce4c0.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:10:56+00:00"
@@ -5944,7 +5944,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/aoede-v1/scene2.d61d6e8503a2.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/aoede-v1/scene2.d61d6e8503a2.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:10:58+00:00"
@@ -5957,7 +5957,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/aoede-v1/scene3.45b33d0d5a6d.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/aoede-v1/scene3.45b33d0d5a6d.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:10:58+00:00"
@@ -5970,7 +5970,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/aoede-v1/scene3.ea3368eab5b4.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/aoede-v1/scene3.ea3368eab5b4.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:10:59+00:00"
@@ -5983,7 +5983,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/aoede-v1/scene4.64fffb525cb1.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/aoede-v1/scene4.64fffb525cb1.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:00+00:00"
@@ -5996,7 +5996,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/aoede-v1/scene4.da53495b6a0c.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/aoede-v1/scene4.da53495b6a0c.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:02+00:00"
@@ -6009,7 +6009,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/aoede-v1/scene5.e3ec1a37acc6.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/aoede-v1/scene5.e3ec1a37acc6.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:03+00:00"
@@ -6022,7 +6022,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/aoede-v1/scene5.ac13787c5e75.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/aoede-v1/scene5.ac13787c5e75.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:04+00:00"
@@ -6035,7 +6035,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/aoede-v1/scene6.78582fdc25b0.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/aoede-v1/scene6.78582fdc25b0.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:04+00:00"
@@ -6048,7 +6048,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/aoede-v1/scene6.0f1926bdc4a5.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/aoede-v1/scene6.0f1926bdc4a5.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:06+00:00"
@@ -6061,7 +6061,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/aoede-v1/scene7.3ecf76609ce9.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/aoede-v1/scene7.3ecf76609ce9.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:06+00:00"
@@ -6074,7 +6074,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/aoede-v1/scene7.2d840af39c96.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/aoede-v1/scene7.2d840af39c96.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:07+00:00"
@@ -6087,7 +6087,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/nhac-nen.ff57b626c9f0.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/nhac-nen.ff57b626c9f0.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:18+00:00"
@@ -6100,7 +6100,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/scene1.4349ec5cd0f5.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/scene1.4349ec5cd0f5.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:19+00:00"
@@ -6113,7 +6113,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/scene1.8afed2894d73.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/scene1.8afed2894d73.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:20+00:00"
@@ -6126,7 +6126,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/scene2.c893c8aa3e7e.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/scene2.c893c8aa3e7e.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:22+00:00"
@@ -6139,7 +6139,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/scene2.a083cd07a333.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/scene2.a083cd07a333.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:23+00:00"
@@ -6152,7 +6152,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/scene3.c975438bf5a1.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/scene3.c975438bf5a1.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:24+00:00"
@@ -6165,7 +6165,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/scene3.49eda0bc092e.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/scene3.49eda0bc092e.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:25+00:00"
@@ -6178,7 +6178,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/scene4.f53979c7d0b0.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/scene4.f53979c7d0b0.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:27+00:00"
@@ -6191,7 +6191,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/scene4.80c6667b56d7.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/scene4.80c6667b56d7.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:28+00:00"
@@ -6204,7 +6204,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/scene5.37343d570218.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/scene5.37343d570218.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:29+00:00"
@@ -6217,7 +6217,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/scene5.042a8ff5ab3e.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/scene5.042a8ff5ab3e.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:30+00:00"
@@ -6230,7 +6230,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/scene6.966d3c955649.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/scene6.966d3c955649.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:30+00:00"
@@ -6243,7 +6243,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/scene6.039a49392cd1.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/scene6.039a49392cd1.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:32+00:00"
@@ -6256,7 +6256,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/scene7.3d1485f04eb0.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/scene7.3d1485f04eb0.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:32+00:00"
@@ -6269,7 +6269,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/scene7.08cc550e73e3.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/scene7.08cc550e73e3.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:33+00:00"
@@ -6282,7 +6282,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/buoc-1.6f2ea57ac786.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/buoc-1.6f2ea57ac786.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:34+00:00"
@@ -6295,7 +6295,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/buoc-2.6205fe95e8f6.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/buoc-2.6205fe95e8f6.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:35+00:00"
@@ -6308,7 +6308,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/buoc-3.fd6fe1fe8829.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/buoc-3.fd6fe1fe8829.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:36+00:00"
@@ -6321,7 +6321,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/but-chi.1c7c42749bc6.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/but-chi.1c7c42749bc6.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:37+00:00"
@@ -6334,7 +6334,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/cop-xanh.ded3eadde5e2.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/cop-xanh.ded3eadde5e2.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:38+00:00"
@@ -6347,7 +6347,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/cop.109823c2184e.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/cop.109823c2184e.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:39+00:00"
@@ -6360,7 +6360,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/da-quang.bacca0bc0708.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/da-quang.bacca0bc0708.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:40+00:00"
@@ -6373,7 +6373,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/danh-x.6e0f1d571a0c.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/danh-x.6e0f1d571a0c.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:41+00:00"
@@ -6386,7 +6386,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/gach.cf09c6731555.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/gach.cf09c6731555.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:42+00:00"
@@ -6399,7 +6399,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/giam-gia.518bb6800a51.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/giam-gia.518bb6800a51.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:42+00:00"
@@ -6412,7 +6412,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/ke-thuoc.73dcf7b56db6.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/ke-thuoc.73dcf7b56db6.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:43+00:00"
@@ -6425,7 +6425,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/khoanh.d172b04fc329.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/khoanh.d172b04fc329.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:45+00:00"
@@ -6438,7 +6438,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/lat-the.04e6926311a4.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/lat-the.04e6926311a4.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:46+00:00"
@@ -6451,7 +6451,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/lat-trang.05e8f8c5d21e.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/lat-trang.05e8f8c5d21e.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:47+00:00"
@@ -6464,7 +6464,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/may-in.c1c46cbcaaed.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/may-in.c1c46cbcaaed.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:48+00:00"
@@ -6477,7 +6477,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/tich.b5537c930289.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/tich.b5537c930289.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:49+00:00"
@@ -6490,7 +6490,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/ting.f3e9cd728902.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/ting.f3e9cd728902.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:50+00:00"
@@ -6503,7 +6503,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/sfx/vuot-giay.f9421d083e76.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/sfx/vuot-giay.f9421d083e76.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:51+00:00"
@@ -6516,7 +6516,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/zephyr/scene1.206aff31ca00.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/zephyr/scene1.206aff31ca00.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:52+00:00"
@@ -6529,7 +6529,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/zephyr/scene1.f1e0032ce2ea.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/zephyr/scene1.f1e0032ce2ea.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:53+00:00"
@@ -6542,7 +6542,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/zephyr/scene2.33cb6105bc5c.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/zephyr/scene2.33cb6105bc5c.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:54+00:00"
@@ -6555,7 +6555,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/zephyr/scene2.3e923eb06fe5.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/zephyr/scene2.3e923eb06fe5.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:55+00:00"
@@ -6568,7 +6568,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/zephyr/scene3.9d1d62176df6.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/zephyr/scene3.9d1d62176df6.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:56+00:00"
@@ -6581,7 +6581,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/zephyr/scene3.43e5246628fc.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/zephyr/scene3.43e5246628fc.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:57+00:00"
@@ -6594,7 +6594,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/zephyr/scene4.86dd48a10ce0.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/zephyr/scene4.86dd48a10ce0.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:58+00:00"
@@ -6607,7 +6607,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/zephyr/scene4.11c17dd89e7f.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/zephyr/scene4.11c17dd89e7f.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:11:59+00:00"
@@ -6620,7 +6620,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/zephyr/scene5.4da0b4cb8d18.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/zephyr/scene5.4da0b4cb8d18.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:12:00+00:00"
@@ -6633,7 +6633,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/zephyr/scene5.f3e3542a6388.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/zephyr/scene5.f3e3542a6388.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:12:01+00:00"
@@ -6646,7 +6646,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/zephyr/scene6.8ab3d0d0f5fc.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/zephyr/scene6.8ab3d0d0f5fc.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:12:02+00:00"
@@ -6659,7 +6659,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/zephyr/scene6.7e06c2bb9dc6.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/zephyr/scene6.7e06c2bb9dc6.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:12:03+00:00"
@@ -6672,7 +6672,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/zephyr/scene7.98900114df03.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/zephyr/scene7.98900114df03.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:12:04+00:00"
@@ -6685,7 +6685,7 @@
       "remote_key": "studio/public/mxh/nguoi-moi/zephyr/scene7.fc583b714104.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/nguoi-moi/zephyr/scene7.fc583b714104.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:12:05+00:00"
@@ -8154,7 +8154,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene1.a18b763f357b.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene1.a18b763f357b.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:19+00:00"
@@ -8167,7 +8167,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene1.509cb369ac6a.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene1.509cb369ac6a.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:21+00:00"
@@ -8180,7 +8180,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene10.55b316373414.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene10.55b316373414.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:22+00:00"
@@ -8193,7 +8193,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene10.f909542e1c2f.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene10.f909542e1c2f.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:23+00:00"
@@ -8206,7 +8206,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene11.d8f7c2c581c5.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene11.d8f7c2c581c5.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:24+00:00"
@@ -8219,7 +8219,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene11.d8f648711fca.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene11.d8f648711fca.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:26+00:00"
@@ -8232,7 +8232,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene12.87ab555a45ca.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene12.87ab555a45ca.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:26+00:00"
@@ -8245,7 +8245,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene12.894ab5dac48b.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene12.894ab5dac48b.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:27+00:00"
@@ -8258,7 +8258,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene2.b66b4cf78c32.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene2.b66b4cf78c32.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:28+00:00"
@@ -8271,7 +8271,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene2.cfd50c29bfe2.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene2.cfd50c29bfe2.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:29+00:00"
@@ -8284,7 +8284,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene3.dcca391197fd.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene3.dcca391197fd.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:30+00:00"
@@ -8297,7 +8297,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene3.499ed9c55836.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene3.499ed9c55836.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:31+00:00"
@@ -8310,7 +8310,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene4.11e8109a129d.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene4.11e8109a129d.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:32+00:00"
@@ -8323,7 +8323,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene4.23515f3152b9.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene4.23515f3152b9.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:33+00:00"
@@ -8336,7 +8336,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene5.9aee75ecea5e.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene5.9aee75ecea5e.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:34+00:00"
@@ -8349,7 +8349,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene5.43cb0da008f1.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene5.43cb0da008f1.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:35+00:00"
@@ -8362,7 +8362,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene6.b47b684d509b.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene6.b47b684d509b.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:36+00:00"
@@ -8375,7 +8375,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene6.43336f9f52b1.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene6.43336f9f52b1.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:36+00:00"
@@ -8388,7 +8388,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene7.40ac16256d11.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene7.40ac16256d11.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:37+00:00"
@@ -8401,7 +8401,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene7.b72fae8502e3.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene7.b72fae8502e3.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:38+00:00"
@@ -8414,7 +8414,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene8.b980d60e3d01.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene8.b980d60e3d01.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:39+00:00"
@@ -8427,7 +8427,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene8.f5f1b05ef7c7.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene8.f5f1b05ef7c7.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:41+00:00"
@@ -8440,7 +8440,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene9.6749bd3cf789.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene9.6749bd3cf789.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:41+00:00"
@@ -8453,7 +8453,7 @@
       "remote_key": "studio/public/mxh/wyckoff-chuong-1/scene9.37b9b67a0018.wav",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/mxh/wyckoff-chuong-1/scene9.37b9b67a0018.wav",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:43+00:00"

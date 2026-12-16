@@ -22,7 +22,7 @@ Rút từ bản thử TikTok của PNJ (`scripts/mxh/pnj-ngan/kich-ban.md`, 13/1
 - Phụ đề và nội dung trong vùng an toàn: bỏ 25% dưới, 15% mép phải (chỗ nút, caption của TikTok).
 - Góc trên phải ghi `Seri <tên ngắn> · Tập n/N`.
 - Không nêu mã cổ phiếu, không khuyến nghị mua bán, không xếp hạng "kênh tốt nhất". Quan điểm cá nhân chỉ ghi chữ trên hình "Quan điểm cá nhân, không phải khuyến nghị", không đọc thành lời.
-- Biểu đồ số thật chỉ vẽ mốc có nguồn. Sơ đồ Wyckoff ghi rõ "sơ đồ minh họa", hoặc dùng nến mã `DEMO` (dữ liệu tổng hợp, `wyckoff/synthetic.py`) kèm nhãn của engine.
+- Biểu đồ số thật chỉ vẽ mốc có nguồn. Sơ đồ Wyckoff ghi rõ "sơ đồ minh họa", hoặc dùng nến mã `DEMO` (dữ liệu tổng hợp, `wyckoff/synthetic.py`) kèm nhãn của engine. Nến tự dựng theo mục "Biểu đồ nến mô phỏng" của skill `/video-so-tay`: có nhịp hồi, khối lượng theo diễn biến, nến hình thành dần, giá trần tô tím, nhãn "Dữ liệu mô phỏng", không răng cưa.
 - Ví dụ định giá dùng quán phở, tiệm bánh mì tự đặt số, ghi "ví dụ tự đặt".
 
 ## Seri 1 – Tiền của bạn nên đi đâu? (6 tập)
@@ -88,6 +88,28 @@ Mục tiêu: đổi câu hỏi từ "giá mai lên hay xuống" sang "bằng ch�
 | 10 | 9 | Khung quyết định, khi Wyckoff sai | "Mọi phương pháp đều có lúc sai." → "Người giỏi viết trước: sai ở đâu thì rút." | Bằng chứng → giả thuyết → độ tin cậy → phân bổ vốn → điều kiện vô hiệu → đánh giá lại; xác suất chứ không chắc chắn; nhãn đổi khi có dữ liệu mới | "Hết seri Wyckoff. Follow kênh để xem các seri tiếp theo nhé." |
 
 Hình seri 3: sơ đồ vẽ tay ghi "sơ đồ minh họa", hoặc nến `DEMO` có nhãn sự kiện của engine (dữ liệu tổng hợp, không phải mã thật). Không dùng biểu đồ mã thật vì dự án chưa được hiển thị công khai dữ liệu thị trường (marketing.md).
+
+## Seri Giải mã Wyckoff – Chương 2: Composite Man (8 tập)
+
+Lập ngày 16/12/2026 theo danh sách của người sáng lập. Đào sâu chương 2 khóa Wyckoff
+([chapter-02-composite-man.md](wyckoff/chapter-02-composite-man.md)), mỗi tập một câu hỏi đời thường dẫn tới một ý của
+chương; khác Seri 3 (mỗi tập một chương). Mã tập `02.n` = chương 2, tập n. Phong cách Sổ tay giấy theo khuôn chung ở
+trên (khung 0 có dải xanh ngọc, vùng an toàn, `SafeCaption`), dựng theo mẫu `src/compositions/mxh/GiaiMaWyckoff01.tsx`;
+góc trên phải `Giải mã Wyckoff · Tập n`. Nến mô phỏng mã `DEMO` theo mục "Biểu đồ nến mô phỏng" của skill `/video-so-tay`.
+
+| Tập | Tiêu đề TikTok | Nội dung nguồn | Mục trong chương 2 | Trạng thái |
+|---|---|---|---|---|
+| 02.1 | Có 10.000 tỷ vẫn khó mua cổ phiếu? | Composite Man, Liquidity | 2.1–2.3, 2.7, 2.21 | Đã dựng: `MXH-GiaiMaWyckoff01`, `scripts/mxh/giai-ma-wyckoff-01/` |
+| 02.2 | Tại sao cá mập không muốn giá tăng quá sớm? | Inventory | 2.6 | Chưa viết kịch bản |
+| 02.3 | Vì sao bạn luôn mua khi cổ phiếu đã tăng mạnh? | Retail Psychology | 2.17, 2.18 | Chưa viết kịch bản |
+| 02.4 | Tại sao bạn thường bán đúng đáy? | Retail Psychology | 2.17, 2.19 | Chưa viết kịch bản |
+| 02.5 | Cá mập kiếm tiền từ đâu? | Institutional Thinking | 2.20 (cùng 2.5, 2.9, 2.10) | Chưa viết kịch bản |
+| 02.6 | Volume cực lớn nhưng giá không tăng, chuyện gì đang xảy ra? | Evidence, Hypothesis | 2.11–2.13 | Chưa viết kịch bản |
+| 02.7 | Nếu có 100 tỷ, bạn sẽ phân bổ vốn thế nào? | Risk, Allocation | 2.8, 2.14, 2.15 | Chưa viết kịch bản |
+| 02.8 | Bảy bước tư duy như một giám đốc quỹ | Composite Thinking Framework | 2.22, 2.23 (cùng 2.16) | Chưa viết kịch bản |
+
+Thư mục mỗi tập: `scripts/mxh/giai-ma-wyckoff-0n/`, `public/mxh/giai-ma-wyckoff-0n/`. "Cá mập" trong tiêu đề là cách nói
+đời thường của dòng vốn lớn; trong lời đọc nói rõ Composite Man là mô hình tư duy, không phải kẻ thao túng (2.2).
 
 ## Quy trình dựng một tập
 
