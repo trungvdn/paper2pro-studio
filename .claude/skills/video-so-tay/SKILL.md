@@ -9,7 +9,7 @@ Mẫu chuẩn: `src/compositions/mxh/LamPhat.tsx` (13 trang, có biểu đồ, t
 `NguoiMoi.tsx`. Bộ dựng dùng chung ở `src/paper/` (`look.ts` màu, font; `kit.tsx` trang, giấy, mực;
 `scene.tsx` mốc theo lời đọc, phụ đề, âm thanh). Video mới thì chép cấu trúc `LamPhat.tsx`, không viết lại bộ dựng.
 
-Tập thuộc Seri 1 TikTok: theo thêm khuôn `templates/seri1-viral-story.md` (3 hook, Minh, 7 trang, chấm 100 điểm trước render, component `src/compositions/mxh/s1story.tsx`, mẫu `S1Tap4.tsx`).
+Tập thuộc Seri 1 TikTok: theo thêm khuôn `templates/seri1-viral-story.md` (đọc mục "Thay đổi 16/12/2026" trước: phong cách như `S1Tap1.tsx`, tạm bỏ Minh, giải thích từng bước cho người mới; 3 hook, chấm 100 điểm trước render, component `src/compositions/mxh/s1story.tsx`).
 
 Người dùng chỉ cần đưa chủ đề. Mọi thứ khác theo mặc định dưới đây, trừ khi người dùng nói khác.
 
@@ -66,6 +66,17 @@ Người dùng chỉ cần đưa chủ đề. Mọi thứ khác theo mặc đị
   **Biểu đồ, cột, chỉ số giá chạy thì để im:** không dùng `giam-gia.wav` (tiếng "èo" trượt giọng), không `but-chi`, `ke-thuoc`
   khi đường giá hay cột chạy (người dùng yêu cầu 14/12/2026).
 
+## Người dẫn chuyện AI (tạm chưa dùng)
+
+Người dùng yêu cầu 17/12/2026: video Sổ tay **không dùng người dẫn chuyện**, không tự thêm, không đề xuất. Chỉ dùng khi người dùng nói rõ.
+Mã và ảnh giữ lại cho sau này, không xóa:
+
+- `src/components/AIHost.tsx`: người dẫn ở góc dưới phải, đổi biểu cảm theo lời đọc. Nhép miệng tắt mặc định vì chỉ theo độ
+  to, lệch với tiếng Việt. Ảnh ở `public/characters/ai-host/`.
+- Mẫu: `MXH-S1Tap4SoTayHost` (cả tập), `MXH-S1Tap4MoDau` (cảnh mở đầu trong phòng làm việc, sổ trên bàn phóng thành trang giấy).
+- Script: `scripts/khau_hinh.py`, `scripts/characters/cut_ai_host.py`, `nen_van_phong.py`, `tach_nen_host.py` (video HeyGen, chưa
+  chạy với file thật).
+
 ## Biểu đồ nến mô phỏng
 
 Yêu cầu của người dùng (16/12/2026) cho mọi biểu đồ nến dữ liệu tự dựng (mã `DEMO`). Mẫu sinh dữ liệu:
@@ -93,7 +104,7 @@ Yêu cầu của người dùng (16/12/2026) cho mọi biểu đồ nến dữ l
 - Quan điểm tác giả ghi rõ "Quan điểm cá nhân, không phải khuyến nghị"; dự báo thì nói là dự báo của ai, "không
   phải lời hứa". Không khuyến nghị mua bán, không nêu mã cổ phiếu, không xếp hạng "kênh tốt nhất".
 - Không quảng cáo Paper2Pro trừ khi người dùng yêu cầu (logo góc trang thì luôn có).
-- Kết bằng câu hỏi cho người xem kèm lựa chọn A/B/C/D, không đếm ngược; dòng cuối "Giọng đọc AI".
+- Kết bằng câu hỏi cho người xem kèm lựa chọn A/B/C/D, không đếm ngược; dòng cuối "Giọng đọc AI" (trừ Seri 1 TikTok: không ghi dòng này).
 
 ## Lỗi đã gặp
 

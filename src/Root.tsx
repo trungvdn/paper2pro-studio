@@ -30,6 +30,9 @@ import { S1Tap1 } from "./compositions/mxh/S1Tap1";
 import { S1Tap2 } from "./compositions/mxh/S1Tap2";
 import { S1Tap3 } from "./compositions/mxh/S1Tap3";
 import { S1Tap4 } from "./compositions/mxh/S1Tap4";
+import { S1Tap4SoTay, S1Tap4SoTayHost, S1Tap4SoTayKe } from "./compositions/mxh/S1Tap4SoTay";
+import { S1Tap4MoDau, type MoDauProps } from "./compositions/mxh/S1Tap4MoDau";
+import { S1Tap4V4 } from "./compositions/mxh/S1Tap4V4";
 import { S1Tap3V4, S1Tap3V4HookA, S1Tap3V4HookB, S1Tap3V4Thumb } from "./compositions/mxh/S1Tap3V4";
 import type { V4VideoProps } from "./compositions/mxh/v4/kit";
 import { DongEuro1 } from "./compositions/mxh/DongEuro1";
@@ -362,6 +365,56 @@ export const RemotionRoot: React.FC = () => (
       durationInFrames={95 * PAPER.fps}
       defaultProps={{ scenes: null } as SeriesVideoProps}
       calculateMetadata={S1Tap4.calculate}
+    />
+      <Composition
+      id="MXH-S1Tap4SoTay"
+      component={S1Tap4SoTay.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={180 * PAPER.fps}
+      defaultProps={{ scenes: null } as SeriesVideoProps}
+      calculateMetadata={S1Tap4SoTay.calculate}
+    />
+      <Composition
+      id="MXH-S1Tap4SoTayKe"
+      component={S1Tap4SoTayKe.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={180 * PAPER.fps}
+      defaultProps={{ scenes: null } as SeriesVideoProps}
+      calculateMetadata={S1Tap4SoTayKe.calculate}
+    />
+      <Composition
+      id="MXH-S1Tap4SoTayHost"
+      component={S1Tap4SoTayHost.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={180 * PAPER.fps}
+      defaultProps={{ scenes: null } as SeriesVideoProps}
+      calculateMetadata={S1Tap4SoTayHost.calculate}
+    />
+      <Composition
+      id="MXH-S1Tap4MoDau"
+      component={S1Tap4MoDau.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={25 * PAPER.fps}
+      defaultProps={{ intro: null, story: null } as MoDauProps}
+      calculateMetadata={S1Tap4MoDau.calculate}
+    />
+      <Composition
+      id="MXH-S1Tap4V4"
+      component={S1Tap4V4.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={70 * PAPER.fps}
+      defaultProps={{ scenes: null } as V4VideoProps}
+      calculateMetadata={S1Tap4V4.calculate}
     />
       <Composition
       id="MXH-S1Tap3V4"

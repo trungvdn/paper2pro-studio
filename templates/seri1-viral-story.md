@@ -4,6 +4,21 @@ Chuẩn hóa từ Tập 4 Nhà đất (`MXH-S1Tap4`, 15/12/2026). Áp dụng cho
 bạn nên đi đâu?". Quy trình kỹ thuật (giọng, dựng, kiểm tra, render) vẫn theo skill `/video-so-tay`; ràng buộc chung theo
 `docs/tiktok-series.md`, `docs/series-minh.md`.
 
+## Thay đổi 16/12/2026 (người dùng yêu cầu, ưu tiên hơn mọi mục bên dưới)
+
+- **Phong cách:** Sổ tay giấy như Tập 1 Lạm phát (`S1Tap1.tsx`), không dùng phong cách V4 cho tập mới.
+- **Nhân vật Minh:** không phải nhân vật mặc định. Dùng Minh khi kịch bản cần ví dụ có nhân vật: kể tình huống, hậu quả Minh
+  gánh chịu, rồi phân tích từng sai lầm. Được kể Minh mất tiền, với nhãn "Tình huống giả định" và phép tính đầy đủ.
+- **Viết cho người mới:** mỗi trang một ý, câu sau nối câu trước. Nêu con số thì kèm cách tính; từ chuyên môn giải nghĩa ngay
+  lúc đọc ("lãi thả nổi, nghĩa là lãi lên xuống theo thị trường").
+- **Danh sách câu hỏi, lời khuyên:** không chỉ liệt kê. Mỗi mục phải nói cách làm và có ví dụ bằng số.
+- **Mở đầu và chuyển trang:** trang 1 là một câu nghịch lý ngắn, chạm nỗi sợ mất tiền. Trang 2 đặt
+  người xem vào tình huống quen thuộc ("Bạn đang ở trọ, tiết kiệm được 500 triệu...") kèm một câu hỏi, rồi phân tích. Câu đầu mỗi trang nối ý trang
+  trước bằng lý do hoặc kết quả ("Có số thu rồi, Minh đem so với tiền lãi"), không mở trang nào cũng bằng câu hỏi. Trang cuối
+  khép lại nghịch lý của trang 1.
+- **Người dẫn chuyện AI:** tạm không dùng (người dùng yêu cầu 17/12/2026), xem skill `/video-so-tay`.
+- Cần thêm thời lượng để giải thích thì được vượt khung 60–90 giây.
+
 ## Năm yếu tố
 
 | Yếu tố | Yêu cầu bắt buộc |
@@ -24,7 +39,7 @@ bạn nên đi đâu?". Quy trình kỹ thuật (giọng, dựng, kiểm tra, re
 | 4 | Cú lật, cao trào | 18–22 s | `RangeStrip` số thật, `MoneyCols` chồng khúc, `Stamp` + `useImpact` con số đau, so lương (`Envelope`), Minh `lo_lang` |
 | 5 | Rủi ro thứ hai | 10–12 s | Một số thật có nguồn, hình đếm (biểu tượng tô màu), mộc ngắn |
 | 6 | Bài học + câu hỏi | 14–18 s | `SaveCard`, `Checklist` 3 câu, `CommentBubble`, Minh `y_tuong` |
-| 7 | Chuyển tập | 7–9 s | `NextEpisode` (hình tập này → tập sau), Minh vui, dòng "Giọng đọc AI · Nội dung giáo dục, không phải khuyến nghị đầu tư" |
+| 7 | Chuyển tập | 7–9 s | `NextEpisode` (hình tập này → tập sau), Minh vui. **Không** ghi dòng "Giọng đọc AI · Nội dung giáo dục..." (người dùng yêu cầu 16/12/2026) |
 
 Câu đầu mỗi trang nối câu cuối trang trước ("Hụt quá thì bán nhà?").
 
