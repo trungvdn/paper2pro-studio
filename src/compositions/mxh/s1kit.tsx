@@ -3,6 +3,7 @@ import { AbsoluteFill, interpolate, staticFile, useCurrentFrame } from "remotion
 import { PAPER } from "../../paper/look";
 import { Hand, PaperPage, useProgress } from "../../paper/kit";
 import { WordCaption } from "../../paper/scene";
+import { AIHostSpace, AI_HOST_LEFT } from "../../components/AIHost";
 
 /**
  * Phần dùng chung của Seri 1 "Tiền của bạn nên đi đâu?" (TikTok, `docs/tiktok-series.md`): trang có nhãn tập, phụ đề và
@@ -35,7 +36,7 @@ export const SafeCaption: React.FC = () => (
 );
 
 export const SafeSource: React.FC<{ children: React.ReactNode }> = ({ children }) => (
-  <Hand size={26} color={PAPER.inkSoft} style={{ position: "absolute", top: 1300, left: 100, width: SAFE_R - 100, textAlign: "center", lineHeight: 1.25 }}>
+  <Hand size={26} color={PAPER.inkSoft} style={{ position: "absolute", top: 1300, left: 100, width: (React.useContext(AIHostSpace) ? AI_HOST_LEFT : SAFE_R) - 100, textAlign: "center", lineHeight: 1.25 }}>
     {children}
   </Hand>
 );

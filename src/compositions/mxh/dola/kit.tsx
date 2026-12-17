@@ -288,7 +288,7 @@ export const Hi: React.FC<{ at: number; children: React.ReactNode }> = ({ at, ch
 /* Khung video: thời lượng theo mp3, lật trang                                                                         */
 /* ------------------------------------------------------------------------------------------------------------------ */
 
-const TURN = 12;
+export const TURN = 12;
 
 type LoadedScene = { key: string; audio: string; words: WordTiming[]; frames: number };
 export type SeriesVideoProps = { scenes: LoadedScene[] | null };

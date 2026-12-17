@@ -1,0 +1,50 @@
+{
+ "scene1": {
+  "style": "curious and gossipy, then shocked",
+  "text": "Mua nhà 2 tỷ để chống lạm phát. Hơn một năm sau, Minh phải vay bạn bè trả lãi ngân hàng, rồi bán nhà... <short pause> mất luôn 200 triệu."
+ },
+ "scene2": {
+  "style": "casual and intimate, chatting with a friend, slightly worried",
+  "text": "Chuyện bắt đầu từ một nỗi lo rất quen. Sau nhiều năm đi làm, Minh để dành được 600 triệu. Nhìn giá cả ngày một tăng, Minh sợ tiền của mình cứ thế mất giá. Giữa vàng, cổ phiếu và nhà đất, lần này Minh chọn nhà đất."
+ },
+ "scene3": {
+  "style": "very excited, big smile, high pitch, energetic",
+  "text": "Minh nhắm một căn hộ 2 tỷ. Môi giới bảo: anh chỉ cần bỏ ra 600 triệu, còn 1 tỷ 400 triệu ngân hàng cho vay. Mỗi tháng cho thuê được 5 triệu, có người trả nợ giúp anh rồi! Nghe cũng hợp lý đấy chứ!"
+ },
+ "scene4": {
+  "style": "cheerful and excited, high energy, fast, thrilled at the end",
+  "text": "Minh tính thử. Lương 18 triệu, sinh hoạt hết 11 triệu, mỗi tháng dư 7 triệu. Ngân hàng ưu đãi lãi 9 phần trăm trong năm đầu, và hai năm đầu chỉ cần trả lãi, chưa phải trả gốc, tức là số tiền đã vay. Tiền lãi mỗi tháng 10 triệu rưỡi, trừ 5 triệu tiền thuê, Minh bù 5 triệu rưỡi. Vẫn còn dư 1 triệu rưỡi! thế là Minh xuống tiền!"
+ },
+ "scene5": {
+  "style": "shocked, voice drops, disbelief",
+  "text": "Một năm sau, hết ưu đãi. Khoản vay chuyển sang lãi thả nổi, tức là lên xuống theo thị trường, và tăng từ 9 lên 12 phần trăm. Tiền lãi nhảy lên 14 triệu mỗi tháng, tiền thuê vẫn chỉ 5 triệu. Minh phải bù 9 triệu, trong khi lương chỉ dư 7 triệu. <sigh> Mỗi tháng thiếu 2 triệu... mà vẫn chưa trả đồng gốc nào!"
+ },
+ "scene6": {
+  "style": "dismayed, disbelief, heavy-hearted",
+  "text": "Chưa kịp xoay xở, khách thuê lại trả phòng. 5 triệu tiền thuê... biến mất, mỗi tháng Minh thiếu tới 7 triệu. Cả năm đầu dành dụm được 18 triệu, <short pause> chưa đầy ba tháng là cạn sạch."
+ },
+ "scene7": {
+  "style": "quiet, tired and anxious, slow",
+  "text": "Minh cắt hết những khoản không cần thiết, vay bạn bè, mượn cả tiền bố mẹ. Cứ gần đến ngày ngân hàng trừ tiền, Minh lại mất ngủ. <short pause> Căn nhà từng là niềm tự hào, giờ thành nỗi lo mỗi sáng thức dậy."
+ },
+ "scene8": {
+  "style": "resigned and let down, low voice",
+  "text": "Không gồng nổi nữa, Minh quyết định bán nhà. Nhưng thị trường đang trầm lắng, căn hộ mua 2 tỷ, giờ chỉ có người trả 1 tỷ 800 triệu. Trả ngân hàng 1 tỷ 400 triệu, Minh còn... 400 triệu, chưa trừ tiền nợ người thân và các chi phí khác."
+ },
+ "scene9": {
+  "style": "crisp, decisive, clear emphasis on the numbers",
+  "text": "Giá nhà chỉ giảm 10 phần trăm, nhưng Minh mất... một phần ba số vốn, chưa kể tiền lãi. Vì nợ ngân hàng vẫn phải trả đủ, nên 200 triệu tiền lỗ rơi hết vào 600 triệu của Minh. Đó là mặt trái của đòn bẩy, tức là dùng tiền vay để mua tài sản lớn hơn số tiền mình có. Vay càng nhiều, khi giá giảm, vốn của bạn càng mất nhanh."
+ },
+ "scene10": {
+  "style": "clear-headed, brisk and decisive, emphasis on the numbers",
+  "text": "Nếu được quay lại ngày ký hợp đồng, Minh sẽ làm khác ba điều. Đầu tiên, chỉ dành khoảng 30 phần trăm thu nhập để trả cả gốc lẫn lãi. Lương 18 triệu, tức là khoảng 5 triệu 400 nghìn mỗi tháng. Ở mức lãi 12 phần trăm, trả trong 20 năm, số đó chỉ đủ vay chừng 380 triệu, không phải 1 tỷ 400 triệu."
+ },
+ "scene11": {
+  "style": "brisk, firm and practical, emphasis on the numbers",
+  "text": "Thứ hai, giữ lại khoản dự phòng đủ trả nợ và sinh hoạt ít nhất 6 tháng. Với Minh là 150 triệu, vậy mà Minh đã dồn hết tiền vào căn nhà. Thứ ba, tính trước lúc xấu nhất: lãi tăng lên 12 phần trăm, nhà lại không có người thuê. Khi đó mỗi tháng phải trả 14 triệu, mà lương chỉ dư 7 triệu. Không trả nổi, thì chọn căn rẻ hơn, hoặc tích lũy thêm."
+ },
+ "scene12": {
+  "style": "confident and calm, then playful and teasing",
+  "text": "Nhà đất có thể giúp bảo vệ tài sản trước lạm phát. Nhưng trước khi tính căn nhà sẽ tăng giá bao nhiêu, hãy tính xem mình giữ được nó bao lâu. <short pause> Lần này Minh là người đi vay và trả lãi. Tập sau, Minh thử làm người cho vay và nhận lãi, bằng... trái phiếu. Follow kênh để không bỏ lỡ nhé!"
+ }
+}
