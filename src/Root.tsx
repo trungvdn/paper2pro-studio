@@ -55,6 +55,8 @@ import { Bai51, Bai52, Bai53 } from "./compositions/nhap-mon/Chuong5";
 import { Bai11 as CoBan11, Bai12 as CoBan12, Bai13 as CoBan13, Bai14 as CoBan14 } from "./compositions/co-ban/Chuong1";
 import { Bai11 as Wyckoff11, Bai12 as Wyckoff12, Bai13 as Wyckoff13, Bai14 as Wyckoff14, Bai15 as Wyckoff15, Bai16 as Wyckoff16, Bai17 as Wyckoff17 } from "./compositions/wyckoff/Chuong1";
 import { LESSON_VIDEO, LessonProps, calculateLessonMetadata } from "./lib/lesson";
+import { MauBanPhanTich } from "./compositions/co-ban/MauBanPhanTich";
+import { Bai21 as CoBanDayDu21 } from "./compositions/co-ban/Chuong2";
 import { VIDEO } from "./theme";
 
 // Bài khóa Nhập môn từ 1.2: mã bài (thư mục public/nhap-mon/<mã>) và component.
@@ -148,6 +150,28 @@ export const RemotionRoot: React.FC = () => (
         calculateMetadata={calculateLessonMetadata}
       />
     ))}
+    {/* Bản giảng đầy đủ phong cách "Bàn phân tích" (docs/khoa-co-ban.md) */}
+    <Composition
+      id="CoBan-2-1"
+      component={CoBanDayDu21}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/2-1", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    {/* Mẫu phong cách "Bàn phân tích" cho bản giảng đầy đủ (docs/khoa-co-ban.md) */}
+    <Composition
+      id="CoBan-Mau-2-1"
+      component={MauBanPhanTich}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/mau-2-1", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
   </Folder>
   <Folder name="Khoa-hoc-Wyckoff">
     {/* Khóa Phương pháp Wyckoff theo phong cách khóa Phân tích cơ bản, có logo FinMầm */}

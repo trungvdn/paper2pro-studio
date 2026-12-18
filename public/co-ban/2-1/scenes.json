@@ -1,0 +1,25 @@
+{
+ "course": "co-ban",
+ "lesson": "2-1",
+ "title": "Doanh thu và cách doanh thu được ghi nhận",
+ "scenes": [
+  {"id": "scene1", "title": "Doanh thu tăng 20%: tin tốt chưa?", "padAfter": 1.0},
+  {"id": "scene2", "title": "Bài này học gì", "padAfter": 1.0},
+  {"id": "scene3", "title": "Báo cáo kết quả kinh doanh đọc thế nào", "padAfter": 1.0},
+  {"id": "scene4", "title": "Doanh thu thuần nằm ở dòng nào", "padAfter": 1.0},
+  {"id": "scene5", "title": "Ba khoản giảm trừ là gì", "padAfter": 1.0},
+  {"id": "scene6", "title": "Ghi nhận doanh thu chưa phải đã thu tiền", "padAfter": 1.0},
+  {"id": "scene7", "title": "Doanh thu tài chính là dòng riêng", "padAfter": 1.0},
+  {"id": "scene8", "title": "Làm mẫu: số liệu Minh Phát", "padAfter": 6.0},
+  {"id": "scene9", "title": "Làm mẫu: đáp án và chỗ hay nhầm", "padAfter": 1.0},
+  {"id": "scene10", "title": "Đọc con số thành một câu", "padAfter": 1.0},
+  {"id": "scene11", "title": "Câu hỏi nhanh", "padAfter": 6.0},
+  {"id": "scene12", "title": "Đáp án câu hỏi nhanh", "padAfter": 1.0},
+  {"id": "scene13", "title": "Đọc trên báo cáo thật: MWG", "padAfter": 1.0},
+  {"id": "scene14", "title": "Bốn câu hỏi khi doanh thu tăng", "padAfter": 1.0},
+  {"id": "scene15", "title": "Bẫy: hợp nhất hay riêng, kỳ không cùng độ dài", "padAfter": 1.0},
+  {"id": "scene16", "title": "Bẫy: doanh thu theo đợt và mẫu báo cáo mới", "padAfter": 1.0},
+  {"id": "scene17", "title": "Ba điều cần nhớ", "padAfter": 1.0},
+  {"id": "scene18", "title": "Thực hành và bài sau", "padAfter": 2.0}
+ ]
+}

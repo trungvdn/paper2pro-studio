@@ -42,7 +42,7 @@ const src = (name: string) => staticFile(`characters/ai-host/${name}.png`);
 const clamp = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 
 /** Chớp mắt mỗi 2,6–4,4 giây, lịch cố định theo số thứ tự để mọi lần render giống nhau. Trả 0 (mở), 1 (nửa), 2 (nhắm). */
-const blinkLevel = (frame: number, fps: number): number => {
+export const blinkLevel = (frame: number, fps: number): number => {
   let t = 1.7 * fps;
   for (let i = 0; t <= frame; i++) {
     const f = frame - Math.round(t);
@@ -54,7 +54,7 @@ const blinkLevel = (frame: number, fps: number): number => {
 
 const mouthLevel = (v: number) => (v < 0.2 ? 0 : v < 0.45 ? 1 : v < 0.75 ? 2 : 3);
 
-const Face: React.FC<{ expression: AIHostExpression; mouth: number; blink: number; opacity: number }> = ({ expression, mouth, blink, opacity }) => {
+export const Face: React.FC<{ expression: AIHostExpression; mouth: number; blink: number; opacity: number }> = ({ expression, mouth, blink, opacity }) => {
   const layer: React.CSSProperties = { position: "absolute", left: 0, top: 0, width: "100%", height: "auto" };
   return (
     <div style={{ position: "absolute", inset: 0, opacity }}>

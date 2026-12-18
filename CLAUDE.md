@@ -14,6 +14,7 @@ trong `docs/` và kịch bản trong `episodes/<series>/`; không có nhân vậ
 | Series hoạt hình hành trình của Minh (Tranh kể chuyện) | `docs/series-minh.md`, `episodes/minh-hanh-trinh/mua-1.md` |
 | Seri TikTok kiến thức (Sổ tay giấy) | `docs/tiktok-series.md` |
 | Gói marketing tuần | `docs/marketing.md` |
+| Video khóa Phân tích cơ bản doanh nghiệp (bản giảng đầy đủ) | `docs/khoa-co-ban.md` |
 
 ## Nguyên tắc
 
