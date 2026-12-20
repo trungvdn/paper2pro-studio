@@ -224,3 +224,11 @@ Người dùng chọn dùng doanh nghiệp thật (18/12/2026). Nguyên tắc ch
   video duyệt, đã đưa vào tab Video trên máy phát triển (`video/2-3.{mp4,vtt,json}`), chưa đẩy lên server.
 - 2.4 Tăng trưởng (`episodes/co-ban/2-4.md`, PNJ 8 quý từ báo cáo quý chưa kiểm toán) và 2.5 Chất lượng lợi nhuận
   (`episodes/co-ban/2-5.md`, Minh Phát, đo độ lớn bằng số MWG): dàn ý duyệt 20/12/2026; số PNJ 8 quý đã đọc và đối chiếu (quý 2/2026 theo 6 tháng sau soát xét); lời đọc hai bài đã duyệt, đã đọc giọng và dựng, video đã duyệt, cả hai đã đưa vào app 20/12/2026; chương 2 xong.
+- 3.1 Tài sản, nợ phải trả và vốn chủ (`episodes/co-ban/3-1.md`): số thật dùng MWG thay VNM của bảng trên (bảng cân đối
+  hợp nhất 31/12/2025 trong báo cáo thường niên 2025 đã có), để người học đọc tiếp cùng doanh nghiệp từ chương 2. Dàn ý,
+  lời đọc duyệt 20/12/2026; đã dựng (`CoBan-3-1`, 10 phút 21 giây), đã đưa vào app 20/12/2026.
+- 3.2 Tồn kho, phải thu; 3.3 Nợ vay và đòn bẩy; 3.4 Khả năng thanh toán (`episodes/co-ban/3-2.md`, `3-3.md`, `3-4.md`):
+  làm trọn theo yêu cầu tự chạy cả chương 20/12/2026. Số thật chỉ dùng MWG (báo cáo thường niên 2025 đã có trên máy) thay
+  NLG, HPG, VNM của bảng trên, vì tải báo cáo mới phải hỏi trước; người học đi trọn chương 3 với một doanh nghiệp, bài 3.4
+  có bảng tổng kết chương. Đã dựng `CoBan-3-2` (9 phút 10 giây), `CoBan-3-3` (9 phút 8 giây), `CoBan-3-4` (9 phút 23 giây); cả ba đã
+  đưa vào app 20/12/2026; chương 3 xong.

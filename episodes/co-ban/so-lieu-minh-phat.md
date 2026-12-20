@@ -62,3 +62,6 @@ EBITDA chuẩn hóa 12 tháng 800, EV 8.650, EV/EBITDA ≈ 10,8. ROA 2,79%, ROE 
 - Bài 2.5 (duyệt 20/12/2026): lãi thanh lý tài sản **trước thuế 50 tỷ**, nằm trong thu nhập khác 65 tỷ; thuế tương ứng
   **10 tỷ**; sau thuế 40 tỷ như bảng trên. Năm 2024 **không có khoản bất thường đáng kể** (giả định), nên so lợi nhuận
   điều chỉnh 232 với 210.
+- Bài 3.1 (duyệt 20/12/2026), **suy ra bằng phép trừ** từ bảng cân đối trên, hình ghi "suy ra": tài sản dài hạn
+  **6.000** (10.000 − 4.000); tài sản ngắn hạn khác **350** (4.000 − 2.000 − 1.000 − 650); nợ dài hạn **2.800**
+  (6.000 − 3.200); nợ phải trả không chịu lãi (nhà cung cấp, thuế, lương...) **2.800** (6.000 − 3.000 − 200).

@@ -1,0 +1,112 @@
+{
+ "course": "co-ban",
+ "lesson": "3-1",
+ "title": "Tài sản, nợ phải trả và vốn chủ sở hữu",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Phim và ảnh chụp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Phương trình cân đối",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Tiền ở đâu, tiền từ đâu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Mỗi giao dịch đổi hai bên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Tài sản ngắn hạn, dài hạn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Nợ phải trả không chỉ là vay",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Vốn chủ sở hữu gồm gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Giá trị ghi sổ không phải giá bán",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene10",
+   "title": "Khi vốn chủ âm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Làm mẫu: bảng cân đối Minh Phát",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene12",
+   "title": "Đáp án và chỗ hay nhầm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "Hai vế của Minh Phát và chương 3",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene15",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Bảng cân đối MWG cuối 2025",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Tiền của MWG nằm ở đâu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Tiền của MWG từ đâu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene19",
+   "title": "Giá trị ghi sổ của MWG",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene20",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene21",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}

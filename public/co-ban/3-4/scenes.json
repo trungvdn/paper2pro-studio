@@ -1,0 +1,102 @@
+{
+ "course": "co-ban",
+ "lesson": "3-4",
+ "title": "Khả năng thanh toán và nghĩa vụ đến hạn",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Đủ tiền trả nợ đến hạn không?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Có lãi vẫn có thể thiếu tiền",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Tỷ số thanh toán hiện hành",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Tỷ số thanh toán nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Trên 1 chưa chắc an toàn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Dưới 1 chưa chắc nguy hiểm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Đọc cùng những gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Làm mẫu: Minh Phát",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đáp án và cách đọc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene12",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "MWG: hai tỷ số",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Tử số gồm những gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Mẫu số gồm những gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Hai cái bẫy với MWG",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Tổng kết chương 3 với MWG",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene19",
+   "title": "Bài tổng kết chương và chương sau",
+   "padAfter": 2.0
+  }
+ ]
+}

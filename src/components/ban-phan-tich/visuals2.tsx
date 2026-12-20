@@ -702,3 +702,105 @@ export const QuarterBars: React.FC<{
     </div>
   );
 };
+
+// ---------- Cột cân đối ----------
+
+export type BalSeg = {
+  label: string;
+  value: number;
+  text?: string;
+  tone?: "teal" | "loss" | "ink" | "muted" | "marker";
+  at: number;
+  /** Từ frame này mảnh được viền đậm, kèm nhãn `tag` (ví dụ "Bài 3.2"). */
+  litAt?: number;
+  tag?: string;
+};
+export type BalCol = { title: string; total?: string; segs: BalSeg[]; at: number };
+
+const segColor = (t: BalSeg["tone"] = "teal") =>
+  t === "loss" ? { bg: BP.loss, fg: "#fff" } : t === "ink" ? { bg: BP.ink, fg: "#fff" } : t === "muted" ? { bg: "#C9D6D1", fg: BP.ink } : t === "marker" ? { bg: "#F3C64B", fg: BP.ink } : { bg: BP.teal, fg: "#fff" };
+
+/**
+ * Cột chồng của bảng cân đối: mỗi cột là một vế (tài sản, nguồn vốn), chiều cao theo giá trị, mảnh đầu tiên nằm trên cùng.
+ * Dấu giữa hai cột (`signs`, ví dụ "=") hiện sau khi cột bên phải mọc xong.
+ */
+export const BalanceColumns: React.FC<{
+  cols: BalCol[];
+  max: number;
+  height: number;
+  colWidth?: number;
+  gap?: number;
+  signs?: { text: string; at: number }[];
+  title?: string;
+  footer?: string;
+  width?: number | string;
+}> = ({ cols, max, height, colWidth = 300, gap = 90, signs = [], title, footer, width = "100%" }) => {
+  const frame = useCurrentFrame();
+  const a = useAppear(cols[0]?.at ?? 0, 18);
+  return (
+    <div style={{ ...cardBase, width, padding: "22px 30px 20px", ...a }}>
+      {title ? <div style={{ fontSize: 19, fontWeight: 900, letterSpacing: 2, textTransform: "uppercase", color: BP.muted, marginBottom: 14 }}>{title}</div> : null}
+      <div style={{ display: "flex", alignItems: "flex-end", justifyContent: "center", gap: 0 }}>
+        {cols.map((c, ci) => {
+          const colAppear = interpolate(frame, [c.at, c.at + 14], [0, 1], clamp);
+          return (
+            <React.Fragment key={ci}>
+              {ci > 0 ? (
+                <div style={{ width: gap, height, display: "flex", alignItems: "center", justifyContent: "center", fontSize: 64, fontWeight: 800, color: BP.ink, opacity: signs[ci - 1] ? interpolate(frame, [signs[ci - 1].at, signs[ci - 1].at + 10], [0, 1], clamp) : 0 }}>
+                  {signs[ci - 1]?.text ?? ""}
+                </div>
+              ) : null}
+              <div style={{ width: colWidth, opacity: colAppear }}>
+                <div style={{ textAlign: "center", marginBottom: 10 }}>
+                  <div style={{ fontSize: 22, fontWeight: 800, color: BP.ink }}>{c.title}</div>
+                  {c.total ? <div style={{ fontFamily: BP.serif, fontSize: 30, fontWeight: 700, color: BP.ink }}>{c.total}</div> : null}
+                </div>
+                <div style={{ height, display: "flex", flexDirection: "column", justifyContent: "flex-end" }}>
+                  {c.segs.map((s, si) => {
+                    const grow = interpolate(frame, [s.at, s.at + 18], [0, 1], clamp);
+                    const h = (s.value / max) * height * grow;
+                    const { bg, fg } = segColor(s.tone);
+                    const lit = s.litAt !== undefined && frame >= s.litAt;
+                    const litP = s.litAt !== undefined ? interpolate(frame, [s.litAt, s.litAt + 8], [0, 1], clamp) : 0;
+                    const small = h < 58;
+                    return (
+                      <div
+                        key={si}
+                        style={{
+                          height: h,
+                          background: bg,
+                          color: fg,
+                          borderTop: si > 0 ? "3px solid #fff" : undefined,
+                          borderRadius: si === 0 ? "12px 12px 0 0" : si === c.segs.length - 1 ? "0 0 12px 12px" : 0,
+                          outline: lit ? `${4 * litP}px solid ${BP.ink}` : undefined,
+                          outlineOffset: -2,
+                          position: "relative",
+                          overflow: "hidden",
+                          display: "flex",
+                          flexDirection: small ? "row" : "column",
+                          alignItems: "center",
+                          justifyContent: "center",
+                          gap: small ? 10 : 2,
+                          textAlign: "center",
+                          padding: "0 10px",
+                          opacity: grow > 0 ? 1 : 0,
+                        }}
+                      >
+                        <div style={{ fontSize: small ? 18 : 21, fontWeight: 700, lineHeight: 1.15, opacity: interpolate(frame, [s.at + 10, s.at + 20], [0, 1], clamp) }}>{s.label}</div>
+                        {s.text ? <div style={{ fontSize: small ? 20 : 28, fontWeight: 900, lineHeight: 1.1, opacity: interpolate(frame, [s.at + 12, s.at + 22], [0, 1], clamp) }}>{s.text}</div> : null}
+                        {lit && s.tag ? (
+                          <div style={{ position: "absolute", top: 6, right: 6, background: "#fff", color: BP.ink, fontSize: 16, fontWeight: 900, borderRadius: 8, padding: "2px 8px", opacity: litP }}>{s.tag}</div>
+                        ) : null}
+                      </div>
+                    );
+                  })}
+                </div>
+              </div>
+            </React.Fragment>
+          );
+        })}
+      </div>
+      {footer ? <div style={{ marginTop: 12, fontSize: 16, color: BP.muted, fontStyle: "italic" }}>{footer}</div> : null}
+    </div>
+  );
+};

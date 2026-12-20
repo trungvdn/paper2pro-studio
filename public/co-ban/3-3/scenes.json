@@ -1,0 +1,97 @@
+{
+ "course": "co-ban",
+ "lesson": "3-3",
+ "title": "Nợ vay và đòn bẩy tài chính",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Vay 3.000 tỷ: nhiều hay ít?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Vì sao doanh nghiệp vay",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Nợ vay có lãi và nợ hoạt động",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Tỷ lệ D/E",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Đòn bẩy phóng to lãi lẫn lỗ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Đọc gì trong thuyết minh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Chi phí lãi vay và EBIT",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Làm mẫu: D/E của Minh Phát",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đáp án và chỗ hay nhầm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene12",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "MWG: hai định nghĩa, hai con số",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Nợ vay MWG qua hai năm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Chi phí lãi vay của MWG",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Tiền sẵn có bên cạnh nợ vay",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}

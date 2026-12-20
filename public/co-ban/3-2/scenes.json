@@ -1,0 +1,102 @@
+{
+ "course": "co-ban",
+ "lesson": "3-2",
+ "title": "Vốn lưu động: hàng tồn kho và khoản phải thu",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Hàng nằm trong kho bao lâu?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Tiền nằm trong vòng quay",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Tồn kho và phải thu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Vòng quay hàng tồn kho",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Số ngày tồn kho",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Số ngày phải thu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Bình quân và mùa vụ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Số ngày dài ra vì sao",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene10",
+   "title": "Làm mẫu: số ngày tồn kho Minh Phát",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene11",
+   "title": "Đáp án và chỗ hay nhầm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Phải thu của Minh Phát",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene14",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Tồn kho của MWG",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Cuối kỳ tăng, số ngày lại giảm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Phải thu của MWG",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene19",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}
