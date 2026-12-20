@@ -67,6 +67,11 @@ import { Bai42 as CoBanDayDu42 } from "./compositions/co-ban/Chuong4Bai42";
 import { Bai41 as CoBanDayDu41 } from "./compositions/co-ban/Chuong4Bai41";
 import { Bai34 as CoBanDayDu34 } from "./compositions/co-ban/Chuong3Bai34";
 import { Bai33 as CoBanDayDu33 } from "./compositions/co-ban/Chuong3Bai33";
+import { Bai55 as CoBanDayDu55 } from "./compositions/co-ban/Chuong5Bai55";
+import { Bai54 as CoBanDayDu54 } from "./compositions/co-ban/Chuong5Bai54";
+import { Bai53 as CoBanDayDu53 } from "./compositions/co-ban/Chuong5Bai53";
+import { Bai52 as CoBanDayDu52 } from "./compositions/co-ban/Chuong5Bai52";
+import { Bai51 as CoBanDayDu51 } from "./compositions/co-ban/Chuong5Bai51";
 import { Bai32 as CoBanDayDu32 } from "./compositions/co-ban/Chuong3Bai32";
 import { VIDEO } from "./theme";
 
@@ -287,6 +292,56 @@ export const RemotionRoot: React.FC = () => (
       id="CoBan-Mau-2-1"
       component={MauBanPhanTich}
       width={LESSON_VIDEO.width}
+    <Composition
+      id="CoBan-5-1"
+      component={CoBanDayDu51}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/5-1", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-5-2"
+      component={CoBanDayDu52}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/5-2", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-5-3"
+      component={CoBanDayDu53}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/5-3", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-5-4"
+      component={CoBanDayDu54}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/5-4", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-5-5"
+      component={CoBanDayDu55}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/5-5", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
       height={LESSON_VIDEO.height}
       fps={LESSON_VIDEO.fps}
       durationInFrames={60 * LESSON_VIDEO.fps}

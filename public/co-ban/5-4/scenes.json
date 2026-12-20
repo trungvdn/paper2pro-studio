@@ -1,0 +1,97 @@
+{
+ "course": "co-ban",
+ "lesson": "5-4",
+ "title": "EV/EBITDA và so sánh giá trị doanh nghiệp",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Mua cả doanh nghiệp giá bao nhiêu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Vì sao cần EV",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Công thức EV giản lược",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Tiền nào được trừ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "EBITDA",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Tiền thuê và chuẩn mực",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Giới hạn của EBITDA",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Làm mẫu: EV của Minh Phát",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đáp án và cách đọc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene12",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "MWG: từ vốn hóa đến EV",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "MWG: hai định nghĩa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Ghép nhất quán và bẫy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "PNJ và cách đọc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}

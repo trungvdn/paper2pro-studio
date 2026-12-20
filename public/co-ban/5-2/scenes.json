@@ -1,0 +1,97 @@
+{
+ "course": "co-ban",
+ "lesson": "5-2",
+ "title": "P/B và giá trị sổ sách mỗi cổ phiếu",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Giá so với sổ sách",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Giá trị sổ sách mỗi cổ phiếu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Công thức P/B",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Sổ sách không phải giá bán",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "P/B hợp với ngành nào",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Đọc P/B cùng ROE",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Số cổ phiếu sau chia tách",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Làm mẫu: P/B của Minh Phát",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đáp án và cách đọc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene12",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "MWG: BVPS và P/B",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "PNJ: BVPS và P/B",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Bẫy chia thưởng của PNJ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Đọc và câu hỏi còn mở",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}

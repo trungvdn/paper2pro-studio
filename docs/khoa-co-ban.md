@@ -237,3 +237,10 @@ Người dùng chọn dùng doanh nghiệp thật (18/12/2026). Nguyên tắc ch
   báo cáo thường niên đã có trên máy) thay FPT, KDH, HPG của bảng trên, vì tải báo cáo mới phải hỏi trước; bài 4.3 có bảng
   tổng kết chương. Đã dựng `CoBan-4-1` (9 phút 1 giây), `CoBan-4-2` (9 phút 14 giây), `CoBan-4-3` (9 phút 14 giây); cả ba đã đưa vào app
   20/12/2026; chương 4 xong.
+- 5.1 ROE, ROA, DuPont; 5.2 P/B; 5.3 P/E; 5.4 EV/EBITDA; 5.5 So sánh cùng ngành (`episodes/co-ban/5-1.md` đến `5-5.md`):
+  làm trọn theo yêu cầu tự chạy cả chương 20/12/2026. Số thật dùng MWG và PNJ (báo cáo hợp nhất 2025 đã kiểm toán) thay VNM,
+  VCB, TCB, GMD, POW và bốn ngân hàng của bảng trên; giá đóng cửa 31/12/2025 chưa điều chỉnh từ lịch sử giao dịch CafeF
+  (MWG 88.400 đ, PNJ 97.000 đ), vì API công khai của app chưa có địa chỉ thật. Bài 5.5 có bảng tổng kết chương. Đã dựng
+  `CoBan-5-1` (9 phút 32 giây), `CoBan-5-2` (8 phút 41 giây), `CoBan-5-3` (8 phút 14 giây), `CoBan-5-4` (8 phút 31 giây),
+  `CoBan-5-5` (8 phút 34 giây); cả năm đã đưa vào app 20/12/2026; chương 5 xong. Giọng 5.3 chỉ có một bản thu (Gemini hết lượt
+  miễn phí trong ngày khi đang thu bản hai).
