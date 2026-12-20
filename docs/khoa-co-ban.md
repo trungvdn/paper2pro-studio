@@ -216,3 +216,11 @@ Người dùng chọn dùng doanh nghiệp thật (18/12/2026). Nguyên tắc ch
   (`wyckoff_agent/data/course/co-ban/video/2-1.{mp4,vtt,json}`, 18 cảnh, 150 dòng phụ đề); chưa đẩy lên server
   (`scripts/sync_course.py` của repo app).
 - `P2P_APP_COURSE_DIR` phải trỏ tới `data/course` của app (script tự thêm `<khóa>/video/`), không phải `data/course/co-ban`.
+- Dàn ý bài 2.2 duyệt 18/12/2026 ([episodes/co-ban/2-2.md](../episodes/co-ban/2-2.md)); số MWG, PNJ 2025, 2024 đã kiểm toán.
+  Lời đọc duyệt, dựng cùng ngày (`CoBan-2-2`, 8 phút 30 giây); video duyệt, đã đưa vào tab Video trên máy phát triển
+  (`video/2-2.{mp4,vtt,json}`), chưa đẩy lên server.
+- Dàn ý bài 2.3 duyệt 20/12/2026 ([episodes/co-ban/2-3.md](../episodes/co-ban/2-3.md)); số thật giữ MWG thay VNM của bảng
+  trên, để người học đi tiếp một báo cáo qua 2.1 → 2.3. Lời đọc duyệt, dựng cùng ngày (`CoBan-2-3`, 9 phút 44 giây);
+  video duyệt, đã đưa vào tab Video trên máy phát triển (`video/2-3.{mp4,vtt,json}`), chưa đẩy lên server.
+- 2.4 Tăng trưởng (`episodes/co-ban/2-4.md`, PNJ 8 quý từ báo cáo quý chưa kiểm toán) và 2.5 Chất lượng lợi nhuận
+  (`episodes/co-ban/2-5.md`, Minh Phát, đo độ lớn bằng số MWG): dàn ý duyệt 20/12/2026; số PNJ 8 quý đã đọc và đối chiếu (quý 2/2026 theo 6 tháng sau soát xét); lời đọc hai bài đã duyệt, đã đọc giọng và dựng, video đã duyệt, cả hai đã đưa vào app 20/12/2026; chương 2 xong.

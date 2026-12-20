@@ -1,0 +1,102 @@
+{
+ "course": "co-ban",
+ "lesson": "2-4",
+ "title": "Tăng trưởng: YoY, QoQ và xu hướng nhiều kỳ",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Tăng bao nhiêu phần trăm?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Công thức tăng trưởng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Ba câu hỏi trước khi tính",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "YoY: so cùng kỳ năm trước",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "QoQ: so quý liền trước",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Lũy kế 12 tháng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Khi phần trăm vô nghĩa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Tăng nhanh chưa chắc tăng tốt",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene10",
+   "title": "Làm mẫu: số liệu Minh Phát",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene11",
+   "title": "Làm mẫu: đáp án và chỗ hay nhầm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Lợi nhuận tăng nhanh hơn doanh thu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene14",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Doanh thu PNJ theo quý",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Hai cách so, hai câu chuyện",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Lũy kế 12 tháng và lời giải trình",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene19",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}

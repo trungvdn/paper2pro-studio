@@ -38,12 +38,12 @@ import type { SceneRenderer } from "../../lib/lesson";
 
 type Cue = (phrase: string, fallbackSec: number, nth?: number) => number;
 
-const REPORT_W = 1010;
+export const REPORT_W = 1010;
 const RIGHT_X = CONTENT.left + REPORT_W + 44;
-const RIGHT_W = 1920 - 64 - RIGHT_X;
+export const RIGHT_W = 1920 - 64 - RIGHT_X;
 
 /** Hai cột: báo cáo bên trái, ghi chú bên phải. */
-const TwoCol: React.FC<{ left: React.ReactNode; right: React.ReactNode }> = ({ left, right }) => (
+export const TwoCol: React.FC<{ left: React.ReactNode; right: React.ReactNode }> = ({ left, right }) => (
   <AbsoluteFill>
     <div style={{ position: "absolute", left: CONTENT.left, top: CONTENT.top, width: REPORT_W }}>{left}</div>
     <div style={{ position: "absolute", left: RIGHT_X, top: CONTENT.top, width: RIGHT_W, display: "flex", flexDirection: "column", gap: 18 }}>{right}</div>
@@ -51,13 +51,13 @@ const TwoCol: React.FC<{ left: React.ReactNode; right: React.ReactNode }> = ({ l
 );
 
 /** Cả vùng nội dung. */
-const Full: React.FC<{ children: React.ReactNode; gap?: number }> = ({ children, gap = 28 }) => (
+export const Full: React.FC<{ children: React.ReactNode; gap?: number }> = ({ children, gap = 28 }) => (
   <AbsoluteFill>
     <div style={{ position: "absolute", left: CONTENT.left, top: CONTENT.top, width: CONTENT.width, display: "flex", flexDirection: "column", gap }}>{children}</div>
   </AbsoluteFill>
 );
 
-const Stack: React.FC<{ children: React.ReactNode; gap?: number }> = ({ children, gap = 18 }) => <div style={{ display: "flex", flexDirection: "column", gap }}>{children}</div>;
+export const Stack: React.FC<{ children: React.ReactNode; gap?: number }> = ({ children, gap = 18 }) => <div style={{ display: "flex", flexDirection: "column", gap }}>{children}</div>;
 
 const GENERIC_ROWS = (cue: Cue, show: { a?: boolean; dimAll?: boolean; fin?: boolean } = {}): ReportRow[] => [
   { label: "Doanh thu bán hàng và cung cấp dịch vụ", value: show.a ? "A" : undefined, valueAt: cue("doanh thu bán hàng", 4.2) },
@@ -769,7 +769,7 @@ const S18: SceneRenderer = ({ cue }) => {
   );
 };
 
-const Disclaimer: React.FC<{ at: number }> = ({ at }) => {
+export const Disclaimer: React.FC<{ at: number }> = ({ at }) => {
   const frame = useCurrentFrame();
   const o = interpolate(frame, [at + 20, at + 34], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
   return <div style={{ fontSize: 22, color: BP.muted, fontStyle: "italic", opacity: o, padding: "0 6px" }}>Bài học phân tích doanh nghiệp, không phải khuyến nghị đầu tư.</div>;

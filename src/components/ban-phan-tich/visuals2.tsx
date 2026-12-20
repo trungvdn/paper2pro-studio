@@ -254,15 +254,17 @@ export const SplitBar: React.FC<{ at: number; parts: { pct: number; label: strin
 export type QuizOpt = { key: string; text: string; at: number; why?: string };
 
 /** Câu hỏi nhiều lựa chọn: phương án hiện theo lời đọc, đếm ngược từ `countFrom`, lộ đáp án ở `revealAt` (kèm lý do từng phương án). */
-export const QuizBoard: React.FC<{ question: string; options: QuizOpt[]; answer: string; countFrom?: number; seconds?: number; revealAt?: number; whyAt?: Record<string, number> }> = ({
-  question,
-  options,
-  answer,
-  countFrom,
-  seconds = 5,
-  revealAt,
-  whyAt = {},
-}) => {
+export const QuizBoard: React.FC<{
+  question: string;
+  options: QuizOpt[];
+  answer: string;
+  countFrom?: number;
+  seconds?: number;
+  revealAt?: number;
+  whyAt?: Record<string, number>;
+  /** Hàng phương án thấp hơn (bốn phương án kèm lý do). */
+  dense?: boolean;
+}> = ({ question, options, answer, countFrom, seconds = 5, revealAt, whyAt = {}, dense = false }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const qa = useAppear(0, 16);
@@ -280,16 +282,16 @@ export const QuizBoard: React.FC<{ question: string; options: QuizOpt[]; answer:
           </div>
         ) : null}
       </div>
-      <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: 18 }}>
+      <div style={{ flex: 1, display: "flex", flexDirection: "column", gap: dense ? 12 : 18 }}>
         {options.map((o) => (
-          <QuizRow key={o.key} opt={o} right={o.key === answer} revealed={revealed} whyShown={whyAt[o.key] !== undefined && frame >= whyAt[o.key]} />
+          <QuizRow key={o.key} opt={o} right={o.key === answer} revealed={revealed} whyShown={whyAt[o.key] !== undefined && frame >= whyAt[o.key]} dense={dense} />
         ))}
       </div>
     </div>
   );
 };
 
-const QuizRow: React.FC<{ opt: QuizOpt; right: boolean; revealed: boolean; whyShown: boolean }> = ({ opt, right, revealed, whyShown }) => {
+const QuizRow: React.FC<{ opt: QuizOpt; right: boolean; revealed: boolean; whyShown: boolean; dense?: boolean }> = ({ opt, right, revealed, whyShown, dense }) => {
   const a = useAppear(opt.at, 12);
   const color = revealed ? (right ? BP.teal : BP.loss) : BP.ink;
   return (
@@ -297,7 +299,7 @@ const QuizRow: React.FC<{ opt: QuizOpt; right: boolean; revealed: boolean; whySh
       style={{
         ...cardBase,
         borderRadius: 16,
-        padding: "18px 24px",
+        padding: dense ? "12px 22px" : "18px 24px",
         border: `2.5px solid ${revealed ? color : BP.border}`,
         background: revealed && right ? BP.tealSoft : BP.card,
         opacity: revealed && !right ? 0.72 : 1,
@@ -310,7 +312,7 @@ const QuizRow: React.FC<{ opt: QuizOpt; right: boolean; revealed: boolean; whySh
         </div>
         <div style={{ fontSize: 29, fontWeight: 700, lineHeight: 1.3 }}>{opt.text}</div>
       </div>
-      {whyShown && opt.why ? <div style={{ fontSize: 24, color: right ? BP.teal : BP.loss, fontWeight: 700, marginTop: 10, marginLeft: 72, lineHeight: 1.35 }}>{opt.why}</div> : null}
+      {whyShown && opt.why ? <div style={{ fontSize: 24, color: right ? BP.teal : BP.loss, fontWeight: 700, marginTop: dense ? 4 : 10, marginLeft: 72, lineHeight: 1.35 }}>{opt.why}</div> : null}
     </div>
   );
 };
@@ -384,6 +386,319 @@ export const AppPath: React.FC<{ steps: { label: string; at: number }[] }> = ({ 
           </React.Fragment>
         );
       })}
+    </div>
+  );
+};
+
+// ---------- Lưới đơn vị ----------
+
+export type UnitGroup = { count: number; label: string; at: number; tone?: "teal" | "loss" | "ink" | "marker" };
+
+/**
+ * Lưới ô vuông đếm đơn vị (ví dụ 100 chiếc tivi): mọi ô hiện viền ở `at`, rồi từng nhóm tô màu theo thứ tự khi tới
+ * `group.at`; chú giải từng nhóm hiện bên dưới.
+ */
+export const UnitGrid: React.FC<{ at: number; total: number; cols: number; groups: UnitGroup[]; cell?: number; title?: string }> = ({ at, total, cols, groups, cell = 40, title }) => {
+  const frame = useCurrentFrame();
+  const a = useAppear(at);
+  const gap = 8;
+  let start = 0;
+  const ranges = groups.map((g) => {
+    const r = { from: start, to: start + g.count, g };
+    start += g.count;
+    return r;
+  });
+  return (
+    <div style={{ ...cardBase, padding: "26px 28px", ...a }}>
+      {title ? <div style={{ fontSize: 22, fontWeight: 800, letterSpacing: 3, textTransform: "uppercase", color: BP.muted, marginBottom: 18 }}>{title}</div> : null}
+      <div style={{ display: "grid", gridTemplateColumns: `repeat(${cols}, ${cell}px)`, gap }}>
+        {Array.from({ length: total }, (_, i) => {
+          const r = ranges.find((x) => i >= x.from && i < x.to);
+          const k = r ? i - r.from : 0;
+          const p = r ? interpolate(frame, [r.g.at + k * 0.4, r.g.at + k * 0.4 + 8], [0, 1], clamp) : 0;
+          const color = r ? toneOf(r.g.tone) : BP.border;
+          return (
+            <div
+              key={i}
+              style={{
+                width: cell,
+                height: cell,
+                borderRadius: 8,
+                border: `2px solid ${p > 0.5 ? color : BP.border}`,
+                background: p > 0 ? color : "transparent",
+                opacity: p > 0 ? 0.35 + 0.65 * p : 1,
+              }}
+            />
+          );
+        })}
+      </div>
+      <div style={{ display: "flex", flexDirection: "column", gap: 10, marginTop: 22 }}>
+        {groups.map((g, i) => (
+          <div key={i} style={{ display: "flex", alignItems: "center", gap: 14, fontSize: 27, fontWeight: 700, color: BP.ink, opacity: interpolate(frame, [g.at, g.at + 12], [0, 1], clamp) }}>
+            <div style={{ width: 24, height: 24, borderRadius: 6, background: toneOf(g.tone), flex: "none" }} />
+            {g.label}
+          </div>
+        ))}
+      </div>
+    </div>
+  );
+};
+
+// ---------- Thanh ngang so sánh ----------
+
+export type HBar = { label: string; value: number; text: string; at: number; tone?: "teal" | "loss" | "ink" | "marker" };
+
+/** Các thanh ngang dài theo giá trị (tăng trưởng, biên gộp...); mỗi thanh mọc ra ở `at`, số ở cuối thanh. */
+export const HBars: React.FC<{ title: string; bars: HBar[]; max: number; at: number; labelWidth?: number; barHeight?: number; footer?: string }> = ({
+  title,
+  bars,
+  max,
+  at,
+  labelWidth = 280,
+  barHeight = 50,
+  footer,
+}) => {
+  const frame = useCurrentFrame();
+  const a = useAppear(at);
+  return (
+    <div style={{ ...cardBase, padding: "26px 30px", ...a }}>
+      <div style={{ fontSize: 22, fontWeight: 800, letterSpacing: 3, textTransform: "uppercase", color: BP.muted, marginBottom: 20 }}>{title}</div>
+      <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
+        {bars.map((b, i) => {
+          const p = interpolate(frame, [b.at, b.at + 20], [0, 1], { ...clamp, easing: (x) => 1 - (1 - x) ** 3 });
+          return (
+            <div key={i} style={{ display: "flex", alignItems: "center", gap: 18 }}>
+              <div style={{ width: labelWidth, flex: "none", fontSize: 27, fontWeight: 800, color: BP.ink, lineHeight: 1.2 }}>{b.label}</div>
+              <div style={{ flex: 1, display: "flex", alignItems: "center", gap: 14, minWidth: 0 }}>
+                <div style={{ width: `${(b.value / max) * 100 * p * 0.8}%`, height: barHeight, borderRadius: 10, background: toneOf(b.tone) }} />
+                <div style={{ fontFamily: BP.serif, fontSize: 34, fontWeight: 700, color: toneOf(b.tone), opacity: p, whiteSpace: "nowrap" }}>{b.text}</div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+      {footer ? <div style={{ fontSize: 19, color: BP.muted, marginTop: 18, lineHeight: 1.35 }}>{footer}</div> : null}
+    </div>
+  );
+};
+
+// ---------- Lưới thẻ nhỏ ----------
+
+export type Chip = { title: string; text: string; icon: LucideIcon; at: number; tone?: "teal" | "loss" | "ink" };
+
+/** Lưới thẻ nhỏ có biểu tượng (các nguyên nhân, các bước...); thẻ đang nói viền xanh ngọc. */
+export const ChipGrid: React.FC<{ chips: Chip[]; cols: number; height?: number }> = ({ chips, cols, height = 150 }) => {
+  const frame = useCurrentFrame();
+  return (
+    <div style={{ display: "grid", gridTemplateColumns: `repeat(${cols}, 1fr)`, gap: 20 }}>
+      {chips.map((c, i) => {
+        const current = frame >= c.at && (i === chips.length - 1 || frame < chips[i + 1].at);
+        return <ChipCard key={i} chip={c} current={current} height={height} />;
+      })}
+    </div>
+  );
+};
+
+const ChipCard: React.FC<{ chip: Chip; current: boolean; height: number }> = ({ chip, current, height }) => {
+  const a = useAppear(chip.at);
+  const color = toneOf(chip.tone);
+  const Icon = chip.icon;
+  return (
+    <div style={{ ...cardBase, height, padding: "20px 22px", display: "flex", gap: 16, border: `2px solid ${current ? color : BP.border}`, ...a }}>
+      <div style={{ width: 58, height: 58, flex: "none", borderRadius: 16, background: color === BP.loss ? BP.lossSoft : BP.tealSoft, display: "grid", placeItems: "center" }}>
+        <Icon size={32} color={color} strokeWidth={2.3} />
+      </div>
+      <div style={{ minWidth: 0 }}>
+        <div style={{ fontSize: 28, fontWeight: 800, color: BP.ink, lineHeight: 1.2 }}>{chip.title}</div>
+        <div style={{ fontSize: 22, color: BP.muted, marginTop: 6, lineHeight: 1.35, fontWeight: 600 }}>{chip.text}</div>
+      </div>
+    </div>
+  );
+};
+
+// ---------- Thác nước lợi nhuận ----------
+
+export type WaterStep = { label: string; value: number; kind: "total" | "plus" | "minus"; at: number; text?: string };
+
+/**
+ * Biểu đồ thác nước: cột "total" đứng từ 0, cột "plus" nối lên từ mức trước, "minus" rơi xuống từ mức trước. Cột mọc ở
+ * `step.at`; số ghi trên cột, nhãn dưới cột.
+ */
+export const Waterfall: React.FC<{ steps: WaterStep[]; max: number; width: number; height?: number; at: number; title?: string; footer?: string }> = ({
+  steps,
+  max,
+  width,
+  height = 300,
+  at,
+  title,
+  footer,
+}) => {
+  const frame = useCurrentFrame();
+  const a = useAppear(at);
+  let level = 0;
+  const bars = steps.map((s) => {
+    let from = 0;
+    let to = 0;
+    if (s.kind === "total") {
+      from = 0;
+      to = s.value;
+      level = s.value;
+    } else if (s.kind === "plus") {
+      from = level;
+      to = level + s.value;
+      level = to;
+    } else {
+      from = level - s.value;
+      to = level;
+      level = from;
+    }
+    return { s, lo: Math.min(from, to), hi: Math.max(from, to) };
+  });
+  const colW = (width - 60) / steps.length;
+  const y = (v: number) => height - (v / max) * height;
+  return (
+    <div style={{ ...cardBase, width, padding: "24px 30px 18px", ...a }}>
+      {title ? <div style={{ fontSize: 22, fontWeight: 800, letterSpacing: 3, textTransform: "uppercase", color: BP.muted, marginBottom: 14 }}>{title}</div> : null}
+      <div style={{ position: "relative", height: height + 72, marginTop: 34 }}>
+        <div style={{ position: "absolute", left: 0, right: 0, top: height, borderTop: `2px solid ${BP.border}` }} />
+        {bars.map(({ s, lo, hi }, i) => {
+          const p = interpolate(frame, [s.at, s.at + 16], [0, 1], { ...clamp, easing: (x) => 1 - (1 - x) ** 3 });
+          const color = s.kind === "total" ? BP.ink : s.kind === "plus" ? BP.teal : BP.loss;
+          const top = y(hi);
+          const h = Math.max(4, y(lo) - y(hi));
+          return (
+            <div key={i} style={{ position: "absolute", left: i * colW + 8, width: colW - 16, top: 0, height: height + 72 }}>
+              <div style={{ position: "absolute", left: 0, right: 0, top, height: h, background: color, borderRadius: 6, opacity: p, transform: `scaleY(${p})`, transformOrigin: s.kind === "minus" ? "50% 0" : "50% 100%" }} />
+              <div style={{ position: "absolute", left: -10, right: -10, top: top - 34, textAlign: "center", fontSize: 24, fontWeight: 800, color, opacity: p }}>
+                {s.text ?? (s.kind === "minus" ? `−${s.value.toLocaleString("vi-VN")}` : s.value.toLocaleString("vi-VN"))}
+              </div>
+              <div style={{ position: "absolute", left: -6, right: -6, top: height + 8, textAlign: "center", fontSize: 19, fontWeight: 700, color: BP.muted, lineHeight: 1.15, opacity: interpolate(frame, [at, at + 10], [0, 1], clamp) }}>{s.label}</div>
+            </div>
+          );
+        })}
+      </div>
+      {footer ? <div style={{ fontSize: 19, color: BP.muted, marginTop: 14 }}>{footer}</div> : null}
+    </div>
+  );
+};
+
+// ---------- Cột theo quý có mũi tên so sánh ----------
+
+type QBar = { label: string; value: number; text?: string; tone?: "teal" | "loss" | "ink" | "muted" };
+type QArrow = { from: number; to: number; text: string; at: number; tone?: "teal" | "loss" | "ink" };
+
+/**
+ * Cột theo quý (số thật hoặc minh họa), mọc lần lượt. Mũi tên cong nối hai cột để so YoY, QoQ; khung trượt tô một dải
+ * cột liền nhau (lũy kế 12 tháng). Giá trị âm vẽ cột nhỏ màu lỗ dưới trục.
+ */
+export const QuarterBars: React.FC<{
+  at: number;
+  bars: QBar[];
+  width: number;
+  height?: number;
+  title?: string;
+  footer?: string;
+  arrows?: QArrow[];
+  windowAt?: { start: number; len: number; at: number; text?: string };
+}> = ({ at, bars, width, height = 260, title, footer, arrows = [], windowAt }) => {
+  const frame = useCurrentFrame();
+  const max = Math.max(...bars.map((b) => b.value), 1);
+  const padX = 30;
+  const inner = width - padX * 2;
+  const colW = inner / bars.length;
+  const top = arrows.length ? 120 : 40;
+  const extra = windowAt?.text ? 36 : 0;
+  const barTop = (v: number) => top + (height - top) * (1 - Math.max(v, 0) / max);
+  const toneColor = (t?: string) => (t === "loss" ? BP.loss : t === "ink" ? BP.ink : t === "muted" ? "#9FB8AF" : BP.teal);
+  return (
+    <div style={{ ...cardBase, width, padding: "22px 0 18px" }}>
+      {title ? (
+        <div style={{ fontSize: 22, fontWeight: 800, letterSpacing: 2, color: BP.muted, textTransform: "uppercase", padding: `0 ${padX}px` }}>{title}</div>
+      ) : null}
+      <div style={{ position: "relative", height: height + 74 + extra }}>
+        {windowAt ? (
+          <div
+            style={{
+              position: "absolute",
+              left: padX + colW * windowAt.start + 4,
+              width: colW * windowAt.len - 8,
+              top: top - 26,
+              height: height - top + 74 + extra + 20,
+              borderRadius: 14,
+              border: `3px dashed ${BP.ink}`,
+              background: "rgba(15,118,110,0.06)",
+              opacity: interpolate(frame, [windowAt.at, windowAt.at + 12], [0, 1], clamp),
+            }}
+          >
+            {windowAt.text ? (
+              <div style={{ position: "absolute", bottom: 6, left: 0, right: 0, textAlign: "center", fontSize: 21, fontWeight: 800, color: BP.ink }}>{windowAt.text}</div>
+            ) : null}
+          </div>
+        ) : null}
+        {bars.map((b, i) => {
+          const g = interpolate(frame, [at + i * 5, at + i * 5 + 16], [0, 1], { ...clamp, easing: (x) => 1 - (1 - x) ** 3 });
+          const neg = b.value < 0;
+          const y = barTop(b.value);
+          const h = neg ? 14 : (height - y) * g;
+          return (
+            <div key={i}>
+              <div
+                style={{
+                  position: "absolute",
+                  left: padX + colW * i + colW * 0.18,
+                  width: colW * 0.64,
+                  top: neg ? height : height - h,
+                  height: Math.max(4, h),
+                  borderRadius: neg ? "4px 4px 10px 10px" : "10px 10px 4px 4px",
+                  background: neg ? BP.loss : toneColor(b.tone),
+                  opacity: neg ? g : 1,
+                }}
+              />
+              <div
+                style={{
+                  position: "absolute",
+                  left: padX + colW * i,
+                  width: colW,
+                  top: neg ? height - 34 : height - h - 34,
+                  textAlign: "center",
+                  fontSize: 22,
+                  fontWeight: 800,
+                  color: neg ? BP.loss : BP.ink,
+                  opacity: g,
+                }}
+              >
+                {b.text ?? b.value.toLocaleString("vi-VN")}
+              </div>
+              <div style={{ position: "absolute", left: padX + colW * i, width: colW, top: height + 22, textAlign: "center", fontSize: 21, fontWeight: 700, color: BP.muted, lineHeight: 1.15 }}>
+                {b.label}
+              </div>
+            </div>
+          );
+        })}
+        <div style={{ position: "absolute", left: padX, width: inner, top: height, height: 2, background: BP.ink }} />
+        <svg width={width} height={height} style={{ position: "absolute", left: 0, top: 0, overflow: "visible" }}>
+          {arrows.map((a, k) => {
+            const p = interpolate(frame, [a.at, a.at + 18], [0, 1], clamp);
+            const x1 = padX + colW * (a.from + 0.5);
+            const x2 = padX + colW * (a.to + 0.5);
+            const y1 = barTop(bars[a.from].value) - 42;
+            const y2 = barTop(bars[a.to].value) - 42;
+            const peak = Math.min(y1, y2) - 40 - k * 4;
+            const c = toneColor(a.tone);
+            const d = `M ${x1} ${y1} C ${x1} ${peak}, ${x2} ${peak}, ${x2} ${y2}`;
+            return (
+              <g key={k} opacity={p > 0 ? 1 : 0}>
+                <path d={d} fill="none" stroke={c} strokeWidth={4} pathLength={1} strokeDasharray={1} strokeDashoffset={1 - p} />
+                <circle cx={x2} cy={y2} r={7} fill={c} opacity={p >= 1 ? 1 : 0} />
+                <text x={(x1 + x2) / 2} y={peak - 2} textAnchor="middle" fontSize={24} fontWeight={800} fill={c} fontFamily="Inter, sans-serif" opacity={p} stroke="#fff" strokeWidth={6} paintOrder="stroke">
+                  {a.text}
+                </text>
+              </g>
+            );
+          })}
+        </svg>
+      </div>
+      {footer ? <div style={{ fontSize: 18, color: BP.muted, fontStyle: "italic", padding: `0 ${padX}px` }}>{footer}</div> : null}
     </div>
   );
 };

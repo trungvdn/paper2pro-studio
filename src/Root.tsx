@@ -57,6 +57,10 @@ import { Bai11 as Wyckoff11, Bai12 as Wyckoff12, Bai13 as Wyckoff13, Bai14 as Wy
 import { LESSON_VIDEO, LessonProps, calculateLessonMetadata } from "./lib/lesson";
 import { MauBanPhanTich } from "./compositions/co-ban/MauBanPhanTich";
 import { Bai21 as CoBanDayDu21 } from "./compositions/co-ban/Chuong2";
+import { Bai22 as CoBanDayDu22 } from "./compositions/co-ban/Chuong2Bai22";
+import { Bai23 as CoBanDayDu23 } from "./compositions/co-ban/Chuong2Bai23";
+import { Bai24 as CoBanDayDu24 } from "./compositions/co-ban/Chuong2Bai24";
+import { Bai25 as CoBanDayDu25 } from "./compositions/co-ban/Chuong2Bai25";
 import { VIDEO } from "./theme";
 
 // Bài khóa Nhập môn từ 1.2: mã bài (thư mục public/nhap-mon/<mã>) và component.
@@ -159,6 +163,46 @@ export const RemotionRoot: React.FC = () => (
       fps={LESSON_VIDEO.fps}
       durationInFrames={60 * LESSON_VIDEO.fps}
       defaultProps={{ lessonDir: "co-ban/2-1", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-2-2"
+      component={CoBanDayDu22}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/2-2", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-2-3"
+      component={CoBanDayDu23}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/2-3", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-2-4"
+      component={CoBanDayDu24}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/2-4", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-2-5"
+      component={CoBanDayDu25}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/2-5", spec: null, scenes: null }}
       calculateMetadata={calculateLessonMetadata}
     />
     {/* Mẫu phong cách "Bàn phân tích" cho bản giảng đầy đủ (docs/khoa-co-ban.md) */}
