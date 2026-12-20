@@ -138,15 +138,16 @@ const ColumnCard: React.FC<{ card: ColumnCardDef; height: number }> = ({ card, h
 // ---------- Dải bài trong chương ----------
 
 /** Các bài của một chương thành dải ngang, bài đang học sáng. */
-export const LessonStrip: React.FC<{ at: number; lessons: { code: string; title: string }[]; current: number }> = ({ at, lessons, current }) => (
+/** Dải bài trong chương; `prefix` đổi chữ đứng trước mã (mặc định "BÀI"), ví dụ "PHẦN", "CHƯƠNG". */
+export const LessonStrip: React.FC<{ at: number; lessons: { code: string; title: string }[]; current: number; prefix?: string }> = ({ at, lessons, current, prefix = "BÀI" }) => (
   <div style={{ display: "flex", gap: 14, width: "100%" }}>
     {lessons.map((l, i) => (
-      <LessonPill key={l.code} at={at + i * 5} code={l.code} title={l.title} now={i === current} />
+      <LessonPill key={l.code} at={at + i * 5} code={l.code} title={l.title} now={i === current} prefix={prefix} />
     ))}
   </div>
 );
 
-const LessonPill: React.FC<{ at: number; code: string; title: string; now: boolean }> = ({ at, code, title, now }) => {
+const LessonPill: React.FC<{ at: number; code: string; title: string; now: boolean; prefix: string }> = ({ at, code, title, now, prefix }) => {
   const a = useAppear(at, 12);
   return (
     <div
@@ -161,7 +162,7 @@ const LessonPill: React.FC<{ at: number; code: string; title: string; now: boole
         ...a,
       }}
     >
-      <div style={{ fontSize: 20, fontWeight: 900, letterSpacing: 2, color: now ? "#FFD24A" : BP.teal }}>BÀI {code}</div>
+      <div style={{ fontSize: 20, fontWeight: 900, letterSpacing: 2, color: now ? "#FFD24A" : BP.teal }}>{prefix} {code}</div>
       <div style={{ fontSize: 23, fontWeight: 700, marginTop: 6, lineHeight: 1.3 }}>{title}</div>
     </div>
   );

@@ -176,6 +176,9 @@ Người dùng chọn dùng doanh nghiệp thật (18/12/2026). Nguyên tắc ch
 - Chỉ minh họa cách đọc: không khen chê, không khuyến nghị, không xếp hạng mã.
 - Bài về dấu hiệu bất thường (2.5, 5.3, 6.2) không gán dấu hiệu xấu cho doanh nghiệp thật, trừ khi đã có kết luận công
   khai của kiểm toán hoặc cơ quan quản lý; mặc định dùng Minh Phát.
+  Ngoại lệ đã được người dùng chọn (20/12/2026): bài 6.2 dùng PNJ 9 tháng 2026 làm ca thật, chỉ với số PNJ tự công bố,
+  điều chỉnh sau soát xét 6 tháng và giải thích trong văn bản giải trình của PNJ; có cột phản chứng, ghi số chưa kiểm
+  toán, không kết luận sai phạm.
 
 | Bài | Doanh nghiệp | Vì sao hợp |
 |---|---|---|
@@ -200,9 +203,9 @@ Người dùng chọn dùng doanh nghiệp thật (18/12/2026). Nguyên tắc ch
 | 5.3 P/E bình thường hóa | Minh Phát, VNM | Lãi bất thường dùng Minh Phát; P/E thường dùng VNM |
 | 5.4 EV/EBITDA | GMD, POW | Ngành nặng tài sản, khấu hao lớn |
 | 5.5 So sánh cùng ngành | VCB, BID, CTG, TCB | Bốn ngân hàng cùng nhóm |
-| 6.1 Chỉ số theo ngành | VCB, KDH, MWG, HPG | Mỗi ngành một mã |
-| 6.2 Dấu hiệu cần điều tra | Minh Phát | Xem nguyên tắc trên |
-| 6.3 Hồ sơ phân tích | FPT | Ghép cả khóa thành một hồ sơ, không kết luận mua bán |
+| 6.1 Chỉ số theo ngành | MWG, PNJ (ngân hàng, bất động sản chỉ nêu khái niệm) | Hai mô hình bán lẻ khác nhau |
+| 6.2 Dấu hiệu cần điều tra | Minh Phát; PNJ 9 tháng 2026 | Xem ngoại lệ trên |
+| 6.3 Hồ sơ phân tích | MWG | Ghép số đã dùng từ chương 2–5, không kết luận mua bán |
 
 ## Đã quyết (18/12/2026)
 
@@ -244,3 +247,6 @@ Người dùng chọn dùng doanh nghiệp thật (18/12/2026). Nguyên tắc ch
   `CoBan-5-1` (9 phút 32 giây), `CoBan-5-2` (8 phút 41 giây), `CoBan-5-3` (8 phút 14 giây), `CoBan-5-4` (8 phút 31 giây),
   `CoBan-5-5` (8 phút 34 giây); cả năm đã đưa vào app 20/12/2026; chương 5 xong. Giọng 5.3 chỉ có một bản thu (Gemini hết lượt
   miễn phí trong ngày khi đang thu bản hai).
+- 6.1 Chỉ số theo ngành; 6.2 Dấu hiệu cần điều tra; 6.3 Hồ sơ phân tích (`episodes/co-ban/6-1.md` đến `6-3.md`): làm trọn
+  theo yêu cầu tự chạy cả chương 20/12/2026, dùng MWG và PNJ thay VCB, KDH, HPG, FPT. Đã dựng `CoBan-6-1` (8 phút 35 giây),
+  `CoBan-6-2` (8 phút 36 giây), `CoBan-6-3` (9 phút 2 giây) và đưa vào app 20/12/2026; bài 6.3 kết khóa và giao bài tốt nghiệp. Cả khóa xong.
