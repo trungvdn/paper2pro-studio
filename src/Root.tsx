@@ -34,6 +34,11 @@ import { S1Tap4SoTay, S1Tap4SoTayHost, S1Tap4SoTayKe } from "./compositions/mxh/
 import { S1Tap4MoDau, type MoDauProps } from "./compositions/mxh/S1Tap4MoDau";
 import { S1Tap4V4 } from "./compositions/mxh/S1Tap4V4";
 import { S1Tap5 } from "./compositions/mxh/S1Tap5";
+import { S1Tap6 } from "./compositions/mxh/S1Tap6";
+import { S1Tap6V2, S1Tap6V2Thumb } from "./compositions/mxh/S1Tap6V2";
+import type { S1Tap6V2ThumbProps } from "./compositions/mxh/S1Tap6V2";
+import { S1Tap6V3 } from "./compositions/mxh/S1Tap6V3";
+import { S1Tap6V31, S1Tap6V31Bia } from "./compositions/mxh/S1Tap6V31";
 import { S1Tap3V4, S1Tap3V4HookA, S1Tap3V4HookB, S1Tap3V4Thumb } from "./compositions/mxh/S1Tap3V4";
 import type { V4VideoProps } from "./compositions/mxh/v4/kit";
 import { DongEuro1 } from "./compositions/mxh/DongEuro1";
@@ -659,6 +664,65 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ scenes: null } as SeriesVideoProps}
       calculateMetadata={S1Tap5.calculate}
     />
+      <Composition
+      id="MXH-S1Tap6-Mau"
+      component={S1Tap6.Preview}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={700}
+      defaultProps={{ scene: "hook" } as SeriesPreviewProps}
+    />
+      <Composition
+      id="MXH-S1Tap6"
+      component={S1Tap6.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={196 * PAPER.fps}
+      defaultProps={{ scenes: null } as SeriesVideoProps}
+      calculateMetadata={S1Tap6.calculate}
+    />
+    <Composition
+      id="MXH-S1Tap6V2"
+      component={S1Tap6V2.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={84 * PAPER.fps}
+      defaultProps={{ scenes: null } as SeriesVideoProps}
+      calculateMetadata={S1Tap6V2.calculate}
+    />
+    <Composition
+      id="MXH-S1Tap6V2-Bia"
+      component={S1Tap6V2Thumb}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={1}
+      defaultProps={{ kind: "a" } as S1Tap6V2ThumbProps}
+    />
+    <Composition
+      id="MXH-S1Tap6V3"
+      component={S1Tap6V3.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={79 * PAPER.fps}
+      defaultProps={{ scenes: null } as SeriesVideoProps}
+      calculateMetadata={S1Tap6V3.calculate}
+    />
+    <Composition
+      id="MXH-S1Tap6V31"
+      component={S1Tap6V31.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={79 * PAPER.fps}
+      defaultProps={{ scenes: null } as SeriesVideoProps}
+      calculateMetadata={S1Tap6V31.calculate}
+    />
+    <Composition id="MXH-S1Tap6V31-Bia" component={S1Tap6V31Bia} width={PAPER.width} height={PAPER.height} fps={PAPER.fps} durationInFrames={1} />
       <Composition
       id="MXH-S1Tap4V4"
       component={S1Tap4V4.Video}

@@ -18,6 +18,9 @@ export const SceneTimingProvider: React.FC<{ value: SceneTiming; children: React
   <TimingContext.Provider value={value}>{children}</TimingContext.Provider>
 );
 
+/** Thời gian từng từ của cảnh, cho tập tự vẽ phụ đề riêng. */
+export const useSceneTiming = () => useContext(TimingContext);
+
 const norm = (w: string) => w.toLowerCase().replace(/[.,:;!?…"“”()—-]/g, "");
 
 /**
