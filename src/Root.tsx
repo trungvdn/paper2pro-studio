@@ -62,6 +62,9 @@ import { Bai23 as CoBanDayDu23 } from "./compositions/co-ban/Chuong2Bai23";
 import { Bai24 as CoBanDayDu24 } from "./compositions/co-ban/Chuong2Bai24";
 import { Bai25 as CoBanDayDu25 } from "./compositions/co-ban/Chuong2Bai25";
 import { Bai31 as CoBanDayDu31 } from "./compositions/co-ban/Chuong3Bai31";
+import { Bai43 as CoBanDayDu43 } from "./compositions/co-ban/Chuong4Bai43";
+import { Bai42 as CoBanDayDu42 } from "./compositions/co-ban/Chuong4Bai42";
+import { Bai41 as CoBanDayDu41 } from "./compositions/co-ban/Chuong4Bai41";
 import { Bai34 as CoBanDayDu34 } from "./compositions/co-ban/Chuong3Bai34";
 import { Bai33 as CoBanDayDu33 } from "./compositions/co-ban/Chuong3Bai33";
 import { Bai32 as CoBanDayDu32 } from "./compositions/co-ban/Chuong3Bai32";
@@ -247,6 +250,36 @@ export const RemotionRoot: React.FC = () => (
       fps={LESSON_VIDEO.fps}
       durationInFrames={60 * LESSON_VIDEO.fps}
       defaultProps={{ lessonDir: "co-ban/3-4", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-4-1"
+      component={CoBanDayDu41}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/4-1", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-4-2"
+      component={CoBanDayDu42}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/4-2", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-4-3"
+      component={CoBanDayDu43}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/4-3", spec: null, scenes: null }}
       calculateMetadata={calculateLessonMetadata}
     />
     {/* Mẫu phong cách "Bàn phân tích" cho bản giảng đầy đủ (docs/khoa-co-ban.md) */}

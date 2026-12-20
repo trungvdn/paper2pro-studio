@@ -1,0 +1,97 @@
+{
+ "course": "co-ban",
+ "lesson": "4-1",
+ "title": "Ba dòng tiền và cách tiền thay đổi",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Lãi 272 tỷ, tiền tăng 150 tỷ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Ảnh chụp và cuộn phim",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Dòng tiền kinh doanh, CFO",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Dòng tiền đầu tư, CFI",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Dòng tiền tài chính, CFF",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Không dấu nào tự tốt hay xấu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Đối chiếu tiền đầu kỳ và cuối kỳ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Làm mẫu: tiền của Minh Phát",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đáp án và cách đọc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene12",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "MWG: ba dòng tiền năm 2025",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Mở CFI của MWG",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Mở CFF của MWG",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "So với năm 2024",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "course": "co-ban",
+ "lesson": "4-2",
+ "title": "Đối chiếu lợi nhuận với CFO",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Lãi và tiền không đi cùng nhau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Cơ sở dồn tích",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Tỷ lệ chuyển đổi tiền",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Cây cầu từ lợi nhuận đến CFO",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Vốn lưu động kéo tiền lên xuống",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Bốn câu hỏi khi CFO thấp hơn lãi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Một năm chưa đủ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Làm mẫu: Minh Phát",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đáp án và cách đọc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene12",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "MWG: hai năm, hai tỷ lệ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Cây cầu của MWG, phần một",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Cây cầu của MWG, phần hai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Đọc và bẫy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}

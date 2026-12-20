@@ -232,3 +232,8 @@ Người dùng chọn dùng doanh nghiệp thật (18/12/2026). Nguyên tắc ch
   NLG, HPG, VNM của bảng trên, vì tải báo cáo mới phải hỏi trước; người học đi trọn chương 3 với một doanh nghiệp, bài 3.4
   có bảng tổng kết chương. Đã dựng `CoBan-3-2` (9 phút 10 giây), `CoBan-3-3` (9 phút 8 giây), `CoBan-3-4` (9 phút 23 giây); cả ba đã
   đưa vào app 20/12/2026; chương 3 xong.
+- 4.1 Ba dòng tiền; 4.2 Đối chiếu lợi nhuận với CFO; 4.3 Dòng tiền tự do (`episodes/co-ban/4-1.md`, `4-2.md`, `4-3.md`):
+  làm trọn theo yêu cầu tự chạy cả chương 20/12/2026. Số thật chỉ dùng MWG (báo cáo lưu chuyển tiền tệ hợp nhất 2025 trong
+  báo cáo thường niên đã có trên máy) thay FPT, KDH, HPG của bảng trên, vì tải báo cáo mới phải hỏi trước; bài 4.3 có bảng
+  tổng kết chương. Đã dựng `CoBan-4-1` (9 phút 1 giây), `CoBan-4-2` (9 phút 14 giây), `CoBan-4-3` (9 phút 14 giây); cả ba đã đưa vào app
+  20/12/2026; chương 4 xong.
