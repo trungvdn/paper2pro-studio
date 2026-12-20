@@ -1,0 +1,97 @@
+{
+ "course": "co-ban",
+ "lesson": "6-2",
+ "title": "Dấu hiệu cần điều tra và cách kiểm tra",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Một con số thay đổi sau soát xét",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Dấu hiệu là điểm bắt đầu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Thêm ba nhóm dấu hiệu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bước 1 và 2: xác nhận, giả thuyết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Bước 3 đến 5",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Đọc kiểm toán và giữ cân bằng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Một bảng ghi chép",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Làm mẫu: Minh Phát",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đáp án và cách đọc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene12",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "PNJ, dấu hiệu 1: biên lợi nhuận",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "PNJ, dấu hiệu 2: dự phòng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "PNJ, dấu hiệu 3: dòng tiền",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Phản chứng và mức độ chắc chắn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}

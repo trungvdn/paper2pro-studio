@@ -1,0 +1,97 @@
+{
+ "course": "co-ban",
+ "lesson": "6-1",
+ "title": "Chọn chỉ số theo mô hình ngành",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Cùng bán lẻ, khác con số",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Ba câu hỏi trước khi tính",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Ngân hàng: nhóm chỉ số",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Ngân hàng: đọc cùng gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Bất động sản",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Bán lẻ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Chứng khoán, bảo hiểm và nguyên tắc chung",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Làm mẫu: chỉ số cho Minh Phát",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đáp án và cách đọc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene12",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "MWG: cửa hàng và doanh thu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "MWG: tách theo chuỗi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "PNJ: số ngày tồn kho khác hẳn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "PNJ: chỉ số riêng của ngành vàng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}

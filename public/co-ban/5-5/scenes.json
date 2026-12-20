@@ -1,0 +1,102 @@
+{
+ "course": "co-ban",
+ "lesson": "5-5",
+ "title": "So sánh doanh nghiệp cùng ngành và diễn giải kỳ vọng",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Thấp hơn có phải rẻ hơn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Bước 1: chọn nhóm so sánh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Bước 2: cùng ngày, cùng định nghĩa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bước 3: đặt cạnh chỉ số kinh doanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Bước 4: tìm lý do",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Trung vị và giới hạn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Bội số phản ánh kỳ vọng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Làm mẫu: ba nhà bán lẻ giả định",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đáp án và cách đọc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene12",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "Bảng bội số MWG và PNJ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Bảng chỉ số kinh doanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Đọc kỳ vọng, và giới hạn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Sau ngày tham chiếu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Tổng kết chương 5",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene19",
+   "title": "Bài tổng kết và chương sau",
+   "padAfter": 2.0
+  }
+ ]
+}

@@ -1,0 +1,27 @@
+{
+ "course": "co-ban",
+ "lesson": "2-3",
+ "title": "Chi phí, lợi nhuận hoạt động và lợi nhuận sau thuế",
+ "scenes": [
+  {"id": "scene1", "title": "1.960 tỷ đi đâu?", "padAfter": 1.0},
+  {"id": "scene2", "title": "Bài này học gì", "padAfter": 1.0},
+  {"id": "scene3", "title": "Bản đồ các tầng lợi nhuận", "padAfter": 1.0},
+  {"id": "scene4", "title": "Chi phí bán hàng và chi phí quản lý", "padAfter": 1.0},
+  {"id": "scene5", "title": "Doanh thu và chi phí tài chính", "padAfter": 1.0},
+  {"id": "scene6", "title": "Lợi nhuận thuần từ hoạt động kinh doanh", "padAfter": 1.0},
+  {"id": "scene7", "title": "Thu nhập khác, chi phí khác", "padAfter": 1.0},
+  {"id": "scene8", "title": "Thuế: đừng mặc định 20%", "padAfter": 1.0},
+  {"id": "scene9", "title": "Cổ đông công ty mẹ và cổ đông không kiểm soát", "padAfter": 1.0},
+  {"id": "scene10", "title": "Biên lợi nhuận ròng", "padAfter": 1.0},
+  {"id": "scene11", "title": "Làm mẫu: số liệu Minh Phát", "padAfter": 6.0},
+  {"id": "scene12", "title": "Làm mẫu: đáp án và chỗ hay nhầm", "padAfter": 1.0},
+  {"id": "scene13", "title": "Đi hết các tầng của Minh Phát", "padAfter": 1.0},
+  {"id": "scene14", "title": "Câu hỏi nhanh", "padAfter": 6.0},
+  {"id": "scene15", "title": "Đáp án câu hỏi nhanh", "padAfter": 1.0},
+  {"id": "scene16", "title": "Các tầng lợi nhuận của MWG", "padAfter": 1.0},
+  {"id": "scene17", "title": "Chi phí bán hàng ăn phần lớn biên gộp", "padAfter": 1.0},
+  {"id": "scene18", "title": "Thuế thật và lãi vay thật", "padAfter": 1.0},
+  {"id": "scene19", "title": "Ba điều cần nhớ", "padAfter": 1.0},
+  {"id": "scene20", "title": "Thực hành và bài sau", "padAfter": 2.0}
+ ]
+}

@@ -1,0 +1,102 @@
+{
+ "course": "co-ban",
+ "lesson": "4-3",
+ "title": "Dòng tiền tự do và tiền sau đầu tư",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Tiền còn lại sau đầu tư",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Công thức FCF giản lược",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Không trừ cả CFI",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "FCF dương chưa phải để chia hết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "FCF âm: ba khả năng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "CapEx duy trì và mở rộng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Làm mẫu: FCF của Minh Phát",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene9",
+   "title": "Đáp án và cách đọc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene10",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene11",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "MWG: FCF hai năm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "Bẫy: trừ cả CFI",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "CapEx cạnh khấu hao",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "FCF đã đi về đâu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Tổng kết chương 4 với MWG",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Viết kết luận bốn bước",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene19",
+   "title": "Bài tổng kết chương và chương sau",
+   "padAfter": 2.0
+  }
+ ]
+}

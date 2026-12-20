@@ -8466,7 +8466,7 @@
       "remote_key": "studio/public/nhap-mon/1-1/scene1.af4998df2319.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/nhap-mon/1-1/scene1.af4998df2319.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:44+00:00"
@@ -8479,7 +8479,7 @@
       "remote_key": "studio/public/nhap-mon/1-1/scene10.582fbd35c529.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/nhap-mon/1-1/scene10.582fbd35c529.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:44+00:00"
@@ -8492,7 +8492,7 @@
       "remote_key": "studio/public/nhap-mon/1-1/scene2.80330be2a151.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/nhap-mon/1-1/scene2.80330be2a151.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:45+00:00"
@@ -8505,7 +8505,7 @@
       "remote_key": "studio/public/nhap-mon/1-1/scene3.936d45248689.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/nhap-mon/1-1/scene3.936d45248689.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:46+00:00"
@@ -8518,7 +8518,7 @@
       "remote_key": "studio/public/nhap-mon/1-1/scene4.fe44ce3b43a7.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/nhap-mon/1-1/scene4.fe44ce3b43a7.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:47+00:00"
@@ -8531,7 +8531,7 @@
       "remote_key": "studio/public/nhap-mon/1-1/scene5.e3f341662bf6.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/nhap-mon/1-1/scene5.e3f341662bf6.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:48+00:00"
@@ -8544,7 +8544,7 @@
       "remote_key": "studio/public/nhap-mon/1-1/scene6.8c6ca39149b2.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/nhap-mon/1-1/scene6.8c6ca39149b2.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:49+00:00"
@@ -8557,7 +8557,7 @@
       "remote_key": "studio/public/nhap-mon/1-1/scene7.f3c3050ce4d3.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/nhap-mon/1-1/scene7.f3c3050ce4d3.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:49+00:00"
@@ -8570,7 +8570,7 @@
       "remote_key": "studio/public/nhap-mon/1-1/scene8.31cac312da28.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/nhap-mon/1-1/scene8.31cac312da28.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:51+00:00"
@@ -8583,7 +8583,7 @@
       "remote_key": "studio/public/nhap-mon/1-1/scene9.9309a6810033.mp3",
       "status": "verified",
       "url": "r2://paper2pro-studio/studio/public/nhap-mon/1-1/scene9.9309a6810033.mp3",
-      "local": false,
+      "local": true,
       "updated_at": "2026-12-15T04:45:19+00:00",
       "previous": [],
       "uploaded_at": "2026-12-15T05:14:52+00:00"

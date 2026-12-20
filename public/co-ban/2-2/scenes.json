@@ -1,0 +1,25 @@
+{
+ "course": "co-ban",
+ "lesson": "2-2",
+ "title": "Giá vốn và biên lợi nhuận gộp",
+ "scenes": [
+  {"id": "scene1", "title": "Bán 100 đồng, giữ lại bao nhiêu?", "padAfter": 1.0},
+  {"id": "scene2", "title": "Bài này học gì", "padAfter": 1.0},
+  {"id": "scene3", "title": "Giá vốn hàng bán là gì", "padAfter": 1.0},
+  {"id": "scene4", "title": "Giá vốn của nhà bán lẻ và nhà sản xuất", "padAfter": 1.0},
+  {"id": "scene5", "title": "Chi phí nào không nằm trong giá vốn", "padAfter": 1.0},
+  {"id": "scene6", "title": "Lợi nhuận gộp", "padAfter": 1.0},
+  {"id": "scene7", "title": "Biên lợi nhuận gộp", "padAfter": 1.0},
+  {"id": "scene8", "title": "Làm mẫu: số liệu Minh Phát", "padAfter": 6.0},
+  {"id": "scene9", "title": "Làm mẫu: đáp án và chỗ hay nhầm", "padAfter": 1.0},
+  {"id": "scene10", "title": "Đọc con số thành một câu", "padAfter": 1.0},
+  {"id": "scene11", "title": "Câu hỏi nhanh", "padAfter": 6.0},
+  {"id": "scene12", "title": "Đáp án câu hỏi nhanh", "padAfter": 1.0},
+  {"id": "scene13", "title": "Đọc trên báo cáo thật: MWG", "padAfter": 1.0},
+  {"id": "scene14", "title": "Biên giảm, lợi nhuận gộp vẫn tăng", "padAfter": 1.0},
+  {"id": "scene15", "title": "Cùng bán lẻ, biên gộp khác nhau", "padAfter": 1.0},
+  {"id": "scene16", "title": "Vì sao biên thay đổi", "padAfter": 1.0},
+  {"id": "scene17", "title": "Ba điều cần nhớ", "padAfter": 1.0},
+  {"id": "scene18", "title": "Thực hành và bài sau", "padAfter": 2.0}
+ ]
+}

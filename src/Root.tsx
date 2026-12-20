@@ -33,6 +33,12 @@ import { S1Tap4 } from "./compositions/mxh/S1Tap4";
 import { S1Tap4SoTay, S1Tap4SoTayHost, S1Tap4SoTayKe } from "./compositions/mxh/S1Tap4SoTay";
 import { S1Tap4MoDau, type MoDauProps } from "./compositions/mxh/S1Tap4MoDau";
 import { S1Tap4V4 } from "./compositions/mxh/S1Tap4V4";
+import { S1Tap5 } from "./compositions/mxh/S1Tap5";
+import { S1Tap6 } from "./compositions/mxh/S1Tap6";
+import { S1Tap6V2, S1Tap6V2Thumb } from "./compositions/mxh/S1Tap6V2";
+import type { S1Tap6V2ThumbProps } from "./compositions/mxh/S1Tap6V2";
+import { S1Tap6V3 } from "./compositions/mxh/S1Tap6V3";
+import { S1Tap6V31, S1Tap6V31Bia } from "./compositions/mxh/S1Tap6V31";
 import { S1Tap3V4, S1Tap3V4HookA, S1Tap3V4HookB, S1Tap3V4Thumb } from "./compositions/mxh/S1Tap3V4";
 import type { V4VideoProps } from "./compositions/mxh/v4/kit";
 import { DongEuro1 } from "./compositions/mxh/DongEuro1";
@@ -54,6 +60,27 @@ import { Bai51, Bai52, Bai53 } from "./compositions/nhap-mon/Chuong5";
 import { Bai11 as CoBan11, Bai12 as CoBan12, Bai13 as CoBan13, Bai14 as CoBan14 } from "./compositions/co-ban/Chuong1";
 import { Bai11 as Wyckoff11, Bai12 as Wyckoff12, Bai13 as Wyckoff13, Bai14 as Wyckoff14, Bai15 as Wyckoff15, Bai16 as Wyckoff16, Bai17 as Wyckoff17 } from "./compositions/wyckoff/Chuong1";
 import { LESSON_VIDEO, LessonProps, calculateLessonMetadata } from "./lib/lesson";
+import { MauBanPhanTich } from "./compositions/co-ban/MauBanPhanTich";
+import { Bai21 as CoBanDayDu21 } from "./compositions/co-ban/Chuong2";
+import { Bai22 as CoBanDayDu22 } from "./compositions/co-ban/Chuong2Bai22";
+import { Bai23 as CoBanDayDu23 } from "./compositions/co-ban/Chuong2Bai23";
+import { Bai24 as CoBanDayDu24 } from "./compositions/co-ban/Chuong2Bai24";
+import { Bai25 as CoBanDayDu25 } from "./compositions/co-ban/Chuong2Bai25";
+import { Bai31 as CoBanDayDu31 } from "./compositions/co-ban/Chuong3Bai31";
+import { Bai63 as CoBanDayDu63 } from "./compositions/co-ban/Chuong6Bai63";
+import { Bai62 as CoBanDayDu62 } from "./compositions/co-ban/Chuong6Bai62";
+import { Bai61 as CoBanDayDu61 } from "./compositions/co-ban/Chuong6Bai61";
+import { Bai55 as CoBanDayDu55 } from "./compositions/co-ban/Chuong5Bai55";
+import { Bai54 as CoBanDayDu54 } from "./compositions/co-ban/Chuong5Bai54";
+import { Bai53 as CoBanDayDu53 } from "./compositions/co-ban/Chuong5Bai53";
+import { Bai52 as CoBanDayDu52 } from "./compositions/co-ban/Chuong5Bai52";
+import { Bai51 as CoBanDayDu51 } from "./compositions/co-ban/Chuong5Bai51";
+import { Bai43 as CoBanDayDu43 } from "./compositions/co-ban/Chuong4Bai43";
+import { Bai42 as CoBanDayDu42 } from "./compositions/co-ban/Chuong4Bai42";
+import { Bai41 as CoBanDayDu41 } from "./compositions/co-ban/Chuong4Bai41";
+import { Bai34 as CoBanDayDu34 } from "./compositions/co-ban/Chuong3Bai34";
+import { Bai33 as CoBanDayDu33 } from "./compositions/co-ban/Chuong3Bai33";
+import { Bai32 as CoBanDayDu32 } from "./compositions/co-ban/Chuong3Bai32";
 import { VIDEO } from "./theme";
 
 // Bài khóa Nhập môn từ 1.2: mã bài (thư mục public/nhap-mon/<mã>) và component.
@@ -147,6 +174,218 @@ export const RemotionRoot: React.FC = () => (
         calculateMetadata={calculateLessonMetadata}
       />
     ))}
+    {/* Bản giảng đầy đủ phong cách "Bàn phân tích" (docs/khoa-co-ban.md) */}
+    <Composition
+      id="CoBan-2-1"
+      component={CoBanDayDu21}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/2-1", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-2-2"
+      component={CoBanDayDu22}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/2-2", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-2-3"
+      component={CoBanDayDu23}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/2-3", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-2-4"
+      component={CoBanDayDu24}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/2-4", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-2-5"
+      component={CoBanDayDu25}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/2-5", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-3-1"
+      component={CoBanDayDu31}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/3-1", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-3-2"
+      component={CoBanDayDu32}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/3-2", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-3-3"
+      component={CoBanDayDu33}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/3-3", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-3-4"
+      component={CoBanDayDu34}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/3-4", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-4-1"
+      component={CoBanDayDu41}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/4-1", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-4-2"
+      component={CoBanDayDu42}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/4-2", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-4-3"
+      component={CoBanDayDu43}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/4-3", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-5-1"
+      component={CoBanDayDu51}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/5-1", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-5-2"
+      component={CoBanDayDu52}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/5-2", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-5-3"
+      component={CoBanDayDu53}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/5-3", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-5-4"
+      component={CoBanDayDu54}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/5-4", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-5-5"
+      component={CoBanDayDu55}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/5-5", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-6-1"
+      component={CoBanDayDu61}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/6-1", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-6-2"
+      component={CoBanDayDu62}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/6-2", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="CoBan-6-3"
+      component={CoBanDayDu63}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/6-3", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    {/* Mẫu phong cách "Bàn phân tích" cho bản giảng đầy đủ (docs/khoa-co-ban.md) */}
+    <Composition
+      id="CoBan-Mau-2-1"
+      component={MauBanPhanTich}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "co-ban/mau-2-1", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
   </Folder>
   <Folder name="Khoa-hoc-Wyckoff">
     {/* Khóa Phương pháp Wyckoff theo phong cách khóa Phân tích cơ bản, có logo FinMầm */}
@@ -406,6 +645,84 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ intro: null, story: null } as MoDauProps}
       calculateMetadata={S1Tap4MoDau.calculate}
     />
+      <Composition
+      id="MXH-S1Tap5-Mau"
+      component={S1Tap5.Preview}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={700}
+      defaultProps={{ scene: "hook" } as SeriesPreviewProps}
+    />
+      <Composition
+      id="MXH-S1Tap5"
+      component={S1Tap5.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={170 * PAPER.fps}
+      defaultProps={{ scenes: null } as SeriesVideoProps}
+      calculateMetadata={S1Tap5.calculate}
+    />
+      <Composition
+      id="MXH-S1Tap6-Mau"
+      component={S1Tap6.Preview}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={700}
+      defaultProps={{ scene: "hook" } as SeriesPreviewProps}
+    />
+      <Composition
+      id="MXH-S1Tap6"
+      component={S1Tap6.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={196 * PAPER.fps}
+      defaultProps={{ scenes: null } as SeriesVideoProps}
+      calculateMetadata={S1Tap6.calculate}
+    />
+    <Composition
+      id="MXH-S1Tap6V2"
+      component={S1Tap6V2.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={84 * PAPER.fps}
+      defaultProps={{ scenes: null } as SeriesVideoProps}
+      calculateMetadata={S1Tap6V2.calculate}
+    />
+    <Composition
+      id="MXH-S1Tap6V2-Bia"
+      component={S1Tap6V2Thumb}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={1}
+      defaultProps={{ kind: "a" } as S1Tap6V2ThumbProps}
+    />
+    <Composition
+      id="MXH-S1Tap6V3"
+      component={S1Tap6V3.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={79 * PAPER.fps}
+      defaultProps={{ scenes: null } as SeriesVideoProps}
+      calculateMetadata={S1Tap6V3.calculate}
+    />
+    <Composition
+      id="MXH-S1Tap6V31"
+      component={S1Tap6V31.Video}
+      width={PAPER.width}
+      height={PAPER.height}
+      fps={PAPER.fps}
+      durationInFrames={79 * PAPER.fps}
+      defaultProps={{ scenes: null } as SeriesVideoProps}
+      calculateMetadata={S1Tap6V31.calculate}
+    />
+    <Composition id="MXH-S1Tap6V31-Bia" component={S1Tap6V31Bia} width={PAPER.width} height={PAPER.height} fps={PAPER.fps} durationInFrames={1} />
       <Composition
       id="MXH-S1Tap4V4"
       component={S1Tap4V4.Video}

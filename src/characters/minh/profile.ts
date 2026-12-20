@@ -24,6 +24,22 @@ export const MINH_EXPRESSIONS = {
   lo_lang: "Lo lắng, bối rối",
   quyet_tam: "Quyết tâm (nắm tay)",
   dong_y: "Đồng ý, khen (giơ ngón cái)",
+  // Bảng thêm 17/12/2026 (scripts/characters/cut_minh_bieu_cam.py)
+  nghi_ngo: "Nghi ngờ, skeptical (khoanh tay, liếc mắt)",
+  hao_hung: "Háo hức, bị cám dỗ, tempted (chắp tay, lấp lánh)",
+  hoi_tiec: "Hối tiếc, regret (ôm trán thở dài): mua đu đỉnh, quyết định sai",
+  cang_thang: "Căng thẳng cực độ, overwhelmed (ôm đầu hét)",
+  nguong_ngung: "Ngượng ngùng, embarrassed (gãi gáy cười)",
+  buc_xuc: "Bức xúc, frustrated (cau mày, xòe tay)",
+  kiet_suc: "Kiệt sức, chán nản, exhausted (chống má, mắt lờ đờ)",
+  nhe_nhom: "Nhẹ nhõm, relieved (đặt tay lên ngực)",
+  // Bảng thứ ba 17/12/2026 (scripts/characters/cut_minh_bieu_cam_3.py)
+  dien_thoai_tang: "Hào hứng nhìn điện thoại, giá tăng",
+  dat_mua: "Lo lắng, FOMO, ngón tay sắp bấm mua trên điện thoại",
+  tai_khoan_giam: "Hoảng loạn nhìn điện thoại, tài khoản tụt",
+  mat_ngu: "Mất ngủ vì thua lỗ (ôm gối, quầng mắt)",
+  tinh_lo: "Tập trung tính khoản lỗ (sổ, máy tính)",
+  sung_so: "Sững sờ, che miệng nhìn máy tính",
 } as const;
 
 /** Hoạt cảnh tiêu biểu trong series. */

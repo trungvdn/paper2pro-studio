@@ -1,0 +1,10 @@
+{
+ "course": "co-ban",
+ "lesson": "mau-2-1",
+ "title": "Mẫu phong cách: Doanh thu và cách ghi nhận",
+ "scenes": [
+  {"id": "scene1", "title": "Khái niệm: doanh thu thuần nằm ở dòng nào", "padAfter": 1.0},
+  {"id": "scene2", "title": "Làm mẫu: số liệu Minh Phát", "padAfter": 6.0},
+  {"id": "scene3", "title": "Làm mẫu: đáp án và chỗ hay nhầm", "padAfter": 1.5}
+ ]
+}

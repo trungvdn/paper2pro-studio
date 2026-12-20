@@ -504,3 +504,15 @@ export const Hourglass: React.FC<{ size?: number }> = ({ size = 120 }) => {
     </svg>
   );
 };
+
+/** Cổ phiếu: tờ giấy chứng nhận một phần doanh nghiệp, có hình tòa nhà và đường giá. */
+export const ShareIcon: React.FC<{ width?: number }> = ({ width = 300 }) => (
+  <svg width={width} height={width * 0.7} viewBox="0 0 300 210" style={{ overflow: "visible" }}>
+    <rect x={6} y={6} width={288} height={198} rx={8} fill={PAPER.sheet} stroke={PAPER.ink} strokeWidth={5} filter="url(#ink-line)" />
+    <text x={150} y={54} textAnchor="middle" fontFamily={PAPER.serif} fontWeight={900} fontSize={32} fill={PAPER.ink}>
+      CỔ PHIẾU
+    </text>
+    <path d="M36 182 L 36 100 L 82 76 L 82 182 M82 110 L 116 110 L 116 182 M26 182 L 126 182 M52 112 L 66 108 M52 136 L 66 134 M52 160 L 66 160" fill="none" stroke={PAPER.teal} strokeWidth={5} strokeLinecap="round" strokeLinejoin="round" filter="url(#ink-line)" />
+    <path d="M148 168 L 180 138 L 206 152 L 238 104 L 270 84" fill="none" stroke={PAPER.blue} strokeWidth={7} strokeLinecap="round" strokeLinejoin="round" filter="url(#ink-line)" />
+  </svg>
+);

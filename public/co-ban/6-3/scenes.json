@@ -1,0 +1,102 @@
+{
+ "course": "co-ban",
+ "lesson": "6-3",
+ "title": "Hồ sơ phân tích doanh nghiệp: từ dữ liệu đến kết luận",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Ghép cả khóa thành một trang",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Chốt phạm vi trước",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Sáu phần, nửa đầu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Sáu phần, nửa sau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Ba loại câu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Kết quả không phải là lệnh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Bốn tiêu chí tự rà",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Làm mẫu: phân loại câu",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đáp án và hồ sơ Minh Phát",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene12",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "MWG, phần 1 và 2: ngành và doanh thu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "MWG, phần 3: sinh lời",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "MWG, phần 4: cân đối và dòng tiền",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "MWG, phần 5: hiệu quả vốn và định giá",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "MWG, phần 6: rủi ro và theo dõi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Ba điều cần nhớ, và cả khóa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene19",
+   "title": "Bài tốt nghiệp",
+   "padAfter": 2.0
+  }
+ ]
+}
