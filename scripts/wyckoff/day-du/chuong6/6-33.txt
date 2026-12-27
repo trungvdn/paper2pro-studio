@@ -1,0 +1,184 @@
+@bai 6.33 | Khi nào phân phối thất bại?
+
+@canh 0 | Cơn bão rẽ hướng
+Đài báo bão sẽ vào phố mình. {a}Cả phố chằng mái, chuyển đồ, đóng cửa. {b}Nửa đêm, bão rẽ hướng, đi ra khơi. Sáng ra, trời xanh ngắt. {:hoai_nghi}Đài có sai không? Người chằng mái có dại không? {:nghiem_tuc}{c}Với những gì biết tối qua, chằng mái là đúng. {:than_thien}{d}Chỉ có một người dở. {e}Đó là người sáng nay vẫn ngồi trong hầm, và nói: bão chưa tới đâu.
+> buoc co=32 cach=13
+a | nha | Chằng mái, chuyển đồ, đóng cửa | Đài báo bão sẽ vào
+b | xua | Nửa đêm, bão rẽ hướng | Sáng ra, trời xanh ngắt | den
+> hang
+> cau c | Với những gì biết tối qua | Chằng mái là đúng | den
+> cau d | Chỉ một người dở | Người không chịu nhìn trời | den
+> /hang
+> cau e co=34 | Sáng nay vẫn ngồi trong hầm | Bão chưa tới đâu | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Phần bảy, ta nói chuyện sai. {a}Bạn sẽ biết bốn dấu, cho thấy giả thuyết phân phối đang hỏng. {b}Bạn sẽ thấy con số tin cậy, đi xuống từng bậc ra sao. {c}Và phân biệt hai chuyện: phân tích sai, với phân tích đúng mà kết quả khác. {:than_thien}Phần bảy có năm bài, {d}bài nào cũng đáng giá bằng tiền.
+> cot cao=310
+a | soi | Bốn dấu hỏng | Của giả thuyết phân phối
+b | giam | Con số đi xuống | Từng bậc một | den
+c | hoi | Sai, hay chỉ khác? | Hai chuyện khác nhau
+> dai d
+
+@canh 1 | Giả thuyết, và kết quả
+Trước hết, tách hai chữ này ra. {a}Phân phối, là giả thuyết: có vẻ hàng đang được giao. {b}Đoạn giảm sau đó, là kết quả. {:nghiem_tuc}{c}Ở giữa hai chữ ấy, là xác suất, chứ không phải một sợi dây xích. {:hoai_nghi}Tin 80 phần trăm, nghĩa là gì? {:nghiem_tuc}{d}Mười lần như vậy, hai lần giá sẽ đi lên. {:than_thien}{e}Nên gặp một trong hai lần ấy, đừng hỏi thầy nào dạy sai. Đó là hai lần đã được báo trước.
+> hang
+> cau a | Phân phối | Là giả thuyết | den
+> cau c | Ở giữa | Là xác suất, không phải dây xích | vang
+> cau b | Đoạn giảm | Là kết quả | den
+> /hang
+> thanh nhan=330 cao=54 Tin 80%, tức là trong mười lần như vậy | 10 | d | lần
+d | Giá đi xuống | 8 | 8 lần | do
+d | Giá đi lên | 2 | 2 lần | xanh
+> cau e co=36 | Gặp một trong hai lần ấy | Là chuyện đã được báo trước | vang
+
+@canh 1 | Một vùng giống hệt phân phối
+Xem cổ phiếu này, vùng 90 tới 100. {a}Cao trào, khối lượng gần gấp ba. {b}Lùi về 91. {c}Rồi hai lần chạm 100, đều quay xuống. {:hoai_nghi}Giống phân phối quá chứ? {:nghiem_tuc}Giống thật. Tới đây, ghi 70 phần trăm, không ai trách. {:than_thien}{d}Nhưng có một chi tiết nhỏ: đáy của mỗi lần lùi. {e}91, rồi 93, rồi 95. Người mua, đang nhích ghế lại gần hơn.
+> nen cauVe hien=truoc den=t3+4
+- | muc | 100 | mép trên 100 | do |  | 280
+a | chay | bc | 0.4
+a | nhan | bc | 104 | gấp ba | den
+b | chay | l1 | 0.6
+b | nhan | l1 | 87.6 | 91 | xanh
+c | chay | l3 | 1.6
+e | nhan | l2 | 89.4 | 93 | xanh
+e | nhan | l3 | 91.4 | 95 | xanh
+||
+> cau c | Hai lần chạm 100 | Giống phân phối thật, ghi 70% | den
+> cau d | Một chi tiết nhỏ | Đáy của mỗi lần lùi | den
+> cau e co=34 | 91, rồi 93, rồi 95 | Người mua đang nhích ghế lại gần | vang
+
+@canh 1 | Bốn dấu của một giả thuyết hỏng
+Vậy lúc nào, thì nên nghi giả thuyết của mình? {a}Dấu một, giá vượt mép trên, và ở lại đó. {b}Dấu hai, khối lượng lớn lúc vượt, và nhỏ lúc lùi. {c}Dấu ba, cổ phiếu khỏe hơn thị trường chung. {d}Dấu bốn, công ty vẫn làm ăn tốt lên. {:nghiem_tuc}{e}Một dấu, thì ghi lại. Ba dấu, thì đổi con số. {:than_thien}Bốn dấu mà vẫn ngồi trong hầm, thì hỏi thật, trong đó có gì vui?
+> buoc so=1 co=31 cach=12
+a | tang | Vượt mép trên, và ở lại | Không quay về vùng
+b | vol | Vượt thì đông, lùi thì vắng | Người mua có thật
+c | nhom | Khỏe hơn thị trường chung | Chợ đứng, mình vẫn lên
+d | tien | Công ty vẫn tốt lên | Lợi nhuận tiếp tục tăng
+||
+> cau e | Một dấu | Thì ghi lại | den
+> cau e co=34 | Ba dấu | Thì đổi con số | vang
+
+@canh 1 | Bão rẽ hướng, trên biểu đồ
+Cho cổ phiếu ấy đi tiếp. {a}Giá đóng cửa 102,5, khối lượng gấp hơn hai lần. {b}Ba phiên sau, lùi về gần 102, khối lượng chỉ bằng một nửa. {c}Rồi đi tới 114. {:nghiem_tuc}{d}Con số của ta, phải đi ngược lại: 70, xuống 45, xuống 20, rồi gạch bỏ. {:than_thien}{e}Gạch bỏ, chứ không phải tẩy trắng. Cứ để nguyên dòng cũ đó, cho mình còn nhớ.
+> nen cauVe tu=l1 hien=t3 den=cuoi+2
+- | muc | 100 | 100 | den | duoi
+a | chay | vuot | 0.4
+a | nhan | vuot-7 | 105 | 102,5 | xanh
+b | chay | giu | 0.6
+b | nhan | giu+4 | 94 | lùi, rất vắng | xanh
+c | chay | cuoi | 1.4
+c | nhan | cuoi-6 | 114.6 | tới 114 | xanh
+||
+> cau d co=34 | Tin vào phân phối | 70, xuống 45, xuống 20, rồi gạch | den
+> cau e co=34 | Gạch bỏ, không tẩy trắng | Để cho mình còn nhớ | vang
+
+@canh 1 | Bảo vệ tiền, đừng bảo vệ ý kiến
+Khi thấy mình sai, có hai việc có thể làm. {a}Việc một, bảo vệ ý kiến. Tìm lý do: có người lái, tin chưa phản ánh, mai sẽ khác. {b}Việc hai, bảo vệ tiền. Sửa con số, chỉnh lại phần còn giữ. {:nghiem_tuc}{c}Ý kiến thì không mua được cơm. {d}Không ai xấu hổ vì sai. {e}Chỉ nên ngại, là sai quá lâu. {:than_thien}Đi nhầm đường, quay xe sau một trăm mét, thì vợ không giận. Sau một trăm cây số, thì khác.
+> hang
+> ghi a | Bảo vệ ý kiến | noi | do
+a | ✕ | Có người lái, mai sẽ khác
+c | ✕ | Ý kiến không mua được cơm
+> ghi b | Bảo vệ tiền | khien
+b | ✓ | Sửa con số
+b | ✓ | Chỉnh lại phần còn giữ
+> /hang
+> hang
+> cau d | Không ai xấu hổ | Vì đã sai | den
+> cau e | Chỉ nên ngại | Sai quá lâu | vang
+> /hang
+
+@canh 1 | Đúng cách, mà khác kết quả
+{:hoai_nghi}Bớt hàng rồi, giá lại lên, vậy là quyết định dở sao? {:nghiem_tuc}{a}Có bốn ô. {b}Làm đúng cách, được kết quả tốt: vui. {c}Làm đúng cách, kết quả xấu: chuyện bão rẽ hướng. {d}Làm sai cách, mà vẫn được: ô nguy hiểm nhất, vì ta tưởng mình giỏi. {e}Làm sai cách, mất tiền: ít ra còn học được. {:than_thien}{f}Chấm điểm cách làm, đừng chỉ chấm kết quả. Vượt đèn đỏ mà không sao, thì vẫn là vượt đèn đỏ.
+> bang cot=1fr,1.4fr,1.4fr dem=22 co=32 Cách làm | Kết quả tốt | Kết quả xấu
+b,c | Đúng cách | +Vui | ~Bão rẽ hướng
+d,e | Sai cách | -Nguy hiểm nhất, tưởng mình giỏi | Còn học được
+> hang
+> cau a | Bốn ô | Không phải chỉ có đúng và sai | den
+> cau f | Vượt đèn đỏ mà không sao | Vẫn là vượt đèn đỏ | vang
+> /hang
+
+@canh 2 | Giữ, sửa, hay gạch?
+Bài tập. Bạn tin 75 phần trăm, cổ phiếu P đang phân phối, vùng 50 tới 56. Ba tuần sau, có ba tình huống. {a}Tình huống một: giá đóng cửa 57, khối lượng bình thường, hôm sau về 55. {b}Tình huống hai: giá đóng cửa 58, khối lượng gấp đôi, năm phiên vẫn trên 56. {c}Tình huống ba: giá vẫn ở 53, đáy sau cao hơn đáy trước. {:hoai_nghi}{d}Mỗi tình huống, con số đi về đâu: {e}lên, xuống ít, hay xuống nhiều? {:nghiem_tuc}Dừng video nhé.
+> bang cot=0.6fr,1.6fr,1.3fr dem=20 co=30 Tình huống | Chuyện xảy ra | Sau đó
+a | Một | Đóng 57, khối lượng thường | Hôm sau về 55
+b | Hai | Đóng 58, khối lượng gấp đôi | Năm phiên vẫn trên 56
+c | Ba | Vẫn ở 53 | Đáy sau cao hơn đáy trước
+||
+> cau d | Bắt đầu từ 75% | Con số đi về đâu? | vang
+> nghi e | Lên, xuống ít, hay xuống nhiều?
+
+@canh 2 | Ba tình huống, ba con số
+{a}Tình huống một: lên một chút, khoảng 80. Vượt mà không ở lại. {b}Tình huống hai: xuống nhiều, còn chừng 25. Hai dấu hỏng cùng lúc. {c}Tình huống ba: xuống ít, khoảng 65. Người mua đang nhích ghế, mà chưa ai thắng. {:nghiem_tuc}{d}Không có tình huống nào, con số đứng yên. {:than_thien}{e}Ba tuần trôi qua mà con số vẫn y nguyên, thì có khi, ta quên nhìn thật.
+> bang cot=0.7fr,1fr,1.8fr dem=20 co=32 Tình huống | Con số mới | Vì
+a | Một | -80% | Vượt mà không ở lại
+b | Hai | +25% | Hai dấu hỏng cùng lúc
+c | Ba | *65% | Người mua nhích ghế, chưa ai thắng
+> hang
+> cau d | Cả ba tình huống | Không con số nào đứng yên | den
+> cau e | Ba tuần vẫn y nguyên | Có khi ta quên nhìn thật | vang
+> /hang
+
+@canh 2 | Viết sẵn điều kiện gỡ biển báo bão
+Cách nhẹ nhất để đổi ý, là viết sẵn từ trước. {a}Viết: tôi gạch giả thuyết phân phối, nếu đóng cửa trên 56, năm phiên liền. {b}Viết: tôi hạ con số một nửa, nếu đáy sau cao hơn đáy trước, hai lần. {c}Rồi ký tên, ghi ngày. {:nghiem_tuc}{d}Tới lúc đó, người đổi ý, là bạn của hôm nay, chứ không phải bạn đang hoảng. {:than_thien}{e}Phường nào cũng có loa báo gỡ bão. Trong đầu mình, thì phải tự lắp.
+> ghi a co=30 | Viết sẵn từ hôm nay | viet
+a | 1 | Gạch, nếu đóng trên 56 năm phiên liền
+b | 2 | Hạ một nửa, nếu đáy cao dần hai lần
+c | 3 | Ký tên, ghi ngày
+||
+> cau d | Người đổi ý | Là bạn của hôm nay, không phải bạn đang hoảng | den
+> cau e co=34 | Phường nào cũng có loa báo gỡ bão | Trong đầu mình, phải tự lắp | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Khi nào thì giả thuyết phân phối thất bại? {a}A, khi có một phiên tăng giá. {b}B, khi bằng chứng không còn ủng hộ nó. {c}C, khi bạn đã lỡ kể cho cả nhóm nghe. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Khi nào thì giả thuyết phân phối thất bại? | B
+a | A | Khi có một phiên tăng giá
+b | B | Khi bằng chứng không còn ủng hộ nó
+c | C | Khi bạn đã lỡ kể cho cả nhóm nghe
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Bằng chứng tới, thì con số đổi. {a}Đáp án A, một phiên tăng, thì chỉ là một phiên tăng. {c}Còn đáp án C, {:than_thien}kể cho cả nhóm rồi, thì nó lại càng khó chết. Đó mới là cái đáng sợ.
+> dap Khi nào thì giả thuyết phân phối thất bại? | B | r
+a | A | Khi có một phiên tăng giá | Chỉ là một phiên tăng
+b | B | Khi bằng chứng không còn ủng hộ nó | Bằng chứng tới, con số đổi
+c | C | Khi bạn đã lỡ kể cho cả nhóm nghe | Lại càng khó chết
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm trong mùa bão. {a}Hiểu nhầm thứ nhất: phân phối thì chắc chắn sẽ giảm. {b}Đó là giả thuyết, kết quả còn tùy. {c}Hiểu nhầm thứ hai: giả thuyết sai là phương pháp sai. {d}Phương pháp tốt, là phương pháp cho biết lúc nào mình sai. {e}Hiểu nhầm thứ ba: đã bớt hàng mà giá lên, là dại. {f}Chằng mái đúng lúc, vẫn là việc đúng.
+> nham
+a | b | Phân phối thì chắc chắn sẽ giảm | Là giả thuyết, kết quả còn tùy
+c | d | Giả thuyết sai là phương pháp sai | Phương pháp tốt cho biết lúc nào mình sai
+e | f | Bớt hàng mà giá lên là dại | Chằng mái đúng lúc vẫn là việc đúng
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tìm chỗ gỡ biển báo bão. {a}Mở trang Phương pháp Wyckoff, {b}chọn bộ lọc Phân phối, lấy một mã. {c}Vào tab Mức giá, tìm Mức vô hiệu. {d}Đó là chỗ giả thuyết phải bị gạch. {e}Rồi mở phần Phản biện, xem có dấu nào trong bốn dấu không. {:nghiem_tuc}{f}Chép mức ấy ra giấy, ngay cạnh con số tin cậy.
+> app
+a | Phương pháp Wyckoff
+b | Bộ lọc Phân phối
+c | Tab Mức giá
+> hang
+> ghi d | Tìm chỗ gỡ biển | dich | den
+d | 1 | Mức vô hiệu, chỗ phải gạch giả thuyết
+e | 2 | Phản biện, có dấu nào trong bốn dấu?
+> cau f | Chép mức ấy ra giấy | Ngay cạnh con số tin cậy | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ cơn bão. {a}Thứ nhất, phân phối là giả thuyết, đoạn giảm là kết quả. {b}Thứ hai, bốn dấu hỏng: ở lại, đông người, khỏe hơn chợ, công ty tốt lên. {c}Thứ ba, bảo vệ tiền, đừng bảo vệ ý kiến.
+> cot
+a | hoi | Là giả thuyết | Kết quả là chuyện khác
+b | soi | Bốn dấu hỏng | Ba dấu thì đổi con số
+c | khien | Bảo vệ tiền | Đừng bảo vệ ý kiến
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn lắp loa gỡ bão. {a}Chọn một mã bạn đang nghi là phân phối. {b}Viết hai điều kiện để gạch bỏ. {c}Viết một điều kiện, để hạ con số một nửa. {d}Ký tên, ghi ngày, hẹn bốn tuần. {e}Mức vô hiệu trên app, cho bạn một mốc để so. Bài sau, đứa bé đo chiều cao trên tường: {f}kiễng chân, hay cao lên thật? {:vui}Hẹn gặp bạn ở bài 6.34.
+> viec Lắp loa gỡ bão
+a | Một mã | Đang nghi là phân phối
+b | Gạch bỏ | Hai điều kiện
+c | Hạ một nửa | Một điều kiện
+d | Ký tên | Ghi ngày, hẹn bốn tuần
+||
+> ghi e | Trên app Paper2Pro | dich | den
+e | → | Phương pháp Wyckoff, tab Mức giá
+> ghi f | Bài sau · 6.34 | sach
+f | ? | Kiễng chân, hay cao lên thật?
+> luuy f

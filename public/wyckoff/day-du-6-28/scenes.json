@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-28",
+ "title": "Observation ở vùng cao",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Camera trước cửa nhà",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Năm bậc, từ nhìn tới tiền",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Đoạn phim trên biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Vì sao ở vùng cao khó hơn?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Không tốt, cũng không xấu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Ghi cả những thứ không vừa ý",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Từ sự kiện, về lại điều nhìn thấy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Lọc tiếng lồng",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Ba câu camera, hai câu lồng tiếng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Bản tin một phút",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

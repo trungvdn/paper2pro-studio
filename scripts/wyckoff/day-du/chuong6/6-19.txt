@@ -1,0 +1,185 @@
+@bai 6.19 | Vì sao Retail không bán được Phase C?
+
+@canh 0 | Thêm một tập phim nữa thôi
+Mười một giờ đêm, bạn xem xong tập phim thứ ba. {a}Biết rõ là mai phải dậy sớm. {b}Màn hình hiện: tập tiếp theo, bắt đầu sau năm giây. {:hoai_nghi}Bạn có tắt không? {:than_thien}{c}Thêm một tập nữa thôi. Một giờ sáng, bạn vẫn ngồi đó. {:nghiem_tuc}Bạn đâu có thiếu kiến thức về giấc ngủ. {e}Người không bán được ở Phase C, cũng vậy. Biết phải bán, mà cứ thêm một tập nữa.
+> buoc co=32 cach=13
+a | gio | Mười một giờ đêm | Biết rõ mai phải dậy sớm
+b | hoi | Tập tiếp theo, sau năm giây | Có tắt không? | den
+c | mat | Thêm một tập nữa thôi | Một giờ sáng, vẫn ngồi đó | do
+> cau e co=36 | Không bán được ở Phase C | Biết phải bán, mà cứ thêm một tập nữa | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Bài trước là khó mua đúng, bài này là khó bán được. {a}Bạn sẽ thấy, vì sao càng lãi, lại càng khó bán. {b}Bạn sẽ gặp hai cảm xúc giữ tay mình lại: yêu của mình, và sợ tiếc. {c}Và bạn có một cách bán, mà không cần thắng cảm xúc. {:than_thien}Đây là {d}bài ba của phần bốn.
+> cot cao=310
+a | tang | Càng lãi càng khó bán | Vì sao lạ vậy?
+b | tim | Hai cảm xúc giữ tay | Yêu của mình, và sợ tiếc | den
+c | viet | Một cách bán | Không cần thắng cảm xúc
+> dai d
+
+@canh 1 | Ngày giá vượt 50
+Hãy trở lại ngày hôm ấy, và ngồi vào ghế người đang giữ. {a}Bạn mua ở 35. {b}Giá vừa vượt 50, lên 52, {c}lãi gần một nửa số vốn. {d}Mọi thứ trên màn hình đều màu xanh. {:hoai_nghi}Có ai nói với bạn, đây là Phase C không? {:nghiem_tuc}{e}Không ai cả. Nhãn ấy, chỉ được dán sau vài tuần. {:than_thien}Nên đừng trách người của ngày hôm ấy. Họ chỉ thấy một ngày rất đẹp.
+> nen phanPhoi hien=hetB den=utad+6
+a | nhan | 16 | 38.6 | mua ở 35 | den
+b | chay | utad | 0.7
+b | nhan | utad-22 | 53 | vừa lên 52 | xanh
+||
+> ghi c | Trên màn hình hôm ấy | dulieu
+c | ✓ | Lãi gần một nửa số vốn
+d | ✓ | Mọi thứ đều màu xanh
+> cau e co=34 | Nhãn Phase C | Chỉ được dán sau vài tuần | vang
+
+@canh 1 | Cái đích tự chạy
+Bạn còn nhớ, lúc mua, mình định bán ở đâu không? {a}Ban đầu: lãi 10 phần trăm là vui rồi. {b}Lãi 10 rồi, lại nghĩ: 20 mới bõ. {c}Lãi 20, thì muốn 40. {d}Lãi 40, thì ai lại bán lúc này. {:nghiem_tuc}{e}Lãi không làm ta thỏa mãn, nó dời cái đích đi xa hơn. {:than_thien}{f}Giống như đuổi theo cầu vồng, càng chạy, nó càng lùi, mà lại chạy rất vui.
+> bang cot=1fr,1.6fr dem=18 co=32 Đang lãi | Cái đích trong đầu
+a | Vừa mua | Lãi 10% là vui rồi
+b | 10% | 20% mới bõ
+c | 20% | Phải 40%
+d | 40% | -Ai lại bán lúc này
+> hang
+> cau e | Lãi không làm ta thỏa mãn | Nó dời cái đích đi xa hơn | den
+> cau f | Như đuổi theo cầu vồng | Càng chạy, nó càng lùi | vang
+> /hang
+
+@canh 1 | Yêu của mình
+Cảm xúc thứ nhất, {a}Endowment Effect, thấy của mình thì quý hơn. {b}Cái cốc ngoài tiệm, bạn chỉ trả 50 nghìn. Cũng cái cốc ấy, của bạn rồi, ai hỏi mua, bạn đòi 100. {:hoai_nghi}Cái cốc có đổi gì đâu? {:nghiem_tuc}{c}Cổ phiếu cũng vậy. {d}Người ta khen nó, bạn vui như khen con mình. Người ta chê, bạn cãi. {:than_thien}{e}Lúc bắt đầu cãi thay cho một mã cổ phiếu, là lúc nên nghỉ tay uống nước.
+> hang
+> cau a | Endowment Effect | Của mình thì thấy quý hơn | den
+> /hang
+> hang
+> ghi b | Cùng một cái cốc | can | den
+b | • | Ngoài tiệm: chỉ trả 50 nghìn
+b | • | Của mình rồi: đòi 100 nghìn
+> ghi c | Cổ phiếu cũng vậy | tim | do
+d | • | Ai khen, vui như khen con mình
+d | • | Ai chê, thì cãi
+> /hang
+> cau e co=36 | Bắt đầu cãi thay cho một mã cổ phiếu | Là lúc nên nghỉ tay uống nước | vang
+
+@canh 1 | Sợ tiếc
+Cảm xúc thứ hai, {a}Regret Aversion, sợ phải tiếc. {b}Bán xong, giá lên tiếp: tiếc đứt ruột, vì chính tay mình bấm. {c}Không bán, giá giảm: cũng buồn, nhưng đổ được cho thị trường. {:nghiem_tuc}{d}Nên tay ta chọn nỗi buồn, có người để đổ lỗi. {:than_thien}Bạn có để ý, {e}ít ai kể chuyện bán lãi 40 phần trăm. Người ta chỉ kể: giá mà hôm đó tôi giữ thêm.
+> bang cot=1.1fr,1.2fr,1.3fr dem=20 co=32 Chuyện xảy ra | Cảm giác | Đổ lỗi cho ai?
+b | Bán xong, giá lên tiếp | -Tiếc đứt ruột | Chính tay mình bấm
+c | Không bán, giá giảm | Cũng buồn | ~Đổ cho thị trường
+> hang
+> cau a | Regret Aversion | Sợ phải tiếc | den
+> cau d | Tay ta chọn | Nỗi buồn có người để đổ lỗi | vang
+> /hang
+> cau e | Ít ai kể chuyện bán lãi 40% | Chỉ kể: giá mà hôm đó giữ thêm | den
+
+@canh 1 | Hai câu hỏi, hai số phận
+{:hoai_nghi}Vậy người bán lớn, vượt qua hai cảm xúc ấy bằng cách nào? {:nghiem_tuc}{a}Họ không vượt qua. Họ hỏi một câu khác. {b}Người giữ hỏi: giá còn lên nữa không? Câu này, lúc nào cũng trả lời được là có. {c}Họ hỏi: phần còn lại, có xứng với rủi ro không? {d}Câu này, có lúc phải trả lời là không. {:than_thien}{e}Hỏi câu lúc nào cũng có, thì không bao giờ tới lúc bán.
+> hang
+> ghi b | Người giữ hỏi | nguoi | do
+b | ? | Giá còn lên nữa không?
+b | • | Lúc nào cũng trả lời được là có
+> ghi c | Phòng họp hỏi | can
+c | ? | Phần còn lại, có xứng với rủi ro không?
+d | • | Có lúc phải trả lời là không
+> /hang
+> hang
+> cau a | Họ không thắng cảm xúc | Họ hỏi một câu khác | den
+> cau e | Câu nào cũng trả lời là có | Thì không bao giờ tới lúc bán | vang
+> /hang
+
+@canh 1 | Lấy phần giữa của cái bánh
+Và còn một thỏa thuận, họ ký với chính mình từ đầu. {a}Không cần ăn cả cái bánh. {b}Phần đầu, chưa đủ bằng chứng, bỏ. {c}Phần cuối, rủi ro cao, cũng bỏ. {d}Chỉ cần khúc giữa, chừng 70, 80 phần trăm. {:nghiem_tuc}Đã ký vậy rồi, thì giá lên thêm 5 phần trăm sau khi bán, {e}đâu còn là mất, đó là phần đã hứa để lại. {:than_thien}Người mua sau cũng cần có lãi, thì mới chịu mua chứ.
+> chia a
+10 | Phần đầu | den
+78 | Khúc giữa, đủ rồi | xanh
+12 | Phần cuối | do
+> hang
+> cau b | Phần đầu | Chưa đủ bằng chứng, bỏ | den
+> cau c | Phần cuối | Rủi ro cao, cũng bỏ | den
+> /hang
+> hang
+> cau d | Chỉ cần | Khúc giữa, chừng 70, 80% | den
+> cau e | Giá lên thêm sau khi bán | Là phần đã hứa để lại | vang
+> /hang
+
+@canh 2 | Ai đang nói vậy?
+Bài tập. Ba câu, của ba người đang giữ cùng một cổ phiếu, đang lãi 45 phần trăm. {a}Một: mã này theo mình ba năm rồi, tình nghĩa lắm. {b}Hai: bán mà nó lên nữa, thì vợ tôi nhắc tới già. {c}Ba: mình tính còn lên được 8, xuống có thể 20, nên bớt một nửa. {:hoai_nghi}{d}Mỗi câu, là cảm xúc nào, {e}và câu nào là một quyết định? {:nghiem_tuc}Dừng video, ghi tên từng câu nhé.
+> ghi a co=29 | Cùng đang lãi 45% | noi | den
+a | 1 | Theo mình ba năm rồi, tình nghĩa lắm
+b | 2 | Bán mà lên nữa, vợ tôi nhắc tới già
+c | 3 | Còn lên được 8, xuống có thể 20, bớt một nửa
+||
+> ghi d | Cần trả lời | hoi
+d | 1 | Mỗi câu là cảm xúc nào?
+e | 2 | Câu nào là một quyết định?
+> nghi e | Ghi tên từng câu
+
+@canh 2 | Hai cảm xúc, một quyết định
+{a}Câu một, là yêu của mình. {b}Câu hai, là sợ tiếc, kèm theo sợ vợ, mà cái này thì tôi không dám bàn. {:nghiem_tuc}{c}Câu ba, là quyết định: có hai con số, có việc làm. {d}Bạn để ý, câu ba không hề nói cảm xúc là xấu. {e}Nó chỉ đặt hai con số, lên trước. {:than_thien}Và bớt một nửa, thì lên hay xuống, trong nhà vẫn còn yên ổn.
+> bang cot=0.5fr,1.4fr,1.6fr dem=20 co=31 Câu | Là gì | Nhận ra nhờ
+a | Một | Yêu của mình | Nói tới tình nghĩa
+b | Hai | Sợ tiếc | Nói tới chuyện bị nhắc
+c | Ba | +Một quyết định | Có hai con số, có việc làm
+> hang
+> cau d | Câu ba | Không hề nói cảm xúc là xấu | den
+> cau e | Nó chỉ | Đặt hai con số lên trước | vang
+> /hang
+
+@canh 2 | Viết lúc còn tỉnh
+Trở lại với bộ phim. {:hoai_nghi}Làm sao để tắt lúc mười một giờ? {:nghiem_tuc}{a}Đừng quyết định vào lúc năm giây đếm ngược. {b}Hãy quyết lúc bảy giờ tối, và hẹn giờ cho tivi tự tắt. {c}Với cổ phiếu cũng vậy: viết điều kiện bán, vào ngày bạn mua. {d}Ví dụ: vượt đỉnh, mà năm phiên sau không giữ được, thì bớt một nửa. {:than_thien}{e}Người của bảy giờ tối, tỉnh táo hơn người của mười một giờ đêm rất nhiều.
+> buoc so=1 co=31 cach=13
+a | gio | Đừng quyết lúc năm giây đếm ngược | Lúc ấy cảm xúc to nhất
+b | dung | Quyết từ bảy giờ tối | Hẹn giờ cho tivi tự tắt
+c | viet | Viết điều kiện bán, vào ngày mua | Trước khi có lãi, có lỗ | vang
+||
+> cau d | Ví dụ một điều kiện | Vượt đỉnh mà năm phiên không giữ được, thì bớt một nửa | den
+> cau e co=32 | Người của bảy giờ tối | Tỉnh táo hơn người của mười một giờ đêm | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Vì sao đang lãi lớn, mà lại khó bán? {a}A, vì thiếu kiến thức về nến. {b}B, vì phí bán quá cao. {c}C, vì cái đích cứ dời xa, và ta sợ phải tiếc. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vì sao đang lãi lớn, mà lại khó bán? | C
+a | A | Vì thiếu kiến thức về nến
+b | B | Vì phí bán quá cao
+c | C | Vì cái đích cứ dời xa, và sợ phải tiếc
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Tay biết phải bán, nhưng lòng thì đang bấm tập tiếp theo. {a}Đáp án A, có người thuộc hết các loại nến, mà vẫn thức tới một giờ sáng. {b}Còn đáp án B, {:than_thien}phí bán chưa tới nửa phần trăm. Phí tiếc, mới là đắt.
+> dap Vì sao đang lãi lớn, mà lại khó bán? | C | r
+a | A | Vì thiếu kiến thức về nến | Thuộc hết nến, vẫn thức tới một giờ
+b | B | Vì phí bán quá cao | Phí bán nhỏ, phí tiếc mới đắt
+c | C | Vì cái đích cứ dời xa, và sợ phải tiếc | Lòng đang bấm tập tiếp theo
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm trước nút bán. {a}Hiểu nhầm thứ nhất: bán giỏi, là không có cảm xúc. {b}Bán giỏi, là quyết trước khi cảm xúc tới. {c}Hiểu nhầm thứ hai: phải chọn, bán hết, hoặc giữ hết. {d}Bớt một phần, cũng là một quyết định trọn vẹn. {e}Hiểu nhầm thứ ba: giá lên sau khi bán, là mình đã sai. {f}Đó là phần bánh đã hứa để lại.
+> nham
+a | b | Bán giỏi là không có cảm xúc | Là quyết trước khi cảm xúc tới
+c | d | Bán hết, hoặc giữ hết | Bớt một phần cũng là quyết định trọn vẹn
+e | f | Giá lên sau khi bán là mình đã sai | Đó là phần đã hứa để lại
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi hẹn giờ tắt tivi. {a}Mở trang Phương pháp Wyckoff, {b}nhập mã bạn đang lãi nhiều nhất. {c}Vào tab Mức giá, xem vùng cản gần nhất, và Mức vô hiệu. {d}Từ giá hôm nay, tính phần có thể được, và phần có thể mất. {:nghiem_tuc}{e}Viết một điều kiện bán, ngay lúc này, khi chưa có chuyện gì xảy ra.
+> app
+a | Phương pháp Wyckoff
+b | Mã đang lãi nhiều nhất
+c | Tab Mức giá
+> hang
+> ghi d | Hai con số | can | den
+d | 1 | Phần có thể được
+d | 2 | Phần có thể mất
+> cau e | Viết một điều kiện bán | Ngay khi chưa có chuyện gì xảy ra | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ bộ phim lúc nửa đêm. {a}Thứ nhất, càng lãi, cái đích càng dời xa. {b}Thứ hai, đừng cố thắng cảm xúc, hãy đổi câu hỏi. {c}Thứ ba, viết điều kiện bán lúc còn tỉnh, tức là ngày bạn mua.
+> cot
+a | dich | Đích tự dời xa | Càng lãi, càng muốn thêm
+b | hoi | Đổi câu hỏi | Đừng cố thắng cảm xúc
+c | viet | Viết lúc còn tỉnh | Vào ngày bạn mua
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn viết cho người của mười một giờ đêm. {a}Chọn hai mã đang có lãi. {b}Mỗi mã, viết một điều kiện bán bớt. {c}Viết thêm: bớt bao nhiêu phần. {d}Ký tên, ghi ngày, chụp lại. {e}Tab Mức giá trên app giúp bạn chọn con số. Bài sau, cả khu phố cùng thức: {f}cơn sốt bắt đầu ra sao, và tắt thế nào? {:vui}Hẹn gặp bạn ở bài 6.20.
+> viec Thư gửi người của mười một giờ đêm
+a | Hai mã | Đang có lãi
+b | Điều kiện | Thấy gì thì bán bớt?
+c | Bao nhiêu | Bớt mấy phần?
+d | Ký tên | Ghi ngày, chụp lại
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, tab Mức giá
+> ghi f | Bài sau · 6.20 | sach
+f | ? | Cơn sốt bắt đầu, và tắt thế nào?
+> luuy f

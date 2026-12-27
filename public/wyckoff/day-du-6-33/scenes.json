@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-33",
+ "title": "Khi nào phân phối thất bại?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Cơn bão rẽ hướng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Giả thuyết, và kết quả",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Một vùng giống hệt phân phối",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bốn dấu của một giả thuyết hỏng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Bão rẽ hướng, trên biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Bảo vệ tiền, đừng bảo vệ ý kiến",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Đúng cách, mà khác kết quả",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Giữ, sửa, hay gạch?",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Ba tình huống, ba con số",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Viết sẵn điều kiện gỡ biển báo bão",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

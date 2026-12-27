@@ -1,0 +1,197 @@
+@bai 6.23 | Secondary Test ở đỉnh
+
+@canh 0 | Cú nhảy cao thứ hai
+Ở sân trường, có cuộc thi nhảy cao. {a}Lần đầu, một bạn vượt qua xà một mét rưỡi, cả sân reo lên. {b}Nghỉ mười phút, thầy bảo: nhảy lại, vẫn một mét rưỡi. {:hoai_nghi}Sao phải nhảy lại, qua rồi mà? {:nghiem_tuc}{c}Vì lần đầu có khi nhờ hứng, nhờ tiếng reo. {d}Lần hai, mới lộ ra còn bao nhiêu sức. {:than_thien}{e}Secondary Test, viết tắt ST, là cú nhảy lại ấy, ở đúng mức xà cũ.
+> buoc co=32 cach=13
+a | tang | Lần đầu, qua xà 1 mét rưỡi | Cả sân reo lên
+b | lap | Nghỉ mười phút, nhảy lại | Vẫn đúng mức xà ấy | den
+> hang
+> cau c | Lần đầu | Có khi nhờ hứng, nhờ tiếng reo | den
+> cau d | Lần hai | Mới lộ ra còn bao nhiêu sức | den
+> /hang
+> cau e co=36 | Secondary Test, ST | Cú nhảy lại, ở đúng mức xà cũ | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Dấu chân thứ ba, giá quay lại thăm đỉnh cũ. {a}Bạn sẽ thấy, lần này ta đo sức người mua, chứ không đo giá. {b}Bạn sẽ gặp ba kiểu nhảy lại: qua xà, chạm xà, và không tới xà. {c}Và mức tin cậy, vì sao nhảy lên 60. {:than_thien}Đây là {d}bài ba của phần năm.
+> cot cao=310
+a | can | Đo sức người mua | Không đo giá
+b | soi | Ba kiểu nhảy lại | Qua, chạm, và không tới | den
+c | tin | Tin cậy lên 60 | Vì sao?
+> dai d
+
+@canh 1 | Vì sao cần lần thứ hai
+Tới giờ, ta mới có gì? {a}Một phiên cao trào, có thể chỉ vì một tin bất ngờ. {b}Một cú lùi, có thể chỉ vì vài người chốt lời. {:nghiem_tuc}{c}Hai mẩu ấy, mới là hai mẩu của cùng một tuần. {d}Muốn chắc hơn, phải có mẩu của một tuần khác, lúc không còn ai reo hò. {:than_thien}{e}Buổi hẹn hò đầu tiên, ai cũng chải tóc. Buổi thứ hai, ta mới bắt đầu biết nhau.
+> hang
+> ghi a | Phiên cao trào | nhiet | den
+a | ? | Chỉ vì một tin bất ngờ?
+> ghi b | Cú lùi | giam | den
+b | ? | Chỉ vì vài người chốt lời?
+> /hang
+> hang
+> cau c | Hai mẩu ấy | Là của cùng một tuần | den
+> cau d | Cần thêm | Mẩu của tuần khác, lúc không ai reo hò | den
+> /hang
+> cau e co=36 | Buổi hẹn đầu, ai cũng chải tóc | Buổi thứ hai, mới bắt đầu biết nhau | vang
+
+@canh 1 | Cú nhảy lại trên biểu đồ
+Xem cổ phiếu của chương. {a}Mười lăm phiên sau cao trào, giá trở lại, {b}đóng cửa ở 49,1, chỉ kém đỉnh cũ một chút. {:vui}Nhìn giá, thì đẹp lắm. {:nghiem_tuc}{c}Nhìn xuống dưới: 3 triệu 8 cổ phiếu, {d}so với hơn 17 triệu, ở phiên cao trào. {e}Chưa tới một phần tư. {:than_thien}{f}Người nhảy vẫn lên gần tới xà. Nhưng khán đài, thì đã về gần hết.
+> nen phanPhoi hien=ar den=st+8
+a | chay | st | 1.1
+a | muc | 50 | đỉnh cao trào | den | duoi
+b | nhan | st | 52.2 | 49,1 | xanh
+c | nhan | st | vol | 3,8 triệu | den | 12 | -6
+d | nhan | bc | vol | hơn 17 triệu | do | -34 | -6
+||
+> ghi b | Hai con số | dulieu
+b | ✓ | Giá: gần tới đỉnh cũ
+e | ✕ | Khối lượng: chưa tới một phần tư
+> cau f co=34 | Vẫn nhảy gần tới xà | Nhưng khán đài đã về gần hết | vang
+
+@canh 1 | Đo người mua, đừng đo giá
+Đây là câu nên nhớ nhất hôm nay. {a}Nhiều người nghĩ, Secondary Test là xem giá có vượt đỉnh không. {:nghiem_tuc}{b}Đúng hơn, nó xem, ở mức giá cao ấy, còn bao nhiêu người chịu mua. {c}Giá là cái xà. Người mua, là đôi chân. {d}Xà ở nguyên một chỗ, chân thì mỏi dần. {:than_thien}Ở chương năm, ta đo người bán, dưới đáy. {e}Ở đây, ta đo người mua, trên đỉnh. Cùng một cái cân, đặt ngược đầu.
+> hang
+> ghi a | Hay nghĩ là | nguoi | do
+a | ✕ | Xem giá có vượt đỉnh không
+> ghi b | Đúng hơn | nhom
+b | ✓ | Xem ở giá cao, còn bao nhiêu người mua
+> /hang
+> hang
+> cau c | Giá là cái xà | Người mua là đôi chân | den
+> cau d | Xà ở nguyên một chỗ | Chân thì mỏi dần | den
+> /hang
+> cau e | Chương năm đo người bán ở đáy | Ở đây đo người mua ở đỉnh | vang
+
+@canh 1 | Kiểu một: qua xà thật
+Kiểu nhảy lại thứ nhất. {a}Cổ phiếu này có cao trào ở 60, {b}lùi về 55. {c}Quay lại, vượt luôn, đóng cửa 61,2, khối lượng gần bằng phiên cao trào. {d}Rồi lên tới 70. {:nghiem_tuc}{e}Chân còn khỏe, người reo còn đông. Giả thuyết phân phối, hạ xuống. {:than_thien}{f}Ở bài 6.14, ta đã gặp mã này. Nhắc lại, để đừng quên nó có thật.
+> nen stVuot hien=bc den=cuoi+2
+a | muc | 60 | cao trào ở 60 | den | duoi
+b | chay | ar | 0.6
+c | chay | qua | 0.9
+c | nhan | qua+4 | 54 | đóng cửa 61,2 | xanh
+d | chay | cuoi | 1
+d | nhan | cuoi-1 | 74 | tới 70 | xanh | -30
+||
+> ghi e | Kiểu một | tang
+e | ✓ | Chân còn khỏe, người reo còn đông
+e | → | Hạ giả thuyết phân phối xuống
+> cau f co=32 | Đã gặp ở bài 6.14 | Nhắc lại, để đừng quên nó có thật | vang
+
+@canh 1 | Kiểu ba: không tới xà
+Kiểu nhảy lại thứ ba, cho ta thấy rõ nhất. {a}Cao trào ở 80, {b}lùi về 71. {c}Quay lại, mới tới 76 đã đứng, khối lượng chưa bằng nửa mức thường ngày. {d}Rồi quay đầu, thủng 71, về 64. {:nghiem_tuc}{e}Nó báo sớm, vì người mua thôi không chịu trả giá cao nữa. {:than_thien}{f}Còn cổ phiếu của ta, ở giữa: chạm xà, mà chân đã mỏi. Loại này, phải kiên nhẫn nhất.
+> nen stYeu hien=bc den=cuoi+2
+a | muc | 80 | cao trào ở 80 | den | duoi
+b | chay | ar | 0.6
+c | chay | st | 0.8
+c | nhan | st | 78.4 | mới tới 76 | do
+d | chay | cuoi | 1.2
+d | nhan | cuoi-2 | 61.4 | về 64 | do | -20
+||
+> ghi c | Kiểu ba | giam | do
+c | • | Mới tới 76 đã đứng
+c | • | Khối lượng chưa bằng nửa thường ngày
+> cau e | Báo sớm | Người mua thôi không chịu trả giá cao | den
+> cau f co=32 | Cổ phiếu của ta ở giữa | Chạm xà, mà chân đã mỏi | vang
+
+@canh 1 | Từ 40 lên 60
+Đặt cả ba dấu chân cạnh nhau. {a}Sau cao trào, 30. {b}Sau cú lùi, 40. {c}Sau cú nhảy lại, 60. {:hoai_nghi}Vì sao lần này, nhảy hẳn hai mươi điểm? {:nghiem_tuc}{d}Vì đây là mẩu đầu tiên, tới từ một tuần khác. Và nó nói cùng một ý. {e}Phòng họp, lúc này bắt đầu bớt hàng đều tay hơn. {:than_thien}{f}Còn 40 phần trăm kia, là để dành cho chuyện mình nhầm.
+> thanh nhan=330 cao=54 Mức tin cậy, con số minh họa | 100 | a | Phần trăm
+a | Sau cao trào, BC | 30 | 30% | den
+b | Sau cú lùi, AR | 40 | 40% | den
+c | Sau cú nhảy lại, ST | 60 | 60% | do
+> hang
+> cau d | Vì sao nhảy 20 điểm? | Mẩu đầu tiên từ một tuần khác, cùng một ý | den
+> cau e | Phòng họp | Bắt đầu bớt hàng đều tay hơn | den
+> /hang
+> cau f | 40% còn lại | Để dành cho chuyện mình nhầm | vang
+
+@canh 2 | Xếp ba cú nhảy
+Bài tập. Ba cổ phiếu, cao trào đều ở mức 100, khối lượng phiên ấy là 10 triệu. {a}Cổ phiếu G: quay lại 99, khối lượng 3 triệu. {b}Cổ phiếu H: quay lại 103, khối lượng 9 triệu, đóng cửa sát mức cao. {c}Cổ phiếu I: quay lại 92, khối lượng 2 triệu, rồi quay đầu. {:hoai_nghi}{d}Mỗi mã, thuộc kiểu nào? {e}Mã nào, bạn phải kiên nhẫn chờ thêm nhất? {:nghiem_tuc}Dừng video, xếp thử nhé.
+> bang cot=0.6fr,1fr,1fr,1.2fr dem=18 co=29 Mã | Quay lại tới | Khối lượng | Đóng cửa
+a | G | 99 | 3 triệu | Gần đỉnh cũ
+b | H | 103 | 9 triệu | Sát mức cao nhất
+c | I | 92 | 2 triệu | Quay đầu đi xuống
+||
+> ghi d | Cần trả lời | hoi
+d | 1 | Mỗi mã thuộc kiểu nào?
+e | 2 | Mã nào phải kiên nhẫn nhất?
+> nghi e | Xếp thử
+
+@canh 2 | Qua, chạm, và không tới
+{a}Mã H, qua xà, người mua còn khỏe. {b}Mã I, không tới xà, người mua đã mệt. {c}Mã G, chạm xà, mà khối lượng chưa bằng một phần ba. {:nghiem_tuc}{d}G là mã khó nhất. Giá thì nói đẹp, khối lượng thì nói mệt. {e}Khi hai người bạn nói ngược nhau, đừng chọn người mình thích nghe. {:than_thien}Hãy hẹn cả hai, thêm một buổi nữa.
+> bang cot=0.5fr,1fr,1.4fr dem=20 co=31 Mã | Kiểu | Đọc là
+a | H | +Qua xà | Người mua còn khỏe
+b | I | -Không tới xà | Người mua đã mệt
+c | G | *Chạm xà | Giá đẹp, mà khối lượng mệt
+> hang
+> cau d | Mã khó nhất là G | Giá và khối lượng nói ngược nhau | den
+> cau e | Đừng chọn người mình thích nghe | Hẹn cả hai, thêm một buổi nữa | vang
+> /hang
+
+@canh 2 | Có thể nhảy lại nhiều lần
+Và một chi tiết, làm nhiều người bối rối. {a}Cú nhảy lại, không phải chỉ có một. {b}Tháng Bảy, giá thử đỉnh cũ, {c}rồi đầu tháng Chín, lại thử, hai ngày liền. {:nghiem_tuc}{d}Mỗi lần thử, ghi thêm một dòng: giá tới đâu, khối lượng bao nhiêu. {e}Khối lượng cứ mỗi lần một ít, là chân mỗi lần một mỏi. {:than_thien}Bạn không cần đặt tên cho từng lần, chỉ cần đếm.
+> nen phanPhoi hien=st+4 den=b1+14
+b | muc | 50 | đỉnh cao trào | den | duoi
+b | nhan | st | 52.4 | thử lần đầu | den
+c | chay | b1+6 | 1.4
+c | nhan | b1-4 | 42.5 | thử thêm nữa | do
+||
+> cau a | Cú nhảy lại | Không phải chỉ có một | den
+> ghi d | Mỗi lần thử, ghi một dòng | viet
+d | 1 | Giá tới đâu?
+d | 2 | Khối lượng bao nhiêu?
+> cau e co=32 | Khối lượng mỗi lần một ít | Là chân mỗi lần một mỏi | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Giá quay lại sát đỉnh cũ, mà khối lượng rất nhỏ. Điều đó gợi ý gì? {a}A, ở giá cao, người chịu mua đã ít đi. {b}B, giá sẽ vượt đỉnh ngay ngày mai. {c}C, hệ thống đếm thiếu. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Giá quay lại sát đỉnh cũ, mà khối lượng rất nhỏ. Điều đó gợi ý gì? | A
+a | A | Ở giá cao, người chịu mua đã ít đi
+b | B | Giá sẽ vượt đỉnh ngay ngày mai
+c | C | Hệ thống đếm thiếu
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Chân đã mỏi, dù xà vẫn ở đó. {b}Đáp án B, có thể vượt thật, nhưng khối lượng nhỏ, thì không phải là lý do để tin. {c}Còn đáp án C, {:than_thien}cứ khi nào biểu đồ không chiều lòng mình, là ta nghi cái máy trước tiên.
+> dap Giá quay lại sát đỉnh cũ, mà khối lượng rất nhỏ. Điều đó gợi ý gì? | A | r
+a | A | Ở giá cao, người chịu mua đã ít đi | Chân đã mỏi, dù xà vẫn ở đó
+b | B | Giá sẽ vượt đỉnh ngay ngày mai | Khối lượng nhỏ, chưa phải lý do để tin
+c | C | Hệ thống đếm thiếu | Không chiều lòng mình, là nghi cái máy
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm bên cây xà. {a}Hiểu nhầm thứ nhất: giá về lại đỉnh, là khỏe. {b}Phải hỏi, có bao nhiêu người cùng về. {c}Hiểu nhầm thứ hai: ST đẹp, là đủ để kết luận. {d}Mới 60, còn hai bài kiểm tra nữa. {e}Hiểu nhầm thứ ba: phải đúng bằng đỉnh cũ mới tính. {f}Kém một chút, hơn một chút, đều được. Ta đo sức, không đo mi li mét.
+> nham
+a | b | Giá về lại đỉnh là khỏe | Có bao nhiêu người cùng về?
+c | d | ST đẹp là đủ để kết luận | Mới 60, còn hai bài kiểm tra nữa
+e | f | Phải đúng bằng đỉnh cũ mới tính | Ta đo sức, không đo mi li mét
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đứng cạnh cây xà. {a}Mở trang Phương pháp Wyckoff, {b}nhập mã bạn đang theo từ bài 6.21. {c}Bật lớp Khối lượng và lớp VSA. {d}Tìm lần giá quay lại gần đỉnh cũ. {e}Có chấm Cạn cầu ở đó không? {:nghiem_tuc}{f}Có thì ghi một dòng, không có thì cũng ghi một dòng.
+> app
+a | Phương pháp Wyckoff
+b | Mã ở bài 6.21
+c | Lớp VSA
+> hang
+> ghi d | Ở gần đỉnh cũ | soi | den
+d | 1 | Khối lượng so với phiên cao trào?
+e | 2 | Có chấm Cạn cầu không?
+> cau f | Có, hay không có | Cũng ghi một dòng | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ sân nhảy cao. {a}Thứ nhất, ST đo sức người mua, ở mức giá cũ. {b}Thứ hai, có ba kiểu: qua xà, chạm xà, không tới xà. {c}Thứ ba, giá và khối lượng nói ngược nhau, thì hẹn thêm một buổi.
+> cot
+a | can | Đo sức người mua | Ở mức giá cũ
+b | soi | Ba kiểu nhảy lại | Qua, chạm, không tới
+c | gio | Nói ngược nhau | Thì hẹn thêm một buổi
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn làm trọng tài. {a}Lấy một mã đã có cao trào mua. {b}Đánh dấu mọi lần giá trở lại gần đỉnh. {c}Ghi khối lượng từng lần, so với phiên cao trào. {d}Xếp vào ba kiểu. {e}Lớp VSA trên app giúp bạn soi thêm. Bài sau, có bạn không nhảy nữa, mà kiễng chân nhìn qua tường: {f}nhìn thấy gì ở bên kia? {:vui}Hẹn gặp bạn ở bài 6.24.
+> viec Làm trọng tài
+a | Một mã | Đã có cao trào mua
+b | Đánh dấu | Mọi lần giá về gần đỉnh
+c | Khối lượng | So với phiên cao trào
+d | Xếp | Qua, chạm, hay không tới?
+||
+> ghi e | Trên app Paper2Pro | soi | den
+e | → | Phương pháp Wyckoff, lớp VSA
+> ghi f | Bài sau · 6.24 | sach
+f | ? | Kiễng chân nhìn qua tường, thấy gì?
+> luuy f

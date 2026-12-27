@@ -1,0 +1,191 @@
+@bai 6.6 | Tổng quan Investment Campaign
+
+@canh 0 | Máy bay hạ cánh từ lúc nào?
+Bạn đang ngồi trên máy bay. {:hoai_nghi}Theo bạn, máy bay bắt đầu hạ cánh từ lúc nào? {a}Nhiều người nói: lúc bánh xe chạm đường băng. {:nghiem_tuc}{b}Thật ra, từ lúc còn cách sân bay cả trăm cây số. {c}Phi công giảm ga, hạ dần độ cao, kiểm tra từng thứ một. {:than_thien}Còn hành khách thì vẫn đang ngủ, hoặc đang ăn nốt cái bánh. {d}Cú chạm đất, chỉ là phần cuối cùng.
+> buoc co=32 cach=13
+b | dich | Cách sân bay trăm cây số | Bắt đầu tính đường xuống
+c | giam | Giảm ga, hạ dần độ cao | Kiểm tra từng thứ một | vang
+d | co | Bánh xe chạm đường băng | Chỉ là phần cuối cùng | den
+> cau a co=36 | Hành khách tưởng | Hạ cánh là lúc bánh xe chạm đất | den
+
+@canh 0 | Bài này học gì | nghi=0.8
+Phần một, ta hỏi vì sao phải bán. Từ hôm nay, ta vẽ bản đồ của cả chuyến hạ cánh. {a}Bạn sẽ thấy năm giai đoạn, từ Phase A tới Phase E. {b}Bạn sẽ biết, mỗi giai đoạn để giải bài toán nào. {c}Và bạn sẽ thấy, chương này soi gương với chương năm ra sao. {:than_thien}Đây là {d}bài đầu của phần hai.
+> cot cao=310
+a | lich | Năm giai đoạn | Từ Phase A tới Phase E
+b | hoi | Năm bài toán | Mỗi giai đoạn một việc | den
+c | lap | Soi gương | Với tích lũy ở chương năm
+> dai d
+
+@canh 1 | Hai nửa của một chiến dịch
+Nhìn lại cả vòng đời một cổ phiếu. {a}Nửa đầu: tiền thành hàng, ở vùng thấp này. {b}Nửa sau: hàng thành tiền, ở vùng cao kia. {c}Ở giữa là đoạn giá trị lớn lên. {:nghiem_tuc}{d}Hai nửa không tách rời nhau được. {:than_thien}Học mỗi nửa đầu, thì giống người chỉ học cất cánh. {:lo_lang}{e}Cất cánh rất giỏi, và trên máy bay, không ai dám hỏi câu tiếp theo.
+> nen vongDoi hien=0 den=cuoi+1
+a | chay | tl1 | 1
+a | vung | 20 | 24
+a | nhan | tl0+10 | 27 | tiền thành hàng | den
+c | chay | dinh | 1
+c | nhan | tl1+20 | 28 | giá trị lớn lên | den
+b | chay | cuoi | 1.4
+b | nhan | pp0+9 | 53 | hàng thành tiền | vang
+||
+> cau d | Hai nửa | Không tách rời nhau được | den
+> cau e co=34 | Chỉ học nửa đầu | Giống phi công chỉ học cất cánh | vang
+
+@canh 1 | Năm giai đoạn, năm việc
+Đây là bản đồ. {a}Phase A, dừng đà tăng: người mua còn khỏe không? {b}Phase B, giao hàng: dài nhất, giao từng lớp. {c}Phase C, thử lần cuối: vượt lên trên, xem còn ai mua theo. {d}Phase D, chuẩn bị rời: hàng gần hết, không đỡ giá nữa. {e}Phase E, rời vùng: giá đi xuống, còn họ thì đã đi rồi. {:than_thien}Chưa cần thuộc đâu, {:nghiem_tuc}năm bài tới, ta mổ từng giai đoạn một.
+> bang cot=0.7fr,1.3fr,1.8fr dem=16 co=30 Phase | Việc phải làm | Câu hỏi trong đầu
+a | A | Dừng đà tăng | Người mua còn khỏe không?
+b | B | Giao hàng | Hôm nay chợ ăn được bao nhiêu?
+c | C | Thử lần cuối | Vượt lên trên, còn ai mua theo?
+d | D | Chuẩn bị rời | Hàng còn bao nhiêu trong kho?
+e | E | Rời vùng | Tiền này, đi đâu tiếp?
+
+@canh 1 | Năm giai đoạn, trên một biểu đồ
+Và đây là cổ phiếu sẽ đi cùng ta suốt chương. {a}Phase A, đà tăng dừng lại, giá chạm 50 rồi lùi. {b}Phase B, hơn ba tháng đi ngang, từ 45 tới 50. {c}Phase C, ló lên 52, rồi quay về. {d}Phase D, thủng 45, hồi lên không nổi. {e}Phase E, đi xuống dưới 33. {:than_thien}Quen không? {:vui}{f}Chính là cổ phiếu ở chương năm, mua quanh 22, giờ tới lượt nó ra khỏi kho.
+> nen phanPhoi hien=truoc-10 den=cuoi+3
+a | chay | st | 0.9
+a | nhan | ar | 42 | A | den
+b | vung | 45 | 50
+b | chay | hetB | 1.3
+b | nhan | b1 | 42 | B | den
+c | chay | test | 0.7
+c | nhan | utad | 54.6 | C | den
+d | chay | hetD | 0.8
+d | nhan | sow+4 | 40.4 | D | den | -30
+e | chay | cuoi | 0.9
+e | nhan | e1 | 34.6 | E | den | -30
+||
+> ghi a | Từ 50 xuống 33 | nen
+a | A | Đà tăng dừng lại
+b | B | Đi ngang 45 tới 50
+c | C | Ló lên 52, quay về
+d | D | Thủng 45
+e | E | Rời vùng, đi xuống
+> cau f | Cổ phiếu của chương năm | Giờ tới lượt nó ra khỏi kho | vang
+
+@canh 1 | Soi gương với chương năm
+Bạn thử đặt hai chương cạnh nhau. {a}Tích lũy: dừng đà giảm. Phân phối: dừng đà tăng. {b}Một bên gom hàng, một bên giao hàng. {c}Một bên thử người bán, một bên thử người mua. {d}Một bên cần người bán, một bên cần người mua. {:nghiem_tuc}{e}Nhưng gương này hơi méo một chút: {f}lúc gom, họ chờ được. Lúc giao, chợ tan là hết. {:than_thien}Nên phân phối thường gấp gáp hơn, và lộn xộn hơn.
+> bang cot=1fr,1fr dem=20 co=31 Tích lũy, chương năm | Phân phối, chương sáu
+a | Dừng đà giảm | Dừng đà tăng
+b | Gom hàng | Giao hàng
+c | Thử người bán | Thử người mua
+d | Cần người bán | Cần người mua
+> hang
+> cau e | Gương này | Hơi méo một chút | den
+> cau f | Lúc gom thì chờ được | Lúc giao, chợ tan là hết | vang
+> /hang
+
+@canh 1 | Khung suy nghĩ không đổi
+Một tin vui: {a}cách suy nghĩ thì vẫn y như cũ. {b}Quan sát, rồi bằng chứng, rồi giả thuyết, rồi mức tin cậy, cuối cùng mới tới tiền. {:nghiem_tuc}Chỉ có một ô thay chữ. {c}Ở chương năm, giả thuyết là: có vẻ đang tích lũy. {d}Ở chương sáu, giả thuyết là: có vẻ đang phân phối. {:than_thien}{e}Học được cái khung rồi, thì chương mới chỉ là thay một ô.
+> chuoi
+b | Quan sát
+b | Bằng chứng
+b | Giả thuyết
+b | Mức tin cậy
+b | Tiền
+> cau a | Tin vui | Cách suy nghĩ vẫn y như cũ | den
+> hang
+> cau c | Chương năm | Có vẻ đang tích lũy | den
+> cau d | Chương sáu | Có vẻ đang phân phối | vang
+> /hang
+> cau e | Học được cái khung | Thì chương mới chỉ là thay một ô | den
+
+@canh 1 | Bán có kế hoạch, không phải vì sợ
+Còn một điều, phải nói cho rõ. {a}Người bán lớn trong bản đồ này, không bán vì sợ. {b}Họ bán, vì phần thưởng còn lại đã mỏng, {c}vì rủi ro đã dày, {d}hoặc vì có chỗ khác tốt hơn. {:nghiem_tuc}Ba lý do này, đều viết ra giấy được. {:than_thien}{e}Còn nỗi sợ thì khó viết lắm, nó chỉ biết bấm nút.
+> hang
+> ghi b | Viết ra giấy được | viet
+b | 1 | Phần thưởng còn lại đã mỏng
+c | 2 | Rủi ro đã dày
+d | 3 | Có chỗ khác tốt hơn
+> ghi e | Khó viết ra giấy | tim | do
+e | • | Nỗi sợ, chỉ biết bấm nút
+> /hang
+> cau a co=36 | Người bán lớn trong bản đồ này | Không bán vì sợ | vang
+
+@canh 2 | Xếp năm câu vào năm chỗ
+Bài tập làm quen. Tôi đọc năm câu, bạn xếp vào năm Phase. {a}Câu một: hàng còn 5 phần trăm, thôi không đỡ giá nữa. {b}Câu hai: khối lượng hôm qua to bất thường, để ý xem sao. {c}Câu ba: tuần này bán được ba triệu, giá vẫn đứng yên. {d}Câu bốn: tiền về đủ rồi, tìm mã khác thôi. {e}Câu năm: giá vượt đỉnh rồi, xem có ai mua theo không. {:nghiem_tuc}Dừng video, viết A, B, C, D, E bên cạnh nhé.
+> ghi a co=28 | Năm câu nói | noi | den
+a | 1 | Hàng còn 5%, thôi không đỡ giá nữa
+b | 2 | Khối lượng hôm qua to bất thường
+c | 3 | Bán được 3 triệu, giá vẫn đứng yên
+d | 4 | Tiền về đủ rồi, tìm mã khác thôi
+e | 5 | Vượt đỉnh rồi, xem có ai mua theo không
+||
+> cau a | Mỗi câu | Thuộc về Phase nào? | vang
+> nghi e | Viết A, B, C, D, E
+
+@canh 2 | Năm câu, năm chỗ
+{a}Câu hai là Phase A: mới chỉ để ý thôi. {b}Câu ba là Phase B: đang giao hàng, và kiểm xem chợ còn ăn không. {c}Câu năm là Phase C: thử người mua lần cuối. {d}Câu một là Phase D: gần xong, không cần đỡ giá. {e}Câu bốn là Phase E: đầu óc đã ở chỗ khác rồi. {:vui}Đúng cả năm thì tuyệt. {:nghiem_tuc}{f}Bạn để ý không, ta vừa xếp được cả năm, mà chưa nhìn cây nến nào.
+> bang cot=0.6fr,2fr,1.4fr dem=16 co=29 Phase | Câu nói | Đang làm gì
+a | A | Khối lượng to bất thường | Mới để ý
+b | B | Bán 3 triệu, giá đứng yên | Đang giao hàng
+c | C | Có ai mua theo không? | Thử lần cuối
+d | D | Thôi không đỡ giá nữa | Gần xong
+e | E | Tìm mã khác thôi | Đã ở chỗ khác
+> cau f | Xếp được cả năm câu | Mà chưa nhìn cây nến nào | vang
+
+@canh 2 | Bản đồ này không phải lịch tàu
+Trước khi đi tiếp, một lời dặn. {a}Bản đồ năm giai đoạn, không phải là lịch tàu chạy. {b}Có vùng thiếu Phase C, đi thẳng từ B sang D. {c}Có vùng đang giống phân phối, thì người mua quay lại, và giá lên tiếp. {:nghiem_tuc}{d}Ta dùng bản đồ để biết mình cần tìm gì, không dùng để đoán chắc trạm kế tiếp. {:than_thien}{e}Phi công nào cũng thuộc quy trình hạ cánh, và cũng thuộc luôn quy trình bay vòng lại.
+> hang
+> ghi b | Đời thật có thể | canh | do
+b | • | Thiếu Phase C, đi thẳng từ B sang D
+c | • | Người mua quay lại, giá lên tiếp
+> ghi a | Bản đồ | laban
+a | ✕ | Không phải lịch tàu chạy
+d | ✓ | Để biết mình cần tìm gì
+> /hang
+> cau e co=36 | Phi công nào cũng thuộc cả hai | Quy trình hạ cánh, và quy trình bay vòng lại | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Trong phân phối, câu hỏi trung tâm của người bán lớn là gì? {a}A, còn đủ người mua không? {b}B, đỉnh ở đâu? {c}C, làm sao để giá giảm nhanh? {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trong phân phối, câu hỏi trung tâm của người bán lớn là gì? | A
+a | A | Còn đủ người mua không?
+b | B | Đỉnh ở đâu?
+c | C | Làm sao để giá giảm nhanh?
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Có người mua, thì hàng mới thành tiền. {b}Đáp án B, họ không biết, và cũng thôi không hỏi. {c}Còn đáp án C, {:than_thien}đó là câu của người muốn máy bay xuống đất thật nhanh. Đi chuyến ấy, xin mời bạn đi trước.
+> dap Trong phân phối, câu hỏi trung tâm của người bán lớn là gì? | A | r
+a | A | Còn đủ người mua không? | Có người mua, hàng mới thành tiền
+b | B | Đỉnh ở đâu? | Họ không biết, và thôi không hỏi
+c | C | Làm sao để giá giảm nhanh? | Muốn máy bay xuống đất thật nhanh?
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm khi nhìn bản đồ. {a}Hiểu nhầm thứ nhất: phân phối là một ngày trên đỉnh. {b}Nó là cả một chuyến hạ cánh, có thể dài nhiều tháng. {c}Hiểu nhầm thứ hai: vùng nào cũng đủ A, B, C, D, E. {d}Thiếu một chặng là chuyện thường. {e}Hiểu nhầm thứ ba: học thuộc năm chữ cái, là đọc được. {f}Phải nhớ câu hỏi đi kèm mỗi chữ, chữ cái chỉ là nhãn dán.
+> nham
+a | b | Phân phối là một ngày trên đỉnh | Là cả một chuyến hạ cánh nhiều tháng
+c | d | Vùng nào cũng đủ A tới E | Thiếu một chặng là chuyện thường
+e | f | Thuộc năm chữ cái là đọc được | Nhớ câu hỏi đi kèm mỗi chữ
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi xem bản đồ thật. {a}Mở trang Toàn cảnh Wyckoff, {b}xem Bản đồ chu kỳ, {c}tìm vùng Phân phối. {d}Đếm xem hôm nay có bao nhiêu mã ở đó, {e}so với số mã ở vùng Tích lũy. {:hoai_nghi}{f}Bên nào đông hơn? {:nghiem_tuc}Đây là ảnh chụp của hôm nay thôi, tuần sau đếm lại, bạn sẽ thấy nó dịch chuyển.
+> app
+a | Toàn cảnh Wyckoff
+b | Bản đồ chu kỳ
+c | Vùng Phân phối
+> hang
+> ghi d | Đếm hai con số | so | den
+d | 1 | Số mã ở vùng Phân phối
+e | 2 | Số mã ở vùng Tích lũy
+> cau f | Bên nào đông hơn? | Tuần sau đếm lại nhé | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều trước khi máy bay hạ độ cao. {a}Thứ nhất, một chiến dịch có hai nửa, và nửa sau biến hàng thành tiền. {b}Thứ hai, năm giai đoạn là năm bài toán, với câu hỏi chung: còn người mua không? {c}Thứ ba, khung suy nghĩ giữ nguyên, chỉ giả thuyết là thay đổi.
+> cot
+a | xua | Hai nửa | Nửa sau biến hàng thành tiền
+b | hoi | Năm bài toán | Còn người mua không?
+c | laban | Khung cũ | Chỉ thay giả thuyết
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành nhẹ thôi. {a}Lấy tờ giấy, gấp đôi lại. {b}Bên trái, viết năm giai đoạn của tích lũy. {c}Bên phải, viết năm giai đoạn của phân phối. {d}Dưới mỗi dòng, ghi một câu hỏi. {e}Cần nhìn mẫu thật, thì mở app. Bài sau, máy bay bắt đầu giảm ga: {f}đà tăng dừng lại, trông thế nào? {:vui}Hẹn gặp bạn ở bài 6.7.
+> viec Tờ giấy gấp đôi
+a | Một tờ giấy | Gấp đôi lại
+b | Bên trái | Năm giai đoạn của tích lũy
+c | Bên phải | Năm giai đoạn của phân phối
+d | Dưới mỗi dòng | Một câu hỏi
+||
+> ghi e | Trên app Paper2Pro | laban | den
+e | → | Toàn cảnh Wyckoff, Bản đồ chu kỳ
+> ghi f | Bài sau · 6.7 | sach
+f | ? | Đà tăng dừng lại, trông thế nào?
+> luuy f

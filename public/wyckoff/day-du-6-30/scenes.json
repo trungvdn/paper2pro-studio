@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-30",
+ "title": "Hypothesis, ba lời giải thích",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Ai ăn mất miếng bánh?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Một vùng, ba lời giải thích",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Mỗi giả thuyết, một lời hứa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Ai đã giữ lời?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Lời giải thích, không phải lời tiên tri",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Đi tìm chỗ mình sai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Đừng yêu giả thuyết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Viết ba giả thuyết",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Ba dòng, ba lời hứa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Hỏi, khi cả ba đều có vẻ đúng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

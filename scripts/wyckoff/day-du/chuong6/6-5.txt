@@ -1,0 +1,179 @@
+@bai 6.5 | Khi nào Distribution bắt đầu?
+
+@canh 0 | Đĩa thứ năm ở tiệc buffet
+Bạn đi ăn buffet. {a}Đĩa đầu tiên, ngon tuyệt. {b}Đĩa thứ hai, vẫn ngon. {c}Đĩa thứ tư, ăn vì tiếc tiền vé. {:lo_lang}{d}Đĩa thứ năm, thứ bạn nhận về nhiều nhất, là cái bụng đau. {:hoai_nghi}Món ăn có dở đi không? {:nghiem_tuc}Không. {e}Chỉ là phần thưởng mỗi đĩa nhỏ dần, còn rủi ro thì lớn dần. Người khôn đứng dậy, khi món vẫn còn ngon.
+> binh cao=330
+a | 95 | Đĩa một | Ngon tuyệt | xanh
+b | 70 | Đĩa hai | Vẫn ngon | xanh
+c | 25 | Đĩa bốn | Ăn vì tiếc tiền vé | vang
+d | 6 | Đĩa năm | Bụng bắt đầu đau | do
+> cau e co=36 | Phần thưởng nhỏ dần, rủi ro lớn dần | Người khôn đứng dậy khi món vẫn còn ngon | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Khi nào, thì người lớn bắt đầu bán? Câu này, ai học Wyckoff cũng từng hỏi. {a}Bạn sẽ thấy, họ không trả lời bằng chữ đỉnh. {b}Họ nhìn ba thứ: phần thưởng còn lại, rủi ro, và chỗ khác tốt hơn. {c}Và họ bớt từng phần, chứ hiếm khi bán hết một lần. {:than_thien}Đây là {d}bài cuối của phần một.
+> cot cao=310
+a | rui | Không có chữ đỉnh | Vì không ai biết đỉnh
+b | can | Ba thứ để cân | Thưởng, rủi ro, chỗ khác | den
+c | lop | Bớt từng phần | Hiếm khi bán hết một lần
+> dai d
+
+@canh 1 | Không ai biết đỉnh
+Nói thẳng một điều trước đã. {a}Người mua lớn, không biết đỉnh ở đâu. {b}Cũng như lúc gom hàng, họ đã không biết đáy. {:nghiem_tuc}{c}Trên biểu đồ này, đứng ở đây, mọi thứ vẫn đang đi lên. {d}Đỉnh chỉ hiện ra, khi ta kéo biểu đồ sang phải. {:than_thien}Còn đời thật, thì không ai kéo trước được. {e}Nên họ đổi câu hỏi. Không hỏi, đây là đỉnh chưa. Mà hỏi: phần còn lại, có đáng nữa không?
+> nen phanPhoi hien=truoc-2 den=hetD
+c | nhan | truoc-2 | 51.5 | bạn đứng ở đây | den
+d | chay | hetD | 2.2
+d | nhan | utad-14 | 54.6 | đỉnh, chỉ thấy sau | do
+||
+> ghi a | Họ không biết | hoi | do
+a | ✕ | Đỉnh ở đâu
+b | ✕ | Cũng như đã không biết đáy
+> cau e | Câu hỏi thay thế | Phần còn lại, có đáng nữa không? | vang
+
+@canh 1 | Phần thưởng đã mỏng đi
+Thứ nhất họ nhìn, là phần thưởng còn lại, {a}Expected Return, lợi nhuận kỳ vọng. {b}Lúc bắt đầu gom, họ ước tính, cổ phiếu có thể tăng 250 phần trăm. {c}Hai năm sau, nó đã tăng được 220. {:hoai_nghi}Còn lại bao nhiêu? {:nghiem_tuc}{d}Phần còn lại, mỏng như lát chanh. {:than_thien}Số lãi thì đẹp chưa từng thấy, {e}mà lý do để ở lại, thì yếu chưa từng thấy.
+> cau a | Expected Return | Lợi nhuận kỳ vọng, phần thưởng còn lại | den
+> thanh nhan=330 cao=62 Phần trăm so với giá vốn | 270 | b
+b | Ước tính ban đầu | 250 | 250% | den
+c | Đã đi được | 220 | 220%
+d | Còn lại | 30 | Rất mỏng | do
+> cau e co=36 | Số lãi đẹp chưa từng thấy | Lý do để ở lại, thì yếu chưa từng thấy | vang
+
+@canh 1 | Rủi ro thì dày lên
+Thứ hai, là rủi ro. {a}Giá càng cao, người ta kỳ vọng vào công ty càng nhiều. {b}Kỳ vọng càng nhiều, thì một tin chỉ hơi kém, cũng đủ làm thất vọng. {c}Thêm nữa, người mới mua, phần đông mua bằng cảm xúc. {:nghiem_tuc}{d}Cổ phiếu vẫn là cổ phiếu ấy, nhưng đất dưới chân nó đã mềm hơn. {:than_thien}{e}Đĩa thứ năm không độc, chỉ là bụng mình đã đầy.
+> buoc co=32 cach=13
+a | tang | Giá cao, kỳ vọng cao | Ai cũng chờ điều tuyệt vời
+b | canh | Tin hơi kém cũng đủ thất vọng | Không cần tin xấu | vang
+c | tim | Người mới mua bằng cảm xúc | Dễ vào, dễ chạy | do
+> hang
+> cau d | Vẫn cổ phiếu ấy | Đất dưới chân đã mềm hơn | den
+> cau e | Đĩa thứ năm không độc | Chỉ là bụng đã đầy | vang
+> /hang
+
+@canh 1 | Mỗi nhịp lên một ngắn hơn
+Thứ ba, là dấu vết trên biểu đồ. Cổ phiếu này đang tăng rất đẹp. {a}Nhịp thứ nhất, đi được 8 nghìn đồng. {b}Nhịp thứ hai, gần 7. {c}Nhịp thứ ba, chưa tới 5, {:bat_ngo}mà khối lượng lại lớn nhất trong cả ba nhịp. {:nghiem_tuc}{d}Đẩy mạnh hơn, đi được ít hơn. {e}Một mình dấu vết này, chưa nói được gì chắc chắn. Nó chỉ nhắc: hãy nhìn kỹ hơn.
+> nen suyDa hien=0 den=cuoi+2
+a | chay | d1 | 0.9
+a | nhan | d1 | 40.6 | đi 8 | xanh
+b | chay | d2 | 0.9
+b | nhan | d2 | 45.6 | đi gần 7 | xanh
+c | chay | d3 | 0.9
+c | nhan | d3 | 48.2 | chưa tới 5 | do | -10
+||
+> cau d co=36 | Đẩy mạnh hơn | Đi được ít hơn | vang
+> cau e | Một mình nó, chưa chắc chắn | Chỉ nhắc: hãy nhìn kỹ hơn | den
+
+@canh 1 | Bớt dần, chứ không bấm một nút
+Rồi khi ba thứ ấy cùng nghiêng, họ làm gì? {:nghiem_tuc}Hiếm khi là bán hết. {m}Từ 100 phần trăm, {a}bớt xuống 90. {b}Rồi 80. {c}Rồi 65. {d}Rồi 50. {e}Đây là bớt tỷ trọng, không phải bỏ chạy. {:than_thien}Ai đang ở đĩa thứ tư, cũng làm được vậy: {f}lấy ít lại, và ăn chậm lại.
+> binh cao=330
+m | 100 | Ban đầu | Giữ đủ | den
+a | 90 | Bớt lần một | Bằng chứng còn ít | vang
+b | 80 | Bớt lần hai | Thêm một mẩu | vang
+c | 65 | Bớt lần ba | Đã rõ hơn | vang
+d | 50 | Bớt lần bốn | Còn một nửa | do
+> hang
+> cau e | Đây là bớt tỷ trọng | Không phải bỏ chạy | den
+> cau f | Ở đĩa thứ tư | Lấy ít lại, và ăn chậm lại | vang
+> /hang
+
+@canh 1 | Lúc mọi thứ đều đẹp
+Vậy phân phối, hay bắt đầu vào thời tiết nào? {a}Nhiều người đoán: khi có tin xấu. {:nghiem_tuc}{b}Thường thì ngược lại. {c}Lợi nhuận kỷ lục, báo khen, bạn bè rủ nhau mua. {d}Lúc ấy, chợ mới đủ đông để giao một kho hàng lớn. {:than_thien}Không phải cứ tin tốt là sắp giảm đâu nhé. {e}Chỉ là, tin tốt một mình, không phải lý do để thôi cân nhắc.
+> hang
+> ghi a | Nhiều người đoán | tin | do
+a | • | Có tin xấu, thì người lớn mới bán
+> ghi b | Thường thì ngược lại | nhom
+c | • | Lợi nhuận kỷ lục, báo khen
+c | • | Bạn bè rủ nhau mua
+d | ✓ | Chợ đủ đông để giao kho hàng lớn
+> /hang
+> cau e co=36 | Tin tốt không có nghĩa là sắp giảm | Nhưng cũng không phải lý do để thôi cân nhắc | vang
+
+@canh 2 | Còn đáng ở lại không?
+Bài tập này, bạn cân ba thứ. {a}Cổ phiếu K, giá đang 80, bạn mua ở 30. {b}Bạn ước tính, nếu mọi việc thuận lợi, nó lên 88. {c}Nếu kỳ vọng nguội đi, nó về 60. {d}Mỗi nhịp tăng gần đây ngắn dần, khối lượng lớn dần. {:hoai_nghi}{e}Phần thưởng và rủi ro, mỗi bên bao nhiêu phần trăm? {f}Và bạn giữ nguyên, bớt, hay bán hết? {:nghiem_tuc}Dừng video, tính rồi hãy chọn.
+> bang cot=1.2fr,1fr dem=20 co=32 Cổ phiếu K | Con số
+a | Giá đang | 80, mua ở 30
+b | Nếu thuận lợi | +Lên 88
+c | Nếu kỳ vọng nguội | -Về 60
+d | Nhịp tăng gần đây | Ngắn dần, khối lượng lớn dần
+||
+> ghi e | Cần quyết định | hoi
+e | 1 | Thưởng và rủi ro, mấy phần trăm?
+f | 2 | Giữ nguyên, bớt, hay bán hết?
+> nghi e | Tính rồi hãy chọn
+
+@canh 2 | Mười và hai mươi lăm
+{a}Phần thưởng: từ 80 lên 88, là 10 phần trăm. {b}Rủi ro: từ 80 về 60, là 25 phần trăm. {:nghiem_tuc}{c}Cái cân đã nghiêng, và dấu vết trên biểu đồ cũng nghiêng cùng phía. {d}Nên một câu trả lời hợp lý, là bớt một phần, ví dụ một phần ba. {:hoai_nghi}Sao không bán hết? {:nghiem_tuc}{e}Vì 88 và 60 đều là ước tính, và dấu vết thì mới có một. {:than_thien}Bớt trước, rồi nhìn tiếp.
+> bang cot=1fr,1fr,1fr dem=20 co=33 Phía | Từ 80 tới | Phần trăm
+a | Phần thưởng | 88 | +10%
+b | Rủi ro | 60 | -25%
+> hang
+> cau c | Cái cân đã nghiêng | Dấu vết cũng nghiêng cùng phía | den
+> cau d | Hợp lý | Bớt một phần, ví dụ một phần ba | vang
+> /hang
+> cau e | Sao không bán hết? | Con số là ước tính, dấu vết mới có một | den
+
+@canh 2 | Nếu nó vẫn lên thì sao?
+{:lo_lang}Giả sử bạn bớt một phần ba, rồi giá lên 95. {:hoai_nghi}Tiếc không? {:than_thien}{a}Có chứ, ai chẳng tiếc. {:nghiem_tuc}{b}Nhưng hai phần ba còn lại, vẫn đang lên cùng. {c}Còn giả sử giá về 60, {d}phần đã bớt, là phần không bị kéo xuống. {e}Bớt từng phần, là cách để cả hai trường hợp, bạn đều còn ngồi được ở bàn. {:than_thien}Người đứng dậy lúc no vừa, thì hôm sau vẫn thèm ăn.
+> hang
+> ghi a | Nếu giá lên 95 | tang
+a | • | Tiếc một chút
+b | ✓ | Hai phần ba vẫn lên cùng
+> ghi c | Nếu giá về 60 | giam | do
+c | • | Phần còn giữ bị kéo xuống
+d | ✓ | Phần đã bớt thì không
+> /hang
+> cau e co=36 | Bớt từng phần | Cả hai trường hợp, bạn đều còn ngồi được ở bàn | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Phân phối bắt đầu, khi nào? {a}A, khi giá chạm đỉnh. {b}B, khi công ty có tin xấu. {c}C, khi phần thưởng còn lại, không còn xứng với rủi ro. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Phân phối bắt đầu khi nào? | C
+a | A | Khi giá chạm đỉnh
+b | B | Khi công ty có tin xấu
+c | C | Khi phần thưởng còn lại không còn xứng với rủi ro
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Cái cân nghiêng, thì tay bắt đầu bớt. {b}Đáp án B thường tới sau, lúc hàng đã đi gần hết. {a}Còn đáp án A, {:than_thien}muốn dùng được, thì sáng hôm ấy, phải có ai gọi điện báo: alo, hôm nay là đỉnh nhé. Tới giờ, chưa ai nhận được cuộc gọi đó.
+> dap Phân phối bắt đầu khi nào? | C | r
+a | A | Khi giá chạm đỉnh | Chưa ai nhận được cuộc gọi báo đỉnh
+b | B | Khi công ty có tin xấu | Thường tới sau, lúc hàng đã đi gần hết
+c | C | Khi thưởng không còn xứng với rủi ro | Cái cân nghiêng, tay bắt đầu bớt
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về lúc bắt đầu. {a}Hiểu nhầm thứ nhất: giá cao quá, nên phải bán. {b}Cao hay thấp chưa đủ, phải so phần còn lại với rủi ro. {c}Hiểu nhầm thứ hai: đã bán, thì phải bán sạch. {d}Bớt mười, rồi hai mươi phần trăm, cũng là một quyết định. {e}Hiểu nhầm thứ ba: bán rồi mà giá còn lên, là bán sai. {f}Bán lúc món còn ngon, thì gần như lúc nào, cũng thấy còn người ăn tiếp.
+> nham
+a | b | Giá cao quá, nên phải bán | So phần còn lại với rủi ro
+c | d | Đã bán thì phải bán sạch | Bớt từng phần cũng là quyết định
+e | f | Bán rồi giá còn lên là bán sai | Gần như lúc nào cũng còn người ăn tiếp
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn thử cân một mã đã tăng nhiều. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã tăng mạnh nửa năm qua, {c}xem tab Mức giá. {d}Đo từ giá hôm nay, lên vùng cản gần nhất. {e}Đo từ giá hôm nay, xuống vùng đỡ gần nhất. {:hoai_nghi}{f}Bên nào dài hơn? {:nghiem_tuc}Hai đoạn ấy, là cái cân đơn giản nhất bạn có.
+> app
+a | Phương pháp Wyckoff
+b | Mã đã tăng nhiều
+c | Tab Mức giá
+> hang
+> ghi d | Đo hai đoạn | can | den
+d | 1 | Lên vùng cản gần nhất
+e | 2 | Xuống vùng đỡ gần nhất
+> cau f | Tự hỏi | Bên nào dài hơn? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ bàn tiệc buffet. {a}Thứ nhất, không ai biết đỉnh, người lớn cũng vậy. {b}Thứ hai, phân phối bắt đầu khi thưởng mỏng đi, rủi ro dày lên, hoặc có chỗ khác tốt hơn. {c}Thứ ba, bớt từng phần theo bằng chứng, và thường bớt lúc mọi thứ vẫn đẹp.
+> cot
+a | rui | Không ai biết đỉnh | Người lớn cũng vậy
+b | can | Cái cân nghiêng | Thưởng mỏng, rủi ro dày
+c | lop | Bớt từng phần | Lúc mọi thứ vẫn đẹp
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành khép lại phần một. {a}Chọn một mã đang có lãi. {b}Ghi phần thưởng còn lại, theo ước tính của bạn. {c}Ghi rủi ro, nếu bạn sai. {d}Viết trước: khi nào, mình bớt phần đầu tiên? {e}Tập trước trên app. Bài sau, ta lên máy bay: {f}hạ cánh, thật ra bắt đầu từ lúc nào? {:vui}Hẹn gặp bạn ở bài 6.6.
+> viec Cân một mã đang có lãi
+a | Một mã | Đang có lãi
+b | Phần thưởng | Còn lại bao nhiêu, theo ước tính?
+c | Rủi ro | Nếu sai, mất bao nhiêu?
+d | Viết trước | Khi nào bớt phần đầu tiên?
+||
+> ghi e | Trên app Paper2Pro | can | den
+e | → | Phương pháp Wyckoff, tab Mức giá
+> ghi f | Bài sau · 6.6 | sach
+f | ? | Hạ cánh bắt đầu từ lúc nào?
+> luuy f

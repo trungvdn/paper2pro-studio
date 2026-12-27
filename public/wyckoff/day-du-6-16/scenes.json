@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-16",
+ "title": "Tư duy trong Phase E",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Xếp lại bàn cờ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Cuộc họp không có biểu đồ cũ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Nếu bán xong, giá lại lên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bốn ô của mọi quyết định",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Vốn đi theo vòng tròn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Vòng nhỏ, quay nhiều lần",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Vội quá cũng hỏng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Chấm điểm, che kết quả",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Người lãi 30 là đáng lo nhất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Năm cuộc họp, năm câu hỏi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

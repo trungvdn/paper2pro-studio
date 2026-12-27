@@ -1,0 +1,176 @@
+@bai 6.1 | Lợi nhuận chỉ tồn tại khi bán
+
+@canh 0 | Vườn sầu riêng trĩu quả
+Một chủ vườn sầu riêng, vụ này trúng lớn. {a}Cây nào cũng trĩu quả, giá lại đang cao. {b}Người ấy nhẩm tính: vườn này, đáng giá hai tỷ. {:vui}{c}Tối đó, đã chọn xong màu xe mới. {:hoai_nghi}Bạn thấy thiếu gì không? {:nghiem_tuc}{d}Chưa hái quả nào, chưa bán quả nào. {e}Hai tỷ ấy, đang treo trên cành.
+> buoc co=32 cach=13
+a | mam | Cây nào cũng trĩu quả | Giá lại đang cao
+b | tien | Nhẩm tính: đáng giá 2 tỷ | Một phép nhân trong đầu | den
+c | xe | Chọn xong màu xe mới | Hơi sớm | do
+> hang
+> cau d | Sự thật | Chưa hái, chưa bán quả nào | den
+> cau e | Hai tỷ ấy | Đang treo trên cành | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Chào bạn, đây là bài đầu tiên của chương sáu, chương về phân phối. {:than_thien}Chương năm học cách mua. Chương này, học nửa còn lại: cách bán. {a}Bạn sẽ biết, vì sao lãi trên giấy chưa phải là lãi. {b}Vì sao một chiến dịch chỉ xong, khi tiền quay về. {c}Và vì sao, có người bán một cổ phiếu vẫn đang rất tốt. {:nghiem_tuc}{d}Chương này có bốn mươi mốt bài, ta đi từng phần một.
+> cot cao=310
+a | xu | Lãi trên giấy | Vì sao chưa phải là lãi
+b | lap | Khi nào thì xong | Khi tiền quay về | den
+c | hoi | Bán cổ phiếu tốt | Vì sao lại bán?
+> dai d
+
+@canh 1 | Từ 20 lên 40, rồi về lại 20
+Một cổ phiếu mô phỏng. {a}Bạn mua ở giá 20. {b}Vài tháng sau, nó lên 40. Tài khoản hiện: lãi 100 phần trăm. {:vui}Bạn chụp màn hình, gửi vào nhóm. {:nghiem_tuc}{c}Rồi nó đi xuống, từng bậc một, và về lại 20. {:hoai_nghi}Khoản lãi 100 phần trăm, đi đâu mất? {:nghiem_tuc}{d}Nó chẳng đi đâu cả. Nó chưa từng rời khỏi màn hình, để vào túi bạn.
+> nen khuHoi hien=mua-4 den=cuoi+2
+a | nhan | mua | 17.2 | mua 20 | den
+b | chay | dinh | 1.6
+b | nhan | dinh | 42.6 | lãi 100% | xanh
+c | chay | cuoi | 1.8
+c | nhan | cuoi | 17.2 | về lại 20 | do | -30
+||
+> ghi b | Trên màn hình | dulieu
+b | ✓ | Lãi 100%, chụp ảnh gửi nhóm
+> cau d | Khoản lãi ấy | Chưa từng rời màn hình để vào túi bạn | den
+
+@canh 1 | Hai loại lợi nhuận
+Hai loại lợi nhuận này, có tên riêng. {a}Loại một là Unrealized Profit, lợi nhuận chưa thực hiện. {b}Nó đổi theo từng phiên, lên cũng dễ, mất cũng dễ. {c}Loại hai là Realized Return, lợi nhuận đã thực hiện. {d}Bán rồi, tiền về rồi, thì giá ngày mai không lấy lại được nữa. {:nghiem_tuc}Người mua lớn, trong mô hình Composite Man, {e}chấm điểm mình bằng loại thứ hai.
+> hang
+> ghi a | Unrealized Profit, chưa thực hiện | xu | den
+b | • | Đổi theo từng phiên
+b | ✕ | Lên cũng dễ, mất cũng dễ
+> ghi c | Realized Return, đã thực hiện | tien
+d | ✓ | Bán rồi, tiền về rồi
+d | ✓ | Giá ngày mai không lấy lại được
+> /hang
+> cau e co=36 | Người mua lớn chấm điểm mình | Bằng loại thứ hai | vang
+
+@canh 1 | Vốn đi một vòng
+Nhớ lại chương bốn. Một chiến dịch, là vốn đi một vòng. {a}Tiền thành cổ phiếu. {b}Cổ phiếu tăng giá. {c}Rồi cổ phiếu thành tiền. {:hoai_nghi}Điểm cuối cùng là gì? {:nghiem_tuc}{d}Không phải giá cao hơn, mà là tiền mặt. {e}Trên cổ phiếu của chương năm, đây là đoạn gom hàng, {f}đây là đoạn giá trị lớn lên, {g}và đoạn này, mới là lúc tiền quay về. {:than_thien}Chương sáu nằm trọn ở đoạn thứ ba.
+> nen vongDoi den=cuoi+1
+e | vung | 20 | 24
+e | nhan | tl0+10 | 27 | gom hàng | den
+f | nhan | tl1+18 | 27 | giá trị lớn lên | den
+g | nhan | pp0+9 | 54 | tiền quay về | vang
+||
+> chuoi
+a | Tiền thành cổ phiếu
+b | Cổ phiếu tăng giá
+c | Lại thành tiền
+> cau d | Điểm cuối cùng | Không phải giá cao hơn, mà là tiền mặt | vang
+
+@canh 1 | Kho xe chưa bán
+Có một cách nghĩ rất giúp ích. {a}Một nhà máy làm ra mười nghìn chiếc xe. {b}Xe nằm đầy bãi, sáng bóng. {:hoai_nghi}Nhà máy đã lãi chưa? {:nghiem_tuc}{c}Chưa. Phải có người mua, xe mới thành tiền. {d}Lúc gom, cổ phiếu là tài sản quý nhất. {e}Lúc đã lên giá, nó trở thành hàng tồn kho. {:than_thien}Vẫn cổ phiếu ấy thôi, {f}chỉ là câu hỏi đã đổi: từ mua ở đâu, sang bán cho ai?
+> hang
+> ghi a | 10.000 chiếc xe trên bãi | xe | den
+b | • | Sáng bóng, đầy bãi
+c | ✕ | Chưa có người mua, chưa thành tiền
+> ghi d | Cổ phiếu cũng vậy | kho
+d | 1 | Lúc gom: tài sản quý nhất
+e | 2 | Lúc đã lên giá: hàng tồn kho
+> /hang
+> cau f co=36 | Câu hỏi đã đổi | Từ mua ở đâu, sang bán cho ai? | vang
+
+@canh 1 | Bán không có nghĩa là hết tốt
+Nghe tin người lớn bán, ta hay nghĩ ngay: chắc công ty có chuyện. {:nghiem_tuc}Không hẳn đâu. {a}Có thể họ đã đạt mục tiêu. {b}Có thể có chỗ khác hấp dẫn hơn. {c}Có thể phần này đã quá lớn trong danh mục, cần bớt cho cân. {d}Hoặc rủi ro đã tăng lên. {:than_thien}Chủ vườn hái sầu riêng đem bán, {e}đâu phải vì ghét sầu riêng.
+> buoc so=1 co=31 cach=12
+a | co | Đã đạt mục tiêu | Việc cần làm đã xong
+b | xua | Có chỗ khác hấp dẫn hơn | Tiền đi tìm việc mới
+c | can | Danh mục lệch quá | Bớt đi cho cân
+d | khien | Rủi ro đã tăng | Phần thưởng còn lại ít hơn
+||
+> cau e co=36 | Hái sầu riêng đem bán | Đâu phải vì ghét sầu riêng | vang
+
+@canh 1 | Lãi luôn cần một người mua
+Còn một điều nữa, ít ai để ý. {a}Lãi chỉ có thật, khi có người chịu mua. {b}Bạn giữ một nghìn cổ phiếu, giá 50. Bán hết ở 50, dễ thôi. {c}Một quỹ giữ một trăm triệu cổ phiếu, giá cũng 50. {:hoai_nghi}Bán hết ở 50 được không? {:nghiem_tuc}{d}Gần như không. Không có ai đứng sẵn ở đó, để mua chừng ấy. {e}Nên ta nhìn giá, còn họ nhìn xem, có bao nhiêu người muốn mua.
+> bang cot=1fr,1fr,1.4fr dem=20 co=30 Người giữ | Số cổ phiếu | Bán hết ở giá 50?
+b | Bạn | 1.000 | +Dễ, trong một phút
+c,d | Một quỹ | 100 triệu | -Không ai đứng sẵn để mua hết
+> hang
+> cau a | Lãi chỉ có thật | Khi có người chịu mua | vang
+> cau e | Ta nhìn giá | Họ nhìn số người muốn mua | den
+> /hang
+
+@canh 2 | Ai thật sự có lãi?
+Giờ bạn làm người chấm điểm. {a}An mua ở 20, giá đang 40, chưa bán cổ nào. {b}Bình mua ở 20, đã bán một nửa ở 38, nửa còn lại vẫn giữ. {c}Chi mua ở 20, đã bán hết ở 34. {:hoai_nghi}{d}Nếu ngày mai giá rơi về 20, mỗi người còn lãi bao nhiêu? {:nghiem_tuc}Dừng video, tính thử cho cả ba nhé.
+> bang cot=0.6fr,0.8fr,1.8fr dem=22 co=31 Người | Giá mua | Đã làm gì
+a | An | 20 | Giá đang 40, chưa bán cổ nào
+b | Bình | 20 | Bán một nửa ở 38, giữ một nửa
+c | Chi | 20 | Bán hết ở 34
+||
+> ghi d | Ngày mai giá về 20 | hoi
+d | ? | Mỗi người còn lãi bao nhiêu phần trăm?
+> nghi d | Tính cho cả ba
+
+@canh 2 | Người bán sớm nhất lại lãi nhiều nhất
+Ta tính cùng nhau. {a}An: lãi 100 phần trăm hôm nay, ngày mai bằng không. {b}Bình: nửa bán ở 38, lãi 90 phần trăm trên một nửa, tính ra 45 phần trăm cả khoản. {c}Chi: bán ở 34, lãi 70 phần trăm, và con số ấy đứng yên. {:bat_ngo}{d}Chi bán thấp nhất, lại cầm về nhiều nhất. {:nghiem_tuc}{e}Đây là ví dụ khi giá rơi. Nếu giá lên 60, thứ tự sẽ đảo lại. {:than_thien}Bán, là chọn chắc hơn, thay vì chọn nhiều hơn.
+> bang cot=0.6fr,1fr,1.4fr dem=20 co=31 Người | Hôm nay | Nếu giá về 20
+a | An | +100% trên giấy | -Còn 0%
+b | Bình | Nửa giấy, nửa tiền | *Còn 45%
+c | Chi | Tiền, 70% | +Vẫn 70%
+> hang
+> cau d | Chi bán thấp nhất | Lại cầm về nhiều nhất | vang
+> cau e | Nếu giá lên 60 | Thứ tự sẽ đảo lại | den
+> /hang
+
+@canh 2 | Hai con số trên một tờ giấy
+Từ hôm nay, tôi mời bạn ghi hai con số, thay vì một. {a}Số thứ nhất: lãi trên giấy. {b}Số thứ hai: lãi đã về túi. {c}Tài khoản nào cũng hiện số thứ nhất, to và xanh. {:than_thien}{d}Ít ai chịu ghi số thứ hai, vì nó thường bé hơn, và hơi buồn. {:nghiem_tuc}{e}Nhưng ba năm nữa nhìn lại, chỉ có số thứ hai là còn ở đó.
+> hang
+> ghi a | Số thứ nhất: lãi trên giấy | dulieu | den
+c | • | Màn hình nào cũng hiện, to và xanh
+> ghi b | Số thứ hai: lãi đã về túi | but
+d | • | Ít ai chịu ghi, thường bé hơn
+> /hang
+> cau e co=38 | Ba năm nữa nhìn lại | Chỉ có số thứ hai là còn ở đó | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Khi nào, một chiến dịch đầu tư mới gọi là hoàn thành? {a}A, khi giá đạt đỉnh cao mới. {b}B, khi cổ phiếu đã được chuyển thành tiền. {c}C, khi báo chí khen công ty. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Khi nào một chiến dịch đầu tư mới gọi là hoàn thành? | B
+a | A | Khi giá đạt đỉnh cao mới
+b | B | Khi cổ phiếu đã được chuyển thành tiền
+c | C | Khi báo chí khen công ty
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Tiền quay về, thì vòng mới khép lại. {a}Đáp án A, giá cao mới chỉ là quả đang treo trên cành. {c}Còn đáp án C, {:than_thien}báo khen thì vui thật, nhưng chưa ai mang bài báo ra chợ, mà đổi được bó rau.
+> dap Khi nào một chiến dịch đầu tư mới gọi là hoàn thành? | B | r
+a | A | Khi giá đạt đỉnh cao mới | Quả vẫn đang treo trên cành
+b | B | Khi cổ phiếu đã được chuyển thành tiền | Vòng vốn khép lại
+c | C | Khi báo chí khen công ty | Bài báo không đổi được bó rau
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về lợi nhuận. {a}Hiểu nhầm thứ nhất: giá tăng, tức là mình đã kiếm được tiền. {b}Mới đúng một nửa, nửa kia là bán được. {c}Hiểu nhầm thứ hai: người lớn bán, tức là công ty xấu. {d}Có thể họ chỉ xong việc, hoặc có chỗ tốt hơn. {e}Hiểu nhầm thứ ba: vậy thì cứ có lãi là bán ngay. {f}Bán vội cũng mất phần lớn của đà tăng. Cả chương này, là để biết lúc nào nên bớt.
+> nham
+a | b | Giá tăng là mình đã kiếm được tiền | Mới một nửa, nửa kia là bán được
+c | d | Người lớn bán, tức là công ty xấu | Có thể chỉ là đã xong việc
+e | f | Cứ có lãi là bán ngay | Bán vội cũng mất phần lớn đà tăng
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tách hai con số ấy ra. {a}Mở trang Đầu tư giả lập, xem danh mục của bạn. {b}Tìm phần lãi lỗ của các mã đang giữ, đó là số trên giấy. {c}Rồi xem lịch sử các lệnh đã bán, đó là số đã về túi. {:hoai_nghi}{d}Hai con số ấy, đang cách nhau bao xa? {:than_thien}Chưa bán lệnh nào, cũng không sao. {e}Bạn vừa biết, mình đang ở nửa nào của chiến dịch.
+> app
+a | Đầu tư giả lập
+b | Lãi lỗ đang giữ
+c | Lệnh đã bán
+> hang
+> cau d | Tự hỏi | Hai con số đang cách nhau bao xa? | vang
+> cau e | Bạn vừa biết | Mình đang ở nửa nào của chiến dịch | den
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ vườn sầu riêng. {a}Thứ nhất, lãi trên giấy chỉ là quả trên cành. {b}Thứ hai, một chiến dịch chỉ xong, khi cổ phiếu đã thành tiền. {c}Thứ ba, bán không có nghĩa là hết tốt, và muốn bán, thì phải có người mua.
+> cot
+a | xu | Lãi trên giấy | Là quả còn trên cành
+b | tien | Xong khi thành tiền | Giá cao chưa phải điểm cuối
+c | nguoi | Bán cần người mua | Bán không có nghĩa là hết tốt
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành ngắn thôi. {a}Lấy một mã bạn từng có lãi. {b}Ghi lãi trên giấy, lúc cao nhất. {c}Ghi lãi thật sự, lúc bạn bán. {d}Viết một câu: khoảng cách ấy, đến từ đâu? {e}Muốn tập lại, thì dùng tiền ảo trên app. Bài sau, ta chở cả vườn sầu riêng ra chợ: {f}bán hết trong một ngày, thì sao? {:vui}Hẹn gặp bạn ở bài 6.2.
+> viec Hai con số của một mã
+a | Chọn một mã | Bạn từng có lãi
+b | Số thứ nhất | Lãi trên giấy, lúc cao nhất
+c | Số thứ hai | Lãi thật, lúc bán
+d | Một câu | Khoảng cách ấy đến từ đâu?
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập, tập với tiền ảo
+> ghi f | Bài sau · 6.2 | sach
+f | ? | Bán hết trong một ngày, thì sao?
+> luuy f

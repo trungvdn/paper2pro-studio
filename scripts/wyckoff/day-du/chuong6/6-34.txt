@@ -1,0 +1,185 @@
+@bai 6.34 | Upthrust thất bại
+
+@canh 0 | Vạch đo trên tường
+Trên tường nhà, có những vạch chì, đo chiều cao con. {a}Hôm nay, đầu con vượt vạch cũ hai phân. {:hoai_nghi}Bố nhìn xuống chân: con kiễng phải không? {b}Bố bảo: đứng im, tuần sau đo lại. {c}Tuần sau, chân trần, gót sát tường, vẫn cao hơn vạch. {:vui}{d}Không kiễng, con lớn thật. {:nghiem_tuc}{e}Bài hôm nay, về lúc cú vượt đỉnh mà ta nghi là kiễng chân, hóa ra là lớn thật.
+> buoc co=31 cach=12
+a | tang | Vượt vạch cũ hai phân | Con kiễng phải không?
+b | gio | Đứng im, tuần sau đo lại | Chưa kết luận | den
+c | nguoi | Chân trần, gót sát tường | Vẫn cao hơn vạch
+> hang
+> cau d | Không kiễng | Con lớn thật | den
+> cau e | Cú vượt đỉnh ta nghi là kiễng chân | Hóa ra là lớn thật | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Bài kiểm tra nào, cũng có người đậu. {a}Bạn sẽ biết, thế nào là một Upthrust thất bại. {b}Bạn sẽ thấy, vì sao sau đó, người làm nghề không vội mua lại. {c}Và ba con đường, có thể mở ra tiếp theo. {:than_thien}Đây là {d}bài hai của phần bảy.
+> cot cao=310
+a | tang | Upthrust thất bại | Trông thế nào?
+b | gio | Không vội mua lại | Vì sao? | den
+c | laban | Ba con đường | Có thể mở ra tiếp
+> dai d
+
+@canh 1 | Ai thất bại ở đây?
+Chữ thất bại, nghe hơi oan. {a}Upthrust là bài kiểm tra: ở trên đỉnh, còn ai mua không? {b}Người mua rớt, giá quay về. Ta gọi đó là Upthrust. {c}Người mua đậu, giá ở lại. Ta gọi là Upthrust thất bại. {:nghiem_tuc}{d}Người thất bại, chỉ là cái tên ta đặt. Người mua thì vừa thi đậu. {:than_thien}{e}Con cao lên hai phân, mà bố lại ghi vào sổ: kiễng chân thất bại, thì kỳ quá.
+> hang
+> ghi b | Người mua rớt | giam | do
+b | → | Giá quay về trong vùng
+b | • | Gọi là Upthrust
+> ghi c | Người mua đậu | tang
+c | → | Giá ở lại bên trên
+c | • | Gọi là Upthrust thất bại
+> /hang
+> hang
+> cau a | Bài kiểm tra | Ở trên đỉnh, còn ai mua không? | den
+> cau d | Thất bại | Chỉ là cái tên ta đặt | den
+> /hang
+> cau e | Con cao lên hai phân | Mà ghi sổ: kiễng chân thất bại | vang
+
+@canh 1 | Đo lại lần hai
+Trên cổ phiếu này, vùng từ 45 tới 50, sau một đà tăng dài. {a}Giá đóng cửa 51,6, khối lượng gấp hơn hai lần. {:hoai_nghi}Kiễng chân không? {:nghiem_tuc}{b}Bốn phiên sau, lùi về 50,8, khối lượng chưa tới một nửa thường ngày. {c}Đứng chân trần, vẫn trên vạch 50. {d}Rồi giá đi lên 61,9. {:than_thien}{e}Chỗ quan trọng nhất, không phải cây nến vượt, mà là bốn phiên im ắng sau đó.
+> nen vuotThat hien=het den=cuoi+2
+a | muc | 50 | vạch cũ 50 | den
+a | chay | vuot | 0.4
+a | nhan | vuot-6 | 54 | đóng 51,6 | xanh
+b | chay | giu | 0.7
+b | nhan | giu | 43.5 | về 50,8, vắng | xanh
+d | chay | cuoi | 1.4
+d | nhan | cuoi-6 | 62.4 | 61,9 | xanh
+||
+> cau c | Chân trần | Vẫn trên vạch 50 | den
+> cau e co=34 | Chỗ quan trọng nhất | Bốn phiên im ắng sau cú vượt | vang
+
+@canh 1 | Lớn thật, có dấu gì?
+Lớn thật, thì có ba dấu. {a}Dấu một, đáy sau cao hơn đáy trước, đỉnh sau cao hơn đỉnh trước. {b}Dấu hai, lúc lên đông người, lúc lùi vắng người. {c}Dấu ba, vạch cũ, từ trần nhà, biến thành sàn nhà. {:nghiem_tuc}{d}Dấu ba, là dấu tôi thích nhất. {:than_thien}{e}Hồi nhỏ, phải kiễng mới tới mặt bàn. Giờ thì chống cằm lên nó. Cùng cái bàn thôi.
+> buoc so=1 co=32 cach=14
+a | tang | Đáy cao dần, đỉnh cao dần | Không kiễng được lâu vậy
+b | vol | Lên thì đông, lùi thì vắng | Người mua có thật
+c | nha | Trần cũ thành sàn mới | Vạch 50 giờ đỡ ở dưới | vang
+||
+> cau d | Dấu ba | Là dấu đáng nhìn nhất | den
+> cau e co=32 | Hồi nhỏ phải kiễng mới tới mặt bàn | Giờ thì chống cằm lên nó | vang
+
+@canh 1 | Từ 80 xuống 40
+Con số tin cậy, phải đi theo. {a}Trước cú vượt, tin vào phân phối 80. {b}Sau bốn phiên ở lại, xuống 40. {:hoai_nghi}Sao không xuống 0 luôn? {:nghiem_tuc}{c}Vì mới có một bằng chứng. Có khi hai tuần sau, nó lại quay về. {d}Thêm một lần lùi nữa, vẫn vắng, vẫn trên vạch, thì xuống 20. {:than_thien}{e}Đo hai lần đã, rồi mới đi mua quần mới cho con.
+> binh cao=310
+a | 80 | Trước cú vượt | Tin phân phối 80% | do
+b | 40 | Ở lại bốn phiên | Còn 40% | vang
+d | 20 | Lùi lần nữa, vẫn vắng | Còn 20% | xanh
+> hang
+> cau c | Mới một bằng chứng | Có khi hai tuần sau, nó quay về | den
+> cau e | Đo hai lần đã | Rồi mới mua quần mới | vang
+> /hang
+
+@canh 1 | Đã bớt hàng rồi, giờ sao?
+{:hoai_nghi}Tôi đã bớt 60 phần trăm rồi, giờ mua lại ngay chứ? {:nghiem_tuc}{a}Khoan. Việc đầu tiên, là ngừng bớt thêm. {b}Việc thứ hai, quay lại quan sát. {c}Việc thứ ba, nếu bằng chứng đủ, thì tính phần thưởng còn lại, từ giá hôm nay. {d}Đủ hấp dẫn, thì tăng lại. Không đủ, thì để tiền đi chỗ khác. {:than_thien}{e}Mua lại vì bằng chứng, thì được. Mua lại vì ngượng, thì nên đi uống nước.
+> buoc so=1 co=31 cach=12
+a | dung | Ngừng bớt thêm | Việc đầu tiên
+b | mat | Quay lại quan sát | Chưa mua gì
+c | can | Tính phần thưởng còn lại | Từ giá hôm nay | den
+d | loc | Đủ thì tăng lại | Không đủ, tiền đi chỗ khác | vang
+||
+> cau e co=32 | Mua lại vì bằng chứng, thì được | Mua lại vì ngượng, thì nên đi uống nước | vang
+
+@canh 1 | Ba con đường mở ra
+Sau một Upthrust thất bại, có ba con đường. {a}Đường một, vùng vừa rồi là tích lũy lại, giá đi tiếp. {b}Đường hai, giá lửng lơ ngay trên vạch, chưa đủ bằng chứng, vùng đi ngang kéo dài. {c}Đường ba, phân phối vẫn tới, mà tới muộn hơn, ở chỗ cao hơn. {:nghiem_tuc}{d}Nên đừng xé tờ giấy cũ. Cất vào ngăn kéo. {:than_thien}{e}Con lớn thật, mà năm sau vẫn phải đo tiếp. Vạch chì trên tường, đâu chỉ có một.
+> bang cot=0.5fr,1.5fr,1.6fr dem=20 co=32 Đường | Có thể là | Bạn sẽ thấy
+a | 1 | Tích lũy lại | +Đi tiếp, đáy cao dần
+b | 2 | Đi ngang kéo dài | Lửng lơ quanh vạch
+c | 3 | Phân phối tới muộn | -Cao trào mới, ở chỗ cao hơn
+> hang
+> cau d | Tờ giấy cũ | Cất vào ngăn kéo, đừng xé | den
+> cau e | Năm sau vẫn phải đo tiếp | Vạch chì đâu chỉ có một | vang
+> /hang
+
+@canh 2 | Kiễng, hay lớn?
+Bài tập. Ba cổ phiếu, cùng vượt đỉnh 30, đóng cửa quanh 31. {a}Cổ phiếu D: ba phiên sau, 28,5, khối lượng lớn. {b}Cổ phiếu E: năm phiên sau, 30,6, khối lượng rất nhỏ. {c}Cổ phiếu F: năm phiên sau, 30,2, khối lượng vẫn rất lớn, mà giá không nhích. {:hoai_nghi}{d}Ai kiễng, ai lớn, {e}ai phải đo lại? {:nghiem_tuc}Dừng video nhé.
+> bang cot=0.5fr,1fr,1.6fr dem=20 co=31 Mã | Giá sau đó | Khối lượng
+a | D | 28,5 | Lớn
+b | E | 30,6 | Rất nhỏ
+c | F | 30,2 | Vẫn rất lớn, giá không nhích
+||
+> ghi d | Cùng vượt đỉnh 30 | hoi
+d | 1 | Ai kiễng, ai lớn thật?
+e | 2 | Ai phải đo lại?
+> nghi e | Nhìn xuống chân
+
+@canh 2 | D kiễng, E lớn, F đo lại
+{a}Mã D, kiễng chân. Quay về trong vùng, lúc về lại đông. {b}Mã E, nhiều khả năng lớn thật. Ở lại, mà không ai muốn bán. {c}Mã F, đo lại. {:nghiem_tuc}{d}Ở trên vạch, mà đông như vậy, giá lại đứng yên, nghĩa là có người đang đưa ra rất nhiều hàng. {:than_thien}{e}Giống đứa bé đứng im trên vạch, mà mặt đỏ gay. Phải ngó xuống chân lần nữa.
+> bang cot=0.5fr,1.1fr,1.9fr dem=20 co=31 Mã | Đọc là | Vì
+a | D | -Kiễng chân | Về trong vùng, lúc về lại đông
+b | E | +Có thể lớn thật | Ở lại, không ai muốn bán
+c | F | *Đo lại | Đông mà giá đứng yên
+> hang
+> cau d | Mã F | Có người đang đưa ra rất nhiều hàng | den
+> cau e | Đứng im trên vạch, mà mặt đỏ gay | Ngó xuống chân lần nữa | vang
+> /hang
+
+@canh 2 | Hai sai lầm, ngược chiều nhau
+Ở chỗ này, có hai kiểu người bị đau. {a}Kiểu một, thấy vượt đỉnh là bán khống ngay, vì đã học chữ Upthrust. {b}Rồi giá đi lên, và lỗ thì không có trần. {c}Kiểu hai, thấy vượt đỉnh là mua ngay, vì sợ lỡ. {d}Rồi giá quay về. {:nghiem_tuc}{e}Cả hai, đều trả lời trong khi bài kiểm tra chưa thu. {:than_thien}Bốn, năm phiên thôi. {f}Đo con còn đợi được một tuần, sao đo tiền lại vội vậy?
+> hang
+> ghi a | Kiểu một: bán khống ngay | giam | do
+a | • | Vì đã học chữ Upthrust
+b | ✕ | Giá đi lên, lỗ không có trần
+> ghi c | Kiểu hai: mua ngay | tang | do
+c | • | Vì sợ lỡ
+d | ✕ | Giá quay về
+> /hang
+> hang
+> cau e | Cả hai | Trả lời khi bài chưa thu | den
+> cau f | Đo con còn đợi được một tuần | Sao đo tiền lại vội vậy? | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Upthrust thất bại, cho ta biết điều gì? {a}A, phương pháp Wyckoff đã hết thời. {b}B, phải mua lại hết ngay hôm nay. {c}C, người mua mạnh hơn ta tưởng. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Upthrust thất bại, cho ta biết điều gì? | C
+a | A | Phương pháp Wyckoff đã hết thời
+b | B | Phải mua lại hết ngay hôm nay
+c | C | Người mua mạnh hơn ta tưởng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Một bằng chứng mới, để sửa con số. {b}Đáp án B, sửa con số trước, rồi mới tới tiền. {a}Còn đáp án A, {:than_thien}con cao hơn vạch bút chì, thì ta kẻ vạch mới. Đâu ai đi đập bức tường.
+> dap Upthrust thất bại, cho ta biết điều gì? | C | r
+a | A | Phương pháp Wyckoff đã hết thời | Kẻ vạch mới, đừng đập tường
+b | B | Phải mua lại hết ngay hôm nay | Sửa con số trước đã
+c | C | Người mua mạnh hơn ta tưởng | Một bằng chứng mới
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm bên bức tường. {a}Hiểu nhầm thứ nhất: Upthrust là tín hiệu bán. {b}Nó là một điều nhìn thấy, phải đợi câu trả lời. {c}Hiểu nhầm thứ hai: đã bớt mà giá lên, thì phải đuổi theo. {d}Tính lại phần thưởng, từ giá hôm nay. {e}Hiểu nhầm thứ ba: vượt một ngày là lớn thật. {f}Đo lại sau vài phiên, chân trần.
+> nham
+a | b | Upthrust là tín hiệu bán | Là điều nhìn thấy, đợi câu trả lời
+c | d | Đã bớt mà giá lên thì phải đuổi theo | Tính lại phần thưởng từ giá hôm nay
+e | f | Vượt một ngày là lớn thật | Đo lại sau vài phiên, chân trần
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn cầm cây bút chì. {a}Mở trang Phương pháp Wyckoff, {b}chọn bộ lọc Pha C, lấy một mã vừa vượt đỉnh cũ. {c}Bật lớp Khối lượng, nhìn năm phiên sau cú vượt. {d}Hỏi hai câu: còn trên vạch không, lúc lùi đông hay vắng. {e}Rồi mở tab Kịch bản, xem hệ thống đang nghiêng về đâu. {:nghiem_tuc}{f}Chưa đủ năm phiên, thì ghi ngày hẹn, đừng ghi kết luận.
+> app
+a | Phương pháp Wyckoff
+b | Bộ lọc Pha C
+c | Lớp Khối lượng
+> hang
+> ghi d | Đo lại chân trần | but | den
+d | 1 | Còn trên vạch không? Lùi đông hay vắng?
+e | 2 | Tab Kịch bản nghiêng về đâu?
+> cau f | Chưa đủ năm phiên | Ghi ngày hẹn, đừng ghi kết luận | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ bức tường. {a}Thứ nhất, Upthrust thất bại, nghĩa là người mua vừa thi đậu. {b}Thứ hai, nhìn mấy phiên im ắng sau cú vượt. {c}Thứ ba, sửa con số trước, đừng vội mua lại.
+> cot
+a | tang | Người mua thi đậu | Mạnh hơn ta tưởng
+b | gio | Phiên im ắng | Quan trọng hơn cây nến vượt
+c | can | Sửa con số trước | Tiền theo sau
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đo ba đứa trẻ. {a}Tìm ba cú vượt đỉnh, trong quá khứ. {b}Che phần sau, ghi: kiễng, hay lớn. {c}Mở thêm năm phiên, ghi lại lần nữa. {d}So hai lần ghi, xem lần nào đúng hơn. {e}Lớp Khối lượng trên app giúp bạn nhìn chân. Bài sau, có hai quán cùng treo biển tạm nghỉ: {f}quán nào mở lại to hơn? {:vui}Hẹn gặp bạn ở bài 6.35.
+> viec Đo ba đứa trẻ
+a | Ba cú vượt | Trong quá khứ
+b | Che phần sau | Ghi: kiễng, hay lớn?
+c | Mở năm phiên | Ghi lại lần nữa
+d | So | Lần nào đúng hơn?
+||
+> ghi e | Trên app Paper2Pro | vol | den
+e | → | Phương pháp Wyckoff, lớp Khối lượng
+> ghi f | Bài sau · 6.35 | sach
+f | ? | Quán nào mở lại to hơn?
+> luuy f

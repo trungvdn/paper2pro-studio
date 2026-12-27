@@ -1,0 +1,195 @@
+@bai 6.3 | Inventory được chuyển giao như thế nào?
+
+@canh 0 | Căn nhà không đi đâu cả
+Cuối phố có một căn nhà vừa bán. {a}Sáng hôm sau, bạn đi ngang: tường vẫn màu vàng, giàn hoa giấy vẫn ở đó. {b}Không viên gạch nào suy chuyển. {:hoai_nghi}Vậy cái gì đã đổi? {:nghiem_tuc}{c}Cái tên trên giấy tờ nhà. {d}Cổ phiếu bán ra cũng vậy, nó không biến mất. {e}Nó chỉ đổi chủ, và người chủ mới, có thể nghĩ rất khác người chủ cũ.
+> hang
+> ghi a | Sáng hôm sau, đi ngang | nha | den
+a | • | Tường vẫn màu vàng
+b | • | Không viên gạch nào suy chuyển
+> ghi c | Thứ duy nhất đã đổi | but
+c | ✓ | Cái tên trên giấy tờ nhà
+> /hang
+> hang
+> cau d | Cổ phiếu bán ra | Không biến mất | den
+> cau e | Nó đổi chủ | Chủ mới có thể nghĩ rất khác | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Hai bài trước, ta nói về người bán. Hôm nay, ta nhìn sang người nhận. {a}Bạn sẽ hiểu, vì sao phân phối là một cuộc đổi chủ. {b}Bạn sẽ gặp hai nhóm người giữ hàng: tay khỏe, và tay yếu. {c}Và bạn sẽ thấy, vì sao người mua cuối, lại thấy mình rất có lý. {:than_thien}Đây là {d}bài ba của phần một.
+> cot cao=310
+a | xua | Một cuộc đổi chủ | Hàng vẫn còn nguyên đó
+b | nhom | Tay khỏe, tay yếu | Hai nhóm người giữ hàng | den
+c | nao | Người mua cuối | Vì sao thấy mình rất có lý?
+> dai d
+
+@canh 1 | Một người bán, một người mua
+Bắt đầu từ một điều hiển nhiên. {a}Có người bán mười triệu cổ phiếu, {b}thì phải có người mua đúng mười triệu cổ phiếu. {c}Tổng số cổ phiếu, không thêm, không bớt. {:nghiem_tuc}Nên câu, hôm nay mọi người bán hết rồi, nghe thì quen, {d}mà không thể nào đúng được. {:than_thien}Bán cho ai mới là câu đáng hỏi. {e}Cái thay đổi sau mỗi phiên, là ai đang giữ.
+> hang
+> ghi a | Người bán | nguoi | do
+a | • | Giao ra 10 triệu cổ phiếu
+> ghi b | Người mua | nguoi
+b | • | Nhận đúng 10 triệu cổ phiếu
+> /hang
+> cau c | Tổng số cổ phiếu | Không thêm, không bớt | den
+> hang
+> cau d | Mọi người bán hết rồi | Không thể nào đúng được | den
+> cau e | Cái thay đổi | Là ai đang giữ | vang
+> /hang
+
+@canh 1 | Tay khỏe và tay yếu
+Có hai kiểu người giữ hàng. {a}Tay khỏe, tiếng Anh là Strong Hands: {b}có vốn dày, có kế hoạch dài, giá rung cũng không vội. {c}Tay yếu, Weak Hands: {d}mua vì sợ lỡ, bán vì sợ mất, và chưa biết mình sẽ làm gì nếu sai. {:than_thien}Hai chữ này, không nói về giàu nghèo, hay giỏi dở. {:nghiem_tuc}{e}Nó nói về việc, lúc giá rung, bạn có kế hoạch hay không.
+> hang
+> ghi a | Tay khỏe, Strong Hands | khien
+b | ✓ | Vốn dày, kế hoạch dài
+b | ✓ | Giá rung cũng không vội
+> ghi c | Tay yếu, Weak Hands | canh | do
+d | ✕ | Mua vì sợ lỡ, bán vì sợ mất
+d | ✕ | Chưa biết làm gì nếu sai
+> /hang
+> cau e co=36 | Không phải chuyện giàu nghèo | Mà là lúc giá rung, bạn có kế hoạch hay không | vang
+
+@canh 1 | Hai chiều của dòng hàng
+Đặt chương năm và chương sáu cạnh nhau. {a}Tích lũy: hàng đi từ tay yếu, sang tay khỏe. {b}Phân phối: hàng đi từ tay khỏe, sang tay yếu. {c}Trên một vòng đời, dưới này là đoạn thứ nhất, {d}trên kia là đoạn thứ hai. {:nghiem_tuc}{e}Hàng nằm trong tay khỏe, giá rung một chút, ít ai bán ra. {f}Hàng nằm trong tay yếu, chỉ cần một cú rung, là bán theo nhau.
+> nen vongDoi den=cuoi+1
+c | vung | 20 | 24
+c | nhan | tl0+10 | 27 | sang tay khỏe | xanh
+d | nhan | pp0+9 | 54 | sang tay yếu | do
+||
+> ghi a | Tích lũy | kho
+a | → | Từ tay yếu, sang tay khỏe
+> ghi b | Phân phối | loc | do
+b | → | Từ tay khỏe, sang tay yếu
+> ghi e | Khi giá rung một chút | canh | den
+e | ✓ | Tay khỏe: ít ai bán ra
+f | ✕ | Tay yếu: bán theo nhau
+
+@canh 1 | Chuyển từng lớp
+Việc chuyển này, đi từng lớp, như bóc bánh da lợn. {a}Lớp đầu, 10 phần trăm kho hàng. Dừng lại, nhìn. {b}Người mua vẫn đông, thêm lớp nữa, 15 phần trăm. Dừng lại, nhìn. {c}Rồi 20. {d}Tới lớp thứ tư, người mua thưa đi, thì chỉ dám 10 thôi. {:nghiem_tuc}{e}Con số chỉ là ví dụ. Điều đáng nhớ là cái dừng, sau mỗi lớp. {:than_thien}Họ hỏi đúng một câu: {f}người mua, còn khỏe không?
+> binh cao=330
+a | 10 | Lớp một | Dừng lại, nhìn | den
+b | 25 | Thêm 15% | Người mua vẫn đông | xanh
+c | 45 | Thêm 20% | Vẫn hấp thụ tốt | xanh
+d | 55 | Chỉ thêm 10% | Người mua thưa đi | vang
+> hang
+> cau e | Điều đáng nhớ | Là cái dừng, sau mỗi lớp | den
+> cau f | Sau mỗi lớp, một câu hỏi | Người mua, còn khỏe không? | vang
+> /hang
+
+@canh 1 | Người mua nghĩ gì
+Giờ ta sang phía bên kia. {:hoai_nghi}Người mua ở vùng này, có biết mình đang nhận kho hàng của ai không? {:nghiem_tuc}{a}Không, và họ cũng không nghĩ tới. {b}Họ nghĩ: xu hướng đẹp thế này, còn lên nữa. {c}Họ nghĩ: công ty tốt, lãi tăng đều, mua thêm. {:than_thien}{d}Nghe rất hợp lý, đúng không? {:nghiem_tuc}{e}Chính vì hợp lý, nên phân phối mới khó thấy đến vậy.
+> hang
+> ghi b | Người mua nghĩ | nao | den
+b | • | Xu hướng đẹp thế này, còn lên nữa
+c | • | Công ty tốt, lãi tăng đều, mua thêm
+> ghi a | Điều họ không nghĩ tới | mat
+a | • | Mình đang nhận kho hàng của người khác
+> /hang
+> hang
+> cau d | Nghe rất hợp lý | Đúng không? | den
+> cau e | Chính vì hợp lý | Nên phân phối mới khó thấy | vang
+> /hang
+
+@canh 1 | Không ai bị ép mua
+Nhiều người kể chuyện này, theo kiểu phim trinh thám: người lớn giăng bẫy, người nhỏ sập bẫy. {:nghiem_tuc}Tôi không nghĩ vậy. {a}Không ai cầm tay ai, bấm nút mua cả. {b}Người bán chỉ bán, khi thấy đủ người muốn mua. {c}Người mua tự quyết, bằng những gì mình tin. {:than_thien}{d}Hai người, hai niềm tin, một giao dịch. {:nghiem_tuc}{e}Đổ cho bẫy, thì bài học dừng ở đó. Hỏi mình đã dựa vào đâu để mua, thì bài học mới bắt đầu.
+> hang
+> ghi b | Người bán tin | bank | do
+b | • | Phần thưởng còn lại đã mỏng
+> ghi c | Người mua tin | nguoi
+c | • | Phần thưởng còn lại rất dày
+> /hang
+> hang
+> cau a | Không ai cầm tay ai | Bấm nút mua | den
+> cau d | Hai người, hai niềm tin | Một giao dịch | vang
+> /hang
+> cau e | Câu đáng hỏi | Mình đã dựa vào đâu để mua? | vang
+
+@canh 2 | Ai đang giữ hàng?
+Bài tập này, bạn làm người đọc vị. {a}Công ty X có một trăm triệu cổ phiếu ngoài thị trường. {b}Đầu năm, ba quỹ lớn giữ 60 triệu, sáu nghìn người giữ phần còn lại. {c}Cuối năm, ba quỹ giữ 15 triệu, và có bốn mươi nghìn người giữ phần còn lại. {d}Giá đầu năm 48, cuối năm 49. {:hoai_nghi}{e}Giá gần như không đổi, vậy cái gì đã đổi? {f}Nếu tuần sau có tin xấu, năm nào dễ rơi mạnh hơn? {:nghiem_tuc}Dừng video, nghĩ một phút nhé.
+> bang cot=1.2fr,1fr,1fr dem=19 co=30 Công ty X, 100 triệu cổ phiếu | Đầu năm | Cuối năm
+b,c | Ba quỹ lớn giữ | 60 triệu | 15 triệu
+b,c | Số người giữ phần còn lại | 6.000 | 40.000
+d | Giá | 48 | 49
+||
+> ghi e | Cần trả lời | hoi
+e | 1 | Cái gì đã đổi?
+f | 2 | Có tin xấu, lúc nào dễ rơi mạnh hơn?
+> cau a | Giả định | 100 triệu cổ phiếu ngoài thị trường | den
+> nghi f | Nghĩ một phút
+
+@canh 2 | Giá đứng yên, chủ đã khác
+{a}Giá gần như đứng yên, nhưng 45 triệu cổ phiếu đã đổi chủ. {b}Từ ba người có kế hoạch, sang hơn ba mươi nghìn người mới, mỗi người một lý do. {:nghiem_tuc}{c}Tin xấu tới đầu năm, ba quỹ có thể ngồi lại, cân nhắc. {d}Tin xấu tới cuối năm, bốn mươi nghìn người cùng nhìn nhau, xem ai chạy trước. {:than_thien}Đây là ví dụ giả định, dữ liệu thật ít khi rõ vậy. {e}Nhưng nó cho thấy: giá không kể hết câu chuyện.
+> cau a | Giá gần như đứng yên | Nhưng 45 triệu cổ phiếu đã đổi chủ | vang
+> hang
+> ghi c | Tin xấu tới đầu năm | bank | den
+b | • | Ba người, có kế hoạch
+c | ✓ | Có thể ngồi lại, cân nhắc
+> ghi d | Tin xấu tới cuối năm | nhom | do
+b | • | 40.000 người, mỗi người một lý do
+d | ✕ | Nhìn nhau, xem ai chạy trước
+> /hang
+> cau e | Giá | Không kể hết câu chuyện | den
+
+@canh 2 | Bốn thứ cùng đổi tay
+Nhìn kỹ, trong mỗi giao dịch ở vùng này, có bốn thứ cùng đổi tay. {a}Cổ phiếu, ai cũng thấy. {b}Rủi ro: từ giờ, giá giảm là người mới chịu. {c}Kỳ vọng: người cũ hết chờ, người mới bắt đầu chờ. {d}Và quyền quyết định: khi nào bán tiếp, là do người mới. {:nghiem_tuc}{e}Ta thường chỉ nhìn thấy thứ đầu tiên, vì nó hiện trên bảng điện. {:than_thien}Ba thứ còn lại, đi kèm miễn phí.
+> buoc so=1 co=31 cach=12
+a | kho | Cổ phiếu | Ai cũng thấy
+b | canh | Rủi ro | Giá giảm, người mới chịu | do
+c | gio | Kỳ vọng | Người mới bắt đầu chờ
+d | noi | Quyền quyết định | Khi nào bán tiếp, là do người mới
+||
+> cau e co=36 | Ta chỉ nhìn thấy thứ đầu tiên | Vì nó hiện trên bảng điện | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Điều gì thật sự thay đổi, trong một vùng phân phối? {a}A, số cổ phiếu của công ty giảm đi. {b}B, công ty bắt đầu làm ăn kém. {c}C, người đang giữ cổ phiếu. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Điều gì thật sự thay đổi trong một vùng phân phối? | C
+a | A | Số cổ phiếu của công ty giảm đi
+b | B | Công ty bắt đầu làm ăn kém
+c | C | Người đang giữ cổ phiếu
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Hàng vẫn còn đó, chỉ chủ là khác. {b}Đáp án B, công ty có thể vẫn đang rất tốt, vì thế mới đông người mua. {a}Còn đáp án A, {:than_thien}nếu bán nhà mà căn nhà nhỏ đi, thì cả phố này, chắc giờ chỉ còn hộp diêm.
+> dap Điều gì thật sự thay đổi trong một vùng phân phối? | C | r
+a | A | Số cổ phiếu của công ty giảm đi | Bán nhà, căn nhà đâu có nhỏ đi
+b | B | Công ty bắt đầu làm ăn kém | Có thể vẫn rất tốt, nên mới đông người mua
+c | C | Người đang giữ cổ phiếu | Hàng còn đó, chủ đã khác
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về chuyện đổi chủ. {a}Hiểu nhầm thứ nhất: phiên khối lượng lớn, là tiền chảy vào. {b}Có người mua thì có người bán, hai bên luôn bằng nhau. {c}Hiểu nhầm thứ hai: tay yếu là người ít tiền. {d}Tay yếu là người chưa có kế hoạch, dù nhiều tiền hay ít tiền. {e}Hiểu nhầm thứ ba: người lớn lừa nên mình mới mua. {f}Họ chỉ bán lúc có người muốn mua. Nút mua, là do mình bấm.
+> nham
+a | b | Khối lượng lớn là tiền chảy vào | Người mua và người bán luôn bằng nhau
+c | d | Tay yếu là người ít tiền | Là người chưa có kế hoạch
+e | f | Người lớn lừa nên mình mới mua | Nút mua, là do mình bấm
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi hỏi thăm chủ nhà. {a}Mở trang Phương pháp Wyckoff, {b}ở danh sách mã, chọn bộ lọc Phân phối. {c}Mở một mã, xem vùng đi ngang của nó dài bao nhiêu phiên. {d}Nhân số phiên, với khối lượng trung bình mỗi phiên. {:bat_ngo}{e}Đó là số cổ phiếu đã qua tay, chỉ trong vùng ấy. {:nghiem_tuc}{f}Nhiều cổ phiếu trong đó, có thể đã qua tay vài lần, nên đây chỉ là con số để hình dung.
+> app
+a | Phương pháp Wyckoff
+b | Bộ lọc Phân phối
+c | Vùng đi ngang
+> hang
+> ghi d | Phép nhân nhỏ | so | den
+d | • | Số phiên, nhân khối lượng trung bình
+e | • | Ra số cổ phiếu đã qua tay
+> cau f | Chỉ để hình dung | Một cổ phiếu có thể qua tay vài lần | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ căn nhà cuối phố. {a}Thứ nhất, cổ phiếu không biến mất, nó chỉ đổi chủ. {b}Thứ hai, phân phối là lúc hàng đi từ tay có kế hoạch, sang tay chưa có kế hoạch. {c}Thứ ba, giá có thể đứng yên, trong khi chủ đã khác gần hết.
+> cot
+a | nha | Không biến mất | Chỉ đổi chủ
+b | nhom | Từ tay khỏe sang tay yếu | Khác nhau ở kế hoạch
+c | mat | Giá đứng yên | Mà chủ đã khác
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tự soi tay mình. {a}Lấy mã gần nhất bạn đã mua. {b}Viết lý do mua, một câu thật thà. {c}Viết điều bạn sẽ làm, nếu giá giảm 10 phần trăm. {d}Không viết được câu thứ hai, thì lúc ấy, tay bạn đang yếu. {e}Mở mã đó trên app, xem lại vùng giá. Bài sau: {f}lúc nào, người ta thôi hỏi tăng bao nhiêu, và bắt đầu hỏi rút ra thế nào? {:vui}Hẹn gặp bạn ở bài 6.4.
+> viec Soi tay mình
+a | Một mã | Bạn mua gần nhất
+b | Câu một | Vì sao mình mua?
+c | Câu hai | Giảm 10%, mình làm gì?
+d | Thiếu câu hai | Lúc ấy tay bạn đang yếu
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, xem lại vùng giá
+> ghi f | Bài sau · 6.4 | sach
+f | ? | Khi nào thôi hỏi tăng bao nhiêu?
+> luuy f

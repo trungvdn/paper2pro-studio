@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-40",
+ "title": "Một lần rời đi, từ đầu tới cuối",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Lần này, bạn ngồi ghế lái",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Độ cao ban đầu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Ba tháng đi ngang",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Tháng Mười, gió đổi hướng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Tờ giấy, giữa tháng Mười Một",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Bánh xe chạm đất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Nhưng lỡ như mình sai?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Tính tiền chuyến bay",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Bảy mươi ba đồng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Cái giá của việc sai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

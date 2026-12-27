@@ -1,0 +1,332 @@
+[
+ {
+  "text": "Ba",
+  "startMs": 0,
+  "endMs": 200
+ },
+ {
+  "text": "hiểu",
+  "startMs": 200,
+  "endMs": 399
+ },
+ {
+  "text": "nhầm",
+  "startMs": 399,
+  "endMs": 599
+ },
+ {
+  "text": "về",
+  "startMs": 599,
+  "endMs": 799
+ },
+ {
+  "text": "bảng",
+  "startMs": 799,
+  "endMs": 998
+ },
+ {
+  "text": "kiểm.",
+  "startMs": 998,
+  "endMs": 1198
+ },
+ {
+  "text": "Hiểu",
+  "startMs": 1942,
+  "endMs": 2116
+ },
+ {
+  "text": "nhầm",
+  "startMs": 2116,
+  "endMs": 2290
+ },
+ {
+  "text": "thứ",
+  "startMs": 2290,
+  "endMs": 2464
+ },
+ {
+  "text": "nhất:",
+  "startMs": 2464,
+  "endMs": 2638
+ },
+ {
+  "text": "đủ",
+  "startMs": 3092,
+  "endMs": 3275
+ },
+ {
+  "text": "bảy",
+  "startMs": 3275,
+  "endMs": 3458
+ },
+ {
+  "text": "dấu",
+  "startMs": 3458,
+  "endMs": 3641
+ },
+ {
+  "text": "tích",
+  "startMs": 3641,
+  "endMs": 3824
+ },
+ {
+  "text": "mới",
+  "startMs": 4044,
+  "endMs": 4228
+ },
+ {
+  "text": "được",
+  "startMs": 4228,
+  "endMs": 4412
+ },
+ {
+  "text": "làm.",
+  "startMs": 4412,
+  "endMs": 4595
+ },
+ {
+  "text": "Tới",
+  "startMs": 5163,
+  "endMs": 5345
+ },
+ {
+  "text": "đâu,",
+  "startMs": 5345,
+  "endMs": 5527
+ },
+ {
+  "text": "vặn",
+  "startMs": 5708,
+  "endMs": 5905
+ },
+ {
+  "text": "tới",
+  "startMs": 5905,
+  "endMs": 6103
+ },
+ {
+  "text": "đó.",
+  "startMs": 6103,
+  "endMs": 6300
+ },
+ {
+  "text": "Hiểu",
+  "startMs": 6847,
+  "endMs": 7000
+ },
+ {
+  "text": "nhầm",
+  "startMs": 7000,
+  "endMs": 7153
+ },
+ {
+  "text": "thứ",
+  "startMs": 7153,
+  "endMs": 7306
+ },
+ {
+  "text": "hai:",
+  "startMs": 7306,
+  "endMs": 7459
+ },
+ {
+  "text": "có",
+  "startMs": 7857,
+  "endMs": 8059
+ },
+ {
+  "text": "bảng",
+  "startMs": 8059,
+  "endMs": 8262
+ },
+ {
+  "text": "kiểm",
+  "startMs": 8262,
+  "endMs": 8465
+ },
+ {
+  "text": "là",
+  "startMs": 8735,
+  "endMs": 8905
+ },
+ {
+  "text": "không",
+  "startMs": 8905,
+  "endMs": 9074
+ },
+ {
+  "text": "sai",
+  "startMs": 9074,
+  "endMs": 9244
+ },
+ {
+  "text": "nữa.",
+  "startMs": 9244,
+  "endMs": 9413
+ },
+ {
+  "text": "Vẫn",
+  "startMs": 9973,
+  "endMs": 10254
+ },
+ {
+  "text": "sai,",
+  "startMs": 10254,
+  "endMs": 10534
+ },
+ {
+  "text": "nhưng",
+  "startMs": 10801,
+  "endMs": 10986
+ },
+ {
+  "text": "sai",
+  "startMs": 10986,
+  "endMs": 11170
+ },
+ {
+  "text": "ít",
+  "startMs": 11170,
+  "endMs": 11354
+ },
+ {
+  "text": "hơn,",
+  "startMs": 11354,
+  "endMs": 11539
+ },
+ {
+  "text": "và",
+  "startMs": 11792,
+  "endMs": 11983
+ },
+ {
+  "text": "biết",
+  "startMs": 11983,
+  "endMs": 12175
+ },
+ {
+  "text": "sai",
+  "startMs": 12175,
+  "endMs": 12367
+ },
+ {
+  "text": "ở",
+  "startMs": 12367,
+  "endMs": 12559
+ },
+ {
+  "text": "dòng",
+  "startMs": 12559,
+  "endMs": 12751
+ },
+ {
+  "text": "nào.",
+  "startMs": 12751,
+  "endMs": 12942
+ },
+ {
+  "text": "Hiểu",
+  "startMs": 13665,
+  "endMs": 13828
+ },
+ {
+  "text": "nhầm",
+  "startMs": 13828,
+  "endMs": 13990
+ },
+ {
+  "text": "thứ",
+  "startMs": 13990,
+  "endMs": 14152
+ },
+ {
+  "text": "ba:",
+  "startMs": 14152,
+  "endMs": 14315
+ },
+ {
+  "text": "người",
+  "startMs": 14722,
+  "endMs": 14936
+ },
+ {
+  "text": "giỏi",
+  "startMs": 14936,
+  "endMs": 15149
+ },
+ {
+  "text": "thì",
+  "startMs": 15149,
+  "endMs": 15362
+ },
+ {
+  "text": "khỏi",
+  "startMs": 15362,
+  "endMs": 15575
+ },
+ {
+  "text": "cần.",
+  "startMs": 15575,
+  "endMs": 15789
+ },
+ {
+  "text": "Phi",
+  "startMs": 16124,
+  "endMs": 16326
+ },
+ {
+  "text": "công",
+  "startMs": 16326,
+  "endMs": 16528
+ },
+ {
+  "text": "bay",
+  "startMs": 16528,
+  "endMs": 16731
+ },
+ {
+  "text": "ba",
+  "startMs": 16731,
+  "endMs": 16933
+ },
+ {
+  "text": "mươi",
+  "startMs": 16933,
+  "endMs": 17135
+ },
+ {
+  "text": "năm,",
+  "startMs": 17135,
+  "endMs": 17338
+ },
+ {
+  "text": "vẫn",
+  "startMs": 17579,
+  "endMs": 17776
+ },
+ {
+  "text": "đọc",
+  "startMs": 17776,
+  "endMs": 17974
+ },
+ {
+  "text": "bảng",
+  "startMs": 17974,
+  "endMs": 18171
+ },
+ {
+  "text": "kiểm",
+  "startMs": 18171,
+  "endMs": 18369
+ },
+ {
+  "text": "mỗi",
+  "startMs": 18369,
+  "endMs": 18566
+ },
+ {
+  "text": "chuyến.",
+  "startMs": 18566,
+  "endMs": 18764
+ }
+]

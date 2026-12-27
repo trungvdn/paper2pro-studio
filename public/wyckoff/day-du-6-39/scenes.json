@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-39",
+ "title": "Sáu câu hỏi trước khi bớt",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Có người hỏi mua xe cũ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Phân tích giỏi, quyết định dở",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Ba câu đầu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Ba câu sau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Hỏi thử, một tối tháng Mười Một",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Hỏi lại, mỗi khi có tin mới",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Con đường tắt, và cái giá của nó",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Bán chiếc xe này không?",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Tám đồng, đổi lấy hai mươi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Khi sáu câu cãi nhau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

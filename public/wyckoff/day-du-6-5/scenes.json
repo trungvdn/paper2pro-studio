@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-5",
+ "title": "Khi nào Distribution bắt đầu?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Đĩa thứ năm ở tiệc buffet",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Không ai biết đỉnh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Phần thưởng đã mỏng đi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Rủi ro thì dày lên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Mỗi nhịp lên một ngắn hơn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Bớt dần, chứ không bấm một nút",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Lúc mọi thứ đều đẹp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Còn đáng ở lại không?",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Mười và hai mươi lăm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Nếu nó vẫn lên thì sao?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

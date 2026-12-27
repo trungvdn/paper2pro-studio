@@ -1,0 +1,170 @@
+@bai 6.16 | Tư duy trong Phase E
+
+@canh 0 | Xếp lại bàn cờ
+Hai ông cụ đánh cờ dưới gốc cây. Ván đầu vừa xong, ông áo nâu thắng. {a}Người xem còn đang bàn: nước mã hồi nãy, hay quá. {b}Ông áo nâu thì đã cúi xuống, xếp lại từng quân, về chỗ cũ. {:hoai_nghi}Thắng mà không ăn mừng sao? {:than_thien}{c}Ông cười: ván kia xong rồi, ván này mới đang chờ. {:nghiem_tuc}{d}Phase E, với người bán lớn, là lúc xếp lại bàn cờ.
+> hang
+> ghi a | Người xem | nhom | den
+a | • | Còn đang bàn ván cũ
+a | • | Nước mã hồi nãy, hay quá
+> ghi b | Ông áo nâu | nguoi
+b | ✓ | Cúi xuống, xếp lại từng quân
+c | ✓ | Ván này mới đang chờ
+> /hang
+> cau d co=36 | Phase E, với người bán lớn | Là lúc xếp lại bàn cờ | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Cuộc họp thứ năm, cũng là cuộc họp cuối. {a}Bạn sẽ thấy, vì sao họ không nhìn lại giá cổ phiếu cũ. {b}Bạn sẽ học cách chấm điểm một quyết định, mà không cần nhìn lãi lỗ. {c}Và bạn sẽ thấy, vòng tròn của vốn khép lại thế nào. {:than_thien}Đây là {d}bài khép lại phần ba.
+> cot cao=310
+a | mat | Không nhìn lại | Giá cổ phiếu cũ
+b | but | Chấm điểm quyết định | Không cần nhìn lãi lỗ | den
+c | lap | Vòng tròn khép lại | Rồi mở ra lần nữa
+> dai d
+
+@canh 1 | Cuộc họp không có biểu đồ cũ
+Bạn bước vào phòng, tìm trên màn hình. {a}Không thấy biểu đồ cổ phiếu cũ đâu cả. {b}Trong khi ngoài kia, nó đang rơi từ 43 xuống 33, báo nào cũng viết. {:hoai_nghi}Bạn hỏi: mình không theo dõi nữa à? {:nghiem_tuc}{c}Chủ trì đáp: mình hết hàng rồi, theo dõi để làm gì? {:than_thien}Lạnh lùng quá, phải không? Mà cũng nhẹ nhõm quá. {e}Người giữ hàng thì nhìn giá, người giữ tiền thì nhìn cơ hội.
+> nen phanPhoi tu=sow-12 hien=lpsy den=cuoi+3
+b | chay | cuoi | 1.8
+b | nhan | cuoi | 30 | dưới 33 | do | -40
+||
+> cau a | Trong phòng họp | Không ai mở biểu đồ này | den
+> cau c | Chủ trì đáp | Hết hàng rồi, theo dõi để làm gì? | den
+> cau e co=32 | Người giữ hàng nhìn giá | Người giữ tiền nhìn cơ hội | vang
+
+@canh 1 | Nếu bán xong, giá lại lên
+{:hoai_nghi}Thế nếu bán xong, giá lên tiếp thì sao? Có tiếc không? {:nghiem_tuc}Ta thử một ví dụ. {a}Họ bán trung bình ở 48. {b}Ba tháng sau, giá lên 52. {c}Người ngoài nói: bán hớ rồi. {d}Trong phòng, họ mở lại tờ giấy cũ: hôm ấy, thưởng còn 10, rủi ro 25, bằng chứng nghiêng về bán. {e}Với những gì biết được hôm ấy, đó vẫn là quyết định tốt. {:than_thien}{f}Đi đường có đội mũ bảo hiểm, không ngã, thì đâu phải là đội phí.
+> hang
+> ghi a | Chuyện đã xảy ra | dulieu | den
+a | • | Bán trung bình ở 48
+b | • | Ba tháng sau, giá lên 52
+c | • | Người ngoài: bán hớ rồi
+> ghi d | Tờ giấy hôm ấy | viet
+d | • | Thưởng còn 10, rủi ro 25
+d | • | Bằng chứng nghiêng về bán
+e | ✓ | Vẫn là quyết định tốt
+> /hang
+> cau f co=36 | Đội mũ bảo hiểm, mà không ngã | Thì đâu phải là đội phí | vang
+
+@canh 1 | Bốn ô của mọi quyết định
+Đây là chiếc bảng, đáng dán cạnh bàn làm việc. {a}Quyết định tốt, kết quả tốt: xứng đáng. {b}Quyết định tốt, kết quả xấu: xui, nhưng cứ làm vậy tiếp. {c}Quyết định tệ, kết quả xấu: học phí. {:nghiem_tuc}{d}Còn ô nguy hiểm nhất: quyết định tệ, mà kết quả lại tốt. {:hoai_nghi}Vì sao nguy hiểm? {:than_thien}{e}Vì lần sau, bạn sẽ làm lại, với nhiều tiền hơn.
+> bang cot=1fr,1.3fr,1.3fr dem=20 co=32 Quyết định | Kết quả tốt | Kết quả xấu
+a,b | Tốt | +Xứng đáng | Xui, cứ làm vậy tiếp
+c,d | Tệ | -Nguy hiểm nhất | Học phí
+> cau e co=36 | Vì sao nguy hiểm? | Lần sau làm lại, với nhiều tiền hơn | vang
+
+@canh 1 | Vốn đi theo vòng tròn
+Tiền đã về, và bây giờ là câu quan trọng nhất cuộc họp: {a}lợi nhuận tiếp theo, nằm ở đâu? {:nghiem_tuc}{b}Tiền mặt, thành nghiên cứu. {c}Nghiên cứu, thành gom hàng. {d}Gom hàng, thành đoạn tăng giá. {e}Rồi phân phối, và lại là tiền mặt. {:than_thien}{f}Bạn vừa đi trọn chương năm và chương sáu, chỉ trong một vòng tròn.
+> vong Một vòng của vốn
+b | Tiền mặt, đi nghiên cứu
+c | Gom hàng
+d | Đoạn tăng giá
+e | Phân phối, lại thành tiền
+||
+> cau a | Câu quan trọng nhất cuộc họp | Lợi nhuận tiếp theo, nằm ở đâu? | den
+> cau f co=34 | Chương năm và chương sáu | Nằm gọn trong một vòng tròn | vang
+
+@canh 1 | Vòng nhỏ, quay nhiều lần
+{:hoai_nghi}Vì sao họ chịu khó quay vòng, mà không ôm mãi một cổ phiếu? {:nghiem_tuc}Làm phép tính nhỏ thôi, số minh họa. {a}Một vòng lãi 50 phần trăm, một tỷ thành 1 tỷ rưỡi. {b}Vòng hai, thành 2 tỷ 250. {c}Vòng ba, gần 3 tỷ 4. {:nghiem_tuc}{d}Còn ngồi lại với cổ phiếu ở ví dụ đầu chương, từ 20 lên 40 rồi về 20, thì vẫn là một tỷ. {:than_thien}{e}Dĩ nhiên đời không đẹp vậy, có vòng lỗ. Nhưng tiền đứng yên, thì không có vòng nào cả.
+> thanh nhan=300 cao=52 Tỷ đồng, con số minh họa | 3.6 | a | Giá trị
+a | Sau vòng một | 1.5 | 1,5 tỷ | den
+b | Sau vòng hai | 2.25 | 2,25 tỷ | den
+c | Sau vòng ba | 3.4 | Gần 3,4 tỷ | xanh
+d | Ngồi lại, lên rồi về | 1 | Vẫn 1 tỷ | do
+> cau e co=34 | Có vòng lỗ, không vòng nào giống vòng nào | Nhưng tiền đứng yên, thì không có vòng nào cả | vang
+
+@canh 1 | Vội quá cũng hỏng
+Nói vậy, không có nghĩa là bán hôm nay, mai phải mua ngay. {a}Ông áo nâu xếp quân, từng con một. {b}Trong phòng họp, có khi tiền nằm yên hai, ba tháng. {:hoai_nghi}Phí không? {:nghiem_tuc}{c}Họ coi tiền mặt, là quyền được chọn. {d}Trong lúc chờ, họ đọc, họ xem ngành nào đang bị chán ghét. {:than_thien}{e}Tiền nằm im một chỗ, và tiền đang rình, nhìn ngoài giống nhau, bên trong khác hẳn.
+> buoc co=32 cach=13
+a | gio | Xếp quân, từng con một | Không vội
+b | tien | Tiền nằm yên hai, ba tháng | Chuyện thường | den
+c | cho | Tiền mặt là quyền được chọn | Không phải tiền chết
+d | soi | Trong lúc chờ | Đọc, xem ngành nào đang bị chán ghét
+||
+> cau e co=32 | Tiền nằm im, và tiền đang rình | Nhìn ngoài giống nhau, bên trong khác hẳn | vang
+
+@canh 2 | Chấm điểm, che kết quả
+Bài tập, chấm điểm ba quyết định, bỏ qua kết quả. {a}Người một: mua theo tin nhắn lạ, lãi 30 phần trăm. {b}Người hai: có kế hoạch, mức sai rõ ràng, lỗ 7 phần trăm đúng như đã viết. {c}Người ba: bán theo bằng chứng, rồi giá lên thêm 8 phần trăm. {:hoai_nghi}{d}Ai có quyết định tốt, ai có quyết định tệ? {e}Và ai là người đáng lo nhất? {:nghiem_tuc}Dừng video, xếp vào bốn ô nhé.
+> bang cot=0.6fr,1.8fr,1fr dem=19 co=30 Người | Đã làm gì | Kết quả
+a | Một | Mua theo tin nhắn lạ | +Lãi 30%
+b | Hai | Có kế hoạch, mức sai rõ ràng | -Lỗ 7%
+c | Ba | Bán theo bằng chứng | Giá lên thêm 8%
+||
+> ghi d | Cần trả lời | hoi
+d | 1 | Quyết định nào tốt, nào tệ?
+e | 2 | Ai đáng lo nhất?
+> nghi e | Xếp vào bốn ô
+
+@canh 2 | Người lãi 30 là đáng lo nhất
+{a}Người hai, quyết định tốt, dù lỗ. {b}Người ba, quyết định cũng tốt, dù giá lên tiếp. {:nghiem_tuc}{c}Người một, quyết định tệ, mà được trả công 30 phần trăm. {d}Đó là người đáng lo nhất. {:hoai_nghi}Vì sao? {:nghiem_tuc}Vì người ấy vừa học được một bài sai, từ một ông thầy rất hào phóng. {:than_thien}{e}Lần tới có tin nhắn lạ, đoán xem, người ấy bỏ vào bao nhiêu?
+> bang cot=0.6fr,1.2fr,1.8fr dem=20 co=31 Người | Quyết định | Vì
+a | Hai | +Tốt | Có kế hoạch, lỗ đúng như đã viết
+b | Ba | +Tốt | Dựa vào bằng chứng của hôm ấy
+c | Một | -Tệ | Không biết vì sao mình mua
+> hang
+> cau d | Đáng lo nhất | Vừa học được một bài sai | den
+> cau e | Lần tới có tin nhắn lạ | Người ấy sẽ bỏ vào bao nhiêu? | vang
+> /hang
+
+@canh 2 | Năm cuộc họp, năm câu hỏi
+Khép lại phần ba, ta xếp năm câu hỏi thành một hàng. {a}Phase A: đà tăng này, còn khỏe không? {b}Phase B: đưa hàng ra thế nào? {c}Phase C: còn đủ người mua, để làm nốt không? {d}Phase D: giữ những gì đã có, ra sao? {e}Phase E: tiền này, đi đâu tiếp? {:nghiem_tuc}{f}Không câu nào hỏi: đỉnh ở đâu.
+> bang cot=0.5fr,2.2fr dem=16 co=30 Phase | Câu hỏi trong phòng họp
+a | A | Đà tăng này, còn khỏe không?
+b | B | Đưa hàng ra thế nào?
+c | C | Còn đủ người mua, để làm nốt không?
+d | D | Giữ những gì đã có, ra sao?
+e | E | Tiền này, đi đâu tiếp?
+> cau f | Cả năm câu | Không câu nào hỏi: đỉnh ở đâu | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Người bán ở 48, sau đó giá lên 52. Đánh giá quyết định ấy thế nào cho đúng? {a}A, sai, vì bán hụt đỉnh. {b}B, đúng, vì bán lúc nào cũng tốt. {c}C, xem lại lý do và bằng chứng của ngày hôm đó. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Bán ở 48, sau đó giá lên 52. Đánh giá quyết định ấy thế nào cho đúng? | C
+a | A | Sai, vì bán hụt đỉnh
+b | B | Đúng, vì bán lúc nào cũng tốt
+c | C | Xem lý do và bằng chứng của ngày hôm đó
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Chấm bài, thì chấm cách giải, đừng chỉ dò đáp số. {a}Đáp án A, ai cũng bán hụt đỉnh, trừ một người, mà người đó cũng không biết. {b}Còn đáp án B, {:than_thien}nếu bán lúc nào cũng tốt, thì sáng nào mở chợ, tôi cũng bán cả cái điện thoại.
+> dap Bán ở 48, sau đó giá lên 52. Đánh giá quyết định ấy thế nào cho đúng? | C | r
+a | A | Sai, vì bán hụt đỉnh | Gần như ai cũng bán hụt đỉnh
+b | B | Đúng, vì bán lúc nào cũng tốt | Vậy sáng nào tôi cũng bán điện thoại
+c | C | Xem lý do và bằng chứng của ngày hôm đó | Chấm cách giải, đừng chỉ dò đáp số
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm lúc xếp cờ. {a}Hiểu nhầm thứ nhất: có lãi, là đã quyết định đúng. {b}Cũng có thể, chỉ là may. {c}Hiểu nhầm thứ hai: bán rồi thì phải mong nó giảm. {d}Nó đi đâu, giờ là chuyện của người khác. {e}Hiểu nhầm thứ ba: cầm tiền mặt là đang thua. {f}Cầm tiền, là đang giữ quyền được chọn.
+> nham
+a | b | Có lãi là đã quyết định đúng | Cũng có thể, chỉ là may
+c | d | Bán rồi thì phải mong nó giảm | Nó đi đâu, giờ là chuyện của người khác
+e | f | Cầm tiền mặt là đang thua | Là đang giữ quyền được chọn
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi tìm ván cờ tiếp theo. {a}Mở trang Toàn cảnh Wyckoff, {b}nhìn Bản đồ chu kỳ. {c}Tìm nhóm mã đang ở vùng Tích lũy. {d}Chọn một mã, mở trang Phân tích cơ bản của nó. {:hoai_nghi}{e}Tự hỏi: vì sao người ta đang chán nó? {:nghiem_tuc}{f}Trả lời được câu ấy, là bạn đã đặt xong quân cờ đầu tiên.
+> app
+a | Toàn cảnh Wyckoff
+b | Bản đồ chu kỳ
+c | Vùng Tích lũy
+> hang
+> ghi d | Chọn một mã | nhom | den
+d | 1 | Mở trang Phân tích cơ bản
+e | 2 | Vì sao người ta đang chán nó?
+> cau f | Trả lời được | Là đã đặt xong quân cờ đầu tiên | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ gốc cây đánh cờ. {a}Thứ nhất, hết hàng, thì thôi nhìn lại. {b}Thứ hai, chấm điểm cách quyết định, đừng chỉ chấm lãi lỗ. {c}Thứ ba, cuối của phân phối, là đầu của tích lũy.
+> cot
+a | mat | Hết hàng | Thì thôi nhìn lại
+b | but | Chấm cách quyết định | Đừng chỉ chấm lãi lỗ
+c | lap | Cuối phân phối | Là đầu tích lũy
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn chấm lại chính mình. {a}Mở lịch sử, lấy năm lệnh gần nhất. {b}Che cột lãi lỗ, đọc lại lý do của từng lệnh. {c}Chấm điểm quyết định, từ một tới năm. {d}Mở cột lãi lỗ, xếp vào bốn ô. {e}Lịch sử lệnh có trong Đầu tư giả lập. Phần bốn, ta sang nhà bên kia: {f}người mua ở vùng cao, họ nghĩ gì mỗi ngày? {:vui}Hẹn gặp bạn ở bài 6.17.
+> viec Chấm lại năm lệnh
+a | Năm lệnh | Gần nhất của bạn
+b | Che lãi lỗ | Đọc lại lý do từng lệnh
+c | Chấm | Từ một tới năm
+d | Mở ra | Xếp vào bốn ô
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập, Lịch sử lệnh
+> ghi f | Bài sau · 6.17 | sach
+f | ? | Người mua ở vùng cao nghĩ gì?
+> luuy f

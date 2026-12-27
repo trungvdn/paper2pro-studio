@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-2",
+ "title": "Composite Man không thể bán trong một ngày",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Nghìn trái sầu riêng, một phiên chợ làng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Phép chia đầu tiên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Nếu cứ bán cho nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Dấu chân lúc đi ra",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Ba điều, chống nhau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Đang bán, mà mong giá đừng giảm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Cần người mua, nên cần tin vui",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Lập lịch bán",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Vừa khít, rồi thành không kịp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Bốn câu hỏi của người bán lớn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

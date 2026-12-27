@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-10",
+ "title": "Phase D, chuẩn bị giảm",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Nhà phao tắt quạt",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Câu hỏi trong đầu đã đổi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Vì sao trước đây giá không rơi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Góc tường oằn xuống",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Cú hồi không nổi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Đỉnh thấp dần, đáy thấp dần",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Phần hàng cuối cùng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Rẻ rồi, hay oằn rồi?",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Hai câu trả lời",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Có khi tường bật lại thật",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

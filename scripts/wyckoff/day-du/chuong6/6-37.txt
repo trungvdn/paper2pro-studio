@@ -1,0 +1,181 @@
+@bai 6.37 | Mười sai lầm phổ biến
+
+@canh 0 | Người dạy lái xe
+Bạn học lái xe. Thầy ngồi bên, cả buổi chỉ nhắc mấy câu. {a}Nhìn gương. Buông côn từ từ. Đừng nhìn mũi xe, nhìn xa ra. {:hoai_nghi}Thầy có dạy gì mới không? {:nghiem_tuc}{b}Không. Bạn biết hết rồi. {c}Biết, mà tay chân vẫn quên. {:than_thien}{d}Bài hôm nay, tôi ngồi ghế bên cạnh. {e}Mười lời nhắc, bạn từng nghe cả, và ai cũng từng quên.
+> ghi a co=30 | Thầy chỉ nhắc mấy câu | noi | den
+a | • | Nhìn gương, buông côn từ từ
+a | • | Đừng nhìn mũi xe, nhìn xa ra
+> hang
+> cau b | Có gì mới không? | Không, bạn biết hết rồi | den
+> cau c | Biết | Mà tay chân vẫn quên | den
+> /hang
+> hang
+> cau d | Hôm nay | Tôi ngồi ghế bên cạnh | den
+> cau e | Mười lời nhắc | Ai cũng từng quên | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Bài này không có kiến thức mới. {a}Bạn sẽ đi qua mười sai lầm, chia làm ba nhóm: mắt, đầu, và tay. {b}Bạn sẽ đếm, mình có mấy cái. {c}Và chọn đúng một cái, để sửa trong tháng này. {:than_thien}Đây là {d}bài khép lại phần bảy.
+> cot cao=310
+a | nhom | Ba nhóm | Mắt, đầu, và tay
+b | so | Đếm | Mình có mấy cái? | den
+c | dich | Chọn một | Để sửa trong tháng này
+> dai d
+
+@canh 1 | Nhóm mắt: nhìn nhầm
+Nhóm một, mắt nhìn nhầm. {a}Một: chỉ nhìn giá, quên khối lượng. {b}Hai: thấy khối lượng lớn, là mừng. {c}Ba: nhìn vùng đi ngang, mà quên nhìn đoạn trước nó. {:nghiem_tuc}{d}Cả ba, đều là nhìn một mảnh, rồi tưởng là cả bức tranh. {:than_thien}{e}Giống nhìn mỗi gương trái, rồi rẽ phải.
+> buoc so=1 co=33 cach=14
+a | nen | Chỉ nhìn giá | Quên khối lượng
+b | vol | Khối lượng lớn là mừng | Quên hỏi giá có đi không
+c | lich | Quên đoạn trước vùng đi ngang | Quên hỏi hoàn cảnh
+||
+> cau d | Cả ba đều là | Nhìn một mảnh, tưởng cả bức tranh | den
+> cau e co=34 | Giống nhìn mỗi gương trái | Rồi rẽ phải | vang
+
+@canh 1 | Nhìn một mảnh, trên biểu đồ
+Lấy đúng phiên này. {a}Chỉ nhìn giá: vượt đỉnh, mừng quá. {b}Thêm khối lượng: 11 triệu, càng mừng. {c}Thêm chỗ đóng cửa: 49,6, dưới vạch 50. {:hoai_nghi}Hơi khựng lại. {:nghiem_tuc}{d}Thêm đoạn trước: từ 30 lên 50, rồi đi ngang bốn tháng. {:than_thien}{e}Cùng một phiên, mỗi lần mở thêm một mảnh, câu chuyện lại đổi. Nên khoan mừng, và cũng khoan sợ.
+> nen phanPhoi hien=utad den=utad+6
+- | muc | 50 | 50 | den | duoi
+a | nhan | utad | 54 | vượt đỉnh | xanh | -100
+b | nhan | utad | vol | 11 triệu | den | -20 | -6
+d | nhan | bc-14 | 33 | từ 30 lên 50 | den | 70
+||
+> ghi a | Mở từng mảnh | mat
+a | 1 | Giá: vượt đỉnh, mừng
+b | 2 | Khối lượng: 11 triệu, càng mừng
+c | 3 | Đóng cửa 49,6: khựng lại
+d | 4 | Đoạn trước: đã tăng rất dài
+> cau e co=32 | Mỗi lần mở thêm một mảnh | Câu chuyện lại đổi | vang
+
+@canh 1 | Nhóm đầu: nghĩ nhầm
+Nhóm hai, đầu nghĩ nhầm. {a}Bốn: thấy một cái tên, là có một lệnh. Có UT thì bán, có SOW thì bán khống. {b}Năm: đã nghĩ là phân phối, thì chỉ tìm thứ ủng hộ mình. {c}Sáu: đợi chắc chắn 100 phần trăm. {d}Bảy: học thuộc các hình, mà quên cái cầu thang năm bậc. {:nghiem_tuc}Bốn cái này, càng học nhiều, lại càng dễ mắc. {:than_thien}{e}Người mới lái thì sợ. Người lái được một tháng, mới là người thả tay lái.
+> buoc co=31 cach=12
+a | bat | Bốn: thấy tên là có lệnh | UT thì bán, SOW thì bán khống
+b | tim | Năm: chỉ tìm thứ ủng hộ mình | Quên tìm chỗ mình sai
+c | phantram | Sáu: đợi chắc chắn 100% | Lúc ấy đã muộn
+d | sach | Bảy: thuộc hình, quên cầu thang | Năm bậc, từ nhìn tới tiền
+||
+> cau e co=34 | Người mới lái thì sợ | Người lái được một tháng, mới thả tay lái | vang
+
+@canh 1 | Nhóm tay: làm nhầm
+Nhóm ba, tay làm nhầm. {a}Tám: cố bán đúng đỉnh. {b}Chín: chỉ có hai nút, có hết, hoặc không gì cả. {c}Mười: đổi kế hoạch, lúc đang hoảng. {:nghiem_tuc}{d}Mắt nhìn đúng, đầu nghĩ đúng, mà tay làm nhầm, thì kết quả vẫn sai. {:than_thien}{e}Biết là phải đạp phanh, mà chân đạp nhầm ga. Thầy bên cạnh, lúc ấy cũng hết lời nhắc.
+> buoc so=8 co=33 cach=14
+a | nui | Cố bán đúng đỉnh | Không ai thấy đỉnh lúc nó đang xảy ra
+b | bat | Chỉ có hai nút | Có hết, hoặc không gì cả
+c | rui | Đổi kế hoạch lúc đang hoảng | Lúc đầu óc kém nhất | do
+||
+> cau d | Mắt đúng, đầu đúng, tay nhầm | Thì kết quả vẫn sai | den
+> cau e co=34 | Biết là phải phanh | Mà chân đạp nhầm ga | vang
+
+@canh 1 | Cái gốc của mười sai lầm
+{:hoai_nghi}Mười cái, mà có chung một gốc không? {:nghiem_tuc}{a}Có. Cả mười, đều nhảy cóc trên cầu thang. {b}Nhóm mắt, vấp ở bậc một. {c}Nhóm đầu, vấp ở bậc hai, ba, bốn. {d}Nhóm tay, vấp ở bậc năm. {:nghiem_tuc}{e}Thị trường ít khi lấy tiền của bạn. Cách ra quyết định, mới là chỗ thủng túi. {:than_thien}Tin vui là, cái túi thì tự vá được.
+> bang cot=0.8fr,1.3fr,1.6fr dem=20 co=32 Nhóm | Vấp ở bậc | Sửa bằng
+b | Mắt | Nhìn thấy | Ghi đủ giá, khối lượng, hoàn cảnh
+c | Đầu | Bằng chứng, giả thuyết, tin cậy | Ba giả thuyết, một con số
+d | Tay | Phân bổ | Viết bảng trước
+> hang
+> cau a | Cả mười | Đều nhảy cóc trên cầu thang | den
+> cau e | Chỗ thủng túi | Là cách ra quyết định | vang
+> /hang
+
+@canh 1 | Đừng bán vì cái tên, bán vì phép tính
+Nếu chỉ được giữ một câu của phần này, tôi giữ câu sau. {a}Phân phối, không phải là chuyện đi tìm đỉnh. {b}Nó là chuyện bớt dần, khi phần thưởng còn lại, không còn đáng với rủi ro. {:hoai_nghi}Vậy có cần biết đúng tên UT, UTAD không? {:nghiem_tuc}{c}Biết thì tốt, để nói chuyện cho nhanh. {d}Nhưng câu hỏi trước khi đặt lệnh là: từ giá này, còn được bao nhiêu, và mất bao nhiêu? {:than_thien}{e}Cái tên thì để đi thi. Phép tính thì để đi chợ.
+> hang
+> cau a | Phân phối không phải là | Chuyện đi tìm đỉnh | den
+> cau b | Mà là | Bớt dần, khi phần thưởng không còn đáng với rủi ro | den
+> /hang
+> ghi d | Trước khi đặt lệnh | can
+c | • | Biết tên UT, UTAD: để nói chuyện cho nhanh
+d | ? | Từ giá này, còn được bao nhiêu?
+d | ? | Và mất bao nhiêu?
+> cau e co=34 | Cái tên để đi thi | Phép tính để đi chợ | vang
+
+@canh 2 | Bắt lỗi giùm bạn tôi
+Bài tập. Đây là nhật ký của một người bạn. {a}Thứ hai: khối lượng lớn, mua thêm. {b}Thứ tư: có người nói UT, bán hết sạch. {c}Thứ sáu: giá tăng lại, mua hết lại. {d}Chủ nhật: đọc mười bài, bài nào cũng nói sẽ tăng, yên tâm rồi. {:hoai_nghi}{e}Bạn đếm được mấy sai lầm, {f}và gốc của chúng nằm ở đâu? {:nghiem_tuc}Dừng video, chấm bài nhé.
+> bang cot=0.7fr,2fr dem=20 co=30 Ngày | Nhật ký
+a | Thứ hai | Khối lượng lớn, mua thêm
+b | Thứ tư | Có người nói UT, bán hết sạch
+c | Thứ sáu | Giá tăng lại, mua hết lại
+d | Chủ nhật | Mười bài đều nói sẽ tăng, yên tâm
+||
+> ghi e | Chấm bài | but
+e | 1 | Mấy sai lầm?
+f | 2 | Gốc nằm ở đâu?
+> nghi f | Mười lời nhắc
+
+@canh 2 | Bốn ngày, năm sai lầm
+{a}Thứ hai, sai lầm số hai: khối lượng lớn là mừng. {b}Thứ tư, hai cái cùng lúc: thấy tên là có lệnh, và chỉ có hai nút. {c}Thứ sáu, sai lầm số mười: đổi kế hoạch lúc đang hoảng. {d}Chủ nhật, sai lầm số năm: chỉ nghe thứ mình thích. {:nghiem_tuc}{e}Gốc thì chỉ có một: cả tuần, không có dòng nào viết trước. {:than_thien}{f}Người bạn ấy, thật ra là tôi, hồi mới chơi. Phí giao dịch tuần đó, đủ một chầu lẩu.
+> bang cot=0.8fr,2fr dem=19 co=31 Ngày | Sai lầm
+a | Thứ hai | Số 2: khối lượng lớn là mừng
+b | Thứ tư | Số 4 và số 9: thấy tên là lệnh, chỉ hai nút
+c | Thứ sáu | Số 10: đổi kế hoạch lúc hoảng
+d | Chủ nhật | Số 5: chỉ nghe thứ mình thích
+> hang
+> cau e | Gốc chỉ có một | Cả tuần, không dòng nào viết trước | den
+> cau f | Người bạn ấy là tôi | Phí giao dịch đủ một chầu lẩu | vang
+> /hang
+
+@canh 2 | Sửa một cái thôi
+Mười cái mà sửa một lúc, thì không sửa được cái nào. {a}Chọn cái làm bạn mất nhiều tiền nhất năm qua. {b}Viết nó lên một mảnh giấy, dán ở chỗ đặt lệnh. {c}Một tháng, chỉ canh đúng cái ấy. {:nghiem_tuc}{d}Lần nào mắc, gạch một gạch. Đừng mắng mình, chỉ đếm. {:than_thien}{e}Thầy dạy lái cũng vậy, mỗi buổi chỉ nhắc một chuyện. Nhắc mười chuyện, thì học trò đâm vào cột.
+> buoc so=1 co=31 cach=13
+a | tien | Cái làm mất nhiều tiền nhất | Trong năm qua
+b | but | Viết ra, dán ở chỗ đặt lệnh | Mảnh giấy nhỏ thôi
+c | lich | Một tháng, canh đúng cái ấy | Chín cái kia tính sau
+d | so | Mắc thì gạch một gạch | Chỉ đếm, đừng mắng | vang
+||
+> cau e co=32 | Thầy dạy lái nhắc mười chuyện một lúc | Thì học trò đâm vào cột | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Gốc chung của mười sai lầm là gì? {a}A, thị trường luôn chống lại mình. {b}B, học chưa đủ nhiều hình. {c}C, nhảy cóc trong cách ra quyết định. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Gốc chung của mười sai lầm là gì? | C
+a | A | Thị trường luôn chống lại mình
+b | B | Học chưa đủ nhiều hình
+c | C | Nhảy cóc trong cách ra quyết định
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Từ nhìn thấy, nhảy thẳng tới bấm nút. {b}Đáp án B, học thêm hình, có khi lại thêm cớ để bấm. {a}Còn đáp án A, {:than_thien}thị trường có mấy triệu người, họ bận lắm. Không ai rảnh, để ngồi chống riêng bạn.
+> dap Gốc chung của mười sai lầm là gì? | C | r
+a | A | Thị trường luôn chống lại mình | Mấy triệu người, họ bận lắm
+b | B | Học chưa đủ nhiều hình | Có khi lại thêm cớ để bấm
+c | C | Nhảy cóc trong cách ra quyết định | Từ nhìn thấy, nhảy thẳng tới bấm nút
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về chính những sai lầm. {a}Hiểu nhầm thứ nhất: người giỏi thì không mắc. {b}Người giỏi cũng mắc, họ chỉ phát hiện sớm hơn. {c}Hiểu nhầm thứ hai: biết rồi thì khỏi lo. {d}Biết ở đầu, còn tay phải tập. {e}Hiểu nhầm thứ ba: lỗ là do sai lầm. {f}Có lần làm đúng hết mà vẫn lỗ, đó là bão rẽ hướng.
+> nham
+a | b | Người giỏi thì không mắc | Họ chỉ phát hiện sớm hơn
+c | d | Biết rồi thì khỏi lo | Biết ở đầu, còn tay phải tập
+e | f | Lỗ là do sai lầm | Có lần đúng hết mà vẫn lỗ
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, có sẵn cuốn sổ ghi lỗi của bạn. {a}Mở trang Đầu tư giả lập, {b}vào Lịch sử lệnh. {c}Lấy mười lệnh gần nhất. {d}Bên cạnh mỗi lệnh, ghi số của sai lầm, nếu có. {e}Rồi hỏi ô Hỏi Agent, về một lệnh bạn thấy khó hiểu nhất. {:nghiem_tuc}{f}Số nào xuất hiện nhiều nhất, là bài tập của tháng này.
+> app
+a | Đầu tư giả lập
+b | Lịch sử lệnh
+c | Mười lệnh gần nhất
+> hang
+> ghi d | Chấm lỗi | but | den
+d | 1 | Bên mỗi lệnh, ghi số của sai lầm
+e | 2 | Hỏi Agent về lệnh khó hiểu nhất
+> cau f | Số xuất hiện nhiều nhất | Là bài tập của tháng này | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ ghế bên cạnh. {a}Thứ nhất, mười sai lầm, ba nhóm: mắt, đầu, tay. {b}Thứ hai, gốc chung là nhảy cóc trên cầu thang. {c}Thứ ba, mỗi tháng sửa một cái thôi.
+> cot
+a | nhom | Mắt, đầu, tay | Ba nhóm sai lầm
+b | cap | Nhảy cóc | Là gốc chung
+c | dich | Mỗi tháng một cái | Đếm, đừng mắng
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tự ngồi ghế bên cạnh mình. {a}Đọc lại mười sai lầm, đánh dấu những cái mình từng mắc. {b}Khoanh cái đắt nhất. {c}Viết một câu nhắc, ngắn như thầy dạy lái. {d}Dán nó vào chỗ đặt lệnh, trong ba mươi ngày. {e}Lịch sử lệnh trên app, là gương chiếu hậu của bạn. Phần tám, ta khóa cửa đi xa: {f}bạn kiểm tra gì trước tiên? {:vui}Hẹn gặp bạn ở bài 6.38.
+> viec Tự ngồi ghế bên cạnh
+a | Mười sai lầm | Đánh dấu cái mình từng mắc
+b | Khoanh | Cái đắt nhất
+c | Một câu nhắc | Ngắn như thầy dạy lái
+d | Dán | Chỗ đặt lệnh, ba mươi ngày
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập, Lịch sử lệnh
+> ghi f | Bài sau · 6.38 | sach
+f | ? | Khóa cửa đi xa, kiểm tra gì trước?
+> luuy f

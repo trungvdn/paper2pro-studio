@@ -1,0 +1,178 @@
+@bai 6.39 | Sáu câu hỏi trước khi bớt
+
+@canh 0 | Có người hỏi mua xe cũ
+Chiếc xe bạn chạy sáu năm. Hôm nay, có người gõ cửa, hỏi mua. {a}Bạn không trả lời liền. Bạn nghĩ: xe này còn chạy được mấy năm nữa? {b}Sắp tới, có tốn tiền sửa không? {c}Bán rồi, đi bằng gì? {:hoai_nghi}Lạ nhỉ, {:than_thien}{d}với chiếc xe, ai cũng hỏi đủ. {e}Với cổ phiếu, thì chỉ hỏi một câu: có lãi chưa?
+> buoc so=1 co=32 cach=13
+a | gio | Còn chạy được mấy năm? | Có người gõ cửa hỏi mua
+b | sua | Sắp tới có tốn tiền sửa không? | Rủi ro đang tăng, hay giảm
+c | xe | Bán rồi, đi bằng gì? | Có chỗ nào tốt hơn
+> hang
+> cau d | Với chiếc xe | Ai cũng hỏi đủ | den
+> cau e | Với cổ phiếu | Chỉ hỏi một câu: có lãi chưa? | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Bài trước là bảng kiểm, để nhận ra. Bài này là sáu câu hỏi, để quyết định. {a}Bạn sẽ biết sáu câu mà một người quản lý quỹ, hỏi trước khi bớt hàng. {b}Bạn sẽ thấy, câu nào hay bị quên nhất. {c}Và cách để sáu câu ấy, lặp lại sau mỗi tin mới. {:than_thien}Đây là {d}bài hai của phần tám.
+> cot cao=310
+a | hoi | Sáu câu hỏi | Trước khi bớt hàng
+b | tim | Câu hay bị quên | Là câu nào? | den
+c | lap | Lặp lại | Sau mỗi tin mới
+> dai d
+
+@canh 1 | Phân tích giỏi, quyết định dở
+Có một chuyện, thấy hoài. {a}Người vẽ biểu đồ rất đẹp, đọc tên giai đoạn rất đúng. {b}Tới lúc đặt lệnh, thì làm ngược lại. {:hoai_nghi}Vì sao? {:nghiem_tuc}{c}Vì biểu đồ trả lời câu: chuyện gì đang xảy ra. {d}Nó không trả lời câu: vậy mình làm gì. {:than_thien}{e}Giống xem dự báo trời mưa rất kỹ, rồi mặc áo trắng đi đá banh.
+> hang
+> ghi a | Rất giỏi | nen
+a | ✓ | Vẽ biểu đồ đẹp, đọc giai đoạn đúng
+c | • | Chuyện gì đang xảy ra?
+> ghi b | Tới lúc đặt lệnh | nguoi | do
+b | ✕ | Làm ngược lại
+d | ? | Vậy mình làm gì?
+> /hang
+> cau e co=36 | Xem dự báo trời mưa rất kỹ | Rồi mặc áo trắng đi đá banh | vang
+
+@canh 1 | Ba câu đầu
+Ba câu đầu, nhìn vào chính cổ phiếu. {a}Câu một: chiến dịch này, đang ở chặng nào? Mới tăng, đang đi ngang, hay đã rời vùng? {b}Câu hai: từ giá hôm nay, còn được bao nhiêu? {c}Câu ba: rủi ro đang tăng, hay đang giảm? {:nghiem_tuc}{d}Để ý chữ, từ giá hôm nay. Không phải từ giá bạn mua. {:than_thien}{e}Người hỏi mua xe, đâu có quan tâm, hồi đó bạn mua mấy triệu.
+> buoc so=1 co=32 cach=14
+a | laban | Đang ở chặng nào? | Tăng, đi ngang, hay đã rời vùng
+b | tang | Còn được bao nhiêu? | Từ giá hôm nay
+c | khien | Rủi ro tăng, hay giảm? | So với tháng trước
+||
+> cau d | Từ giá hôm nay | Không phải từ giá bạn mua | den
+> cau e co=32 | Người hỏi mua xe | Đâu quan tâm hồi đó bạn mua mấy triệu | vang
+
+@canh 1 | Ba câu sau
+Ba câu sau, nhìn rộng ra. {a}Câu bốn: có chỗ nào khác, đáng để tiền hơn không? {b}Câu năm: bằng chứng đang mạnh lên, hay yếu đi? {c}Câu sáu: vậy phần đang giữ, có cần đổi không? {:nghiem_tuc}{d}Câu bốn, là câu bị quên nhiều nhất. {:hoai_nghi}Vì sao? {:than_thien}{e}Vì ngồi trong nhà mình, thì ít khi thấy, nhà bên cạnh đang treo biển bán rẻ.
+> buoc so=4 co=32 cach=14
+a | nha | Có chỗ nào đáng hơn không? | Bị quên nhiều nhất
+b | soi | Bằng chứng mạnh lên, hay yếu đi? | So với lần hỏi trước
+c | loc | Phần đang giữ có cần đổi? | Câu ra tiền | vang
+||
+> cau d | Câu bốn | Là câu bị quên nhiều nhất | den
+> cau e co=32 | Ngồi trong nhà mình | Ít khi thấy nhà bên treo biển bán rẻ | vang
+
+@canh 1 | Hỏi thử, một tối tháng Mười Một
+Ta đứng ở tối hôm ấy, trên cổ phiếu của chương, giá quanh 45. {a}Chặng nào? Cuối vùng đi ngang, sát mép dưới. {b}Còn được bao nhiêu? Lên lại mép trên 50, khoảng 10 phần trăm. {c}Mất bao nhiêu? Lần trước vùng này có người đỡ, giá ở khoảng 30 tới 35, tức là mất chừng 25. {d}Chỗ khác? Có một mã đang ở cuối vùng tích lũy. {e}Bằng chứng? Đang mạnh lên. {:nghiem_tuc}{f}Câu sáu, tự nó trả lời.
+> nen phanPhoi hien=hetC den=hetC+18
+b | muc | 50 | được 10% | xanh
+c | muc | 34 | mất 25% | do |  | 240
+||
+> ghi a | Sáu câu, một ngày | hoi
+a | 1 | Cuối vùng, sát mép dưới
+b | 2 | Còn được khoảng 10%
+c | 3 | Có thể mất chừng 25%
+d | 4 | Có mã khác, cuối vùng tích lũy
+e | 5 | Bằng chứng đang mạnh lên
+f | 6 | Tự nó trả lời
+
+@canh 1 | Hỏi lại, mỗi khi có tin mới
+Sáu câu này, không phải hỏi một lần rồi cất. {a}Có điều mới nhìn thấy, {b}thì cập nhật bằng chứng, {c}cập nhật giả thuyết, {d}cập nhật con số, {e}rồi cập nhật phần đang giữ. {:nghiem_tuc}{f}Người ta gọi đó, là ra quyết định liên tục. {:than_thien}Nghe to tát, chứ giống nêm canh thôi. Nếm, thêm chút muối, rồi nếm lại.
+> vong Nêm, rồi nếm lại
+a | Điều mới nhìn thấy
+b | Bằng chứng
+c | Giả thuyết
+d | Con số
+e | Phần đang giữ
+||
+> cau f | Ra quyết định liên tục | Hỏi lại, sau mỗi tin mới | den
+> cau f co=34 | Giống nêm canh thôi | Nếm, thêm muối, rồi nếm lại | vang
+
+@canh 1 | Con đường tắt, và cái giá của nó
+Còn đa số, thì đi đường tắt. {a}Giá, {b}tin tức, {c}cảm xúc, {d}rồi bấm nút. {:nghiem_tuc}{e}Đường này rất nhanh. Bốn bước, có khi chưa tới một phút. {f}Nó không có chỗ nào để hỏi: còn được bao nhiêu, mất bao nhiêu. {:than_thien}Đường tắt qua ruộng, hôm trời khô thì nhanh thật. {g}Hôm trời mưa, thì cả xe nằm lại đó.
+> chuoi do
+a | Giá
+b | Tin tức
+c | Cảm xúc
+d | Bấm nút
+> hang
+> cau e | Rất nhanh | Có khi chưa tới một phút | den
+> cau f | Không có chỗ nào để hỏi | Còn được bao nhiêu, mất bao nhiêu? | den
+> /hang
+> cau g co=34 | Đường tắt qua ruộng | Hôm trời mưa, thì cả xe nằm lại đó | vang
+
+@canh 2 | Bán chiếc xe này không?
+Bài tập. Bạn giữ cổ phiếu V, mua 40, giờ 90. {a}Chặng: đi ngang năm tháng, vừa có cú vượt không ở lại. {b}Còn được: lên 98. {c}Có thể mất: về 70. {d}Chỗ khác: một mã được 30, mất 10. {e}Bằng chứng: đang nghiêng thêm về phân phối. {:hoai_nghi}{f}Trả lời câu sáu, và tính giúp tôi: thưởng, chia cho rủi ro, của V là bao nhiêu? {:nghiem_tuc}Dừng video nhé.
+> bang cot=1fr,1.8fr dem=16 co=30 Câu hỏi | Cổ phiếu V, giá 90
+a | 1. Chặng | Đi ngang năm tháng, vượt không ở lại
+b | 2. Còn được | Lên 98
+c | 3. Có thể mất | Về 70
+d | 4. Chỗ khác | Một mã được 30, mất 10
+e | 5. Bằng chứng | Nghiêng thêm về phân phối
+||
+> ghi f | Cần trả lời | but
+f | ? | Thưởng chia rủi ro của V?
+f | ? | Câu sáu: đổi bao nhiêu?
+> nghi f | Đừng nhìn số 40
+
+@canh 2 | Tám đồng, đổi lấy hai mươi
+{a}Từ 90 lên 98, được 8. {b}Từ 90 về 70, mất 20. {c}Tám chia hai mươi, là 0,4. {d}Mã kia, ba mươi chia mười, là 3. {:nghiem_tuc}{e}Câu sáu: bớt V một phần lớn, chuyển dần sang chỗ khác, để lại một phần, vì mình có thể sai. {:hoai_nghi}Thế còn con số 40, giá mua? {:than_thien}{f}Nó không có trong phép tính nào cả. Nó chỉ có trong lòng thôi.
+> bang cot=1fr,1fr,1fr,1fr dem=20 co=33 Mã | Được | Mất | Thưởng / rủi ro
+a,b,c | V | 8 | 20 | -0,4
+d | Mã kia | 30 | 10 | +3
+> cau e co=36 | Câu sáu | Bớt V một phần lớn, chuyển dần, để lại một phần | den
+> cau f co=36 | Con số 40, giá mua | Không có trong phép tính, chỉ có trong lòng | vang
+
+@canh 2 | Khi sáu câu cãi nhau
+{:hoai_nghi}Lỡ sáu câu không cùng một ý thì sao? {:nghiem_tuc}{a}Ví dụ: còn được nhiều, mà bằng chứng lại xấu đi. {b}Thì tin vào bằng chứng, và bớt ít. {c}Hoặc: bằng chứng xấu, mà không có chỗ nào tốt hơn. {d}Thì tiền mặt, cũng là một chỗ. {:nghiem_tuc}{e}Cãi nhau, nghĩa là chưa rõ. Chưa rõ, thì vặn ít. {:than_thien}Cả nhà chưa thống nhất đi đâu, thì đừng ai nổ máy vội.
+> hang
+> ghi a | Còn được nhiều, bằng chứng xấu đi | tang | den
+b | → | Tin vào bằng chứng, bớt ít
+> ghi c | Bằng chứng xấu, không có chỗ tốt hơn | giam | den
+d | → | Tiền mặt cũng là một chỗ
+> /hang
+> cau e co=36 | Sáu câu cãi nhau, nghĩa là chưa rõ | Chưa rõ, thì vặn ít | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Trong sáu câu, câu nào hay bị quên nhất? {a}A, có lãi chưa? {b}B, mua hồi nào? {c}C, có chỗ nào đáng để tiền hơn không? {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trong sáu câu, câu nào hay bị quên nhất? | C
+a | A | Có lãi chưa?
+b | B | Mua hồi nào?
+c | C | Có chỗ nào đáng để tiền hơn không?
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Ngồi trong nhà, ít khi nhìn sang nhà bên. {a}Đáp án A, còn chẳng nằm trong sáu câu. {b}Còn đáp án B, {:than_thien}mua hồi nào, là câu để kể chuyện. Tôi cũng nhớ ngày cưới, mà có bán ai đâu.
+> dap Trong sáu câu, câu nào hay bị quên nhất? | C | r
+a | A | Có lãi chưa? | Không nằm trong sáu câu
+b | B | Mua hồi nào? | Là câu để kể chuyện
+c | C | Có chỗ nào đáng để tiền hơn không? | Ít khi nhìn sang nhà bên
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm khi có người gõ cửa. {a}Hiểu nhầm thứ nhất: có khung là sẽ đoán đúng. {b}Khung giúp mình sai ít hơn, không giúp mình thành thầy bói. {c}Hiểu nhầm thứ hai: chưa có lãi thì chưa được bán. {d}Giá mua, không có trong phép tính. {e}Hiểu nhầm thứ ba: hỏi một lần là đủ. {f}Có tin mới, thì hỏi lại từ đầu.
+> nham
+a | b | Có khung là sẽ đoán đúng | Khung giúp sai ít hơn
+c | d | Chưa có lãi thì chưa được bán | Giá mua không có trong phép tính
+e | f | Hỏi một lần là đủ | Có tin mới thì hỏi lại từ đầu
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn ngồi xuống với người mua xe. {a}Mở trang Phương pháp Wyckoff, {b}nhập mã bạn đang giữ. {c}Vào tab Mức giá, lấy hai con số: mép trên, và mức dưới gần nhất. {d}Tính thưởng, chia cho rủi ro, từ giá hôm nay. {e}Rồi mở Toàn cảnh Wyckoff, xem Bản đồ chu kỳ, tìm chỗ khác để so. {:nghiem_tuc}{f}Hai phép chia đặt cạnh nhau, câu sáu tự hiện ra.
+> app
+a | Phương pháp Wyckoff
+b | Mã bạn đang giữ
+c | Tab Mức giá
+> hang
+> ghi d | Hai phép chia | can | den
+d | 1 | Thưởng chia rủi ro, từ giá hôm nay
+e | 2 | Bản đồ chu kỳ, tìm chỗ khác để so
+> cau f | Đặt cạnh nhau | Câu sáu tự hiện ra | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ chiếc xe cũ. {a}Thứ nhất, phân tích cho biết chuyện gì xảy ra, khung cho biết mình làm gì. {b}Thứ hai, tính từ giá hôm nay, không từ giá mua. {c}Thứ ba, đừng quên nhìn sang nhà bên cạnh.
+> cot
+a | hoi | Sáu câu hỏi | Từ biết, tới làm
+b | can | Từ giá hôm nay | Không từ giá mua
+c | nha | Nhìn sang nhà bên | Có chỗ nào đáng hơn?
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tiếp người mua xe. {a}Chọn hai mã đang giữ. {b}Trả lời sáu câu, cho từng mã, không ghi giá mua. {c}Tính thưởng, chia cho rủi ro. {d}Viết câu sáu, bằng một con số. {e}Tab Mức giá trên app, cho bạn hai đầu của phép chia. Bài sau, ta hạ cánh một chuyến thật: {f}từ đầu, tới lúc bánh xe chạm đất. {:vui}Hẹn gặp bạn ở bài 6.40.
+> viec Tiếp người mua xe
+a | Hai mã | Đang giữ
+b | Sáu câu | Không ghi giá mua
+c | Tính | Thưởng chia rủi ro
+d | Câu sáu | Viết bằng một con số
+||
+> ghi e | Trên app Paper2Pro | can | den
+e | → | Phương pháp Wyckoff, tab Mức giá
+> ghi f | Bài sau · 6.40 | sach
+f | → | Hạ cánh một chuyến thật
+> luuy f

@@ -1,0 +1,195 @@
+@bai 6.18 | Vì sao Retail luôn mua gần đỉnh?
+
+@canh 0 | Tấm vé concert
+Một ca sĩ sắp diễn, vé ghi giá năm trăm nghìn. {a}Tuần đầu, chẳng ai hỏi. {b}Rồi bạn bè khoe đã mua, trên mạng ai cũng nhắc, vé báo sắp hết. {c}Bạn trả ba triệu, cho đúng tấm vé ấy, và thấy rất vui. {:hoai_nghi}Ban nhạc có hát hay gấp sáu lần không? {:nghiem_tuc}{d}Không. Cái tăng gấp sáu lần, là số người cùng muốn. {:than_thien}{e}Ở thị trường, ta cũng hay mua cổ phiếu, theo kiểu mua vé.
+> buoc co=32 cach=13
+a | tien | Tuần đầu, 500 nghìn | Chẳng ai hỏi
+b | nhom | Bạn bè khoe, mạng nhắc, vé sắp hết | Ai cũng nói tới | den
+c | cho | Bạn trả 3 triệu, và rất vui | Vẫn đúng tấm vé ấy | do
+> hang
+> cau d | Tăng gấp sáu lần | Là số người cùng muốn | den
+> cau e | Ở thị trường | Ta cũng hay mua kiểu mua vé | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Hôm nay, ta trả lời một câu, mà ai cũng từng tự hỏi. {a}Bạn sẽ thấy niềm tin được xây lên thế nào, từng viên gạch một. {b}Bạn sẽ gặp hai cái bẫy êm ái: đông người, và mới đây. {c}Và bạn biết một câu, để hỏi trước khi trả giá. {:than_thien}Đây là {d}bài hai của phần bốn.
+> cot cao=310
+a | nha | Niềm tin xây lên | Từng viên gạch một
+b | nhom | Hai lối êm ái | Đông người, và mới đây | den
+c | hoi | Một câu để hỏi | Trước khi trả giá
+> dai d
+
+@canh 1 | Không ai mua vì đắt
+Ta bắt đầu bằng một chuyện cho công bằng. {a}Không ai thức dậy, và nói: cổ phiếu này đắt quá, để mình mua. {:nghiem_tuc}{b}Người ta mua, vì tin nó sẽ còn cao hơn nữa. {c}Nghĩa là, họ không mua cổ phiếu. Họ mua một niềm tin. {:hoai_nghi}{d}Vậy câu hỏi đúng là: niềm tin ấy, tới từ đâu, {e}và vì sao nó luôn tới muộn?
+> hang
+> ghi a | Không ai nói | noi | do
+a | ✕ | Đắt quá, để mình mua
+> ghi b | Người ta nghĩ | ngam
+b | ✓ | Rồi nó sẽ còn cao hơn nữa
+> /hang
+> cau c co=38 | Họ không mua cổ phiếu | Họ mua một niềm tin | vang
+> hang
+> cau d | Câu hỏi đúng | Niềm tin ấy tới từ đâu? | den
+> cau e | Và | Vì sao nó luôn tới muộn? | den
+> /hang
+
+@canh 1 | Sáu viên gạch
+Niềm tin không tự mọc lên trong một đêm. {a}Giá tăng, thêm một viên gạch. {b}Lợi nhuận công ty tốt, thêm một viên. {c}Báo khen, thêm một viên. {d}Chuyên gia nâng giá mục tiêu, thêm một viên. {e}Bạn bè có lãi, một viên thật to. {f}Rồi mạng xã hội, ngày nào cũng nhắc. {:nghiem_tuc}Viên nào cũng là thật cả. {:than_thien}{g}Chỉ có điều, xây xong bức tường, thì giá đã đi xong đoạn đường.
+> buoc so=1 co=29 cach=9
+a | tang | Giá tăng | Viên đầu tiên
+b | dulieu | Lợi nhuận công ty tốt | Có thật
+c | tin | Báo khen | Cũng có thật
+d | nui | Chuyên gia nâng giá mục tiêu | Nghe yên tâm
+e | nhom | Bạn bè có lãi | Viên gạch to nhất | vang
+f | noi | Mạng xã hội nhắc mỗi ngày | Viên cuối cùng
+||
+> cau g co=34 | Xây xong bức tường niềm tin | Thì giá đã đi xong đoạn đường | vang
+
+@canh 1 | Tường xây xong ở đâu?
+Ta đặt sáu viên gạch lên biểu đồ. {a}Viên đầu, ở quanh 35, ít người để ý. {b}Báo khen, thì đã ngoài 40. {c}Bạn bè có lãi, thì tới 47. {d}Đủ cả sáu viên, thì đã 50. {:nghiem_tuc}{e}Muốn đủ bằng chứng kiểu này, thì phải trả bằng giá. {:than_thien}Bức tường ấy, càng chắc bao nhiêu, thì vé càng đắt bấy nhiêu.
+> nen phanPhoi hien=8 den=ar+4
+a | chay | 18 | 0.7
+a | nhan | 17 | 37.6 | giá tăng | den
+b | chay | 32 | 0.7
+b | nhan | 27 | 43.4 | báo khen | den
+c | chay | truoc | 0.5
+c | nhan | 31 | 48 | bạn bè lãi | vang
+d | chay | bc | 0.4
+d | nhan | bc-2 | 52.6 | đủ sáu viên | do
+||
+> cau e co=34 | Muốn đủ gạch | Thì phải trả bằng giá | vang
+> ghi e | Tường càng chắc | nha | den
+e | → | Vé càng đắt
+
+@canh 1 | Đông người thì chắc đúng
+Viên gạch bạn bè, có tên hẳn hoi. {a}Social Proof, nghĩa là, đông người làm vậy, thì chắc đúng. {b}Chọn quán ăn, cách này rất được việc. Quán đông, thường là ngon. {:hoai_nghi}Vậy sao mua cổ phiếu, lại không? {:nghiem_tuc}{c}Vì ăn phở xong, người sau tới, tô phở vẫn ngon như thế. {d}Còn cổ phiếu, người trước mua xong, người sau phải trả giá cao hơn. {:than_thien}{e}Quán đông làm bạn phải chờ. Cổ phiếu đông, làm bạn phải trả thêm.
+> hang
+> ghi b | Quán phở đông | nhom
+b | ✓ | Thường là ngon
+c | • | Người sau tới, tô phở vẫn vậy
+> ghi d | Cổ phiếu đông | tang | do
+d | • | Người trước mua xong
+d | • | Người sau phải trả giá cao hơn
+> /hang
+> hang
+> cau a | Social Proof | Đông người làm vậy, chắc đúng | den
+> cau e | Quán đông thì phải chờ | Cổ phiếu đông thì phải trả thêm | vang
+> /hang
+
+@canh 1 | Mới đây sao, thì mai vậy
+Lối êm ái thứ hai, là Recency Bias. {a}Sáu tháng rồi giá tăng, thì sáu tháng tới chắc cũng tăng. {:nghiem_tuc}{b}Bộ não lấy đoạn đường vừa đi, kẻ dài ra phía trước. {c}Nhưng đường thật, thì rẽ. {d}Phòng họp bên kia hỏi khác: những điều kiện của sáu tháng trước, giờ còn nguyên không? {:than_thien}{e}Trời nắng suốt sáu tháng, không phải là lý do để vứt cái ô.
+> nen phanPhoi tu=0 hien=truoc den=e2
+a | chay | bc | 0.6
+a | nhan | bc-4 | 53 | chắc cứ thế mà lên | xanh | -20
+c | chay | e2 | 2.2
+c | nhan | hetD | 38 | đường thật thì rẽ | do | -40
+||
+> cau b | Bộ não | Kẻ dài đoạn đường vừa đi | den
+> cau d | Phòng họp hỏi | Điều kiện của sáu tháng trước, còn nguyên không? | den
+> cau e co=32 | Nắng suốt sáu tháng | Không phải lý do để vứt cái ô | vang
+
+@canh 1 | Câu chuyện hay nhất
+Và còn một thứ, dán cả bức tường lại. {a}Đó là một câu chuyện hay. {b}Công nghệ mới, năng lượng sạch, thời đại mới. {:nghiem_tuc}{c}Ta nhớ con số rất kém, mà nhớ chuyện rất giỏi. {d}Chuyện hay nhất, được kể nhiều nhất, thường là lúc giá đã phản ánh gần hết. {:than_thien}{e}Khi tài xế, thợ cắt tóc, và cậu em họ, cùng kể cho bạn một câu chuyện, thì hãy hỏi: còn ai, chưa nghe nữa không?
+> hang
+> ghi a | Một câu chuyện hay | sach
+b | • | Công nghệ mới, năng lượng sạch
+b | • | Thời đại mới
+> ghi c | Bộ não ta | ngam | den
+c | • | Nhớ con số rất kém
+c | • | Nhớ chuyện rất giỏi
+> /hang
+> cau d | Lúc được kể nhiều nhất | Giá thường đã phản ánh gần hết | den
+> cau e co=36 | Câu nên hỏi | Còn ai, chưa nghe chuyện này nữa không? | vang
+
+@canh 2 | Đếm gạch trước khi trả giá
+Bài tập. Cổ phiếu Y, một năm tăng từ 20 lên 58. {a}Báo khen, nhóm chat nhắc mỗi ngày, ba người bạn đã mua. {b}Lợi nhuận quý này tăng 30 phần trăm, hôm báo tin, giá lên 1 phần trăm. Bạn muốn mua. {:hoai_nghi}{d}Bức tường có mấy viên gạch? {e}Và thông tin nào, đáng giá nhất? {:nghiem_tuc}Dừng video, viết ra nhé.
+> ghi a co=29 | Cổ phiếu Y | dulieu | den
+a | • | Một năm, từ 20 lên 58
+a | • | Báo khen, nhóm chat nhắc mỗi ngày
+a | • | Ba người bạn đã mua
+b | • | Lợi nhuận tăng 30%, giá chỉ lên 1%
+||
+> ghi d | Cần trả lời | hoi
+d | 1 | Bức tường có mấy viên gạch?
+e | 2 | Thông tin nào đáng giá nhất?
+> nghi e | Viết ra giấy
+
+@canh 2 | Năm viên, và một vết nứt
+{a}Năm viên: giá tăng, lợi nhuận tốt, báo khen, nhóm chat, bạn bè. {b}Tường gần xong rồi. {:nghiem_tuc}{c}Còn thông tin đáng giá nhất, là con số nhỏ xíu: tin tốt vậy, mà giá chỉ lên 1 phần trăm. {d}Nó gợi ý, người muốn mua vì tin này, có lẽ đã mua trước rồi. {:than_thien}Bốn thông tin kia, làm bạn yên tâm. {e}Còn thông tin này, làm bạn suy nghĩ. Đó là cách phân biệt.
+> bang cot=1.4fr,1fr,1.4fr dem=20 co=31 Thông tin | Làm bạn | Dùng để
+a | Giá tăng, báo khen, nhóm chat, bạn bè | Yên tâm | Đếm gạch
+c | Tin tốt, giá chỉ lên 1% | *Suy nghĩ | +Ra quyết định
+> hang
+> cau b | Năm viên gạch | Tường gần xong rồi | den
+> cau d | Người muốn mua vì tin này | Có lẽ đã mua trước rồi | den
+> /hang
+> cau e | Tin đáng giá | Là tin làm bạn suy nghĩ, không phải yên tâm | vang
+
+@canh 2 | Câu hỏi trước quầy vé
+Vậy, có mua được cổ phiếu đang lên không? {:nghiem_tuc}{a}Được, nếu bạn trả lời được câu này. {b}Nếu tôi mua hôm nay, thì ai sẽ mua lại của tôi, với giá cao hơn, và vì sao? {:hoai_nghi}{c}Trả lời là: thì mọi người đang mua đó thôi. {:nghiem_tuc}Vậy là chưa trả lời. {d}Trả lời là: lợi nhuận năm tới còn tăng, mà giá chưa phản ánh. Vậy là có lý do. {:than_thien}{e}Viết không ra câu ấy, thì đứng ngoài, nghe nhạc qua hàng rào cũng hay mà.
+> cau b co=36 | Câu hỏi trước quầy vé | Ai sẽ mua lại của tôi, giá cao hơn, và vì sao? | vang
+> hang
+> ghi c | Chưa phải câu trả lời | nhom | do
+c | ✕ | Mọi người đang mua đó thôi
+> ghi d | Là một câu trả lời | sach
+d | ✓ | Lợi nhuận còn tăng, giá chưa phản ánh
+> /hang
+> hang
+> cau a | Mua cổ phiếu đang lên | Được, nếu trả lời được câu trên | den
+> cau e | Viết không ra | Thì nghe nhạc qua hàng rào cũng hay | den
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Vì sao nhiều người thấy yên tâm nhất, đúng lúc giá gần đỉnh? {a}A, vì khi đó họ rảnh. {b}B, vì lúc đó, bằng chứng quen thuộc đã xếp đủ, và đã nằm trong giá. {c}C, vì gần đỉnh thì không thể giảm. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vì sao nhiều người thấy yên tâm nhất, đúng lúc giá gần đỉnh? | B
+a | A | Vì khi đó họ rảnh
+b | B | Vì bằng chứng quen thuộc đã đủ, và đã nằm trong giá
+c | C | Vì gần đỉnh thì không thể giảm
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Gạch đủ rồi, thì giá cũng trả đủ rồi. {a}Đáp án A, thật ra lúc đó họ bận lắm, bận kể cho bạn bè. {c}Còn đáp án C, {:than_thien}đứng trên nóc nhà mà nói không thể rơi, thì hàng xóm bên dưới người ta lo đấy.
+> dap Vì sao nhiều người thấy yên tâm nhất, đúng lúc giá gần đỉnh? | B | r
+a | A | Vì khi đó họ rảnh | Họ bận kể cho bạn bè
+b | B | Vì bằng chứng quen thuộc đã đủ, và đã nằm trong giá | Gạch đủ, thì giá cũng trả đủ
+c | C | Vì gần đỉnh thì không thể giảm | Đứng trên nóc nhà mà nói không thể rơi
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm ở quầy vé. {a}Hiểu nhầm thứ nhất: người mua gần đỉnh là người tham. {b}Phần lớn, chỉ là người chờ cho chắc. {c}Hiểu nhầm thứ hai: tin tốt là lý do để mua. {d}Phải hỏi, tin ấy đã nằm trong giá chưa. {e}Hiểu nhầm thứ ba: đông người nói tới, là phải tránh xa. {f}Đông người không có nghĩa là sai. Nó chỉ có nghĩa là, bạn đang trả giá của đám đông.
+> nham
+a | b | Mua gần đỉnh là người tham | Phần lớn chỉ là người chờ cho chắc
+c | d | Tin tốt là lý do để mua | Hỏi xem tin đã nằm trong giá chưa
+e | f | Đông người nói tới là phải tránh xa | Không sai, chỉ là đang trả giá đám đông
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi đếm gạch. {a}Mở trang Phương pháp Wyckoff, {b}nhập mã mà dạo này ai cũng nhắc. {c}Bấm nút 1W để xem nến tuần, đo xem nó đã đi được bao xa. {d}Sang trang Phân tích cơ bản, xem lợi nhuận tăng nhanh bằng giá không. {:nghiem_tuc}{e}Giá chạy gấp ba lợi nhuận, thì phần chênh ấy, là tiền vé.
+> app
+a | Phương pháp Wyckoff
+b | Mã ai cũng nhắc
+c | Nút 1W
+> hang
+> ghi c | So hai con số | dulieu | den
+c | 1 | Giá đã tăng bao nhiêu?
+d | 2 | Lợi nhuận đã tăng bao nhiêu?
+> cau e | Giá chạy gấp ba lợi nhuận | Phần chênh ấy, là tiền vé | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ quầy vé. {a}Thứ nhất, người ta không mua giá cao, người ta mua niềm tin. {b}Thứ hai, niềm tin xây xong, thì giá thường đã đi xa. {c}Thứ ba, hỏi: ai sẽ mua lại của tôi, và vì sao?
+> cot
+a | ngam | Mua niềm tin | Không phải mua giá cao
+b | nha | Tường xây xong | Thì giá đã đi xa
+c | hoi | Ai mua lại của tôi? | Và vì sao?
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi đếm gạch. {a}Chọn mã bạn đang muốn mua nhất. {b}Đếm xem có mấy viên trong sáu viên. {c}Tìm một tin tốt gần đây, ghi giá phản ứng bao nhiêu phần trăm. {d}Trả lời câu hỏi trước quầy vé. {e}Trang Phân tích cơ bản trên app giúp bạn viên thứ hai. Bài sau, vé đã nằm trong tay: {f}vì sao lại khó bán đến thế? {:vui}Hẹn gặp bạn ở bài 6.19.
+> viec Đếm gạch
+a | Một mã | Bạn đang muốn mua nhất
+b | Đếm | Có mấy viên trong sáu viên?
+c | Một tin tốt | Giá phản ứng bao nhiêu?
+d | Trả lời | Ai mua lại của tôi, và vì sao?
+||
+> ghi e | Trên app Paper2Pro | dulieu | den
+e | → | Trang Phân tích cơ bản
+> ghi f | Bài sau · 6.19 | sach
+f | ? | Vì sao lại khó bán đến thế?
+> luuy f

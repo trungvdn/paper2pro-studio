@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-17",
+ "title": "Retail nghĩ gì trong từng Phase?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Năm dòng nhật ký",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Dòng một và dòng hai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Dòng ba, và hai cột đối nhau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Dòng bốn, và trang giấy trắng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Vì sao đổi ý chậm: hai thói quen đầu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Thói quen thứ ba",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Hai đường đi của một cây nến",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Đoán xem dòng nào, Phase nào",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Bốn dòng, bốn chỗ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Một câu hỏi để tự kéo mình ra",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

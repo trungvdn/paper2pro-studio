@@ -1,0 +1,184 @@
+@bai 6.40 | Một lần rời đi, từ đầu tới cuối
+
+@canh 0 | Lần này, bạn ngồi ghế lái
+Bạn còn nhớ chuyến bay ở bài 6.6 không? {a}Hôm đó, ta ngồi ghế hành khách, nghe kể, phi công giảm ga từ rất xa. {b}Hôm nay thì khác. Cửa buồng lái mở, và người ta nhìn bạn. {:bat_ngo}{c}Trên ghế có một tờ giấy, một cây bút, và một cổ phiếu, đang lãi rất to. {:hoai_nghi}Hạ cánh xuống, bằng cách nào? {:than_thien}{d}Đừng lo, tôi ngồi ghế bên cạnh. Mà tôi cũng thắt dây rồi.
+> buoc so=1 co=32 cach=13
+a | nguoi | Bài 6.6: ngồi ghế hành khách | Nghe kể chuyện hạ cánh
+b | laban | Hôm nay: cửa buồng lái mở | Người ta nhìn bạn
+c | viet | Một tờ giấy, một cây bút | Và một cổ phiếu đang lãi rất to
+> cau d co=36 | Đừng lo, tôi ngồi ghế bên cạnh | Mà tôi cũng thắt dây rồi | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Một cổ phiếu, năm tháng, bốn lần quyết định. {a}Bạn sẽ thấy tờ giấy, ở từng chặng, ghi những gì. {b}Ta tính luôn, bớt dần như vậy, được bao nhiêu. {c}Và nếu sai, thì mất bao nhiêu. {:than_thien}Không có tín hiệu thần kỳ nào đâu, {d}chỉ có bài áp chót của chương thôi.
+> cot cao=310
+a | viet | Tờ giấy từng chặng | Ghi những gì?
+b | tinh | Bớt dần | Được bao nhiêu? | den
+c | khien | Nếu sai | Mất bao nhiêu?
+> dai d
+
+@canh 1 | Độ cao ban đầu
+Đây là cổ phiếu của chuyến bay. {a}Mười tám tháng, từ 30 lên 84, gần gấp ba. Trên hình, là hai tháng cuối của đoạn ấy. {b}Ngày mùng 4 tháng Bảy, khối lượng gấp ba. Báo khen, nhóm chat vui, ai cũng có lãi. {:nghiem_tuc}{c}Tờ giấy ghi: hoàn cảnh, đủ ba dấu tích. Giả thuyết, chưa có. {d}Phần đang giữ, 100. {:than_thien}Máy bay ở trên cao, trời đẹp, thì cứ bay. Chỉ là, thắt dây an toàn vào.
+> nen thucChien hien=1 den=ar+4
+a | chay | truoc | 1.6
+b | chay | bc | 0.4
+b | nhan | bc-9 | 82 | 4/7, gấp ba | do
+b | sang | bc
+||
+> ghi c | Tờ giấy, tháng Bảy | viet
+c | ✓ | Đã tăng dài, đắt, ai cũng vui
+c | • | Giả thuyết: chưa có
+d | → | Đang giữ: 100
+> cau c | Trên mây, trời đẹp | Cứ bay, và thắt dây an toàn | vang
+
+@canh 1 | Ba tháng đi ngang
+Rồi giá thôi lên. {a}Cú lùi đầu tiên, về 75. {b}Lên lại 82, khối lượng chỉ còn bảy phần. {c}Rồi gần ba tháng, cứ 75 tới 83, lên xuống đủ kiểu. {:nghiem_tuc}{d}Ta ghi giả thuyết: phân phối 65, tích lũy lại 35. {e}Chưa có dấu hiệu yếu nào rõ, nên chỉ bớt một nấc: 100 xuống 70, giá quanh 80. {:than_thien}Đây là cú giảm độ cao đầu tiên. Khách còn đang ăn mì, chưa ai để ý gì.
+> nen thucChien tu=truoc-18 hien=bc den=hetB+2
+a | chay | ar | 0.6
+a | nhan | ar | 71.5 | về 75 | do
+b | chay | st | 0.7
+b | nhan | st+2 | 86 | thử lại 82 | den
+c | chay | hetB | 1.6
+c | vung | 75 | 83.4
+||
+> cau d | Giả thuyết | Phân phối 65, tích lũy lại 35 | do
+> cau e | Bớt một nấc | 100 xuống 70, giá quanh 80 | vang
+
+@canh 1 | Tháng Mười, gió đổi hướng
+Mùng 6 tháng Mười, {a}giá vượt lên 86, khối lượng gấp đôi, rồi đóng cửa ở 82. {:nghiem_tuc}Mấy phiên sau, lùi về 78. {b}Hồi lại 81, mà khối lượng chỉ còn một phần tư. {c}Cuối tháng, giá rơi khỏi mép dưới, xuống 73, khối lượng lại gấp đôi. {d}Hồi lên 74, chẳng ai mua theo. {:nghiem_tuc}Bốn dấu chân, trong năm tuần. {:lo_lang}{e}Đèn thắt dây an toàn, đã sáng. {:than_thien}Khách bắt đầu cất mì.
+> nen thucChien tu=hetB-22 hien=hetB den=lpsy+3
+- | muc | 75 | 75 | den | duoi
+a | chay | lui | 0.7
+a | nhan | utad-3 | 88 | vượt lên 86 | do | 80
+b | chay | test | 0.5
+b | nhan | test+4 | 83 | hồi 81, vắng | den
+c | chay | sow | 0.8
+c | nhan | sow-7 | 71 | rơi xuống 73 | do
+d | chay | lpsy | 0.7
+d | nhan | lpsy-1 | 77 | hồi 74 | den
+||
+> cau e | Bốn dấu chân, trong năm tuần | Đèn thắt dây an toàn đã sáng | vang
+
+@canh 1 | Tờ giấy, giữa tháng Mười Một
+Tối ấy, ta viết lại tờ giấy. {a}Phân phối: 90. {b}Phần đang giữ: 70 xuống 20, giá quanh 74. {:hoai_nghi}Sao không về 0? {:nghiem_tuc}{c}Vì 90 không phải 100. {d}Và ta ghi thêm một dòng: nếu giá trở lại trên 82, và ở lại đó năm phiên, thì mức tin về 30. {:than_thien}{e}Phi công nào, cũng có sẵn một câu trong đầu: nếu không ổn, kéo lên, bay vòng lại.
+> hang
+> cau a co=46 | Mức tin, phân phối | 90% | den
+> cau b co=46 | Phần đang giữ | 70 xuống 20 | den
+> /hang
+> cau c | Sao không về 0? | Vì 90 không phải 100 | den
+> cau d | Mức vô hiệu | Trở lại trên 82, ở lại năm phiên, thì mức tin về 30 | den
+> cau e | Nếu không ổn | Kéo lên, bay vòng lại | vang
+
+@canh 1 | Bánh xe chạm đất
+Rồi giá đi xuống. {a}Mùng 3 tháng Mười Hai, còn 60. {:nghiem_tuc}Tới đây, nhiều người mới thấy: à, thì ra là đỉnh. {b}Ngày họ thấy rõ, là ngày mình đã làm xong việc, từ ba tuần trước. {:than_thien}{c}Đó là lúc bánh xe chạm đất. {d}Có người vỗ tay. Có người thì đang tìm áo phao, dưới gầm ghế.
+> nen thucChien tu=hetB-30 hien=lpsy den=cuoi+2
+a | chay | cuoi | 1.4
+a | nhan | cuoi-3 | 57.5 | 3/12, còn 60 | do
+b | nhan | lpsy+2 | 78 | xong việc ở đây | xanh
+||
+> cau b | Ngày họ thấy rõ | Mình đã xong việc, từ ba tuần trước | den
+> cau c | Bánh xe chạm đất | Rất êm, nếu đã bớt dần | xanh
+> cau d | Có người vỗ tay | Có người tìm áo phao, dưới gầm ghế | vang
+
+@canh 1 | Nhưng lỡ như mình sai?
+{:hoai_nghi}Lỡ như, cú rơi ấy, là một cú lừa thì sao? {:nghiem_tuc}Ta xem một bản khác của câu chuyện. {a}Vài phiên sau, giá quay lên 76, khối lượng gấp hai rưỡi. {b}Rồi vượt luôn đỉnh cũ, lên 91. {:nghiem_tuc}{c}Tờ giấy ghi: phân phối, còn 30. Không bớt thêm nữa. {d}Ta vẫn còn 70 phần trên máy bay. {:than_thien}{e}Phi công kéo lên, bay thêm một vòng. Khách hơi càu nhàu. Nhưng còn nguyên, để mà càu nhàu.
+> nen thucChienHong tu=hetB-22 hien=day den=cuoi+2
+a | chay | len | 0.5
+a | nhan | len-8 | 71 | quay lên, gấp 2,5 | xanh
+b | chay | cuoi | 1.3
+b | nhan | cuoi-8 | 93.5 | lên 91 | xanh
+||
+> ghi c | Tờ giấy, bản khác | viet | den
+c | ✓ | Mức tin phân phối: về 30
+d | ✓ | Không bớt thêm, vẫn giữ 70
+> cau e | Bay thêm một vòng | Khách càu nhàu, nhưng còn nguyên | vang
+
+@canh 2 | Tính tiền chuyến bay
+Bài tập, bạn lấy máy tính ra. {a}Có 100 cổ phiếu. {b}Lần một, bớt 30, ở giá 80. {c}Lần hai, bớt 50, ở giá 74. {d}Còn 20, ta tính theo giá 60, cuối năm. {:hoai_nghi}{e}Trung bình, mỗi cổ phiếu được bao nhiêu? Và so với người giữ nguyên tới cuối, hơn mấy đồng? {:nghiem_tuc}Dừng video, bấm máy nhé.
+> bang cot=1.2fr,1fr,1fr dem=20 co=32 Lần | Số cổ phiếu | Giá
+b | Lần một | 30 | 80
+c | Lần hai | 50 | 74
+d | Còn lại | 20 | 60
+||
+> cau a | Có tất cả | 100 cổ phiếu | den
+> ghi e | Cần tính | tinh
+e | ? | Trung bình mỗi cổ phiếu?
+e | ? | Hơn người giữ nguyên mấy đồng?
+> nghi e | Bấm máy tính
+
+@canh 2 | Bảy mươi ba đồng
+{a}30 nhân 80, là 2.400. {b}50 nhân 74, là 3.700. {c}20 nhân 60, là 1.200. {d}Cộng lại 7.300, chia 100, là 73. {:nghiem_tuc}{e}Giữ nguyên tới cuối, thì còn 60. Hơn nhau 13 đồng. {:hoai_nghi}Thấp hơn đỉnh 86 nhiều quá nhỉ? {:than_thien}{f}Đúng rồi. Mà người bán được ở 86, tôi hỏi hoài, toàn nghe kể là bạn của bạn.
+> bang cot=1.2fr,1.4fr,1fr dem=16 co=30 Lần | Phép tính | Tiền
+a | Lần một | 30 × 80 | 2.400
+b | Lần hai | 50 × 74 | 3.700
+c | Còn lại | 20 × 60 | 1.200
+d | *Trung bình | 7.300 / 100 | +73
+> hang
+> cau e | Giữ nguyên tới cuối: 60 | Hơn nhau 13 đồng | den
+> cau f | Người bán được ở 86 | Toàn nghe kể là bạn của bạn | vang
+> /hang
+
+@canh 2 | Cái giá của việc sai
+Giờ tính luôn bản sai. {a}Bớt 30 ở giá 80, còn 70 đi tới 91. {b}Trung bình, khoảng 88. {c}So với giữ nguyên, thiệt chừng 3 đồng. {:nghiem_tuc}{d}Đặt cạnh nhau: đúng, thì đỡ được 13. Sai, thì tốn 3. {:than_thien}{e}Giống mua bảo hiểm xe thôi. Cả năm không đụng ai, có ai lên hãng đòi lại tiền đâu.
+> thanh nhan=420 cao=56 Đồng, trên mỗi cổ phiếu | 14 | c | Số tính từ ví dụ
+c | Nếu sai: thiệt | 3 | 3 đồng | do
+d | Nếu đúng: đỡ được | 13 | 13 đồng | xanh
+> hang
+> cau a | Bớt 30 ở 80, còn 70 tới 91 | Trung bình khoảng 88 | den
+> cau b | Giữ nguyên cả 100 | Được 91 | den
+> /hang
+> cau e co=34 | Giống bảo hiểm xe | Cả năm không đụng ai, có ai đòi lại tiền đâu | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Trong chuyến này, điều gì quan trọng nhất? {a}A, bán đúng giá 86. {b}B, tìm ra một tín hiệu thật mạnh. {c}C, một chuỗi quyết định nhỏ, cái nào cũng có điều kiện sai. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trong chuyến này, điều gì quan trọng nhất? | C
+a | A | Bán đúng giá 86
+b | B | Tìm ra một tín hiệu thật mạnh
+c | C | Một chuỗi quyết định nhỏ, có điều kiện sai
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Giảm chút độ cao, giảm chút tốc độ, hỏi lại gió. {a}Đáp án A, ta không hề bán ở 86, mà vẫn ổn. {b}Còn đáp án B, {:than_thien}nếu phi công chờ một tín hiệu thật mạnh, để biết là tới đất, thì cả máy bay cùng biết.
+> dap Trong chuyến này, điều gì quan trọng nhất? | C | r
+a | A | Bán đúng giá 86 | Ta không bán ở 86, mà vẫn ổn
+b | B | Tìm ra một tín hiệu thật mạnh | Chờ tới đất thì cả máy bay cùng biết
+c | C | Một chuỗi quyết định nhỏ, có điều kiện sai | Giảm dần, và hỏi lại gió
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm trên chuyến bay. {a}Hiểu nhầm thứ nhất: phải bán gần đỉnh, mới là giỏi. {b}73 không đẹp bằng 86, nhưng có thật. {c}Hiểu nhầm thứ hai: bớt rồi mà giá lên, là quyết định dở. {d}Đó là phí bảo hiểm, đã biết trước. {e}Hiểu nhầm thứ ba: 20 phần còn lại về 60, là lỗi. {f}Đó là phần để dành, cho khả năng mình sai.
+> nham
+a | b | Phải bán gần đỉnh mới là giỏi | 73 không đẹp bằng 86, nhưng có thật
+c | d | Bớt rồi mà giá lên là quyết định dở | Đó là phí bảo hiểm, đã biết trước
+e | f | 20 phần còn lại về 60 là lỗi | Phần để dành cho khả năng mình sai
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn lái thử một chuyến. {a}Mở trang Phương pháp Wyckoff, {b}lọc danh sách mã theo Phân phối, {c}chọn một mã, vào tab Tiến trình. {d}Đọc xem hệ thống đang ghi nhận tới giai đoạn nào. {e}Rồi sang Đầu tư giả lập, bớt thử một nấc, ghi lý do. {:nghiem_tuc}{f}Tiền ảo thôi, mà bài học thì thật.
+> app
+a | Phương pháp Wyckoff
+b | Lọc: Phân phối
+c | Tab Tiến trình
+> hang
+> ghi d | Lái thử | viet | den
+d | 1 | Đang ở giai đoạn nào?
+e | 2 | Đầu tư giả lập: bớt một nấc, ghi lý do
+> cau f | Tiền ảo thôi | Mà bài học thì thật | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều khi rời ghế lái. {a}Thứ nhất, hạ cánh là một quá trình, không phải một khoảnh khắc. {b}Thứ hai, mỗi lần bớt, đi kèm một điều kiện sai. {c}Thứ ba, sai thì tốn ít, đúng thì đỡ nhiều, thế là đủ.
+> cot
+a | giam | Một quá trình | Không phải một khoảnh khắc
+b | khien | Có điều kiện sai | Đi kèm mỗi lần bớt
+c | can | Sai tốn ít | Đúng đỡ nhiều
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn viết lại một chuyến cũ. {a}Chọn một mã bạn từng giữ, đã lên rồi xuống. {b}Chia làm bốn chặng, như hôm nay. {c}Mỗi chặng ghi: mức tin, phần giữ, điều kiện sai. {d}Tính giá trung bình, so với giá bạn đã bán thật. {e}Đầu tư giả lập trên app, để lái chuyến mới. Bài sau, ta quay lại vườn sầu riêng: {f}hai tỷ trên cành, giờ ở đâu? {:vui}Hẹn gặp bạn ở bài 6.41.
+> viec Viết lại một chuyến cũ
+a | Một mã | Đã lên rồi xuống
+b | Bốn chặng | Như hôm nay
+c | Mỗi chặng | Mức tin, phần giữ, điều kiện sai
+d | So | Giá trung bình, với giá đã bán thật
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập
+> ghi f | Bài sau · 6.41 | sach
+f | ? | Hai tỷ trên cành, giờ ở đâu?
+> luuy f

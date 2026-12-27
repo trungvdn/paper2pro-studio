@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-41",
+ "title": "Tổng kết chương Distribution",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Trở lại vườn sầu riêng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Cả chương, trên một biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Hai mặt của một đồng xu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Họ không cố bán ở đỉnh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Ta thua, không phải vì thiếu tin",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Trọn một vòng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Tám phần, tám câu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Bài tập cuối chương",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một cách viết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Cây cầu sang chương bảy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm lúc học xong",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

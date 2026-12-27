@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-13",
+ "title": "Tư duy trong Phase B",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Can lớn, chai nhỏ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Quyết xong, mới tới phần khó",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Cùng một kho, hai cách rót",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Mỗi ngày một vòng nhỏ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Bảng điều khiển đổi đồng hồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Hai người vui vì cùng một điều",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Không đòi bán đúng đỉnh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Hôm nay rót bao nhiêu?",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Giữ, giảm, rồi tăng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Nếu chai bỗng thành cái chậu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

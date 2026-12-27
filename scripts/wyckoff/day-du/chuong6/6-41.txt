@@ -1,0 +1,205 @@
+@bai 6.41 | Tổng kết chương Distribution
+
+@canh 0 | Trở lại vườn sầu riêng
+Bốn mươi bài trước, ta gặp một khu vườn trĩu quả. {a}Chủ vườn khoe: hai tỷ ấy, đang treo trên cành. {:nghiem_tuc}Hôm nay ta quay lại. {b}Cành nhẹ rồi. {c}Xe tải cuối cùng, đã đi từ tuần trước. {:than_thien}Hai bên đường, người ta vẫn đang bàn xem, giá còn lên không. {d}Chủ vườn ngồi uống trà, nghe chuyện, và không cãi. {e}Tiền ở trong sổ rồi, thì cãi làm gì.
+> hang
+> ghi a | Hồi đầu chương | mam | den
+a | • | Hai tỷ, đang treo trên cành
+> ghi b | Hôm nay | so
+b | ✓ | Cành nhẹ rồi
+c | ✓ | Xe tải cuối đã đi tuần trước
+> /hang
+> cau d | Chủ vườn | Ngồi uống trà, nghe chuyện, và không cãi | den
+> cau e co=36 | Tiền ở trong sổ rồi | Thì cãi làm gì | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Bài cuối của chương, ta không học gì mới. {a}Ta nhìn cả chương, trên một biểu đồ. {b}Ta đặt nó, cạnh chương năm, như hai mặt của một đồng xu. {c}Và ta mang về một câu thôi. {:than_thien}Đây là {d}bài khép phần tám, và khép chương sáu.
+> cot cao=310
+a | nen | Cả chương | Trên một biểu đồ
+b | xu | Hai mặt đồng xu | Chương năm và chương sáu | den
+c | but | Một câu mang về | Chỉ một thôi
+> dai d
+
+@canh 1 | Cả chương, trên một biểu đồ
+Đây là cổ phiếu đã đi cùng ta. {a}Cao trào mua, ai cũng muốn vào. {b}Ba tháng đi ngang, hàng đổi chủ. {c}Cú vượt lên 52, không ai theo. {d}Rồi dấu hiệu yếu, {e}cú hồi cuối, {f}và con đường xuống 32. {:nghiem_tuc}{g}Người giao hàng làm việc, từ chỗ này, tới chỗ này. {:than_thien}Còn người kể chuyện, thì bắt đầu kể, từ chỗ cuối cùng.
+> nen phanPhoi hien=truoc den=cuoi+3
+a | chay | bc | 0.5
+a | nhan | bc-15 | 46 | BC | do | -60
+b | chay | hetB | 1.4
+b | nhan | b1-8 | 42.5 | hàng đổi chủ | den
+c | chay | hetC | 0.7
+c | nhan | utad-2 | 54 | UTAD, lên 52 | do
+d | chay | dayD | 0.5
+d | nhan | sow-14 | 39.5 | SOW, dấu hiệu yếu | do
+e | chay | lpsy | 0.4
+e | nhan | lpsy+13 | 48 | LPSY, hồi cuối | den
+f | chay | cuoi | 1.2
+g | vung | 45 | 50
+||
+> cau g co=32 | Người giao hàng làm việc | Trong vùng này, không phải ở điểm cuối | den
+> cau g co=32 | Người kể chuyện | Bắt đầu kể, từ chỗ cuối cùng | vang
+
+@canh 1 | Hai mặt của một đồng xu
+Đặt cạnh chương năm, bạn sẽ thấy, hai chương soi gương nhau. {a}Bên kia, cao trào bán. Bên này, cao trào mua. {b}Bên kia, giá thủng đáy rồi quay lên. Bên này, vượt đỉnh rồi quay xuống. {c}Bên kia là dấu hiệu mạnh. Bên này, dấu hiệu yếu. {d}Bên kia mua lúc người ta sợ. Bên này bán lúc người ta vui. {:than_thien}{e}Học một, mà được hai, thì đúng kiểu chúng ta thích.
+> bang cot=1fr,1.5fr,1.5fr dem=15 co=30 Dấu chân | Chương năm, gom hàng | Chương sáu, giao hàng
+a | Mở đầu | Cao trào bán, SC | Cao trào mua, BC
+b | Bài thử | Thủng đáy rồi quay lên, Spring | Vượt đỉnh rồi quay xuống, UTAD
+c | Xác nhận | +Dấu hiệu mạnh, SOS | -Dấu hiệu yếu, SOW
+d | Lòng người | Mua lúc người ta sợ | Bán lúc người ta vui
+> cau e co=34 | Học một, mà được hai | Đúng kiểu chúng ta thích | vang
+
+@canh 1 | Họ không cố bán ở đỉnh
+{:hoai_nghi}Người đi chợ lớn, có bán ở đỉnh không? {:nghiem_tuc}{a}Ta đã đếm rồi. Phần lớn hàng, ra dưới đỉnh, trong nhiều tuần. {b}Họ hỏi ba câu: còn được bao nhiêu? Có thể mất bao nhiêu? Đang giữ bao nhiêu? {c}Ba câu ấy, câu nào cũng trả lời được hôm nay. {:nghiem_tuc}{d}Còn câu: đỉnh ở đâu? {:than_thien}Thì phải đợi tới năm sau, mới có đáp án. {e}Mà đáp án tới lúc đó, thì chỉ để làm bài tập.
+> buoc so=1 co=33 cach=13
+b | tang | Còn được bao nhiêu? | Trả lời được hôm nay
+b | khien | Có thể mất bao nhiêu? | Trả lời được hôm nay
+b | loc | Đang giữ bao nhiêu? | Trả lời được hôm nay
+||
+> cau a | Phần lớn hàng ra dưới đỉnh | Trong nhiều tuần | den
+> cau c | Ba câu ấy | Câu nào cũng trả lời được hôm nay | den
+> cau d | Đỉnh ở đâu? | Phải đợi tới năm sau | den
+> cau e | Đáp án tới lúc đó | Chỉ để làm bài tập | vang
+
+@canh 1 | Ta thua, không phải vì thiếu tin
+Nhìn lại cả chương, có một điều hơi đau. {a}Người mua ở vùng cao, không thiếu tin. {b}Họ có tin tốt, có biểu đồ, có cả bạn bè. {:nghiem_tuc}{c}Họ thua ở cách quyết định: giá lên thì yên tâm, đông người thì tin, sợ lỡ thì mua. {d}Vậy nên cả chương này, không dạy bạn đoán giỏi hơn. {e}Nó tập cho bạn một thói quen: thấy gì, nghĩ gì, tin bao nhiêu, giữ bao nhiêu. {:than_thien}{f}Bốn câu, ngắn hơn cả tin nhắn rủ đi cà phê.
+> hang
+> ghi a | Không thiếu | tin | den
+b | ✓ | Tin tốt, biểu đồ, bạn bè
+> ghi c | Thua ở cách quyết định | tim | do
+c | ✕ | Giá lên thì yên tâm
+c | ✕ | Đông người thì tin
+c | ✕ | Sợ lỡ thì mua
+> /hang
+> chuoi xanh
+e | Thấy gì?
+e | Nghĩ gì?
+e | Tin bao nhiêu?
+e | Giữ bao nhiêu?
+> hang
+> cau d | Cả chương | Không dạy đoán giỏi hơn | den
+> cau f | Bốn câu | Ngắn hơn tin nhắn rủ cà phê | vang
+> /hang
+
+@canh 1 | Trọn một vòng
+Lùi ra xa hơn, nhìn nến tuần. {a}Gom hàng, chương năm. {b}Giá trị lớn lên. {c}Giao hàng, chương sáu. {d}Rồi giá đi xuống, tới khi nó rẻ, và có người lại bắt đầu nhặt. {:nghiem_tuc}{e}Đó là một vòng của đồng vốn. Bạn vừa đi trọn, một vòng ấy. {:than_thien}{f}Nhà vườn cũng vậy. Hái xong, thì bón phân cho cây, chờ mùa sau.
+> nen vongDoi hien=tl0 den=cuoi+1
+a | chay | tl1 | 0.7
+a | nhan | tl0+10 | 27 | gom hàng | den
+b | chay | pp0 | 1
+b | nhan | tl1+18 | 27 | giá trị lớn lên | xanh
+c | chay | pp1 | 0.8
+c | nhan | pp0+9 | 54 | giao hàng | do
+d | chay | cuoi | 0.8
+||
+> cau e co=32 | Một vòng của đồng vốn | Bạn vừa đi trọn vòng ấy | den
+> cau f co=32 | Hái xong thì bón phân | Chờ mùa sau | vang
+
+@canh 1 | Tám phần, tám câu
+Cả chương, tôi xếp vào tám câu. {a}Lãi, là khi bán được. {b}Giao hàng, cần thời gian. {c}Mỗi giai đoạn, có một việc. {d}Người mua ở đỉnh, cũng có lý của họ. {e}Dấu chân, phải đọc cùng nhau. {f}Tin bao nhiêu, giữ bấy nhiêu. {g}Có lúc, nó không phải phân phối. {h}Và có bảng kiểm, thì khỏi phải nhớ. {:than_thien}Bạn thuộc câu nào nhất, ghi xuống bình luận nhé.
+> hang
+> ghi a | Bốn phần đầu | sach | den
+a | 1 | Lãi, là khi bán được
+b | 2 | Giao hàng cần thời gian
+c | 3 | Mỗi giai đoạn có một việc
+d | 4 | Người mua ở đỉnh cũng có lý
+> ghi e | Bốn phần sau | lap
+e | 5 | Dấu chân phải đọc cùng nhau
+f | 6 | Tin bao nhiêu, giữ bấy nhiêu
+g | 7 | Có lúc không phải phân phối
+h | 8 | Có bảng kiểm, khỏi phải nhớ
+> /hang
+
+@canh 2 | Bài tập cuối chương
+Bài tập cuối. Một mã tăng gấp đôi trong một năm, đi ngang bốn tháng. {a}Tuần trước, giá vượt đỉnh, rồi ba phiên sau quay vào trong. {b}Hôm qua, mã giảm 2 phần trăm, khối lượng nhỏ. {c}Bạn đang giữ 100. {:hoai_nghi}{d}Viết cho tôi bốn dòng: thấy gì, nghĩ gì, tin bao nhiêu, giữ bao nhiêu? {:nghiem_tuc}Dừng video nhé, lần này tôi chờ lâu hơn một chút.
+> ghi a co=30 | Mã cuối chương | nen | den
+a | • | Gấp đôi trong một năm, đi ngang bốn tháng
+a | • | Vượt đỉnh, ba phiên sau quay vào trong
+b | • | Hôm qua giảm 2%, khối lượng nhỏ
+c | • | Đang giữ 100
+||
+> ghi d | Viết bốn dòng | but
+d | 1 | Thấy gì?
+d | 2 | Nghĩ gì?
+d | 3 | Tin bao nhiêu?
+d | 4 | Giữ bao nhiêu?
+> nghi d | Viết ra giấy
+
+@canh 2 | Một cách viết
+Một cách viết. {a}Thấy: vượt đỉnh mà không ở lại, nhưng chưa có phiên yếu nào thật rõ. {b}Nghĩ: phân phối đứng đầu, tích lũy lại đứng nhì. {c}Tin: khoảng 65. Ở lại trên đỉnh năm phiên, thì giảm một nửa. {d}Giữ: 100 xuống 70. {:than_thien}{e}Bạn để ý không, phiên giảm 2 phần trăm hôm qua, chẳng có dòng nào nhắc tới. {:vui}Bạn cũng bỏ qua nó, thì bạn xong chương này rồi.
+> bang cot=0.8fr,2.6fr dem=18 co=30 Dòng | Một cách viết
+a | Thấy | Vượt đỉnh không ở lại, chưa có phiên yếu thật rõ
+b | Nghĩ | Phân phối đứng đầu, tích lũy lại đứng nhì
+c | Tin | *65, giảm một nửa nếu ở lại trên đỉnh năm phiên
+d | Giữ | 100 xuống 70
+> cau e co=34 | Phiên giảm 2% hôm qua | Chẳng có dòng nào nhắc tới | vang
+
+@canh 2 | Cây cầu sang chương bảy
+Qua hai chương, ta cứ nói hoài: đông mà không đi tiếp, vắng mà vẫn lên. {:hoai_nghi}{a}Vậy đông là bao nhiêu? Vắng, là so với cái gì? {:nghiem_tuc}{b}Một cây nến, và một cột khối lượng, đặt cạnh nhau, nói được những gì? {c}Đó là chương bảy, giá và khối lượng. {d}Chương năm, chương sáu, cho bạn tấm bản đồ. {e}Chương bảy, dạy bạn đọc từng dấu chân trên đường. {:than_thien}Có bản đồ rồi, thì cũng phải biết nhìn xuống đất.
+> hang
+> ghi a | Còn thiếu gì? | hoi | den
+a | ? | Đông là bao nhiêu?
+a | ? | Vắng là so với cái gì?
+b | ? | Nến và khối lượng cạnh nhau, nói gì?
+> ghi c | Chương bảy | vol
+c | → | Giá và khối lượng
+> /hang
+> hang
+> cau d | Chương năm, chương sáu | Tấm bản đồ | den
+> cau e | Chương bảy | Đọc từng dấu chân trên đường | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh cuối cùng của chương. Phân phối, đúng nhất là gì? {a}A, một chiến lược rời đi, đọc được qua bằng chứng. {b}B, một hình vẽ báo giá sắp sập. {c}C, lúc người lớn họp nhau, để hại mình. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Phân phối, đúng nhất là gì? | A
+a | A | Một chiến lược rời đi, đọc được qua bằng chứng
+b | B | Một hình vẽ báo giá sắp sập
+c | C | Lúc người lớn họp nhau để hại mình
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Ai có nhiều hàng, cũng cần một cách để rời đi. {b}Đáp án B, hình vẽ thì không báo trước điều gì cả. {c}Còn đáp án C, {:than_thien}họ bận bán hàng lắm. Họ còn không biết mình tên gì.
+> dap Phân phối, đúng nhất là gì? | A | r
+a | A | Một chiến lược rời đi, đọc được qua bằng chứng | Có nhiều hàng thì cần cách rời đi
+b | B | Một hình vẽ báo giá sắp sập | Hình vẽ không báo trước điều gì
+c | C | Lúc người lớn họp nhau để hại mình | Họ còn không biết mình tên gì
+
+@canh 4 | Ba hiểu nhầm lúc học xong
+Ba hiểu nhầm, lúc vừa học xong chương. {a}Hiểu nhầm thứ nhất: từ nay, mã nào đi ngang ở cao, cũng là phân phối. {b}Có khi, nó chỉ đang nghỉ. Nhớ bài quán treo biển. {c}Hiểu nhầm thứ hai: biết bán rồi, thì khỏi sợ. {d}Vẫn sợ chứ, nhưng có tờ giấy để nhìn. {e}Hiểu nhầm thứ ba: bán hết một lần cho nhẹ đầu. {f}Bớt dần, để dành chỗ cho lúc mình sai.
+> nham
+a | b | Mã nào đi ngang ở cao cũng là phân phối | Có khi nó chỉ đang nghỉ
+c | d | Biết bán rồi thì khỏi sợ | Vẫn sợ, nhưng có tờ giấy để nhìn
+e | f | Bán hết một lần cho nhẹ đầu | Bớt dần, để chỗ cho lúc mình sai
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi một vòng cuối chương. {a}Mở Toàn cảnh Wyckoff, xem Bản đồ chu kỳ. {b}Tìm một mã đang gom hàng, và một mã đang giao hàng. {c}Mở từng mã, trong trang Phương pháp Wyckoff, {d}đặt hai biểu đồ cạnh nhau, tìm bốn cặp soi gương. {:than_thien}{e}Tìm được hai cặp, là giỏi rồi. {:nghiem_tuc}{f}Thị trường thật, ít khi vẽ đẹp như trong bài.
+> app
+a | Toàn cảnh Wyckoff
+b | Bản đồ chu kỳ
+c | Phương pháp Wyckoff
+> hang
+> ghi d | Hai biểu đồ cạnh nhau | soi | den
+d | 1 | Một mã gom, một mã giao
+d | 2 | Tìm bốn cặp soi gương
+> cau e | Tìm được hai cặp | Là giỏi rồi | den
+> cau f | Thị trường thật | Ít khi vẽ đẹp như trong bài | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều, cho cả chương sáu. {a}Thứ nhất, lãi trên cành chưa phải là lãi, hãy có cách rời đi. {b}Thứ hai, bớt dần theo bằng chứng, đừng đợi đỉnh. {c}Thứ ba, luôn để dành chỗ, cho khả năng mình sai.
+> cot
+a | mam | Có cách rời đi | Lãi trên cành chưa phải là lãi
+b | loc | Bớt dần | Theo bằng chứng, đừng đợi đỉnh
+c | khien | Để chỗ cho cái sai | Luôn luôn
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành cuối chương. {a}Mở lại tờ giấy, bạn viết ở bài 6.1. {b}Chọn mã đang lãi nhiều nhất, viết bốn dòng. {c}Viết thêm một câu: mình sẽ rời đi thế nào. {d}Ghi ngày, cất vào ví. {e}Đầu tư giả lập trên app, để tập trước. Chương bảy mở đầu bằng câu hỏi: {f}một cây nến, thật ra kể chuyện gì? {:vui}Cảm ơn bạn đã đi hết chương sáu. Hẹn gặp bạn ở bài 7.1.
+> viec Tờ giấy cất trong ví
+a | Bài 6.1 | Mở lại tờ giấy cũ
+b | Bốn dòng | Mã đang lãi nhiều nhất
+c | Một câu | Mình sẽ rời đi thế nào
+d | Ghi ngày | Cất vào ví
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập, tập trước
+> ghi f | Bài sau · 7.1 | sach
+f | ? | Một cây nến kể chuyện gì?
+> luuy f

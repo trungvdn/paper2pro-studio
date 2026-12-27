@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-7",
+ "title": "Phase A, dừng đà tăng",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Đoàn tàu phanh từ rất xa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Việc của Phase A",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Dấu vết một: cao trào mua",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Dấu vết hai và ba",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Người lớn đã bán chưa?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Nỗi sợ lớn nhất: bán sớm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Cùng một cú lùi, hai cách nghĩ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Hai đoàn tàu",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Nhìn phản ứng, đừng nhìn cây nến",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Bốn câu trong cuộc họp đầu tiên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

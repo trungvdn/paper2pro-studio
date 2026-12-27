@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-18",
+ "title": "Vì sao Retail luôn mua gần đỉnh?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Tấm vé concert",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Không ai mua vì đắt",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Sáu viên gạch",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Tường xây xong ở đâu?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Đông người thì chắc đúng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Mới đây sao, thì mai vậy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Câu chuyện hay nhất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Đếm gạch trước khi trả giá",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Năm viên, và một vết nứt",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu hỏi trước quầy vé",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

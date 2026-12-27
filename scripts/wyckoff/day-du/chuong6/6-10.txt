@@ -1,0 +1,187 @@
+@bai 6.10 | Phase D, chuẩn bị giảm
+
+@canh 0 | Nhà phao tắt quạt
+Ở hội chợ, có một cái nhà phao, bọn trẻ nhảy ầm ầm. {a}Nó đứng được, nhờ một cái quạt thổi liên tục phía sau. {b}Cuối ngày, người chủ tắt quạt. {:hoai_nghi}Nhà phao có đổ sập ngay không? {:nghiem_tuc}{c}Không. Nó vẫn đứng đó một lúc, chỉ là, bức tường bắt đầu mềm đi. {d}Một góc oằn xuống trước. {e}Phase D, là lúc quạt đã tắt, mà bọn trẻ vẫn chưa để ý.
+> buoc co=32 cach=13
+a | nha | Đứng được nhờ cái quạt | Thổi liên tục phía sau
+b | dung | Cuối ngày, tắt quạt | Không ai để ý | den
+c | mat | Vẫn đứng, nhưng mềm đi | Chưa ai nhận ra
+d | giam | Một góc oằn xuống trước | Rồi tới góc khác | do
+> cau e co=36 | Phase D | Quạt đã tắt, mà bọn trẻ vẫn chưa để ý | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Hôm nay, ta xem lúc nhà phao bắt đầu mềm. {a}Bạn sẽ hiểu, vì sao người bán lớn thôi không đỡ giá nữa. {b}Bạn sẽ gặp hai dấu vết: SOW, dấu hiệu yếu, và cú hồi không nổi. {c}Và bạn sẽ thấy, vì sao nhiều người mua đúng vào lúc này. {:than_thien}Đây là {d}bài năm của phần hai.
+> cot cao=310
+a | dung | Thôi không đỡ giá | Vì hàng gần hết
+b | giam | Hai dấu vết | SOW, và cú hồi không nổi | den
+c | nguoi | Vẫn có người mua | Đúng vào lúc này
+> dai d
+
+@canh 1 | Câu hỏi trong đầu đã đổi
+Ở Phase B, sáng nào người bán lớn cũng hỏi: {a}hôm nay, còn đủ người mua để bán không? {:nghiem_tuc}Qua bài thử ở Phase C, họ có câu trả lời rồi: {b}người mua đã mỏng. {c}Trong kho, chỉ còn chừng một phần mười hàng. {d}Nên câu hỏi đổi thành: rời đi thế nào cho gọn? {:than_thien}{e}Còn ít hàng, thì giá có giảm một chút, cũng không đau bao nhiêu.
+> hang
+> ghi a | Ở Phase B, họ hỏi | kho | den
+a | ? | Còn đủ người mua để bán không?
+> ghi d | Ở Phase D, họ hỏi | dung
+d | ? | Rời đi thế nào cho gọn?
+> /hang
+> hang
+> cau b | Câu trả lời đã có | Người mua đã mỏng | den
+> cau c | Trong kho | Còn chừng một phần mười hàng | den
+> /hang
+> cau e | Còn ít hàng | Giá có giảm một chút, cũng không đau bao nhiêu | vang
+
+@canh 1 | Vì sao trước đây giá không rơi
+Nhìn lại vùng đi ngang. {a}Mỗi lần giá về gần 45, nó lại bật lên. {:hoai_nghi}Ai đỡ? {:nghiem_tuc}{b}Một phần, là người mua thật, thấy rẻ thì mua. {c}Một phần, là người bán lớn chủ động dừng tay, chờ chợ đông lại rồi mới bán tiếp. {d}Giờ, người mua thật đã mua gần đủ. {e}Người bán lớn thì không cần chờ nữa. {:than_thien}{f}Quạt tắt, không phải vì ai ác ý. Chỉ là hết ca rồi.
+> nen phanPhoi hien=utad den=sow+3
+a | muc | 45 | mép dưới 45 | den | duoi
+a | nhan | ar+6 | 40.6 | bật lên | xanh
+a | nhan | b1-8 | 40.6 | bật lên | xanh
+d | chay | hetC | 1
+d | nhan | hetC | 41 | lần này? | do | -20
+||
+> ghi b | Trước đây, ai đỡ giá? | hoi
+b | • | Người mua thật, thấy rẻ thì mua
+c | • | Người bán lớn dừng tay, chờ chợ đông
+> ghi d | Bây giờ | dung | do
+d | • | Người mua đã mua gần đủ
+e | • | Người bán lớn không cần chờ nữa
+> cau f | Quạt tắt, không phải ác ý | Chỉ là hết ca rồi | vang
+
+@canh 1 | Góc tường oằn xuống
+Dấu vết thứ nhất, {a}Sign of Weakness, viết tắt SOW, dấu hiệu yếu. {b}Giá đóng cửa 43,9, thủng hẳn mép dưới, khối lượng hơn gấp đôi. {:nghiem_tuc}{c}Cái đáng nhìn, không nằm ở chỗ nó giảm mạnh. {d}Mà ở chỗ, lần đầu tiên sau mấy tháng, {e}giá về mép dưới, và không có ai nâng nó lên. {:than_thien}Góc tường oằn xuống, và không bật lại nữa.
+> nen phanPhoi tu=b1 hien=hetC den=lpsy+3
+a | muc | 45 | mép dưới 45 | den | duoi
+b | chay | sow | 0.6
+b | sang | sow
+b | nhan | sow | 41 | SOW, 43,9 | do | -30
+e | chay | dayD | 0.7
+||
+> cau a | Sign of Weakness, SOW | Dấu hiệu yếu | den
+> ghi c | Cái đáng nhìn | mat | do
+c | ✕ | Không phải chuyện giảm mạnh
+d | • | Lần đầu tiên sau mấy tháng
+e | ✓ | Về mép dưới, mà không ai nâng lên
+
+@canh 1 | Cú hồi không nổi
+Dấu vết thứ hai, tới ngay sau đó. {a}Giá hồi lên, năm phiên liền. {b}Mà chỉ lên tới 44,6, vẫn nằm dưới mép cũ. {c}Khối lượng thì chưa bằng một nửa đoạn giảm. {:nghiem_tuc}{d}Mép dưới cũ là 45, hôm qua còn là sàn nhà. {e}Hôm nay, nó thành trần nhà. {:than_thien}Cú hồi này có tên riêng là LPSY, {f}ta sẽ mổ kỹ ở bài 6.27.
+> nen phanPhoi tu=utad-6 hien=dayD den=hetD+2
+d | muc | 45 | mép cũ 45 | do
+a | chay | lpsy | 1
+b | nhan | lpsy | 47.6 | chỉ tới 44,6 | do
+f | chay | hetD | 0.9
+||
+> ghi a | Cú hồi | soi
+a | • | Năm phiên liền
+b | • | Vẫn nằm dưới mép cũ
+c | • | Khối lượng chưa bằng nửa đoạn giảm
+> cau e | Hôm qua là sàn nhà | Hôm nay thành trần nhà | vang
+> cau f | LPSY | Mổ kỹ ở bài 6.27 | den
+
+@canh 1 | Đỉnh thấp dần, đáy thấp dần
+Ghép hai dấu vết ấy lại, bạn thấy một nhịp đi khác hẳn. {a}Trong đà tăng, đỉnh sau cao hơn đỉnh trước, đáy sau cao hơn đáy trước. {b}Bây giờ, đỉnh thấp dần, {c}đáy cũng thấp dần. {:nghiem_tuc}{d}Và giá giảm dễ hơn trước: cùng một lượng bán, mà đi được xa hơn. {:than_thien}Bạn không cần thuộc tên gọi nào ở đây cả. {e}Chỉ cần nhìn ra: bậc thang đã đổi chiều.
+> bang cot=1fr,1fr,1fr dem=20 co=32 So sánh | Trong đà tăng | Ở Phase D
+a,b | Đỉnh sau | +Cao hơn đỉnh trước | -Thấp hơn đỉnh trước
+a,c | Đáy sau | +Cao hơn đáy trước | -Thấp hơn đáy trước
+d | Cùng một lượng bán | Giá giảm ít | -Giá giảm xa hơn
+> cau e co=36 | Chỉ cần nhìn ra | Bậc thang đã đổi chiều | vang
+
+@canh 1 | Phần hàng cuối cùng
+Trong lúc ấy, kho hàng và mức tin cậy đi ngược chiều nhau. {a}Trước SOW, còn giữ 15 phần trăm. {b}Sau SOW, còn 5. {c}Sau cú hồi không nổi, về không. {d}Còn mức tin cậy vào giả thuyết phân phối, thì lên tới khoảng 95. {:nghiem_tuc}{e}Họ bán nốt, vì bằng chứng đã đủ, chứ không phải vì giá vừa giảm. {:than_thien}Hai chuyện đó xảy ra cùng ngày, nên từ ngoài nhìn vào, rất dễ lẫn.
+> binh cao=330
+a | 15 | Trước SOW | Còn giữ 15% | vang
+b | 5 | Sau SOW | Còn giữ 5% | do
+c | 0 | Sau cú hồi | Hết hàng | do
+d | 95 | Tin cậy | Khoảng 95% | den
+> cau e co=36 | Bán nốt vì bằng chứng đã đủ | Chứ không phải vì giá vừa giảm | vang
+
+@canh 2 | Rẻ rồi, hay oằn rồi?
+Bài tập. Cổ phiếu V đi ngang bốn tháng, từ 80 tới 90. {a}Tuần trước vượt lên 93, rồi quay về. {b}Hôm qua, đóng cửa 77,5, khối lượng gấp hai lần rưỡi. {c}Bạn của bạn nhắn: rẻ hơn hai tháng nay rồi, mua đi. {:hoai_nghi}{d}Bạn trả lời thế nào? {e}Và bạn cần thấy gì, trong năm phiên tới, để đổi ý? {:nghiem_tuc}Dừng video, viết hai câu.
+> ghi a co=28 | Cổ phiếu V | dulieu | den
+a | • | Đi ngang bốn tháng, 80 tới 90
+a | • | Tuần trước vượt lên 93, rồi quay về
+b | • | Hôm qua đóng cửa 77,5
+b | • | Khối lượng gấp hai lần rưỡi
+c | ? | Rẻ hơn hai tháng nay rồi, mua đi
+||
+> ghi d | Viết hai câu | viet
+d | 1 | Bạn trả lời thế nào?
+e | 2 | Thấy gì trong năm phiên tới, thì đổi ý?
+> nghi e | Hai câu
+
+@canh 2 | Hai câu trả lời
+Một cách trả lời. {a}Câu một: rẻ hơn hôm qua, chưa chắc đã rẻ. {b}Đã có bài thử không đậu, giờ thêm một lần thủng sàn, hai bằng chứng cùng chiều. {c}Câu hai: nếu trong năm phiên tới, giá quay lại trên 80, với khối lượng lớn, và ở lại đó, thì mình xem lại. {:nghiem_tuc}{d}Còn nếu hồi yếu, dừng dưới 80, thì bức tường đã mềm thật. {:than_thien}{e}Cả hai câu, đều không cần đoán giá xuống tới đâu.
+> bang cot=1fr,2fr dem=19 co=31 Câu | Một cách trả lời
+a | Rẻ rồi, mua đi? | Rẻ hơn hôm qua, chưa chắc đã rẻ
+b | Bằng chứng | Bài thử không đậu, rồi thủng sàn
+c | Đổi ý khi | +Quay lại trên 80, khối lượng lớn, và ở lại
+d | Giữ ý khi | -Hồi yếu, dừng dưới 80
+> cau e | Cả hai câu | Đều không cần đoán giá xuống tới đâu | vang
+
+@canh 2 | Có khi tường bật lại thật
+Cho công bằng, đây là một bức tường đã bật lại. {a}Cũng vùng đi ngang trên cao, cũng thủng mép dưới, khối lượng lớn. {b}Hai phiên sau, giá đã trở lại trong vùng, khối lượng còn lớn hơn. {c}Rồi vượt đỉnh, và đi lên. {:nghiem_tuc}{d}Phiên thủng của hai bên, giống nhau gần như hoàn toàn. {:than_thien}{e}Nên đừng vội kết luận ở phiên thủng. Hãy đợi xem cú hồi, về được tới đâu.
+> nen sowRut tu=vung+14 hien=het den=cuoi+2
+a | muc | 70 | mép dưới 70 | den | duoi
+a | chay | thung | 0.6
+a | nhan | thung | 66 | thủng 70 | do
+b | chay | rut | 0.7
+b | nhan | rut-14 | 74.6 | trở lại ngay | xanh
+c | chay | cuoi | 1.2
+||
+> cau d | Phiên thủng của hai bên | Giống nhau gần như hoàn toàn | den
+> cau e co=32 | Đừng vội kết luận ở phiên thủng | Đợi xem cú hồi về được tới đâu | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Vì sao ở Phase D, người bán lớn thôi không đỡ giá nữa? {a}A, vì họ muốn giá sập cho mọi người sợ. {b}B, vì họ quên. {c}C, vì hàng gần như đã giao xong. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vì sao ở Phase D, người bán lớn thôi không đỡ giá nữa? | C
+a | A | Vì họ muốn giá sập cho mọi người sợ
+b | B | Vì họ quên
+c | C | Vì hàng gần như đã giao xong
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Hết hàng, thì hết lý do đứng đó canh giá. {a}Đáp án A, họ không cần ai sợ cả, họ cần về nhà. {b}Còn đáp án B, {:than_thien}quản lý nghìn tỷ mà quên, thì chắc quên từ hồi Phase A rồi.
+> dap Vì sao ở Phase D, người bán lớn thôi không đỡ giá nữa? | C | r
+a | A | Vì họ muốn giá sập cho mọi người sợ | Họ không cần ai sợ, họ cần về nhà
+b | B | Vì họ quên | Nếu quên, chắc đã quên từ Phase A
+c | C | Vì hàng gần như đã giao xong | Hết hàng, hết lý do đứng canh giá
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm ở Phase D. {a}Hiểu nhầm thứ nhất: phiên giảm mạnh nào cũng là SOW. {b}Phải thủng được mép dưới, và không ai nâng lên. {c}Hiểu nhầm thứ hai: giá hồi, tức là ổn rồi. {d}Phải xem hồi tới đâu, và có bao nhiêu người theo. {e}Hiểu nhầm thứ ba: giờ người lớn mới bắt đầu bán. {f}Lúc này, họ chỉ đang bán nốt phần cuối.
+> nham
+a | b | Phiên giảm mạnh nào cũng là SOW | Phải thủng mép, và không ai nâng lên
+c | d | Giá hồi tức là ổn rồi | Xem hồi tới đâu, bao nhiêu người theo
+e | f | Giờ người lớn mới bắt đầu bán | Họ chỉ đang bán nốt phần cuối
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi sờ thử bức tường. {a}Mở trang Phương pháp Wyckoff, {b}ở danh sách mã, chọn bộ lọc Pha D. {c}Mở một mã thuộc giai đoạn phân phối, bật lớp Sự kiện. {d}Tìm nhãn SOW, rồi nhìn cú hồi ngay sau đó. {e}Đo xem nó về được bao nhiêu phần của đoạn giảm. {:nghiem_tuc}{f}Dưới một nửa, mà khối lượng nhỏ, thì tường đang mềm.
+> app
+a | Phương pháp Wyckoff
+b | Bộ lọc Pha D
+c | Lớp Sự kiện
+> hang
+> ghi d | Đo cú hồi | soi | den
+d | 1 | Tìm nhãn SOW, và cú hồi sau đó
+e | 2 | Về được bao nhiêu phần đoạn giảm?
+> cau f | Dưới một nửa, khối lượng nhỏ | Thì tường đang mềm | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ nhà phao ở hội chợ. {a}Thứ nhất, Phase D bắt đầu, khi không còn ai có lý do để đỡ giá. {b}Thứ hai, hai dấu vết là SOW, và cú hồi không nổi. {c}Thứ ba, đợi cú hồi trả lời, rồi hãy kết luận.
+> cot
+a | dung | Quạt đã tắt | Không còn ai có lý do đỡ giá
+b | giam | Hai dấu vết | SOW, và cú hồi không nổi
+c | gio | Đợi cú hồi | Rồi hãy kết luận
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi đo độ mềm. {a}Tìm một mã vừa thủng đáy vùng đi ngang. {b}Ghi giá đóng cửa, và khối lượng phiên ấy. {c}Theo dõi năm phiên sau, ghi cú hồi cao nhất. {d}Viết một câu: có ai nâng bức tường lên không? {e}Dữ liệu có trên app. Bài sau, nhà phao xẹp hẳn: {f}lúc giá rời vùng, người bán lớn đang ở đâu? {:vui}Hẹn gặp bạn ở bài 6.11.
+> viec Đo độ mềm của bức tường
+a | Một mã | Vừa thủng đáy vùng đi ngang
+b | Phiên thủng | Giá đóng cửa, khối lượng
+c | Năm phiên sau | Cú hồi cao nhất tới đâu?
+d | Một câu | Có ai nâng lên không?
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, lớp Sự kiện
+> ghi f | Bài sau · 6.11 | sach
+f | ? | Lúc giá rời vùng, người bán lớn ở đâu?
+> luuy f

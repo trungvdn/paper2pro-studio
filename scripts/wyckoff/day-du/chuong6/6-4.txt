@@ -1,0 +1,183 @@
+@bai 6.4 | Từ Value Expansion đến Inventory Liquidation
+
+@canh 0 | Chiếc ghe chở dừa
+Có một chiếc ghe, chuyên chở dừa đi bán. {a}Mua dừa ở vườn, chất đầy ghe. {b}Chèo mấy ngày xuống chợ nổi, giá dừa ở đó cao gấp đôi. {:vui}{c}Người chủ ghe nhìn đống dừa, mừng lắm, và neo ghe lại, ngắm. {:hoai_nghi}Ngắm tới bao giờ? {:nghiem_tuc}{d}Còn dừa trên ghe, thì chưa mua được chuyến sau. {e}Ghe phải trống, vòng buôn mới quay tiếp.
+> buoc co=32 cach=13
+a | kho | Mua dừa, chất đầy ghe | Tiền thành hàng
+b | xe | Chèo xuống chợ nổi | Giá cao gấp đôi | den
+c | mat | Neo ghe lại, ngắm | Mừng, và quên bán | do
+> hang
+> cau d | Còn dừa trên ghe | Thì chưa mua được chuyến sau | den
+> cau e | Ghe phải trống | Vòng buôn mới quay tiếp | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Bài này đứng đúng chỗ giao nhau, giữa đi lên, và đi ra. {a}Bạn sẽ gặp hai cái tên: Value Expansion, là lúc giá trị lớn lên, {b}và Inventory Liquidation, là lúc hàng thành tiền. {c}Và bạn sẽ thấy, vì sao người ta bán một thứ đang tốt, chỉ vì có thứ khác tốt hơn. {:than_thien}Đây là {d}bài bốn của phần một.
+> cot cao=310
+a | tang | Value Expansion | Giá trị lớn lên
+b | tien | Inventory Liquidation | Hàng thành tiền | den
+c | can | Bán thứ đang tốt | Vì có thứ khác tốt hơn
+> dai d
+
+@canh 1 | Giàu hơn, nhưng vẫn là hàng
+Thử một ví dụ. {a}Một quỹ có danh mục một nghìn tỷ. {b}Sau đoạn tăng giá, danh mục thành hai nghìn rưỡi tỷ. {:vui}Giàu hơn, đúng. {:nghiem_tuc}{c}Nhưng mở két ra, vẫn toàn cổ phiếu, tiền mặt gần như không đổi. {d}Đoạn này gọi là Value Expansion, giá trị mở rộng ra. {:than_thien}{e}Ghe đang đầy dừa, và dừa đang lên giá. Vậy thôi.
+> bang cot=1.1fr,1fr,1fr dem=20 co=32 Trong danh mục | Trước | Sau đoạn tăng
+a,b | Giá trị cổ phiếu | 1.000 tỷ | +2.500 tỷ
+c | Tiền mặt thêm vào | 0 | *Vẫn 0
+> hang
+> cau d | Value Expansion | Giá trị mở rộng ra | den
+> cau e | Ghe đang đầy dừa | Và dừa đang lên giá | vang
+> /hang
+
+@canh 1 | Ngày câu hỏi thay đổi
+Trong suốt đoạn tăng, sáng nào người quản lý cũng hỏi: {a}danh mục còn tăng được bao nhiêu? {:nghiem_tuc}Rồi có một ngày, không có chuông báo, không có tin tức gì, {b}câu hỏi đổi thành: danh mục này, nên chuyển thành tiền thế nào? {c}Trên biểu đồ, bạn không thấy ngày ấy đâu cả. {d}Giá vẫn ở trên cao, vẫn đẹp. {:than_thien}{e}Phân phối bắt đầu trong đầu người ta, trước khi hiện lên biểu đồ.
+> nen phanPhoi den=st+14 hien=truoc-6
+a | nhan | truoc-14 | 45 | còn tăng bao nhiêu? | den
+c | chay | st | 1.2
+d | nhan | bc+9 | 53.4 | rút ra thế nào? | vang
+||
+> ghi a | Suốt đoạn tăng | tang | den
+a | ? | Danh mục còn tăng được bao nhiêu?
+> ghi b | Rồi có một ngày | loc
+b | ? | Nên chuyển thành tiền thế nào?
+> cau e | Phân phối bắt đầu trong đầu người ta | Trước khi hiện lên biểu đồ | vang
+
+@canh 1 | Một chữ bị mang tiếng oan
+Có một chữ hay làm người ta giật mình: {a}Liquidation, thanh lý. {:lo_lang}Nghe là nghĩ tới phá sản, bán tháo, tiệm dán giấy trả mặt bằng. {:nghiem_tuc}{b}Trong khóa này, nó chỉ có một nghĩa rất hiền: {c}đổi hàng thành tiền. {:than_thien}Bán xong ghe dừa, người ta cũng thanh lý đấy. {d}Có ai phá sản đâu.
+> hang
+> ghi a | Nghe chữ Liquidation | noi | do
+a | ✕ | Phá sản
+a | ✕ | Bán tháo
+a | ✕ | Giấy trả mặt bằng
+> ghi b | Trong khóa này | sach
+c | ✓ | Đổi hàng thành tiền
+> /hang
+> cau d co=36 | Bán xong ghe dừa cũng là thanh lý | Có ai phá sản đâu | vang
+
+@canh 1 | Chi phí của việc ngồi yên
+Vậy vì sao, một cổ phiếu đang tốt, lại bị đem đi đổi? {a}Vì có một khoản chi phí, không ai gửi hóa đơn: Opportunity Cost, chi phí cơ hội. {b}Cổ phiếu cũ đã tăng nhiều, giờ kỳ vọng thêm 10 phần trăm. {c}Một cơ hội khác, kỳ vọng 40. {:nghiem_tuc}{d}Ngồi yên với cái cũ, không lỗ đồng nào, nhưng bỏ qua phần chênh lệch ấy. {:than_thien}{e}Chủ ghe không ghét dừa, chỉ là nghe nói, cam đang vào mùa.
+> cau a | Opportunity Cost | Chi phí cơ hội, không ai gửi hóa đơn | den
+> hang
+> ghi b | Cổ phiếu cũ | xu | den
+b | • | Đã tăng nhiều
+b | • | Kỳ vọng thêm 10%
+> ghi c | Một cơ hội khác | mam
+c | • | Vừa bắt đầu
+c | • | Kỳ vọng 40%
+> /hang
+> hang
+> cau d | Ngồi yên với cái cũ | Không lỗ, nhưng bỏ qua phần chênh | den
+> cau e | Chủ ghe không ghét dừa | Chỉ là cam đang vào mùa | vang
+> /hang
+
+@canh 1 | Vòng tròn, không phải đường thẳng
+Nhiều người hình dung đầu tư là một đường thẳng: {a}mua, giữ, bán, hết phim. {:nghiem_tuc}Người quản lý vốn, thì thấy một vòng tròn. {b}Tiền thành hàng, {c}hàng lớn giá trị, {d}giá trị thành tiền, {e}và tiền lại tìm hàng mới. {:than_thien}{f}Nên bán xong, họ không ăn mừng lâu. Họ hỏi: tiếp theo là gì?
+> vong Vốn đi một vòng
+b | Tiền thành hàng
+c | Hàng lớn giá trị
+d | Giá trị thành tiền
+e | Tiền tìm hàng mới
+||
+> cau a | Đường thẳng | Mua, giữ, bán, hết phim | den
+> cau f co=36 | Bán xong, họ hỏi | Tiếp theo là gì? | vang
+
+@canh 1 | Đừng yêu danh mục của mình
+Có một điều nhỏ, mà khó. {a}Cổ phiếu cho ta lãi nhiều, ta hay sinh tình cảm với nó. {b}Ta gọi nó là con cưng, là hàng gia bảo. {:nghiem_tuc}{c}Người quản lý quỹ thì tập không làm vậy. {d}Danh mục đạt mục tiêu, thì chuẩn bị đường ra, dù công ty vẫn tốt. {:than_thien}Bạn vẫn có thể quý một công ty. {e}Chỉ cần nhớ, cổ phiếu thì không biết bạn quý nó.
+> hang
+> ghi a | Ta hay | tim | do
+a | • | Sinh tình cảm với mã đã cho mình lãi
+b | • | Gọi nó là con cưng, hàng gia bảo
+> ghi c | Người quản lý quỹ tập | laban
+d | • | Đạt mục tiêu, thì chuẩn bị đường ra
+d | • | Dù công ty vẫn tốt
+> /hang
+> cau e co=36 | Bạn quý một công ty, không sao cả | Cổ phiếu thì không biết bạn quý nó | vang
+
+@canh 2 | Giữ hay đổi?
+Bài tập: bạn quản lý một danh mục mười tỷ. {a}Mã P đã tăng gấp ba, chiếm bảy tỷ. Bạn ước tính, còn tăng được 10 phần trăm, {b}nhưng nếu sai, có thể giảm 30. {c}Mã Q vừa ra khỏi vùng gom hàng, kỳ vọng tăng 35, sai thì giảm 12. {:hoai_nghi}{d}Bạn giữ nguyên, đổi hết, hay đổi một phần? {e}Và đổi bao nhiêu? {:nghiem_tuc}Dừng video, viết ra một con số.
+> bang cot=0.7fr,1.1fr,1fr,1fr dem=19 co=31 Mã | Tình trạng | Nếu đúng | Nếu sai
+a,b | P | Đã tăng gấp ba, chiếm 7 tỷ | +10% | -30%
+c | Q | Vừa ra khỏi vùng gom | +35% | -12%
+||
+> ghi d | Bạn chọn | hoi
+d | 1 | Giữ nguyên, đổi hết, hay đổi một phần?
+e | 2 | Đổi bao nhiêu tỷ?
+> nghi d | Viết ra một con số
+
+@canh 2 | Tính bằng hai cột
+Ta xem hai cột. {a}Mã P: được 10, mất 30. Đặt ba đồng rủi ro, để lấy một đồng thưởng. {b}Mã Q: được 35, mất 12. Gần như ngược lại. {:nghiem_tuc}{c}Nhiều người sẽ bớt P, chuyển dần sang Q. {d}Nhưng chuyển dần thôi, vì cả hai cột đều là ước tính, và ước tính thì hay sai. {:than_thien}{e}Bạn viết ba tỷ, hay bốn tỷ, đều được. Điều quan trọng là bạn vừa so hai cột, thay vì chỉ nhìn P đã lãi bao nhiêu.
+> bang cot=0.7fr,1fr,1fr,1.4fr dem=19 co=31 Mã | Được | Mất | Đọc thế nào
+a | P | +10 | -30 | Ba rủi ro, lấy một thưởng
+b | Q | +35 | -12 | *Một rủi ro, lấy gần ba thưởng
+> hang
+> cau c | Nhiều người sẽ | Bớt P, chuyển dần sang Q | vang
+> cau d | Chuyển dần thôi | Ước tính thì hay sai | den
+> /hang
+> cau e | Điều quan trọng | So hai cột, thay vì chỉ nhìn P đã lãi bao nhiêu | den
+
+@canh 2 | Lãi cũ không phải lý do
+Có một cái bẫy nhỏ nằm trong bài tập ấy. {a}Mã P đã lãi gấp ba. {:hoai_nghi}Điều đó, có giúp gì cho quyết định hôm nay không? {:nghiem_tuc}{b}Không. Lãi cũ là chuyện đã qua. {c}Cổ phiếu không nhớ, bạn mua nó giá bao nhiêu. {d}Câu hỏi đúng là: nếu hôm nay mình đang cầm tiền mặt, {e}mình có mua P, ở giá này không? {:than_thien}{f}Nếu câu trả lời là không, thì vì sao, mình vẫn đang giữ bảy tỷ?
+> hang
+> ghi a | Lý do hay dùng | xu | do
+a | ✕ | Nó đã lãi gấp ba rồi
+b | • | Chuyện đã qua
+c | • | Cổ phiếu không nhớ giá bạn mua
+> ghi d | Câu hỏi đúng | hoi
+d | • | Nếu hôm nay đang cầm tiền mặt
+e | ? | Mình có mua P, ở giá này không?
+> /hang
+> cau f co=36 | Nếu câu trả lời là không | Vì sao vẫn đang giữ bảy tỷ? | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Trong khóa này, Inventory Liquidation nghĩa là gì? {a}A, công ty phá sản, phải bán tài sản. {b}B, đổi cổ phiếu đang nắm giữ thành tiền. {c}C, bán tháo vì sợ. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trong khóa này, Inventory Liquidation nghĩa là gì? | B
+a | A | Công ty phá sản, phải bán tài sản
+b | B | Đổi cổ phiếu đang nắm giữ thành tiền
+c | C | Bán tháo vì sợ
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Một bước bình thường, trong vòng đi của vốn. {c}Đáp án C là chuyện của cảm xúc, còn đây là chuyện của kế hoạch. {a}Và đáp án A, {:than_thien}tiệm giày treo biển thanh lý suốt mười năm nay, vẫn khỏe mạnh, và vẫn đang thanh lý.
+> dap Trong khóa này, Inventory Liquidation nghĩa là gì? | B | r
+a | A | Công ty phá sản, phải bán tài sản | Tiệm giày thanh lý mười năm, vẫn khỏe
+b | B | Đổi cổ phiếu đang nắm giữ thành tiền | Một bước trong vòng đi của vốn
+c | C | Bán tháo vì sợ | Chuyện cảm xúc, không phải kế hoạch
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm ở chỗ giao nhau này. {a}Hiểu nhầm thứ nhất: đoạn tăng giá là đích đến. {b}Nó chỉ làm ghe dừa có giá hơn, dừa vẫn ở trên ghe. {c}Hiểu nhầm thứ hai: chuyển sang mã khác, tức là mã cũ xấu. {d}Có khi chỉ vì chỗ khác đáng hơn. {e}Hiểu nhầm thứ ba: phải đổi chỗ liên tục mới gọi là khéo. {f}Mỗi lần đổi đều tốn phí, tốn thuế, và có thể sai. Phải đáng, thì mới đổi.
+> nham
+a | b | Đoạn tăng giá là đích đến | Dừa có giá hơn, nhưng vẫn ở trên ghe
+c | d | Chuyển sang mã khác vì mã cũ xấu | Có khi chỉ vì chỗ khác đáng hơn
+e | f | Đổi chỗ liên tục mới là khéo | Tốn phí, tốn thuế. Phải đáng mới đổi
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn hỏi lại từng mã trong danh mục. {a}Mở trang Đầu tư giả lập, xem các mã đang giữ. {b}Che cột lãi lỗ đi, dùng bàn tay cũng được. {:hoai_nghi}{c}Với mỗi mã, tự hỏi: hôm nay đang cầm tiền mặt, mình có mua nó không? {d}Rồi mở trang Phương pháp Wyckoff, xem mã ấy đang ở giai đoạn nào. {:than_thien}{e}Che cột lãi lỗ, tự nhiên thấy khó hơn hẳn, đúng không?
+> app
+a | Đầu tư giả lập
+b | Che cột lãi lỗ
+d | Phương pháp Wyckoff
+> hang
+> ghi c | Hỏi từng mã | hoi | den
+c | ? | Đang cầm tiền mặt, mình có mua nó không?
+> cau e | Che cột lãi lỗ | Tự nhiên thấy khó hơn hẳn | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ chiếc ghe chở dừa. {a}Thứ nhất, giá tăng chỉ làm hàng có giá hơn, hàng vẫn là hàng. {b}Thứ hai, phân phối bắt đầu, khi câu hỏi đổi từ tăng bao nhiêu, sang rút ra thế nào. {c}Thứ ba, vốn đi theo vòng tròn, và luôn so chỗ cũ với chỗ mới.
+> cot
+a | kho | Hàng vẫn là hàng | Dù giá đã tăng
+b | loc | Câu hỏi thay đổi | Rút ra thế nào?
+c | lap | Vốn đi theo vòng | Luôn so chỗ cũ với chỗ mới
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, chừng mười phút. {a}Liệt kê các mã bạn đang giữ. {b}Bên cạnh mỗi mã, ghi hai số: có thể tăng thêm bao nhiêu, có thể giảm bao nhiêu. {c}Khoanh mã có hai số lệch nhất. {d}Viết một câu: vì sao mình vẫn giữ nó? {e}Tập ghi trên app cũng được. Bài sau, một câu ai cũng muốn biết: {f}người lớn bắt đầu bán, khi nào? {:vui}Hẹn gặp bạn ở bài 6.5.
+> viec Hai số cho mỗi mã
+a | Liệt kê | Các mã bạn đang giữ
+b | Hai số | Tăng thêm bao nhiêu, giảm bao nhiêu
+c | Khoanh | Mã có hai số lệch nhất
+d | Một câu | Vì sao mình vẫn giữ nó?
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập, xem các mã đang giữ
+> ghi f | Bài sau · 6.5 | sach
+f | ? | Người lớn bắt đầu bán, khi nào?
+> luuy f

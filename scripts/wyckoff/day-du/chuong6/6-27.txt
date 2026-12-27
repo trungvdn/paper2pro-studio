@@ -1,0 +1,191 @@
+@bai 6.27 | LPSY, cú hồi cuối
+
+@canh 0 | Quả bóng nảy thấp dần
+Bạn làm rơi quả bóng, từ trên bàn. {a}Lần đầu, nó nảy lên gần tới mặt bàn. {b}Lần hai, tới nửa bàn. {c}Lần ba, chỉ qua mắt cá chân. {:hoai_nghi}Có ai đè quả bóng xuống không? {:nghiem_tuc}{d}Không ai cả. Nó chỉ hết hơi dần. {:than_thien}{e}LPSY, là lần nảy lên cuối cùng, trước khi quả bóng lăn đi mất.
+> binh cao=310
+a | 90 | Lần đầu | Gần tới mặt bàn | xanh
+b | 50 | Lần hai | Nửa bàn | vang
+c | 12 | Lần ba | Qua mắt cá chân | do
+> hang
+> cau d | Không ai đè xuống | Nó chỉ hết hơi dần | den
+> cau e | LPSY | Lần nảy cuối, trước khi bóng lăn đi | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Dấu chân cuối cùng của phần này. {a}LPSY, là viết tắt của Last Point of Supply, lần cuối hàng được đưa ra. {b}Bạn sẽ biết, vì sao sau cú thủng, giá lại hồi, dù chẳng có tin gì. {c}Bạn sẽ đo ba con số của cú hồi, {:than_thien}và ghép cả bảy dấu chân thành một hàng. Đây là {d}bài khép lại phần năm.
+> cot cao=310
+a | kho | Last Point of Supply | Lần cuối hàng được đưa ra
+b | hoi | Vì sao lại hồi? | Dù chẳng có tin gì | den
+c | can | Ba con số | Để đo cú hồi
+> dai d
+
+@canh 1 | Ai mua ở cú hồi?
+Vừa thủng sàn xong, giá lại hồi. {:hoai_nghi}Ai mua vậy? {:nghiem_tuc}{a}Có người thấy rẻ hơn tuần trước, nên mua. {b}Có người đã bán khống trước đó, giờ mua lại để chốt. {c}Có người đang lỗ, mua thêm cho giá vốn thấp xuống. {d}Ba nhóm ấy, đều có thật, nên cú hồi nào cũng có thật. {:than_thien}{e}Câu hỏi không phải là: có hồi không? Mà là: hồi bằng sức của ai, và được bao lâu?
+> buoc so=1 co=32 cach=13
+a | mua | Thấy rẻ hơn tuần trước | Nên mua
+b | lap | Đã bán khống trước đó | Mua lại để chốt
+c | xu | Đang lỗ | Mua thêm cho giá vốn thấp xuống
+||
+> cau d | Ba nhóm đều có thật | Nên cú hồi nào cũng có thật | den
+> cau e co=32 | Câu hỏi đúng | Hồi bằng sức của ai, và được bao lâu? | vang
+
+@canh 1 | Ba con số của cú hồi
+Đo trên cổ phiếu của ta. {a}Con số một, hồi được bao nhiêu: từ 43 lên 44,6, lấy lại chưa tới một nửa đoạn vừa giảm. {b}Con số hai, qua được mép cũ 45 không: không qua. {c}Con số ba, khối lượng: 1 triệu 8 mỗi phiên, chưa bằng một phần ba lúc giảm. {:nghiem_tuc}{d}Cả ba, cùng nói một ý: ít người, và ít sức. {:than_thien}{e}Quả bóng nảy tới mắt cá chân.
+> nen phanPhoi tu=utad-4 hien=dayD den=hetD+3
+b | muc | 45 | mép cũ 45 | do
+a | chay | lpsy | 1
+a | nhan | lpsy | 47 | hồi tới 44,6 | do
+e | chay | hetD | 0.9
+||
+> ghi a | Ba con số | can
+a | 1 | Lấy lại chưa tới một nửa đoạn giảm
+b | 2 | Không qua được mép cũ 45
+c | 3 | Khối lượng chưa bằng một phần ba
+> cau d | Cả ba cùng nói | Ít người, và ít sức | den
+> cau e co=34 | Quả bóng | Chỉ nảy tới mắt cá chân | vang
+
+@canh 1 | Vì sao gọi là điểm cung cuối?
+Chữ Supply, là hàng bán ra. {a}Đây là lần cuối, người bán lớn còn đưa hàng ra, ở vùng giá này. {b}Phần 5 phần trăm còn lại, đi nốt ở đây. {:hoai_nghi}Rồi sau đó, ai bán nữa? {:nghiem_tuc}{c}Sau đó, giá giảm bằng sức của người khác, những người mua ở trên cao, và bắt đầu nản. {:than_thien}Cái tên nghe như một đường kẻ. {d}Thật ra nó là một khoảng thời gian, {e}có khi một cú hồi, có khi hai, ba cú liền.
+> hang
+> ghi a | Trong cú hồi này | kho
+a | • | Lần cuối người bán lớn đưa hàng ra
+b | • | 5% còn lại, đi nốt ở đây
+> ghi c | Sau đó | giam | do
+c | • | Giá giảm bằng sức của người khác
+c | • | Người mua trên cao, bắt đầu nản
+> /hang
+> hang
+> cau d | Không phải một đường kẻ | Mà là một khoảng thời gian | den
+> cau e | Có khi một cú hồi | Có khi hai, ba cú liền | vang
+> /hang
+
+@canh 1 | Không phải nút bán
+Chỗ này, tôi muốn nói chậm một chút. {a}Nhiều nơi dạy: thấy LPSY, là bấm bán, hoặc bán khống. {:nghiem_tuc}{b}Trong khóa này, nó chỉ là một bằng chứng. {c}Nó đưa mức tin cậy từ 95 lên khoảng 98. {d}Còn làm gì, thì tùy bạn đang ở đâu: đang giữ hàng, đang cầm tiền, hay đang đứng xem. {:than_thien}{e}Trời sắp mưa, là một thông tin. Mang ô, hay ở nhà ngủ, là việc của bạn.
+> hang
+> ghi a | Nhiều nơi dạy | noi | do
+a | ✕ | Thấy LPSY là bấm bán, bán khống
+> ghi b | Trong khóa này | sach
+b | ✓ | Nó là một bằng chứng
+c | • | Tin cậy từ 95 lên khoảng 98
+> /hang
+> cau d co=36 | Làm gì, tùy bạn đang ở đâu | Đang giữ hàng, đang cầm tiền, hay đang đứng xem | den
+> cau e co=36 | Trời sắp mưa, là một thông tin | Mang ô, hay ở nhà ngủ, là việc của bạn | vang
+
+@canh 1 | Khi quả bóng nảy vọt lên
+Và nhớ trường hợp ngược lại. {a}Cổ phiếu này, vùng từ 34 tới 38, thủng về 33. {b}Rồi hồi, {c}mà hồi thẳng lên 37, khối lượng lớn dần, vào lại giữa vùng. {d}Sau đó, vượt 38, lên 43. {:nghiem_tuc}{e}Cú hồi lấy lại hết đoạn giảm, với đông người theo, thì đó không phải LPSY. {:than_thien}Quả bóng này, có người vừa bơm thêm hơi.
+> nen lpsyHong tu=vung+14 hien=het den=cuoi+2
+a | muc | 34 | mép dưới 34 | den | duoi
+a | chay | day | 0.7
+a | nhan | day | 31.8 | về 33 | do
+c | chay | hoi | 0.9
+c | nhan | hoi-3 | 39.2 | thẳng lên 37 | xanh
+d | chay | cuoi | 1
+d | nhan | cuoi-13 | 42.4 | lên 43 | xanh | -20
+||
+> cau b | Cũng thủng, cũng hồi | Nhưng hồi rất khác | den
+> cau e co=32 | Lấy lại hết đoạn giảm, đông người theo | Thì đó không phải LPSY | vang
+
+@canh 1 | Bảy dấu chân, một hàng
+Khép lại phần năm, ta xếp bảy dấu chân thành một hàng. {a}BC, thèm mua tột cùng. {b}AR, hàng người mua vơi đi. {c}ST, nhảy lại, chân đã mỏi. {d}UT, kiễng chân, bên kia vắng dần. {e}UTAD, bài hát thêm. {f}SOW, dây đứt. {g}LPSY, bóng nảy thấp. {:nghiem_tuc}Không dấu nào, tự nó đủ cả. {:than_thien}Và đời thật, thường thiếu một hai dấu, {h}bạn vẫn đọc được câu chuyện.
+> bang cot=0.7fr,1.5fr,0.8fr dem=12 co=27 Dấu chân | Hình ảnh | Tin cậy
+a | BC | Đợt pháo cuối | 30
+b | AR | Chống tay lên gối | 40
+c | ST | Nhảy lại, chân đã mỏi | 60
+d | UT | Kiễng chân, bên kia vắng dần | 65
+e | UTAD | Bài hát thêm | 90
+f | SOW | Võng đứt một sợi | 95
+g | LPSY | Bóng nảy thấp | 98
+> cau h | Thiếu một hai dấu | Bạn vẫn đọc được câu chuyện | vang
+
+@canh 2 | Quả bóng nào hết hơi?
+Bài tập. Hai cổ phiếu, vừa thủng mép dưới 60, xuống 56. {a}Cổ phiếu J: hồi lên 58,5 trong bốn phiên, khối lượng bằng một phần ba lúc giảm. {b}Cổ phiếu K: hồi lên 61, trong hai phiên, khối lượng lớn hơn lúc giảm. {:hoai_nghi}{c}Điền ba con số cho mỗi mã. {d}Mã nào giống LPSY, {e}mã nào phải gạch giả thuyết cũ? {:nghiem_tuc}Dừng video nhé.
+> bang cot=1fr,1fr,1fr dem=19 co=31 So sánh | Cổ phiếu J | Cổ phiếu K
+a,b | Thủng 60, về | 56 | 56
+a,b | Hồi lên | 58,5 trong 4 phiên | 61 trong 2 phiên
+a,b | Khối lượng hồi | Bằng 1/3 lúc giảm | Lớn hơn lúc giảm
+||
+> ghi c | Cần trả lời | hoi
+c | 1 | Điền ba con số cho mỗi mã
+d | 2 | Mã nào giống LPSY?
+e | 3 | Mã nào phải gạch giả thuyết cũ?
+> nghi e | Lấy giấy ra
+
+@canh 2 | J hết hơi, K có người bơm
+{a}Mã J: hồi chưa qua mép 60, ít người. Giống LPSY. {b}Mã K: qua mép, đông người, nhanh. Gạch tên phân phối, hoặc ít nhất, hạ mức tin cậy xuống nhiều. {:nghiem_tuc}Để ý, cả hai cùng thủng 60, cùng về 56. {d}Ngày hôm ấy, không ai phân biệt được. {:than_thien}{e}Bốn phiên sau, thì một người bình thường, với một tờ giấy, phân biệt được.
+> bang cot=1fr,1.1fr,1.2fr dem=20 co=32 Con số | Cổ phiếu J | Cổ phiếu K
+a,b | Lấy lại đoạn giảm | Hơn một nửa | +Hết, và hơn
+a,b | Qua mép 60? | -Không | +Có
+a,b | Khối lượng | -Thưa | +Đông hơn lúc giảm
+a,b | Đọc là | *Giống LPSY | *Gạch giả thuyết cũ
+> hang
+> cau d | Ngày thủng | Không ai phân biệt được | den
+> cau e | Bốn phiên sau | Một người, một tờ giấy, là đủ | vang
+> /hang
+
+@canh 2 | Cái bẫy ngọt ngào của cú hồi
+Cú hồi yếu, lại hay làm người ta vui. {a}Ba phiên xanh liền, nhóm chat sống lại: thấy chưa, tôi nói rồi mà. {b}Người đang lỗ thì nghĩ: thôi, chờ thêm chút nữa về hòa. {:nghiem_tuc}{c}Đo ra, thì mới lấy lại chưa tới nửa đoạn. {d}Mắt thấy ba cây xanh, giấy ghi một phần ba khối lượng. {:than_thien}{e}Khi mắt và giấy cãi nhau, nhớ giúp tôi, giấy thì không đang lỗ.
+> hang
+> ghi a | Mắt thấy | mat | do
+a | • | Ba phiên xanh liền
+a | • | Nhóm chat sống lại
+b | • | Chờ thêm chút nữa về hòa
+> ghi c | Giấy ghi | viet
+c | • | Lấy lại chưa tới nửa đoạn
+d | • | Khối lượng bằng một phần ba
+> /hang
+> cau e co=36 | Khi mắt và giấy cãi nhau | Nhớ giúp: giấy thì không đang lỗ | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Một cú hồi, thế nào thì giống LPSY? {a}A, hồi nhanh, vượt lại mép cũ, đông người. {b}B, hồi yếu, dừng dưới mép cũ, thưa người. {c}C, hồi đúng vào ngày rằm. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Một cú hồi, thế nào thì giống LPSY? | B
+a | A | Hồi nhanh, vượt lại mép cũ, đông người
+b | B | Hồi yếu, dừng dưới mép cũ, thưa người
+c | C | Hồi đúng vào ngày rằm
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Bóng nảy tới mắt cá chân, rồi lăn đi. {a}Đáp án A, là quả bóng có người bơm, phải sửa lại giả thuyết. {c}Còn đáp án C, {:than_thien}rằm thì tôi cũng thắp hương. Nhưng là để cầu sức khỏe, chứ không hỏi giá cổ phiếu.
+> dap Một cú hồi, thế nào thì giống LPSY? | B | r
+a | A | Hồi nhanh, vượt lại mép cũ, đông người | Bóng có người bơm, sửa giả thuyết
+b | B | Hồi yếu, dừng dưới mép cũ, thưa người | Bóng nảy tới mắt cá chân
+c | C | Hồi đúng vào ngày rằm | Rằm để cầu sức khỏe thôi
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về cú nảy cuối. {a}Hiểu nhầm thứ nhất: LPSY chỉ có một lần. {b}Có khi hai, ba lần nảy, mỗi lần một thấp. {c}Hiểu nhầm thứ hai: LPSY là lệnh bán khống. {d}Nó là bằng chứng, việc làm thì tùy bạn đang ở đâu. {e}Hiểu nhầm thứ ba: thấy hồi là phân phối sai. {f}Đo ba con số đã, rồi hãy nói ai sai.
+> nham
+a | b | LPSY chỉ có một lần | Có khi hai, ba lần, mỗi lần một thấp
+c | d | LPSY là lệnh bán khống | Là bằng chứng, việc làm tùy bạn ở đâu
+e | f | Thấy hồi là phân phối sai | Đo ba con số đã
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đo quả bóng. {a}Mở trang Phương pháp Wyckoff, {b}chọn bộ lọc Pha D, lấy một mã phân phối. {c}Bật lớp Sự kiện, tìm nhãn LPSY. {d}Đo ba con số: lấy lại bao nhiêu, qua mép không, khối lượng thế nào. {e}Rồi mở tab Kịch bản, xem điều gì sẽ làm hệ thống đổi ý. {:nghiem_tuc}{f}Chép dòng ấy lại, đó là dòng đáng giá nhất trang.
+> app
+a | Phương pháp Wyckoff
+b | Bộ lọc Pha D
+c | Lớp Sự kiện
+> hang
+> ghi d | Đo, rồi đọc | can | den
+d | 1 | Ba con số của cú hồi
+e | 2 | Điều gì làm hệ thống đổi ý?
+> cau f | Chép dòng ấy lại | Dòng đáng giá nhất trang | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ quả bóng. {a}Thứ nhất, cú hồi nào cũng có thật, quan trọng là hồi bằng sức của ai. {b}Thứ hai, đo ba con số: lấy lại bao nhiêu, qua mép không, đông hay thưa. {c}Thứ ba, LPSY là bằng chứng, không phải nút bấm.
+> cot
+a | nhom | Hồi bằng sức của ai? | Hồi nào cũng có thật
+b | can | Đo ba con số | Bao nhiêu, qua mép, đông thưa
+c | sach | Là bằng chứng | Không phải nút bấm
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành khép lại phần năm. {a}Chọn một mã đã giảm từ một vùng cao. {b}Tìm xem có mấy dấu, trong bảy dấu chân. {c}Dấu nào thiếu, thì ghi là thiếu, đừng cố tìm cho đủ. {d}Ghi mức tin cậy của bạn, sau từng dấu. {e}Lớp Sự kiện trên app giúp bạn dò lại. Phần sáu, ta lắp camera trước cửa nhà: {f}nhìn thấy, khác với suy ra chỗ nào? {:vui}Hẹn gặp bạn ở bài 6.28.
+> viec Đếm bảy dấu chân
+a | Một mã | Đã giảm từ một vùng cao
+b | Đếm | Có mấy dấu trong bảy dấu?
+c | Dấu thiếu | Ghi là thiếu, đừng cố tìm cho đủ
+d | Tin cậy | Ghi một con số sau từng dấu
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, lớp Sự kiện
+> ghi f | Bài sau · 6.28 | sach
+f | ? | Nhìn thấy, khác suy ra chỗ nào?
+> luuy f

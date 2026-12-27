@@ -1,0 +1,197 @@
+@bai 6.35 | Tích lũy ngụy trang
+
+@canh 0 | Hai quán, một tấm biển
+Đầu phố có quán phở, cuối phố có quán bún. Cùng một ngày, cả hai treo biển: tạm nghỉ để sửa chữa. {a}Bên trong quán phở, thợ đang đập tường, mở thêm hai gian. {b}Bên trong quán bún, chủ đang gói ghém bát đũa, trả mặt bằng. {:hoai_nghi}Đứng ngoài đường, bạn phân biệt được không? {:nghiem_tuc}{c}Không. Biển giống nhau, cửa sắt giống nhau. {:than_thien}{d}Vùng đi ngang, chính là tấm biển ấy.
+> hang
+> ghi a | Trong quán phở | nha
+a | ✓ | Thợ đang đập tường
+a | ✓ | Mở thêm hai gian
+> ghi b | Trong quán bún | kho | do
+b | ✕ | Gói ghém bát đũa
+b | ✕ | Trả mặt bằng
+> /hang
+> hang
+> cau c | Đứng ngoài đường | Biển giống nhau, cửa sắt giống nhau | den
+> cau d | Vùng đi ngang | Chính là tấm biển ấy | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Bài này, nói về cú nhầm đắt tiền nhất. {a}Bạn sẽ thấy hai vùng đi ngang, giống nhau tới từng chi tiết, mà kết cục ngược nhau. {b}Bạn sẽ biết, câu hỏi đầu tiên cần hỏi, trước khi nhìn vùng ấy. {c}Và năm chỗ để ghé mắt nhìn qua khe cửa. {:than_thien}Đây là {d}bài ba của phần bảy.
+> cot cao=310
+a | nhom | Hai vùng giống nhau | Kết cục ngược nhau
+b | hoi | Câu hỏi đầu tiên | Trước khi nhìn vùng ấy | den
+c | mat | Năm khe cửa | Để ghé mắt nhìn vào
+> dai d
+
+@canh 1 | Vùng thứ nhất
+Xem vùng này, từ 42 tới 46, sau một đà tăng từ 28. {a}Đi ngang một tháng. {b}Rồi giá vượt lên 47, và rơi về trong vùng, khối lượng gần gấp đôi. {:hoai_nghi}Người học tới bài 6.24, sẽ nói gì? {:nghiem_tuc}{c}Upthrust, phân phối rồi, 65 phần trăm. {:than_thien}{d}Tôi cũng sẽ nói vậy. Ghi con số ấy lại nhé, {e}lát nữa ta quay về.
+> nen nguyTrang hien=vung den=het
+a | vung | 42.5 | 46 | vung
+a | chay | truocUt | 0.8
+b | chay | ut+7 | 0.7
+b | nhan | ut | 48.4 | lên 47, rồi về | do
+||
+> cau c | Người học tới bài 6.24 nói | Upthrust, phân phối, 65% | den
+> cau d | Người giảng bài | Cũng sẽ nói vậy | den
+> cau e co=34 | Ghi con số ấy lại | Lát nữa ta quay về | vang
+
+@canh 1 | Vùng thứ hai
+Còn đây là vùng khác, từ 64 tới 72, cũng sau một đà tăng dài. {a}Cũng đi ngang hai tháng. {b}Đang nằm gần mép trên, êm ả, ai cũng bảo: nghỉ lấy đà. {:hoai_nghi}Giống tích lũy lại không? {:nghiem_tuc}{c}Giống lắm. Không có cú vượt nào đáng ngờ, không có phiên nào hoảng loạn. {:than_thien}{d}Vậy là một vùng trông xấu, một vùng trông đẹp. {e}Giờ ta mở cửa sắt cả hai.
+> nen moHo hien=vung den=het+14
+a | vung | 64 | 72 | vung
+a | chay | het | 1.6
+b | nhan | het-2 | 74.4 | nghỉ lấy đà? | xanh
+||
+> ghi b | Trông rất đẹp | nha
+b | • | Nằm gần mép trên, êm ả
+c | • | Không cú vượt nào đáng ngờ
+> cau d | Một vùng trông xấu | Một vùng trông đẹp | den
+> cau e co=34 | Giờ ta | Mở cửa sắt cả hai | vang
+
+@canh 1 | Mở cửa vùng thứ nhất
+Vùng thứ nhất, vùng trông xấu. {a}Giá xuống 41, thủng mép dưới một phiên, rồi về lại ngay. {b}Hai tuần sau, đóng cửa 47,4, khối lượng gấp hơn hai lần. {c}Lùi về 46,8, khối lượng rất nhỏ. {d}Rồi đi lên gần 58. {:nghiem_tuc}{e}Đây là quán phở. Tiếng ồn ta nghe thấy, hóa ra là tiếng đập tường. {:than_thien}Cái tên Upthrust ở 47, giờ đọc lại, chỉ là một lần gõ cửa hơi mạnh.
+> nen nguyTrang tu=vung hien=het den=cuoi+2
+- | muc | 46 | 46 | den | duoi | 660
+a | chay | rung+3 | 0.6
+a | nhan | rung | 39.4 | xuống 41, về ngay | xanh
+b | chay | vuot | 0.7
+b | nhan | vuot-8 | 49.6 | đóng 47,4 | xanh
+c | chay | giu | 0.5
+d | chay | cuoi | 1.2
+d | nhan | cuoi-7 | 59 | gần 58 | xanh
+||
+> cau c | Lùi về 46,8 | Khối lượng rất nhỏ | den
+> cau e co=34 | Đây là quán phở | Tiếng ồn hóa ra là tiếng đập tường | vang
+
+@canh 1 | Mở cửa vùng thứ hai
+Vùng thứ hai, vùng trông đẹp. {a}Tuần sau, nó rời mép trên, trôi về 65. {b}Hồi lên 68, chưa tới nửa khối lượng thường ngày. {c}Rồi thủng 64, đóng cửa 63,2, khối lượng gấp hơn hai lần. {d}Và về gần 61. {:nghiem_tuc}{e}Đây là quán bún, êm ả, vì người ta gói bát đũa rất nhẹ tay. {:than_thien}Hai tấm biển giống nhau, mà ta đoán ngược cả hai.
+> nen moHo tu=vung hien=het den=cuoi+2
+- | muc | 64 | 64 | den | duoi
+a | chay | lui | 0.7
+b | chay | hoi | 0.7
+b | nhan | hoi | 70 | hồi rất vắng | do
+c | chay | vo | 0.7
+c | nhan | vo-8 | 61.6 | thủng 64 | do
+d | chay | cuoi | 0.6
+d | nhan | cuoi-2 | 59.6 | gần 61 | do
+||
+> cau e | Đây là quán bún | Người ta gói bát đũa rất nhẹ tay | den
+> cau e co=34 | Hai tấm biển giống nhau | Mà ta đoán ngược cả hai | vang
+
+@canh 1 | Vậy hỏi gì trước?
+{:hoai_nghi}Hình không phân biệt được, thì dựa vào đâu? {:nghiem_tuc}{a}Câu đầu tiên: trước vùng này, là đoạn tăng dài, hay đoạn giảm dài? {b}Sau đoạn giảm dài, nghiêng về tích lũy. Sau đoạn tăng dài, phải để ngỏ cả hai. {c}Câu thứ hai: tới lúc mọi chuyện ngã ngũ, giá rời mép nào, và có ở lại không? {:than_thien}{d}Trước đó, con số của bạn nên quanh 50, 60. {e}Đứng ngoài cửa sắt, mà nói chắc 95, là nói cho oai.
+> hang
+> ghi a | Trước vùng này là gì? | lich
+b | • | Giảm dài: nghiêng về tích lũy
+b | • | Tăng dài: để ngỏ cả hai
+> ghi c | Lúc ngã ngũ | dich | den
+c | ? | Giá rời mép nào?
+c | ? | Có ở lại không?
+> /hang
+> hang
+> cau d | Trước lúc ngã ngũ | Con số nên quanh 50, 60 | den
+> cau e | Ngoài cửa sắt mà nói chắc 95 | Là nói cho oai | vang
+> /hang
+
+@canh 1 | Năm khe cửa
+Cửa đóng, thì vẫn có khe. {a}Khe một, giá đang đắt hay rẻ, so với chính nó mọi năm. {b}Khe hai, người ta đang nói về nó ra sao: hờ hững, hay ai cũng khoe. {c}Khe ba, khối lượng nằm ở mép trên, hay mép dưới. {d}Khe bốn, nó khỏe hay yếu hơn thị trường chung. {e}Khe năm, mỗi lần hồi, bật nhanh hay chậm. {:nghiem_tuc}{f}Không khe nào thấy hết căn phòng. {:than_thien}Nhưng ba khe cùng thấy thùng các tông, thì tôi đi tìm quán khác.
+> buoc so=1 co=29 cach=10
+a | can | Đắt, hay rẻ? | So với chính nó mọi năm
+b | noi | Người ta nói gì? | Hờ hững, hay ai cũng khoe
+c | vol | Khối lượng ở mép nào? | Mép trên, hay mép dưới
+d | nhom | Khỏe hay yếu hơn chợ? | So với thị trường chung
+e | nhip | Hồi nhanh, hay chậm? | Mỗi lần về mép dưới
+||
+> cau f | Không khe nào | Thấy hết căn phòng | den
+> cau f co=32 | Ba khe cùng thấy thùng các tông | Thì đi tìm quán khác | vang
+
+@canh 2 | Quán phở, hay quán bún?
+Bài tập. Hai cổ phiếu, cùng đi ngang ba tháng, hình gần như nhau. {a}Cổ phiếu Q: đã giảm một nửa trước đó, giá rẻ so với mọi năm, chẳng ai nhắc. Khối lượng lớn nằm ở mép dưới. {b}Cổ phiếu R: đã tăng gấp ba, giá đắt nhất mười năm, nhóm nào cũng khoe. Khối lượng lớn nằm ở mép trên. {:hoai_nghi}{c}Bạn nghiêng về đâu, với mỗi mã, {d}và nghiêng bao nhiêu? {:nghiem_tuc}Dừng video nhé.
+> bang cot=1.1fr,1.2fr,1.2fr dem=18 co=30 Khe cửa | Cổ phiếu Q | Cổ phiếu R
+a,b | Trước đó | Giảm một nửa | Tăng gấp ba
+a,b | Giá so mọi năm | Rẻ | Đắt nhất mười năm
+a,b | Người ta nói | Chẳng ai nhắc | Nhóm nào cũng khoe
+a,b | Khối lượng lớn | Ở mép dưới | Ở mép trên
+||
+> ghi c | Hình gần như nhau | hoi
+c | 1 | Nghiêng về đâu?
+d | 2 | Nghiêng bao nhiêu?
+> nghi d | Ghé mắt qua khe cửa
+
+@canh 2 | Nghiêng, chứ chưa kết luận
+{a}Cổ phiếu Q, nghiêng về tích lũy, khoảng 65. {b}Cổ phiếu R, nghiêng về phân phối, cũng khoảng 65. {:hoai_nghi}Bốn khe cùng một ý, sao chỉ 65? {:nghiem_tuc}{c}Vì cửa còn đóng. Giá chưa rời mép nào. {d}Phần 35 còn lại, là để dành cho những quán như quán phở lúc nãy. {:than_thien}{e}Để dành chỗ cho mình sai, là cách rẻ nhất, để không phải trả giá đắt.
+> bang cot=0.7fr,1.5fr,1.6fr dem=20 co=32 Mã | Nghiêng về | Chưa chắc hơn, vì
+a | Q | +Tích lũy, khoảng 65% | Giá chưa rời mép nào
+b | R | -Phân phối, khoảng 65% | Giá chưa rời mép nào
+> hang
+> cau c | Cửa còn đóng | Giá chưa rời mép nào | den
+> cau d | 35 còn lại | Để dành cho những quán như quán phở | den
+> /hang
+> cau e | Để dành chỗ cho mình sai | Là cách rẻ nhất, để không trả giá đắt | vang
+
+@canh 2 | Câu nói nguy hiểm: đi ngang là tích lũy
+Có một câu, nghe hoài thành quen. {a}Đi ngang lâu, là tích lũy, sắp bay. {:hoai_nghi}Ai nói câu này nhiều nhất? {:nghiem_tuc}{b}Thường là người đang giữ hàng, và đang mong. {c}Đi ngang, chỉ cho biết: người mua và người bán đang vừa bằng nhau. {d}Còn hàng đang vào tay ai, thì tấm biển không ghi. {:than_thien}{e}Lần tới nghe câu ấy, hỏi lại một chữ thôi: tích lũy của ai?
+> hang
+> ghi a | Câu nghe hoài thành quen | noi | do
+a | • | Đi ngang lâu, là tích lũy, sắp bay
+b | • | Người nói thường đang giữ, đang mong
+> ghi c | Điều nó thật sự cho biết | sach
+c | ✓ | Người mua, người bán vừa bằng nhau
+d | ✕ | Hàng vào tay ai, thì không ghi
+> /hang
+> cau e co=36 | Lần tới nghe câu ấy, hỏi lại | Tích lũy của ai? | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Muốn phân biệt tích lũy với phân phối, hỏi gì trước tiên? {a}A, vùng này đến sau đoạn tăng dài, hay giảm dài? {b}B, vùng này có đẹp không? {c}C, trong nhóm có ai đang giữ không? {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Muốn phân biệt tích lũy với phân phối, hỏi gì trước tiên? | A
+a | A | Vùng này đến sau đoạn tăng dài, hay giảm dài?
+b | B | Vùng này có đẹp không?
+c | C | Trong nhóm có ai đang giữ không?
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Hoàn cảnh trước, hình vẽ sau. {b}Đáp án B, vùng đẹp nhất hôm nay, là quán bún. {c}Còn đáp án C, {:than_thien}có người giữ thì sao? Thì họ sẽ nói: tích lũy đấy, vào đi em.
+> dap Muốn phân biệt tích lũy với phân phối, hỏi gì trước tiên? | A | r
+a | A | Vùng này đến sau đoạn tăng dài, hay giảm dài? | Hoàn cảnh trước, hình vẽ sau
+b | B | Vùng này có đẹp không? | Vùng đẹp nhất hôm nay là quán bún
+c | C | Trong nhóm có ai đang giữ không? | Họ sẽ nói: tích lũy đấy, vào đi em
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm trước cửa sắt. {a}Hiểu nhầm thứ nhất: đi ngang là tích lũy. {b}Đi ngang là hai bên vừa bằng nhau. {c}Hiểu nhầm thứ hai: thuộc hình là phân biệt được. {d}Hình giống nhau, hoàn cảnh mới khác. {e}Hiểu nhầm thứ ba: vùng êm ả thì an toàn. {f}Có người gói bát đũa rất nhẹ tay.
+> nham
+a | b | Đi ngang là tích lũy | Đi ngang là hai bên vừa bằng nhau
+c | d | Thuộc hình là phân biệt được | Hình giống nhau, hoàn cảnh mới khác
+e | f | Vùng êm ả thì an toàn | Có người gói bát đũa rất nhẹ tay
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, có mấy khe cửa để ghé mắt. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đang đi ngang. {c}Bấm nút 1W, nhìn xem trước vùng này là gì. {d}Bật lớp Khối lượng, xem phiên lớn nằm ở mép nào. {e}Rồi mở trang Phân tích cơ bản, xem giá đang đắt hay rẻ, so với chính nó. {:nghiem_tuc}{f}Ba khe, ghi ba dòng, rồi mới tới con số.
+> app
+a | Phương pháp Wyckoff
+b | Một mã đang đi ngang
+c | Nút 1W
+> hang
+> ghi d | Ghé mắt qua khe | mat | den
+d | 1 | Phiên khối lượng lớn, ở mép nào?
+e | 2 | Phân tích cơ bản, đang đắt hay rẻ?
+> cau f | Ba khe, ba dòng | Rồi mới tới con số | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ hai cái quán. {a}Thứ nhất, hình giống nhau, kết cục có thể ngược nhau. {b}Thứ hai, hỏi hoàn cảnh trước, nhìn hình sau. {c}Thứ ba, cửa còn đóng, thì để dành chỗ cho mình sai.
+> cot
+a | nhom | Hình giống nhau | Kết cục có thể ngược
+b | lich | Hoàn cảnh trước | Nhìn hình sau
+c | khien | Chừa chỗ cho mình sai | Khi cửa còn đóng
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi dọc con phố. {a}Tìm hai mã đang đi ngang, một ở vùng cao, một ở vùng thấp. {b}Che phần trước, xem có phân biệt được không. {c}Mở phần trước ra, ghi lại con số. {d}Hẹn hai tháng, xem quán nào mở lại. {e}Nút 1W trên app cho bạn thấy đoạn trước. Bài sau, ta dừng xe giữa đèo: {f}hết dốc rồi, hay mới nửa đường? {:vui}Hẹn gặp bạn ở bài 6.36.
+> viec Đi dọc con phố
+a | Hai mã | Một ở vùng cao, một ở vùng thấp
+b | Che phần trước | Có phân biệt được không?
+c | Mở ra | Ghi lại con số
+d | Hẹn hai tháng | Quán nào mở lại?
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, nút 1W
+> ghi f | Bài sau · 6.36 | sach
+f | ? | Hết dốc rồi, hay mới nửa đường?
+> luuy f
