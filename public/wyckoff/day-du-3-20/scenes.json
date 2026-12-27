@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-20",
+ "title": "Composite Man dùng cả ba định luật",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Người đầu bếp nếm canh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Đổi câu hỏi trước đã",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Bước một, xem trong bếp có gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bước hai, đủ cho bao nhiêu khách",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Bước ba, nếm canh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Một chiến dịch, ba lần nếm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Người mạnh nhất không dự đoán",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ngồi vào ghế của ông",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Chưa tới lúc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Phiên rời vùng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

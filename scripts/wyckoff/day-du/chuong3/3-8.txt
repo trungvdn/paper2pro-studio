@@ -1,0 +1,179 @@
+@bai 3.8 | Những hiểu lầm phổ biến về cung cầu
+@canh 0 | Bốn câu nói rất quen
+Bạn nghe thử bốn câu này, xem quen không. {a}Giá tăng rồi kìa, cầu mạnh lắm. {b}Khối lượng to thế, tín hiệu tốt đấy. {c}Lệnh mua xếp dày đặc, yên tâm đi. {d}Cầu thắng rồi, mua thôi. {:vui}Quán cà phê nào cạnh công ty chứng khoán cũng có người nói đủ bốn câu. {:nghiem_tuc}Điều đáng nói là, {e}mỗi câu đều đúng một nửa. Và nửa còn thiếu {:hoai_nghi}mới là nửa làm người ta mất tiền.
+> the cot=2 cao=150
+a | tang | Giá tăng rồi, cầu mạnh lắm | Câu thứ nhất | den
+b | vol | Khối lượng to thế, tốt đấy | Câu thứ hai | den
+c | mua | Lệnh mua dày đặc, yên tâm đi | Câu thứ ba | den
+d | dung | Cầu thắng rồi, mua thôi | Câu thứ tư | den
+> cau e co=36 | Cả bốn câu | Đều đúng một nửa. Nửa còn thiếu mới làm người ta mất tiền. | vang
+
+@canh 0 | Bài này học gì
+Bài cuối của phần cung cầu có cách làm hơi khác. {a}Ta đi qua từng hiểu lầm, tìm xem nó đúng ở đâu. {b}Rồi tìm nửa còn thiếu, và một câu hỏi để bù vào. {c}Cuối cùng, bạn có một tấm thẻ nhỏ bốn dòng, dán cạnh màn hình. {:than_thien}Bốn bài trước là kiến thức. {d}Bài này là bộ lọc, để kiến thức đó không bị dùng sai.
+> cot cao=310
+a | soi | Tìm phần đúng | Mỗi hiểu lầm đều có lý một phần
+b | hoi | Bù nửa còn thiếu | Bằng một câu hỏi
+c | viet | Tấm thẻ bốn dòng | Dán cạnh màn hình
+> dai d
+
+@canh 1 | Hiểu lầm một: giá tăng là cầu mạnh
+Hiểu lầm thứ nhất: {a}giá tăng nghĩa là cầu mạnh. {:nghiem_tuc}Xem cổ phiếu mô phỏng này. {b}Giá từ 26 lên 28,6, tăng 10 phần trăm trong tám phiên. {c}Nhưng khối lượng thì bé xíu. {:hoai_nghi}Chuyện gì đang xảy ra? Rất có thể, {d}người bán đang tạm rút lui, chờ giá cao hơn. {e}Chỉ cần vài người mua, giá cũng tự trôi lên. Đường vắng thì xe nào cũng chạy nhanh.
+> nen tangRong hien=day
+b | chay | dinh | 1.6
+b | nhan | dinh-6 | 29.4 | +10% trong 8 phiên | xanh
+c | nhan | dinh-4 | vol | bé xíu | den
+||
+> cau a | Hiểu lầm một | Giá tăng nghĩa là cầu mạnh | do
+> ghi c | Nửa còn thiếu | hoi | den
+c | • | Khối lượng rất nhỏ
+d | • | Có thể người bán đang rút lui
+> cau e | Giống như | Đường vắng thì xe nào cũng chạy nhanh | vang
+
+@canh 1 | Khi người bán quay lại
+Cách kiểm tra là chờ người bán quay lại. {a}Phiên tiếp theo, họ quay lại thật, khối lượng gấp đôi, giá rơi còn 27,3. {b}Năm phiên sau, giá về dưới 26, mất sạch phần đã tăng. {:nghiem_tuc}Vậy câu hỏi bù vào là: {c}khi có lượng bán mới, cầu có nuốt được không? {:than_thien}Nếu nuốt được, thì lần tăng đó đáng tin. {d}Còn chưa ai bán thử, thì bạn chưa biết gì cả.
+> nen tangRong hien=dinh
+a | chay | quay | 0.6
+a | sang | quay
+a | nhan | quay-7 | vol | gấp đôi | do
+b | chay | cuoi | 1.2
+b | nhan | cuoi-9 | 30.4 | mất sạch phần đã tăng | do
+||
+> ghi a | Người bán quay lại | giam | do
+a | • | Khối lượng gấp đôi, giá còn 27,3
+b | • | Năm phiên sau, về dưới 26
+> cau c | Câu hỏi bù vào | Khi có lượng bán mới, cầu có nuốt được không?
+> cau d | Nhớ | Chưa ai bán thử thì chưa biết gì cả | vang
+
+@canh 1 | Hiểu lầm hai: khối lượng lớn là tốt
+Hiểu lầm thứ hai: {a}khối lượng lớn luôn là tín hiệu tốt. {:nghiem_tuc}Phần đúng là, {b}khối lượng lớn cho biết có nhiều giao dịch, tức là có chuyện. {c}Phần thiếu là: nó không cho biết ai đang thắng. {:than_thien}Bạn đi ngang một đám đông ồn ào. Đông thật, nhưng {d}có thể là đám cưới, có thể là một vụ cãi nhau. {:hoai_nghi}Câu hỏi bù vào: {e}giá đã phản ứng thế nào trước khối lượng đó?
+> cau a co=34 | Hiểu lầm hai | Khối lượng lớn luôn là tín hiệu tốt | do
+> hang
+> ghi b | Phần đúng | dung
+b | ✓ | Có nhiều giao dịch, tức là có chuyện
+> ghi c | Phần thiếu | sai | do
+c | ✕ | Không cho biết ai đang thắng
+> /hang
+> hang
+> cau d | Đám đông ồn ào | Có thể là đám cưới, có thể là vụ cãi nhau | den
+> cau e | Câu hỏi bù vào | Giá đã phản ứng thế nào trước khối lượng đó? | vang
+> /hang
+
+@canh 1 | Hiểu lầm ba: nhiều lệnh mua
+Hiểu lầm thứ ba: {a}càng nhiều lệnh mua, cầu càng mạnh. {:than_thien}Bạn đã gặp câu này ở bài 3.5 rồi. {b}Lệnh chờ là lời hứa, mà lời hứa thì rút lại được. {:nghiem_tuc}Cầu được đo bằng {c}sức hấp thụ, tức là lượng bán đã nuốt được, sau khi khớp. {d}Câu hỏi bù vào: hôm nay thị trường đã nuốt được bao nhiêu, và giá còn đứng vững không? {:than_thien}Đếm hóa đơn, {e}đừng đếm cuộc gọi hỏi bàn.
+> hang
+> cau a | Hiểu lầm ba | Càng nhiều lệnh mua, cầu càng mạnh | do
+> ghi b | Vì sao chưa đủ | cho | den
+b | • | Lệnh chờ là lời hứa, rút lại được
+> /hang
+> hang
+> cau c | Cầu đo bằng | Sức hấp thụ: lượng bán đã nuốt được, sau khi khớp
+> cau d | Câu hỏi bù vào | Đã nuốt được bao nhiêu, và giá còn đứng vững không? | vang
+> /hang
+> cau e | Hình ảnh để nhớ | Đếm hóa đơn, đừng đếm cuộc gọi hỏi bàn | den
+
+@canh 1 | Hiểu lầm bốn: cầu thắng là đủ để mua
+Hiểu lầm thứ tư là hiểu lầm của người đã học một thời gian. {a}Chỉ cần xác định cầu thắng, là đủ để mua. {:nghiem_tuc}Trong đầu tư chuyên nghiệp, {b}cầu thắng chỉ là một bằng chứng. {:hoai_nghi}Còn thiếu gì? {c}Các giả thuyết khác, {d}xác suất của từng giả thuyết, {e}rủi ro nếu sai, và {f}bỏ bao nhiêu vốn. {:than_thien}Bác sĩ thấy bạn sốt, cũng không kê đơn ngay. Còn phải khám thêm vài chỗ nữa.
+> hang
+> cau a | Hiểu lầm bốn | Chỉ cần cầu thắng là đủ để mua | do
+> cau b | Thật ra | Cầu thắng chỉ là một bằng chứng
+> /hang
+> the cot=4 cao=170
+c | nao | Giả thuyết khác | Còn cách giải thích nào?
+d | phantram | Xác suất | Mỗi cách bao nhiêu?
+e | rui | Rủi ro | Nếu sai thì mất gì? | do
+f | vi | Vốn | Bỏ bao nhiêu?
+
+@canh 1 | Vì sao những câu này sống dai
+{:hoai_nghi}Đã biết là thiếu, vì sao bốn câu này vẫn sống dai như vậy? {a}Vì chúng ngắn. {b}Vì chúng đúng vừa đủ, để thỉnh thoảng bạn thắng. {c}Và vì chúng cho phép ta mua ngay, không phải nghĩ thêm. {:nghiem_tuc}Một câu sai hoàn toàn thì bị bỏ rất nhanh. {d}Câu đúng một nửa mới nguy hiểm. {:than_thien}Nên khi nghe một câu quá gọn về thị trường, {e}bạn cứ hỏi: nửa còn lại đâu?
+> cot cao=290
+a | noi | Chúng ngắn | Dễ nhớ, dễ nói lại
+b | dung | Đúng vừa đủ | Thỉnh thoảng bạn vẫn thắng
+c | mua | Cho mua ngay | Không phải nghĩ thêm | do
+> hang
+> cau d | Nguy hiểm nhất | Không phải câu sai, mà là câu đúng một nửa | do
+> cau e | Phản xạ mới | Nửa còn lại đâu? | vang
+> /hang
+
+@canh 2 | Tập bắt lỗi một bài nhận định
+Bây giờ ta tập bắt lỗi. Có một bài nhận định trên mạng viết thế này. {a}Cổ phiếu Y hôm nay tăng 3 phần trăm, cầu rất mạnh. {b}Khối lượng cao nhất tháng, dòng tiền lớn đang vào. {c}Bên mua chờ dày đặc. {d}Cầu đã thắng, nhà đầu tư nên mua ngay. {:hoai_nghi}Bốn câu, mỗi câu một hiểu lầm. {e}Bạn hãy nói xem, mỗi câu cần bù câu hỏi nào?
+> bang cot=1fr,260 dem=22 co=30 Bài nhận định viết | Cần hỏi thêm
+a | Hôm nay tăng 3%, cầu rất mạnh | ~?
+b | Khối lượng cao nhất tháng, dòng tiền lớn đang vào | ~?
+c | Bên mua chờ dày đặc | ~?
+d | Cầu đã thắng, nên mua ngay | ~?
+> nghi e | Mỗi câu cần bù câu hỏi nào?
+
+@canh 2 | Bản nhận định đã sửa
+Đây là một cách sửa. {a}Tăng 3 phần trăm, nhưng cần xem khi bị bán lại thì giá có giữ được không. {b}Khối lượng cao nhất tháng, giá đóng cửa ở giữa phiên, chưa rõ bên nào thắng. {c}Lệnh chờ không dùng làm bằng chứng. {d}Nghiêng về cầu mạnh lên, mức tin cậy khoảng 50 phần trăm, chờ thêm ba phiên. {:vui}Đọc xong, bạn thấy bản sửa bớt hấp dẫn hẳn, đúng không? {:nghiem_tuc}{e}Nhưng nó dùng được.
+> bang cot=300,1fr dem=20 co=28 Câu cũ | Bản đã sửa
+a | ~Cầu rất mạnh | Tăng 3%, xem khi bị bán lại giá có giữ được không
+b | ~Dòng tiền lớn vào | Khối lượng cao, đóng cửa giữa phiên, chưa rõ bên nào thắng
+c | ~Chờ mua dày đặc | Không dùng làm bằng chứng
+d | ~Mua ngay | +Nghiêng về cầu, tin cậy khoảng 50%, chờ thêm ba phiên
+> cau e co=34 | Bản sửa bớt hấp dẫn hẳn | Nhưng nó dùng được | vang
+
+@canh 2 | Tấm thẻ bốn dòng
+Ta gom lại thành tấm thẻ bốn dòng. {a}Thấy giá tăng, hỏi: khi có lượng bán mới, cầu nuốt được không? {b}Thấy khối lượng lớn, hỏi: giá đã phản ứng ra sao? {c}Thấy nhiều lệnh mua, hỏi: đã khớp được bao nhiêu? {d}Thấy cầu thắng, hỏi: còn giả thuyết nào khác, và nếu sai thì mất bao nhiêu? {:than_thien}Bốn câu này thay cho {e}cả phần hai của chương. Dán nó cạnh màn hình nhé.
+> bang cot=380,1fr dem=22 co=30 Khi thấy | Hãy hỏi
+a | Giá tăng | +Khi có lượng bán mới, cầu nuốt được không?
+b | Khối lượng lớn | +Giá đã phản ứng ra sao?
+c | Nhiều lệnh mua | +Đã khớp được bao nhiêu?
+d | Cầu thắng | +Còn giả thuyết nào khác? Nếu sai thì mất bao nhiêu?
+> cau e | Bốn dòng này | Thay cho cả phần hai của chương, dán cạnh màn hình | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh khép lại phần cung cầu. Câu nào sau đây dùng cung cầu đúng cách nhất? {a}A, khối lượng gấp ba, vậy cầu gấp ba. {b}B, giá giữ được sau hai lần bị bán mạnh, tôi nâng mức tin cậy lên một chút. {c}C, giá tăng năm phiên, cầu đã thắng, tôi dùng hết tiền. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Câu nào dùng cung cầu đúng cách nhất? | B
+a | A | Khối lượng gấp ba, vậy cầu gấp ba
+b | B | Giá giữ được sau hai lần bị bán mạnh, tôi nâng mức tin cậy một chút
+c | C | Giá tăng năm phiên, cầu đã thắng, tôi dùng hết tiền
+
+@canh 3 | Đáp án câu hỏi nhanh
+Câu dùng đúng cách nhất {r}là B. {b}Có phép thử, là hai lần bị bán mạnh. Có kết quả, là giá giữ được. Và chỉ nâng mức tin cậy một chút, không nhảy tới kết luận. {a}Câu A gặp hiểu lầm thứ hai. {c}Câu C gặp cùng lúc hiểu lầm một và bốn, rồi trả giá bằng cả tài khoản. {:than_thien}Nếu bạn thấy câu B hơi nhàm, thì đó là dấu hiệu tốt.
+> dap Câu nào dùng cung cầu đúng cách nhất? | B | r
+a | A | Khối lượng gấp ba, vậy cầu gấp ba | Hiểu lầm hai
+b | B | Giá giữ được sau hai lần bị bán mạnh, tôi nâng mức tin cậy một chút | Có phép thử, có kết quả, không vội
+c | C | Giá tăng năm phiên, cầu đã thắng, tôi dùng hết tiền | Hiểu lầm một và bốn cùng lúc
+
+@canh 4 | Khi chính mình là người nói
+Bắt lỗi người khác thì dễ, bắt lỗi mình mới khó. {a}Thứ nhất, để ý lúc bạn đang lãi. Người đang lãi rất dễ tin rằng cầu mạnh. {b}Thứ hai, để ý lúc bạn vừa bán xong. Bạn sẽ muốn thấy cung mạnh, để thấy mình bán đúng. {c}Thứ ba, để ý lúc bạn đang vội. {:nghiem_tuc}Khi vội, {d}ta chỉ đọc nửa câu đầu. {:than_thien}Mẹo nhỏ: viết nhận xét về cung cầu trước, {e}rồi mới mở xem mình đang lãi hay lỗ.
+> cot cao=280
+a | tang | Lúc đang lãi | Dễ tin rằng cầu mạnh | do
+b | giam | Lúc vừa bán xong | Muốn thấy cung mạnh | do
+c | gio | Lúc đang vội | Chỉ đọc nửa câu đầu | do
+> hang
+> cau d | Khi vội | Ta chỉ đọc nửa câu đầu | den
+> cau e | Mẹo nhỏ | Viết nhận xét trước, rồi mới xem mình lãi hay lỗ | vang
+> /hang
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, tab Hỏi Agent rất hợp để tập đặt câu hỏi bù. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, {c}chọn tab Hỏi Agent. {d}Đừng hỏi: cầu có mạnh không? {e}Hãy hỏi: trong ba tháng qua, những phiên bị bán mạnh, giá phản ứng thế nào sau đó? {:nghiem_tuc}Rồi đối chiếu câu trả lời với biểu đồ. {:than_thien}Hỏi được nửa còn thiếu, là bạn đã học xong phần hai.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Tab Hỏi Agent
+> hang
+> cau d | Đừng hỏi | Cầu có mạnh không? | do
+> cau e | Hãy hỏi | Ba tháng qua, những phiên bị bán mạnh, giá phản ứng thế nào sau đó?
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều khép lại định luật thứ nhất. {a}Thứ nhất, mỗi câu nói quen thuộc về cung cầu đều đúng một nửa, hãy đi tìm nửa còn lại. {b}Thứ hai, thước đo chung là sức hấp thụ: bị bán mà giá còn đứng vững không. {c}Thứ ba, cung cầu là một bằng chứng, dù mạnh tới đâu cũng không thay được cả quy trình.
+> cot
+a | soi | Tìm nửa còn lại | Câu quen thuộc nào cũng đúng một nửa
+b | nuoc | Thước đo là hấp thụ | Bị bán mà giá còn đứng vững không?
+c | lop | Chỉ là một bằng chứng | Không thay được cả quy trình
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành khép lại phần hai. {a}Tìm một bài nhận định cổ phiếu bạn đọc gần đây. {b}Gạch chân những câu nói về cung cầu. {c}Bên cạnh mỗi câu, viết câu hỏi bù. {d}Viết lại cả bài thành ba dòng. {e}Cần kiểm tra dữ liệu thì mở app. Phần ba bắt đầu định luật thứ hai, với một câu hỏi: {f}vì sao có cổ phiếu tăng vài phần trăm, có cổ phiếu tăng gấp đôi? {:vui}Hẹn gặp bạn ở bài 3.9.
+> viec Bắt lỗi một bài nhận định
+a | Tìm bài | Một nhận định bạn đọc gần đây
+b | Gạch chân | Những câu nói về cung cầu
+c | Viết bên cạnh | Câu hỏi bù cho từng câu
+d | Viết lại | Cả bài thành ba dòng
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, tab Hỏi Agent
+> ghi f | Bài sau · 3.9 | sach
+f | ? | Vì sao có mã tăng ít, có mã tăng gấp đôi?
+> luuy f

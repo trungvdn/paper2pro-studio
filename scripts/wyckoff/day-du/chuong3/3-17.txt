@@ -1,0 +1,192 @@
+@bai 3.17 | Nỗ lực nhỏ nhưng kết quả lớn
+@canh 0 | Con thuyền trôi rất nhanh
+Một người ngồi trên thuyền, tay chèo rất thong thả. {a}Vậy mà con thuyền lướt đi, nhanh hơn hẳn mấy chiếc thuyền gần đó. {:hoai_nghi}Người ấy khỏe đến vậy sao? {b}Không. Con thuyền đang xuôi dòng. {c}Không có sức cản, thì một nhịp chèo nhẹ cũng đủ. {:nghiem_tuc}Hôm trước, ta gặp chiếc xe đẩy mãi không đi. {d}Hôm nay là trường hợp ngược lại, ít được để ý hơn, nhưng {e}quan trọng không kém.
+> hang
+> ghi a | Nhìn thấy | mat | den
+a | • | Tay chèo thong thả
+a | • | Thuyền đi rất nhanh
+> ghi b | Vì sao | nuoc
+b | • | Đang xuôi dòng
+c | • | Không có sức cản, chèo nhẹ cũng đủ
+> /hang
+> hang
+> cau d | Bài trước | Đẩy hết sức, xe không đi | do
+> cau e | Bài này | Chèo nhẹ, thuyền đi nhanh. Quan trọng không kém | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Ta học ô còn lại của bảng bốn ô: nỗ lực nhỏ, kết quả lớn. {a}Bạn sẽ thấy vì sao giá tăng với khối lượng thấp, chưa chắc là tín hiệu yếu. {b}Bạn sẽ biết nhìn một cú giảm tám phần trăm mà khối lượng rất nhỏ. {c}Và bạn sẽ đổi được câu hỏi đầu tiên trong đầu: từ có nên bán không, sang vì sao lại như vậy. {:than_thien}Đây là {d}bài thứ tư của phần bốn.
+> cot cao=310
+a | tang | Tăng với khối lượng thấp | Chưa chắc là tín hiệu yếu
+b | giam | Giảm 8%, khối lượng nhỏ | Chưa chắc là bán tháo | do
+c | hoi | Đổi câu hỏi đầu tiên | Vì sao lại như vậy? | den
+> dai d
+
+@canh 1 | Câu người ta hay nói
+Bạn chắc đã nghe câu này: {a}tăng mà không có khối lượng, thì không bền. {:hoai_nghi}Đúng hay sai? {:nghiem_tuc}Có lúc đúng, có lúc sai. {b}Đúng, khi giá đang ở vùng rất cao, và người mua mới ít dần. {c}Sai, khi nguồn cung vừa bị hấp thụ hết. {:than_thien}Vậy câu ấy thiếu gì? Thiếu {d}phần hỏi về phía bên kia: {e}có còn ai muốn bán không? Không ai bán, thì cần gì nhiều người mua.
+> cau a co=36 | Câu hay nghe | Tăng mà không có khối lượng thì không bền | den
+> hang
+> ghi b | Có lúc đúng | canh | do
+b | • | Giá ở vùng rất cao
+b | • | Người mua mới ít dần
+> ghi c | Có lúc sai | nuoc
+c | • | Nguồn cung vừa bị hấp thụ hết
+> /hang
+> cau d | Câu ấy thiếu | Phần hỏi về phía bên kia | den
+> cau e | Hỏi thêm | Có còn ai muốn bán không? | vang
+
+@canh 1 | Tăng xa, khối lượng nhỏ
+Xem trên biểu đồ mô phỏng. {a}Giá đi ngang từ 15 đến 16,2, hai tháng. {b}Rồi vượt vùng, khối lượng chỉ nhỉnh hơn trung bình một chút. {c}Và đi tiếp một mạch lên 19. {:bat_ngo}Trong suốt đoạn đó, khối lượng còn thấp hơn lúc đi ngang. {:nghiem_tuc}Giá đi mười bảy phần trăm so với mép vùng, {d}mà không cần nhiều sức. {e}Đó là dấu hiệu nguồn cung đã cạn.
+> nen tangNhe hien=vung+3
+a | vung | 15 | 16.2
+a | chay | het | 1.4
+b | chay | vuot | 0.5
+c | chay | cuoi | 1.6
+c | nhan | cuoi-8 | 19.5 | lên 19 | xanh
+c | nhan | vuot+6 | vol | thấp hơn lúc đi ngang | den
+||
+> ghi a | Nền | mam | den
+a | • | 15 đến 16,2, hai tháng
+> ghi b | Rời nền | tang
+b | • | Khối lượng chỉ nhỉnh hơn một chút
+c | • | Một mạch lên 19
+> cau d | Đi 17%, không cần nhiều sức | Như con thuyền xuôi dòng | den
+> cau e | Đọc là | Nguồn cung đã cạn | vang
+
+@canh 1 | Hay gặp ở đâu
+{:hoai_nghi}Ta thường gặp cảnh này ở đoạn nào? {a}Ở cuối tích lũy, {b}hoặc đầu giai đoạn tăng giá, tức là Markup. {:nghiem_tuc}Vì trước đó, trong nhiều tuần, {c}người muốn bán đã bán xong. {d}Người đang giữ thì chưa muốn bán, vì mới bắt đầu có lãi. {:than_thien}Đường vắng xe, thì đi nhanh. {e}Cũng cảnh đó, mà xảy ra sau khi giá đã tăng gấp đôi, thì phải đọc khác.
+> chuoi
+a | Cuối tích lũy
+b | Đầu Markup
+> hang
+> ghi c | Người muốn bán | dung
+c | • | Đã bán xong trong nhiều tuần trước
+> ghi d | Người đang giữ | khoa
+d | • | Chưa muốn bán, mới bắt đầu có lãi
+> /hang
+> cau e | Chú ý vị trí | Nếu giá đã tăng gấp đôi, thì phải đọc khác | do
+
+@canh 1 | Giảm mạnh, khối lượng nhỏ
+Bây giờ tới chiều giảm. {a}Cổ phiếu này trên sàn HNX, một phiên rơi từ 50 xuống 46, tức là giảm tám phần trăm. {:lo_lang}Nhìn danh mục, ai cũng giật mình. {b}Nhưng khối lượng chỉ bằng một nửa ngày thường. {:hoai_nghi}Phản xạ đầu tiên là: {c}có nên bán không? {:nghiem_tuc}Người có kinh nghiệm hỏi một câu khác. {d}Vì sao giá giảm nhiều như vậy, mà lại không có nhiều người thật sự bán?
+> nen giam8 hien=truoc
+a | chay | phien | 0.7
+a | sang | phien
+a | nhan | phien-8 | 45.4 | rơi 8%, về 46 | do
+b | nhan | phien-7 | vol | một nửa ngày thường | den
+||
+> cau c | Phản xạ đầu tiên | Có nên bán không? | do
+> cau d co=36 | Câu hỏi của người có kinh nghiệm | Vì sao giá giảm nhiều như vậy, mà không có nhiều người thật sự bán?
+
+@canh 1 | Hai lời giải thích
+Có hai lời giải thích hợp lý. {a}Một, người mua tạm thời biến mất. Hôm đó có tin, ai cũng đứng ngoài chờ, nên chỉ vài lệnh bán cũng kéo giá xuống sâu. {b}Hai, thị trường phản ứng quá mức với một tin ngắn hạn. {:nghiem_tuc}Cả hai đều có điểm chung: {c}chưa chắc nguồn cung đã mạnh. {:than_thien}Trong ví dụ này, {d}ba phiên sau giá về trên 49, rồi trở lại 50. {e}Nhưng có lần nó không quay lại đâu nhé.
+> nen giam8 hien=phien tu=12
+d | chay | h3 | 1
+d | nhan | h3+3 | 48.4 | ba phiên: 49,2 | xanh | 24
+d | chay | cuoi | 1.2
+||
+> ghi a | Lời giải thích một | nguoi | den
+a | • | Người mua tạm đứng ngoài
+a | • | Vài lệnh bán cũng kéo giá xuống sâu
+> ghi b | Lời giải thích hai | tin | den
+b | • | Phản ứng quá mức với tin ngắn hạn
+> cau c | Điểm chung | Chưa chắc nguồn cung đã mạnh | vang
+> cau e | Cẩn thận | Có lần nó không quay lại | do
+
+@canh 1 | Nỗ lực nhỏ không phải là không có tiền
+Có một chỗ dễ hiểu sai. {a}Nỗ lực nhỏ, không có nghĩa là không có dòng tiền. {:nghiem_tuc}Nó chỉ cho biết: {b}để giá thay đổi cùng một mức, bây giờ thị trường cần ít giao dịch hơn trước. {:hoai_nghi}Cần ít hơn, là vì sao? {c}Vì cấu trúc cung cầu đã thay đổi. {d}Một phía đang vắng người. {:than_thien}Việc của bạn là tìm xem: {e}vắng người bán, hay vắng người mua?
+> hang
+> cau a | Không phải là | Không có dòng tiền | do
+> cau b | Mà là | Cùng một mức thay đổi, giờ cần ít giao dịch hơn trước
+> /hang
+> chuoi
+c | Cấu trúc cung cầu đã đổi
+d | Một phía đang vắng người
+> cau e co=38 | Việc của bạn | Tìm xem: vắng người bán, hay vắng người mua? | vang
+
+@canh 2 | Giá giảm tám phần trăm
+Bạn thử vào vai người đang giữ cổ phiếu ấy. {a}Giá vừa giảm tám phần trăm, khối lượng bằng một nửa. {b}Bạn đang cầm điện thoại, ngón tay đã ở trên nút bán. {:hoai_nghi}{c}Trước khi bấm, bạn cần kiểm tra những gì? Hãy nghĩ ra ít nhất ba thứ. Bạn dừng video, và viết ra giấy nhé.
+> hang
+> ghi a | Vừa xảy ra | giam | do
+a | • | Giảm 8% trong một phiên
+a | • | Khối lượng bằng một nửa ngày thường
+> ghi b | Còn bạn | nguoi | den
+b | • | Ngón tay đã ở trên nút bán
+> /hang
+> nghi c | Ba thứ cần kiểm tra trước khi bấm
+
+@canh 2 | Bốn việc kiểm tra
+Ta kiểm tra bốn việc. {a}Một, có tin thật về doanh nghiệp không? Nếu có vấn đề thật, thì khối lượng nhỏ không cứu được. {b}Hai, cả thị trường cùng giảm, hay chỉ riêng mã này? {c}Ba, giá đã chạm mức vô hiệu của tôi chưa? {:nghiem_tuc}Chạm rồi, thì làm đúng kế hoạch, không bàn thêm. {d}Bốn, nếu chưa chạm, thì phiên mai sẽ cho biết gì? {:than_thien}{e}Hồi nhanh thì vắng người mua chỉ là tạm thời, giảm tiếp với khối lượng lớn dần, thì cung đã tới thật.
+> buoc co=31 cach=12
+a | tin | Có tin thật về doanh nghiệp? | Có vấn đề thật thì khối lượng nhỏ không cứu được
+b | vu | Cả thị trường cùng giảm? | Hay chỉ riêng mã này
+c | canh | Đã chạm mức vô hiệu chưa? | Chạm rồi thì làm đúng kế hoạch | do
+d | lich | Phiên mai cho biết gì? | Nếu chưa chạm mức vô hiệu
+||
+> ghi e | Phiên mai | soi | den
+e | ✓ | Hồi nhanh: chỉ tạm vắng người mua
+e | ✕ | Giảm tiếp, khối lượng lớn dần: cung đã tới thật
+
+@canh 2 | Bốn cảnh của ô này
+Gom lại, ô nỗ lực nhỏ, kết quả lớn có bốn cảnh. {a}Tăng nhẹ nhàng từ vùng thấp: vắng người bán, thường là tốt. {b}Tăng nhẹ nhàng ở vùng rất cao: người mua mới ít dần, cần cảnh giác. {c}Giảm sâu, rồi hồi nhanh: người mua chỉ vắng tạm thời. {d}Giảm sâu, rồi giảm tiếp: người mua đã bỏ đi thật. {:nghiem_tuc}Cùng một ô, bốn câu chuyện. {e}Khác nhau ở vị trí, và ở những phiên sau.
+> the cot=2 cao=160
+a | tang | Tăng, từ vùng thấp | Vắng người bán, thường là tốt
+b | canh | Tăng, ở vùng rất cao | Người mua mới ít dần, cần cảnh giác | do
+c | lap | Giảm sâu, rồi hồi nhanh | Người mua chỉ vắng tạm thời
+d | giam | Giảm sâu, rồi giảm tiếp | Người mua đã bỏ đi thật | do
+> cau e | Khác nhau ở đâu | Ở vị trí, và ở những phiên sau | vang
+
+@canh 3 | Câu hỏi nhanh
+Bây giờ là câu hỏi nhanh về con thuyền. Một cổ phiếu vừa rời nền ba tháng, tăng mười phần trăm, khối lượng dưới trung bình. Cách đọc nào hợp lý nhất? {a}A, chắc chắn sẽ giảm lại, vì không có khối lượng. {b}B, có thể nguồn cung đã cạn, cần xem nhịp lùi đầu tiên. {c}C, không có dòng tiền nào tham gia. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Rời nền ba tháng, +10%, khối lượng dưới trung bình. Đọc thế nào? | B
+a | A | Chắc chắn sẽ giảm lại, vì không có khối lượng
+b | B | Có thể nguồn cung đã cạn, cần xem nhịp lùi đầu tiên
+c | C | Không có dòng tiền nào tham gia
+
+@canh 3 | Đáp án câu hỏi nhanh
+Cách đọc hợp lý nhất {r}là B. {b}Nó có chữ có thể, và nói rõ sẽ kiểm tra bằng cái gì. {a}Đáp án A lấy một câu quen miệng làm quy luật. {c}Đáp án C hiểu sai chữ nỗ lực nhỏ. Có giao dịch là có tiền, chỉ là ít hơn trước. {:than_thien}Khi nhịp lùi tới, mà khối lượng cũng nhỏ, thì con thuyền thật sự đang xuôi dòng.
+> dap Rời nền ba tháng, +10%, khối lượng dưới trung bình. Đọc thế nào? | B | r
+a | A | Chắc chắn sẽ giảm lại, vì không có khối lượng | Câu quen miệng, không phải quy luật
+b | B | Có thể nguồn cung đã cạn, cần xem nhịp lùi đầu tiên | Có mức độ, có cách kiểm tra
+c | C | Không có dòng tiền nào tham gia | Có giao dịch là có tiền, chỉ ít hơn trước
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm ở ô này. {a}Hiểu nhầm thứ nhất: giảm với khối lượng nhỏ thì cứ giữ, không sao. {b}Nếu đã chạm mức vô hiệu, thì vẫn phải thoát. {c}Hiểu nhầm thứ hai: vượt vùng luôn cần khối lượng thật lớn. {d}Nền đã cạn cung thì không cần nhiều, nhưng phải giữ được sau khi vượt. {e}Hiểu nhầm thứ ba: mã ít giao dịch mà tăng mạnh cũng là cạn cung. {f}Mã vốn quá ít giao dịch, thì vài lệnh cũng làm giá nhảy, không kết luận được gì.
+> nham
+a | b | Giảm với khối lượng nhỏ thì cứ giữ | Chạm mức vô hiệu thì vẫn phải thoát
+c | d | Vượt vùng luôn cần khối lượng thật lớn | Cạn cung thì không cần nhiều, nhưng phải giữ được
+e | f | Mã ít giao dịch tăng mạnh là cạn cung | Vài lệnh cũng làm giá nhảy, không kết luận được
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tìm dấu hiệu cạn cung như sau. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã vừa rời nền, {c}bật lớp VSA. {d}Chấm Cạn cung nằm ở những phiên người bán ít hẳn. {e}Chấm Cạn cầu nằm ở những phiên người mua ít hẳn. {:nghiem_tuc}Hai chấm, hai phía vắng người. {:than_thien}Bạn bật Chế độ Giải thích, {f}nếu quên chấm nào nghĩa là gì.
+> app
+a | Phương pháp Wyckoff
+b | Mã vừa rời nền
+c | Lớp VSA
+> hang
+> ghi d | Chấm Cạn cung | nuoc
+d | • | Phiên người bán ít hẳn
+> ghi e | Chấm Cạn cầu | nguoi | do
+e | • | Phiên người mua ít hẳn
+> /hang
+> cau f | Quên chấm nào nghĩa là gì? | Bật Chế độ Giải thích | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ con thuyền xuôi dòng. {a}Thứ nhất, nỗ lực nhỏ mà kết quả lớn, là có một phía đang vắng người. {b}Thứ hai, tăng nhẹ nhàng từ vùng thấp có thể là cạn cung, chưa chắc là yếu. {c}Thứ ba, khi giá giảm sâu mà ít người bán, hãy hỏi vì sao trước, rồi mới hỏi có nên bán không.
+> cot
+a | nguoi | Một phía vắng người | Người bán, hay người mua?
+b | tang | Nhẹ chưa chắc là yếu | Từ vùng thấp, có thể là cạn cung
+c | hoi | Hỏi vì sao trước | Rồi mới hỏi có nên bán không
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi tìm phía vắng người. {a}Tìm một phiên giá đi trên ba phần trăm, mà khối lượng dưới trung bình. {b}Viết: vắng người bán, hay vắng người mua? {c}Ghi vị trí của phiên đó. {d}Xem năm phiên sau, giá có đi tiếp không? {e}Lớp VSA trên app có hai chấm cho việc này. Bài sau, ta gom hai ô lệch nhau lại, thành {f}một hệ thống cảnh báo sớm. {:vui}Hẹn gặp bạn ở bài 3.18.
+> viec Phía nào đang vắng người?
+a | Tìm một phiên | Giá đi trên 3%, khối lượng dưới trung bình
+b | Viết ra | Vắng người bán, hay người mua?
+c | Vị trí | Vùng thấp, giữa, hay cao
+d | Năm phiên sau | Giá có đi tiếp không?
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Lớp VSA: Cạn cung, Cạn cầu
+> ghi f | Bài sau · 3.18 | sach
+f | ? | Hệ thống cảnh báo sớm hoạt động thế nào?
+> luuy f

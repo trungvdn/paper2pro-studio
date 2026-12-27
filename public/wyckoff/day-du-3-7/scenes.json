@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-7",
+ "title": "Khi nào cung thắng cầu?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Quán đông mà ông chủ đang bán quán",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Giá giảm chưa chắc cung thắng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Năm dấu hiệu trong gương",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Ba đỉnh thấp dần",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Khối lượng nói phía nào chủ động",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Chỗ dựa cuối cùng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Phân phối: cung thắng trong im lặng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Bài tập: khỏe hay yếu",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một dòng khỏe, ba dòng phải hỏi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Nếu bạn đang giữ cổ phiếu đó",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

@@ -1,0 +1,196 @@
+@bai 3.6 | Khi nào cầu thắng cung?
+@canh 0 | Trận kéo co và cái bẫy
+Hai đội đang kéo co. {a}Sợi dây bỗng chạy hẳn về phía đội xanh. {:vui}Khán giả reo lên: đội xanh mạnh quá! {:nghiem_tuc}Nhưng nhìn kỹ lại, {b}đội đỏ vừa buông tay để buộc dây giày. {:hoai_nghi}Vậy đội xanh có mạnh thật không? {c}Chưa biết. {:nghiem_tuc}Phải chờ đội đỏ nắm dây trở lại, rồi xem sợi dây đi về đâu. {d}Giá tăng cũng vậy. Có khi cầu mạnh, {e}có khi chỉ là bên bán đang buộc dây giày.
+> hang
+> ghi a | Khán giả thấy | mat | den
+a | • | Dây chạy hẳn về phía đội xanh
+> ghi b | Chuyện thật | hoi | do
+b | • | Đội đỏ vừa buông tay buộc dây giày
+> /hang
+> cau c | Đội xanh có mạnh thật không? | Chưa biết. Chờ đội đỏ nắm dây trở lại. | den
+> hang
+> cau d | Giá tăng, khả năng một | Cầu mạnh thật
+> cau e | Giá tăng, khả năng hai | Bên bán đang buộc dây giày | do
+> /hang
+
+@canh 0 | Bài này học gì
+Bài hôm nay giúp bạn phân biệt hai trường hợp đó. {a}Bạn sẽ có năm dấu hiệu cho thấy cầu đang mạnh lên. {b}Bạn sẽ tập nhận ra cả năm trên cùng một biểu đồ. {c}Và bạn sẽ hiểu một chuyện lạ: cầu đã thắng, mà giá vẫn nằm im. {:than_thien}Đây là {d}bài giữa của phần cung cầu, và là bài bạn sẽ mở lại nhiều nhất.
+> cot cao=310
+a | dung | Năm dấu hiệu | Cầu đang mạnh lên
+b | nen | Trên một biểu đồ | Tập nhận ra cả năm
+c | cho | Chuyện lạ | Cầu đã thắng mà giá vẫn nằm im
+> dai d
+
+@canh 1 | Thắng thật nghĩa là gì
+Trước hết phải định nghĩa chữ thắng. {a}Cầu thắng không phải là giá vừa tăng. {b}Cầu thắng là khi có nhiều bằng chứng cho thấy, bên bán không còn đủ sức cản đường. {:nghiem_tuc}Hai câu nghe giống nhau, nhưng câu sau có hai chữ quan trọng. {c}Chữ nhiều: một dấu hiệu thì chưa tính. {d}Chữ cản: phải thấy bên bán đã thử, {e}mà không cản được. Giống như đội đỏ đã nắm lại dây, và vẫn bị kéo đi.
+> hang
+> cau a | Không phải | Giá vừa tăng | do
+> cau b | Mà là | Nhiều bằng chứng cho thấy bên bán không còn đủ sức cản đường
+> /hang
+> hang
+> ghi c | Chữ nhiều | so | den
+c | • | Một dấu hiệu thì chưa tính
+> ghi d | Chữ cản | khien | den
+d | • | Bên bán đã thử
+e | • | Mà không cản được
+> /hang
+
+@canh 1 | Năm dấu hiệu
+Đây là năm dấu hiệu thường gặp. {a}Một, giá lùi, nhưng khối lượng lúc lùi ngày càng nhỏ. {b}Hai, mỗi lần điều chỉnh nông hơn lần trước. {c}Ba, lúc giá lên thì khối lượng lớn hơn lúc giá xuống. {d}Bốn, bị bán mạnh khỏi vùng hỗ trợ, rồi nhanh chóng lấy lại. {e}Năm, mỗi lần giá xuống thử, đều không gọi thêm được người bán. {:than_thien}Không cần thuộc ngay. Ta sẽ đi tìm từng cái.
+> the cot=3 cao=170
+a | vol | Lùi với khối lượng nhỏ dần | Ít người muốn bán
+b | tang | Điều chỉnh nông dần | Người mua không chờ giá sâu nữa
+c | can | Lên nhiều hàng, xuống ít hàng | Bên mua chủ động hơn
+d | vong | Lấy lại hỗ trợ rất nhanh | Bán mạnh mà không giữ được giá thấp
+e | khien | Thử xuống mà không ai bán theo | Nguồn cung không còn nhiều
+> cau a | Chưa cần thuộc | Ta sẽ đi tìm từng cái trên biểu đồ | vang
+
+@canh 1 | Bán mạnh rồi lấy lại
+Bắt đầu với dấu hiệu thứ tư, vì nó dễ thấy nhất. {a}Cổ phiếu mô phỏng này đi ngang trong vùng 18 đến 20 nghìn. {b}Một hôm, bán ra ồ ạt, giá thủng 18, đóng cửa 17,6. {:lo_lang}Người giữ hàng hốt hoảng. {c}Nhưng chỉ hai phiên sau, giá đã trở lại 18,5. {:nghiem_tuc}Bên bán đã dùng nhiều sức, {d}mà không giữ nổi mức giá thấp. {e}Đó là đội đỏ kéo hết sức, rồi vẫn bị lôi trở lại.
+> nen cauThang hien=ban-1 den=d1
+a | vung | 18 | 20
+b | chay | ban | 0.6
+b | nhan | ban-5 | 17.75 | thủng 18 | do
+b | sang | ban
+c | chay | laylai | 0.9
+c | nhan | laylai-9 | 20.7 | hai phiên sau: 18,5 | xanh
+||
+> ghi a | Trước đó | mat | den
+a | • | Đi ngang trong vùng 18 đến 20
+> ghi b | Phiên bán mạnh | giam | do
+b | • | Khối lượng lớn, đóng cửa 17,6
+> ghi c | Hai phiên sau | dung
+c | ✓ | Trở lại 18,5
+d | ✓ | Bên bán không giữ nổi giá thấp
+> cau e | Giống như | Kéo hết sức rồi vẫn bị lôi trở lại | vang
+
+@canh 1 | Điều chỉnh nông dần
+Cho biểu đồ chạy tiếp. {a}Giá lên quanh 20, rồi lùi 5 phần trăm. {b}Lên quanh 21,4, lùi 3 phần trăm. {c}Lên quanh 23, chỉ lùi 2 phần trăm. {:nghiem_tuc}5, rồi 3, rồi 2. {:hoai_nghi}Vì sao nông dần? {d}Vì có người chờ mua, lần trước không kịp, lần này họ mua sớm hơn. {e}Đồng thời, khối lượng mỗi lần lùi đều nhỏ hơn hẳn lúc lên. {:than_thien}Vậy là bạn vừa thấy thêm ba dấu hiệu: một, hai và ba.
+> nen cauThang hien=laylai tu=vung
+a | chay | l1 | 1
+a | nhan | d1 | 21.1 | lùi 5% | den
+b | chay | l2 | 1
+b | nhan | d2 | 22.5 | lùi 3% | den
+c | chay | l3 | 1
+c | nhan | d3 | 24.3 | lùi 2% | xanh
+||
+> thanh nhan=170 cao=44 Độ sâu mỗi lần lùi | 6 | a | Tính từ đỉnh gần nhất
+a | Lần 1 | 5 | 5% | den
+b | Lần 2 | 3 | 3% | den
+c | Lần 3 | 2 | 2%
+> ghi d | Vì sao nông dần | hoi | den
+d | • | Người chờ mua chịu mua sớm hơn
+e | • | Khối lượng lúc lùi nhỏ hơn hẳn lúc lên
+
+@canh 1 | Vì sao phải gom nhiều dấu hiệu
+{:hoai_nghi}Có cần đủ cả năm mới tính không? Không cần đủ, nhưng cần nhiều hơn một. {a}Một lần lùi nông, có thể do ngày đó ít người giao dịch. {b}Một phiên khối lượng lớn, có thể do quỹ cơ cấu danh mục. {c}Mỗi dấu hiệu, đứng riêng, đều có một lời giải thích khác. {:nghiem_tuc}Nhưng khi ba, bốn dấu hiệu {d}cùng chỉ về một phía, thì những lời giải thích khác bắt đầu gượng gạo. {:than_thien}Đó là lúc {e}mức tin cậy được phép tăng.
+> bang cot=1fr,1fr dem=20 co=30 Dấu hiệu đứng riêng | Có thể chỉ vì
+a | Một lần lùi nông | -Ngày đó ít người giao dịch
+b | Một phiên khối lượng lớn | -Quỹ cơ cấu danh mục
+c | Bất kỳ dấu hiệu nào khác | -Một lời giải thích khác
+> hang
+> cau d | Khi ba, bốn dấu hiệu cùng một phía | Những lời giải thích khác bắt đầu gượng gạo
+> cau e | Lúc đó | Mức tin cậy được phép tăng | vang
+> /hang
+
+@canh 1 | Cầu đã thắng, giá vẫn nằm im
+Bây giờ tới chuyện lạ. {a}Cổ phiếu này đi ngang 18 đến 20, gần bốn tháng, {b}khối lượng khi giá lùi nhỏ dần, nhìn chung cầu đã mạnh hơn. {:hoai_nghi}Vậy sao giá chưa chịu lên? {:nghiem_tuc}Vì người mua lớn chưa muốn nó lên. {c}Họ vẫn còn đang mua. Giá nằm im giúp họ {d}mua thêm hàng, không gây chú ý, và giữ giá vốn thấp. {:than_thien}Đây là phần lớn của giai đoạn mà chương năm gọi là {e}Phase B, pha B của tích lũy.
+> nen gom hien=vung+4
+a | vung | 18 | 20
+a | chay | ba | 1.8
+b | nhan | hai+10 | vol | nhỏ dần | den
+||
+> ghi c | Vì sao chưa lên | hoi | den
+c | • | Người mua lớn vẫn còn đang mua
+> ghi d | Giá nằm im giúp họ | dung
+d | 1 | Mua thêm hàng
+d | 2 | Không gây chú ý
+d | 3 | Giữ giá vốn thấp
+> cau e | Tên gọi | Phase B của tích lũy, sẽ học ở chương năm | den
+
+@canh 2 | Chấm điểm một cổ phiếu
+Tới lượt bạn chấm điểm. {a}Cổ phiếu X, tháng vừa rồi: giá tăng 6 phần trăm. {b}Ba lần lùi, lần lượt 4, 4,5 và 5 phần trăm. {c}Khối lượng khi lùi, lớn hơn khi lên. {d}Có một lần thủng hỗ trợ, năm phiên sau vẫn chưa lấy lại được. {:hoai_nghi}Giá thì đang tăng. {e}Nhưng theo năm dấu hiệu, cầu có đang thắng không? Bạn chấm từng dòng, rồi đưa ra câu trả lời.
+> bang cot=1fr,1fr dem=20 co=30 Quan sát | Ủng hộ cầu?
+a | Giá tăng 6% trong tháng | ~?
+b | Ba lần lùi: 4%, 4,5%, 5% | ~?
+c | Khối lượng khi lùi lớn hơn khi lên | ~?
+d | Thủng hỗ trợ, năm phiên chưa lấy lại | ~?
+> nghi e | Cầu có đang thắng không?
+
+@canh 2 | Giá tăng mà điểm thấp
+Ta chấm nhé. {a}Giá tăng, đó là kết quả, chưa phải một dấu hiệu trong danh sách. {b}Các lần lùi sâu dần, ngược với điều ta cần. {c}Khối lượng lúc lùi lớn hơn, cũng ngược. {d}Thủng hỗ trợ mà không lấy lại, lại ngược nữa. {:bat_ngo}Giá tăng 6 phần trăm, mà {e}không dấu hiệu nào ủng hộ cầu. {:nghiem_tuc}Có thể bên bán chỉ đang buộc dây giày. Câu trả lời trung thực là: chưa thấy cầu thắng.
+> bang cot=1fr,220,1fr dem=20 co=28 Quan sát | Chấm | Vì sao
+a | Giá tăng 6% trong tháng | ~Không tính | Là kết quả, không phải dấu hiệu
+b | Ba lần lùi: 4%, 4,5%, 5% | -Ngược | Lùi sâu dần, không nông dần
+c | Khối lượng khi lùi lớn hơn | -Ngược | Bên bán chủ động hơn
+d | Thủng hỗ trợ, chưa lấy lại | -Ngược | Bên mua không kéo lại được
+> cau e co=34 | Câu trả lời trung thực | Giá tăng, nhưng chưa thấy cầu thắng | vang
+
+@canh 2 | Biết trước điều gì làm mình đổi ý
+Quay lại cổ phiếu có đủ dấu hiệu lúc nãy, đang ở quanh 23 nghìn. {:nghiem_tuc}Kể cả khi cầu đang thắng, bạn vẫn cần viết trước điều kiện đổi ý. {a}Nếu lần lùi tới sâu hơn 5 phần trăm. {b}Nếu khối lượng lúc lùi lớn hơn lúc lên. {c}Nếu giá rơi lại dưới đỉnh cũ quanh 21,4, mà không quay lên. {:than_thien}Gặp một điều, thì xem lại. {d}Gặp hai điều trở lên, thì giả thuyết cầu thắng phải hạ điểm. {e}Viết lúc bình tĩnh, dùng lúc lo lắng.
+> nen cauThang hien=l3 tu=vung
+c | muc | 21.4 | đỉnh cũ 21,4 | do | duoi | 230
+||
+> ghi a | Điều kiện đổi ý | viet | do
+a | 1 | Lần lùi tới sâu hơn 5%
+b | 2 | Khối lượng lùi lớn hơn lúc lên
+c | 3 | Rơi lại dưới 21,4, không quay lên
+> cau d | Gặp hai điều trở lên | Hạ điểm giả thuyết cầu thắng | den
+> cau e | Mẹo | Viết lúc bình tĩnh, dùng lúc lo lắng | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh của bài cầu thắng cung. Dấu hiệu nào cho thấy bên bán đang yếu đi? {a}A, giá lùi, khối lượng nhỏ dần, mỗi lần lùi một nông. {b}B, giá tăng trần một phiên rất đẹp. {c}C, nhiều người trên mạng cùng khen cổ phiếu. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Dấu hiệu nào cho thấy bên bán đang yếu đi? | A
+a | A | Giá lùi, khối lượng nhỏ dần, mỗi lần lùi một nông
+b | B | Giá tăng trần một phiên rất đẹp
+c | C | Nhiều người trên mạng cùng khen cổ phiếu
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án cho thấy bên bán yếu đi {r}là A. {a}Bên bán đã có cơ hội, đã thử vài lần, và mỗi lần lại yếu hơn. {b}Đáp án B chỉ là một phiên. Có thể đội đỏ vừa buông tay. {c}Đáp án C là ý kiến, không phải dấu vết của người mua người bán. {:than_thien}Một điều thú vị: để biết cầu mạnh, bạn nên nhìn kỹ lúc giá lùi, chứ không phải lúc giá tăng.
+> dap Dấu hiệu nào cho thấy bên bán đang yếu đi? | A | r
+a | A | Giá lùi, khối lượng nhỏ dần, mỗi lần lùi một nông | Đã thử vài lần, mỗi lần một yếu
+b | B | Giá tăng trần một phiên rất đẹp | Mới một phiên, có thể bên bán chỉ nghỉ
+c | C | Nhiều người trên mạng cùng khen cổ phiếu | Là ý kiến, không phải dấu vết
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm khi đi tìm cầu mạnh. {a}Hiểu nhầm thứ nhất: thấy một dấu hiệu là đủ. {b}Hãy gom ít nhất ba dấu hiệu, từ những ngày khác nhau. {c}Hiểu nhầm thứ hai: cầu đã thắng mà giá chưa tăng, chắc là mình đọc sai. {d}Có thể người mua lớn chưa mua xong, nên chưa muốn giá lên. {e}Hiểu nhầm thứ ba: cầu thắng rồi thì cứ yên tâm giữ. {f}Cán cân thay đổi được, nên điều kiện đổi ý luôn phải có.
+> nham
+a | b | Thấy một dấu hiệu là đủ | Gom ít nhất ba, từ những ngày khác nhau
+c | d | Giá chưa tăng thì chắc mình đọc sai | Có thể người mua lớn chưa mua xong
+e | f | Cầu thắng rồi thì cứ yên tâm giữ | Cán cân thay đổi được, cần điều kiện đổi ý
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn có thể tìm dấu hiệu thứ nhất rất nhanh. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, {c}bật lớp VSA. {d}Tìm những chấm ghi Cạn cung, tức là phiên giảm với khối lượng rất thấp. {:nghiem_tuc}{e}Rồi mở tab Tổng quan, đọc phần ủng hộ, và cả phần phản biện. {:than_thien}Đếm xem mã đó có mấy dấu hiệu trong năm dấu hiệu vừa học.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Bật lớp VSA
+> hang
+> ghi d | Tìm chấm Cạn cung | vol
+d | • | Phiên giảm, khối lượng rất thấp
+d | • | Ít người muốn bán ở mức giá này
+> ghi e | Mở tab Tổng quan | can | den
+e | • | Đọc phần ủng hộ
+e | • | Và cả phần phản biện
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Giữ lại ba điều cho những lần mở biểu đồ sắp tới. {a}Thứ nhất, giá tăng chưa chắc là cầu thắng, có khi bên bán chỉ tạm nghỉ. {b}Thứ hai, gom nhiều dấu hiệu: lùi nông dần, khối lượng lùi nhỏ dần, lấy lại hỗ trợ nhanh. {c}Thứ ba, cầu có thể đã thắng từ từ, trong khi giá vẫn đi ngang, vì người mua lớn chưa xong việc.
+> cot
+a | hoi | Tăng chưa chắc thắng | Có khi bên bán chỉ tạm nghỉ
+b | so | Gom nhiều dấu hiệu | Lùi nông dần, khối lượng nhỏ dần
+c | cho | Thắng mà vẫn đi ngang | Người mua lớn chưa xong việc
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành là một phiếu chấm điểm. {a}Chọn một mã đang tăng trong tháng qua. {b}Chấm từng dấu hiệu trong năm dấu hiệu: có, không, hay chưa rõ. {c}Đếm số chữ có. {d}Viết một điều kiện khiến bạn đổi ý. {e}Biểu đồ và lớp VSA đều có trên app. Bài sau, ta đổi sang phía bên kia sợi dây: {f}khi nào cung thắng cầu? {:vui}Hẹn gặp bạn ở bài 3.7.
+> viec Phiếu chấm năm dấu hiệu
+a | Chọn mã | Đang tăng trong tháng qua
+b | Chấm từng dấu hiệu | Có, không, hay chưa rõ
+c | Đếm | Bao nhiêu chữ có?
+d | Đổi ý khi | Một điều kiện viết sẵn
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, lớp VSA
+> ghi f | Bài sau · 3.7 | sach
+f | ? | Khi nào cung thắng cầu?
+> luuy f

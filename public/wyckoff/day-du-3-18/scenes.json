@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-18",
+ "title": "Phát hiện dấu hiệu bất thường",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Con chó không sủa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Chiếc chuông báo cháy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Bình thường thì ít thông tin",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bốn câu hỏi bất thường",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Đi tìm trên biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Từ chuông reo tới quyết định",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Khi chuông reo quá nhiều",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ghép ba lần chuông",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một cách ghép",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Sổ bất thường",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

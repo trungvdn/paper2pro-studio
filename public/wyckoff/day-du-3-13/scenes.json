@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-13",
+ "title": "Những ngoại lệ",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Người nông dân và cơn bão",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Luật mạnh, nhưng không tuyệt đối",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Ngoại lệ một: tin tức bất ngờ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Một buổi sáng mở cửa rất thấp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Ngoại lệ hai: thanh khoản thay đổi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Ngoại lệ ba: ta đọc sai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Nhìn vào đâu để bớt nhầm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Tích lũy, hay nhịp nghỉ?",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Cập nhật khi giá trả lời",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Mua bảo hiểm cho ngoại lệ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

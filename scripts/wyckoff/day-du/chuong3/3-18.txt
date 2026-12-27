@@ -1,0 +1,185 @@
+@bai 3.18 | Phát hiện dấu hiệu bất thường
+@canh 0 | Con chó không sủa
+Trong một truyện trinh thám nổi tiếng, có vụ mất trộm ngựa giữa đêm. {a}Thám tử hỏi: đêm đó, con chó làm gì? {b}Người ta trả lời: nó chẳng làm gì cả. {:bat_ngo}{c}Đó chính là điều lạ, thám tử nói. {:nghiem_tuc}Có người lạ vào chuồng, mà chó không sủa, {d}vậy kẻ trộm phải là người quen. {:than_thien}Manh mối lớn nhất, không phải là chuyện đã xảy ra. {e}Mà là chuyện đáng lẽ phải xảy ra, nhưng lại không.
+> hang
+> ghi a | Câu hỏi của thám tử | soi | den
+a | ? | Đêm đó, con chó làm gì?
+b | • | Nó chẳng làm gì cả
+> ghi c | Suy luận | nao
+c | ! | Đó chính là điều lạ
+d | • | Kẻ trộm phải là người quen
+> /hang
+> cau e co=38 | Manh mối lớn nhất | Chuyện đáng lẽ phải xảy ra, nhưng lại không | vang
+
+@canh 0 | Bài này học gì
+Bài cuối của phần bốn, ta dùng định luật thứ ba như một chiếc chuông báo. {a}Bạn sẽ học bốn điều bất thường đáng ghi vào sổ. {b}Bạn sẽ hiểu vì sao điều bất thường, có giá trị hơn điều bình thường. {c}Và bạn sẽ có quy trình bảy bước, từ lúc chuông reo, tới lúc quyết định. {:than_thien}Đây là {d}bài khép lại định luật thứ ba.
+> cot cao=310
+a | canh | Bốn điều bất thường | Đáng ghi vào sổ | do
+b | can | Vì sao có giá trị | Hơn điều bình thường | den
+c | lap | Bảy bước | Từ chuông reo tới quyết định
+> dai d
+
+@canh 1 | Chiếc chuông báo cháy
+Định luật thứ ba đóng vai trò gì trong ba định luật? {a}Nó giống như chuông báo cháy trong tòa nhà. {b}Chuông không nói cháy ở đâu, {c}không nói cháy to hay nhỏ, {d}và có khi chỉ là ai đó nấu ăn hơi nhiều khói. {:nghiem_tuc}Nhưng khi chuông reo, bạn vẫn đứng dậy kiểm tra. {:hoai_nghi}Không ai nghe chuông, mà nhảy ngay qua cửa sổ. {:than_thien}Vậy, {e}dấu hiệu bất thường là lời nhắc để kiểm tra, không phải lệnh mua hay bán.
+> cau a | Định luật thứ ba | Giống như chuông báo cháy trong tòa nhà
+> cot cao=250 so=khong
+b | bando | Không nói cháy ở đâu | | den
+c | do | Không nói cháy to hay nhỏ | | den
+d | nhiet | Có khi chỉ là khói bếp | | den
+> cau e co=36 | Dấu hiệu bất thường | Là lời nhắc để kiểm tra, không phải lệnh mua hay bán | vang
+
+@canh 1 | Bình thường thì ít thông tin
+{:hoai_nghi}Vì sao lại chú ý chuyện bất thường, thay vì chuyện bình thường? {a}Giá tăng, khối lượng tăng, trong một xu hướng tăng: đúng như ta nghĩ. {b}Vậy ta không học thêm được gì mới. {:nghiem_tuc}Còn khi điều xảy ra khác với điều ta chờ, {c}thì có hai khả năng: thị trường đang đổi, hoặc giả thuyết của ta sai. {:than_thien}Cả hai đều rất đáng biết. {d}Vậy nên người có nghề thích những thứ không khớp, hơn là những thứ khớp.
+> hang
+> ghi a | Đúng như ta nghĩ | dung | den
+a | • | Giá tăng, khối lượng tăng, trong xu hướng tăng
+b | • | Không học thêm được gì mới
+> ghi c | Khác với điều ta chờ | canh | do
+c | • | Thị trường đang đổi
+c | • | Hoặc giả thuyết của ta sai
+> /hang
+> cau d co=36 | Người có nghề | Thích những thứ không khớp, hơn là những thứ khớp | vang
+
+@canh 1 | Bốn câu hỏi bất thường
+Tài liệu gốc cho ta bốn câu hỏi mẫu. {a}Vì sao khối lượng rất lớn, mà giá gần như không tăng? {b}Vì sao giá vượt kháng cự, mà khối lượng lại nhỏ? {c}Vì sao giá giảm mạnh, mà chỉ một ngày sau đã hồi lại toàn bộ? {d}Vì sao khối lượng liên tục tăng, mà biên độ dao động ngày càng hẹp? {:nghiem_tuc}Bạn để ý cách đặt câu. {e}Luôn là vì sao cái này, mà cái kia. Hai vế không khớp nhau.
+> buoc co=31 cach=12
+a | hoi | Khối lượng rất lớn | Mà giá gần như không tăng?
+b | hoi | Giá vượt kháng cự | Mà khối lượng lại nhỏ?
+c | hoi | Giá giảm mạnh | Mà một ngày sau hồi lại toàn bộ?
+d | hoi | Khối lượng liên tục tăng | Mà biên độ ngày càng hẹp?
+||
+> cau e | Cách đặt câu | Vì sao cái này, mà cái kia? Hai vế không khớp nhau. | vang
+
+@canh 1 | Đi tìm trên biểu đồ
+Ta đi tìm trên một cổ phiếu mô phỏng, vùng 60 đến 65 nghìn. {a}Chuông thứ nhất: khối lượng gấp ba, giá chỉ từ 62,5 lên 62,6. {b}Chuông thứ hai: giá thủng 60, đóng cửa 59,2, {c}mà ngay hôm sau đã về 61,2. {d}Chuông thứ ba: giá vượt 65, khối lượng lại chỉ bằng nửa trung bình. {:nghiem_tuc}Ba lần chuông, trong chưa đầy năm tuần. {:hoai_nghi}{e}Bạn có thấy chúng kể cùng một câu chuyện không?
+> nen batThuong hien=t1 tu=6
+- | vung | 60 | 65
+a | chay | b1 | 0.5
+a | sang | b1
+a | nhan | b1-3 | vol | 3 lần | den | -10
+b | chay | b2 | 0.9
+b | sang | b2
+b | nhan | b2-6 | 58.6 | thủng, 59,2 | do
+c | chay | ve | 0.4
+d | chay | b3 | 1
+d | sang | b3
+d | nhan | b3-4 | 66.3 | vượt 65 | xanh
+d | nhan | b3 | vol | 0,5 lần | den
+||
+> ghi a | Chuông thứ nhất | vol | den
+a | • | Gấp ba khối lượng, giá đứng yên
+> ghi b | Chuông thứ hai | lap
+b | • | Thủng 60, đóng cửa 59,2
+c | • | Hôm sau đã về 61,2
+> ghi d | Chuông thứ ba | tang | den
+d | • | Vượt 65, khối lượng bằng nửa
+> cau e | Tự hỏi | Chúng có kể cùng một câu chuyện không? | vang
+
+@canh 1 | Từ chuông reo tới quyết định
+Chuông reo rồi, làm gì tiếp? Có bảy bước. {a}Một, quan sát. {b}Hai, ghi điểm bất thường. {c}Ba, thu thập thêm bằng chứng. {d}Bốn, viết nhiều giả thuyết. {e}Năm, cho mỗi giả thuyết một mức tin cậy. {f}Sáu, điều chỉnh tỷ lệ vốn. {g}Bảy, theo dõi tiếp. {:nghiem_tuc}Bạn đếm thử: chuông reo rồi, {h}phải đi hết năm bước, mới tới lúc động vào tiền.
+> the cot=4 cao=150
+a | mat | 1. Quan sát
+b | canh | 2. Ghi điểm bất thường | | do
+c | soi | 3. Thêm bằng chứng
+d | viet | 4. Nhiều giả thuyết
+e | can | 5. Mức tin cậy
+f | tien | 6. Tỷ lệ vốn | | vang
+g | lap | 7. Theo dõi tiếp
+> cau h | Trước khi động vào tiền | Phải đi hết năm bước đầu | vang
+
+@canh 1 | Khi chuông reo quá nhiều
+Có một vấn đề thực tế. {a}Khi mới học, bạn sẽ thấy chuông reo khắp nơi. {:lo_lang}Phiên nào cũng có gì đó là lạ. {:nghiem_tuc}Hãy lọc bằng ba câu. {b}Có đủ lớn không, tức là khối lượng trên hai lần, hoặc dưới 0,7 lần? {c}Có ở vị trí quan trọng không, tức là gần mép vùng, gần đỉnh, gần đáy? {d}Có lặp lại không? {:than_thien}Đạt hai trong ba câu, {e}thì mới đáng một dòng trong sổ của bạn.
+> cau a | Khi mới học | Phiên nào cũng thấy có gì đó là lạ | den
+> cot cao=290
+b | vol | Có đủ lớn không? | Trên 2 lần, hoặc dưới 0,7 lần khối lượng
+c | bando | Có ở vị trí quan trọng? | Gần mép vùng, gần đỉnh, gần đáy
+d | lap | Có lặp lại không? | Trong vài tuần quanh đó
+> cau e | Bộ lọc | Đạt hai trong ba câu, mới đáng một dòng trong sổ | vang
+
+@canh 2 | Ghép ba lần chuông
+Quay lại ba lần chuông của cổ phiếu vừa rồi. {a}Khối lượng gấp ba mà giá đứng yên, ở giữa vùng. {b}Thủng đáy, rồi về lại ngay hôm sau. {c}Vượt mép trên, mà khối lượng rất nhỏ. {:hoai_nghi}{d}Bạn hãy viết hai giả thuyết, cho mỗi giả thuyết một mức tin cậy, và chọn điều bạn sẽ theo dõi trong tuần tới. Mời bạn dừng video.
+> bang cot=90,1fr,1fr dem=22 co=30 Lần | Điều xảy ra | Điều đáng lẽ xảy ra
+a | 1 | Khối lượng gấp 3, giá đứng yên | Giá phải đi xa
+b | 2 | Thủng đáy, hôm sau về lại | Giá phải giảm tiếp
+c | 3 | Vượt mép trên, khối lượng nhỏ | Khối lượng phải lớn
+> nghi d | Hai giả thuyết, mức tin cậy, điều theo dõi
+
+@canh 2 | Một cách ghép
+Giả thuyết một: {a}cung đang bị hấp thụ, và đã cạn dần. Ủng hộ có lần thứ hai, và cả lần thứ ba, nếu hiểu là không còn ai bán. {b}Giả thuyết hai: thiếu người mua thật, cú vượt không bền. {c}Tôi cho 50 và 35, còn 15 cho khả năng khác. {d}Theo dõi: giá có giữ được trên 65 không? {:hoai_nghi}Và đây là những phiên sau. {e}Giá lùi về quanh 63. {:nghiem_tuc}Vậy giả thuyết hai được cộng điểm. {:than_thien}Câu chuyện chưa kết thúc, chỉ là con số thay đổi.
+> nen batThuong hien=nay tu=22
+- | vung | 60 | 65
+d | muc | 65 | giữ được 65? | den | tren | 110
+e | chay | cuoi | 1.2
+e | nhan | cuoi-7 | 61.6 | về quanh 63 | do
+||
+> ghi a | Hai giả thuyết | viet
+a | 1 | Cung bị hấp thụ, cạn dần
+b | 2 | Thiếu người mua thật, vượt không bền
+> cau c | Mức tin cậy ban đầu | 50% và 35%, còn 15% cho khả năng khác | den
+> cau e | Giá lùi về vùng | Giả thuyết hai được cộng điểm, câu chuyện chưa kết thúc | vang
+
+@canh 2 | Sổ bất thường
+Tôi gợi ý bạn lập một cuốn sổ nhỏ, gọi là sổ bất thường. {a}Mỗi dòng có bốn cột. {b}Ngày và mã. {c}Điều xảy ra. {d}Điều đáng lẽ phải xảy ra. {e}Và một cột để trống, mười phiên sau mới điền. {:nghiem_tuc}Cột trống này rất quan trọng. {f}Sau ba mươi dòng, bạn sẽ biết với những mã mình theo dõi, lần chuông nào hay đúng, lần nào hay là khói bếp.
+> cau a | Sổ bất thường | Mỗi dòng có bốn cột | den
+> cot cao=290
+b | lich | Ngày và mã | Ghi trong ngày
+c | mat | Điều xảy ra | Chỉ ghi cái nhìn thấy
+d | nao | Điều đáng lẽ xảy ra | Theo giả thuyết đang có | den
+e | gio | Để trống | Mười phiên sau mới điền | do
+> cau f co=34 | Sau ba mươi dòng | Bạn biết lần chuông nào hay đúng, lần nào hay là khói bếp | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh để khép lại định luật thứ ba. Khi phát hiện một điều bất thường, việc đầu tiên nên làm là gì? {a}A, đặt lệnh ngay, trước khi người khác thấy. {b}B, bỏ qua, vì một phiên không có ý nghĩa gì. {c}C, xem lại giả thuyết đang có, và tìm thêm bằng chứng. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Phát hiện một điều bất thường. Việc đầu tiên nên làm? | C
+a | A | Đặt lệnh ngay, trước khi người khác thấy
+b | B | Bỏ qua, vì một phiên không có ý nghĩa gì
+c | C | Xem lại giả thuyết đang có, tìm thêm bằng chứng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Việc đầu tiên {r}là C. {c}Điều bất thường không đưa ra câu trả lời, nó chỉ nói: đã đến lúc suy nghĩ lại. {a}Đáp án A là nghe chuông, rồi nhảy qua cửa sổ. {b}Đáp án B là nghe chuông, rồi lấy gối che tai. {:than_thien}Người bình tĩnh thì đứng dậy, đi kiểm tra, rồi mới quyết định. Bạn chọn đúng chứ?
+> dap Phát hiện một điều bất thường. Việc đầu tiên nên làm? | C | r
+a | A | Đặt lệnh ngay, trước khi người khác thấy | Nghe chuông rồi nhảy qua cửa sổ
+b | B | Bỏ qua, vì một phiên không có ý nghĩa gì | Nghe chuông rồi lấy gối che tai
+c | C | Xem lại giả thuyết đang có, tìm thêm bằng chứng | Đã đến lúc suy nghĩ lại
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm khi nghe chuông báo. {a}Hiểu nhầm thứ nhất: định luật thứ ba dự đoán được đảo chiều. {b}Nó không dự đoán. Nó chỉ nói có gì đó không như ta nghĩ. {c}Hiểu nhầm thứ hai: chỉ cần để ý chuyện xảy ra. {d}Đôi khi, chuyện không xảy ra mới là manh mối. {e}Hiểu nhầm thứ ba: chuông reo sai vài lần, thì tắt chuông đi. {f}Hãy chỉnh bộ lọc, đừng tắt chuông.
+> nham
+a | b | Định luật thứ ba dự đoán đảo chiều | Chỉ nói có gì đó không như ta nghĩ
+c | d | Chỉ cần để ý chuyện xảy ra | Chuyện không xảy ra cũng là manh mối
+e | f | Chuông reo sai vài lần thì tắt đi | Chỉnh bộ lọc, đừng tắt chuông
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, lớp VSA chính là dàn chuông của bạn. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, {c}bật lớp VSA. {d}Mỗi chấm là một phiên hệ thống thấy khác thường. {e}Bạn áp dụng bộ lọc ba câu, chọn ra hai chấm đáng chú ý nhất. {:nghiem_tuc}Rồi mở tab Hỏi Agent, {f}hỏi: những bằng chứng nào phản bác cách đọc của tôi? {:than_thien}Hỏi điều phản bác, thì mới học được nhiều.
+> app
+a | Phương pháp Wyckoff
+b | Mã đang theo dõi
+c | Lớp VSA
+> hang
+> ghi d | Dàn chuông | canh | den
+d | • | Mỗi chấm là một phiên khác thường
+> ghi e | Bộ lọc của bạn | loc
+e | • | Chọn hai chấm đáng chú ý nhất
+> /hang
+> cau f | Tab Hỏi Agent | Những bằng chứng nào phản bác cách đọc của tôi? | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều khép lại phần bốn. {a}Thứ nhất, điều bất thường là khi hai vế không khớp nhau, hoặc khi điều đáng lẽ xảy ra lại không xảy ra. {b}Thứ hai, chuông reo thì đi kiểm tra, không phải đặt lệnh. {c}Thứ ba, lọc bằng độ lớn, vị trí, và sự lặp lại, rồi ghi vào sổ.
+> cot
+a | hoi | Hai vế không khớp | Hoặc chuyện đáng lẽ xảy ra lại không
+b | canh | Đi kiểm tra trước | Không phải đặt lệnh
+c | loc | Lọc rồi ghi sổ | Độ lớn, vị trí, sự lặp lại
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn mở trang đầu tiên của sổ bất thường. {a}Chọn ba mã bạn đang theo dõi. {b}Mỗi mã, tìm một điều không khớp trong một tháng qua. {c}Điền ba cột đầu, để trống cột thứ tư. {d}Hẹn lịch mười phiên sau, quay lại điền. {e}Dàn chuông VSA có trên app. Ta đã học xong từng định luật. Phần năm, ta hỏi: {f}dùng riêng một định luật, thì thiếu mất điều gì? {:vui}Hẹn gặp bạn ở bài 3.19.
+> viec Trang đầu của sổ bất thường
+a | Chọn ba mã | Đang theo dõi
+b | Mỗi mã | Một điều không khớp trong tháng qua
+c | Điền | Ba cột đầu, để trống cột thứ tư
+d | Hẹn lịch | Mười phiên sau, quay lại điền
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, lớp VSA
+> ghi f | Bài sau · 3.19 | sach
+f | ? | Dùng riêng một định luật thì thiếu gì?
+> luuy f

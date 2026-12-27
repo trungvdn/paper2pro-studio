@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-3",
+ "title": "Từ biểu đồ đến quy luật",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Vết chân trên bãi biển",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Con đường quen thuộc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Đi ngược chiều",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Một phiên giảm 7 phần trăm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Bốn câu hỏi thay cho một kết luận",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Bốn câu hỏi ấy từ đâu ra",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Định luật nằm ở bước nào",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Chờ những phiên sau",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đọc bằng ba định luật",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "So hai cách làm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

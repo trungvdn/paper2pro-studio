@@ -1,0 +1,183 @@
+@bai 3.19 | Không có định luật nào hoạt động độc lập
+@canh 0 | Ba người thầy mù và con voi
+Bạn còn nhớ chuyện mấy ông thầy bói xem voi chứ? {a}Ông sờ vòi thì bảo, nó giống con đỉa. {b}Ông sờ chân thì bảo, nó giống cái cột đình. {c}Ông sờ tai thì bảo, nó giống cái quạt thóc. {:hoai_nghi}Ai sai? {:nghiem_tuc}Không ai sai về chỗ mình sờ. {d}Họ chỉ sai khi nghĩ rằng, chỗ mình sờ là cả con voi. {:than_thien}Ba định luật của Wyckoff cũng vậy, {e}ba bàn tay, trên cùng một con voi.
+> the cot=3 cao=170
+a | tim | Sờ vòi | Giống con đỉa | den
+b | nha | Sờ chân | Giống cái cột đình | den
+c | mat | Sờ tai | Giống cái quạt thóc | den
+> hang
+> cau d | Họ chỉ sai khi | Nghĩ rằng chỗ mình sờ là cả con voi | do
+> cau e | Ba định luật của Wyckoff | Ba bàn tay, trên cùng một con voi | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Chào mừng bạn tới phần cuối của chương ba. {a}Bạn sẽ thấy cùng một phiên vượt vùng, ba định luật nhìn ra ba điều khác nhau. {b}Bạn sẽ thấy điều gì hỏng, nếu bỏ đi một định luật. {c}Và bạn sẽ biết phải làm gì, khi ba định luật nói ba điều trái ngược nhau. {:than_thien}Phần năm {d}có bốn bài, để ghép tất cả lại thành một.
+> cot cao=310
+a | mat | Một phiên, ba góc nhìn | Mỗi định luật một câu hỏi
+b | sai | Bỏ đi một định luật | Thì hỏng ở đâu? | do
+c | can | Khi chúng trái nhau | Phải làm gì? | den
+> dai d
+
+@canh 1 | Hôm nay dùng định luật nào?
+Học xong ba định luật, nhiều người mở biểu đồ và tự hỏi: {a}hôm nay nên dùng cung cầu? {b}Hay dùng nguyên nhân và kết quả? {c}Hay chỉ cần nỗ lực và kết quả là đủ? {:nghiem_tuc}Câu hỏi ấy đã sai từ đầu. {d}Wyckoff không chọn một trong ba. Với ông, ba định luật luôn hoạt động cùng lúc. {:than_thien}Khi lái xe, {e}bạn không hỏi hôm nay nên nhìn gương, hay nên nhìn đường.
+> hang
+> ghi a | Câu hỏi sai từ đầu | sai | do
+a | ? | Hôm nay dùng cung cầu?
+b | ? | Hay nguyên nhân, kết quả?
+c | ? | Hay nỗ lực, kết quả?
+> cau d | Với Wyckoff | Ba định luật luôn hoạt động cùng lúc
+> /hang
+> cau e co=36 | Khi lái xe | Bạn không hỏi hôm nay nên nhìn gương, hay nên nhìn đường | vang
+
+@canh 1 | Một phiên vượt vùng
+Ta lấy một ví dụ, và dùng cho cả bài. {a}Cổ phiếu mô phỏng này đi ngang từ 25 đến 27,5, gần bốn tháng. {b}Hôm nay, giá vượt lên, khối lượng gấp ba. {:vui}Diễn đàn reo hò. {:nghiem_tuc}{c}Định luật cung cầu nói: bên mua đang thắng bên bán. {d}Hợp lý. {:hoai_nghi}Nhưng đã đủ để quyết định chưa? {e}Chưa. Đó mới là bàn tay thứ nhất, chạm vào con voi.
+> nen vuotManh hien=truoc
+a | vung | 25 | 27.5
+b | chay | phien | 0.8
+b | sang | phien
+b | nhan | phien-10 | vol | gấp 3 lần | den
+b | nhan | phien-9 | 29.1 | vượt vùng | xanh
+||
+> ghi a | Trước đó | gio | den
+a | • | Gần bốn tháng đi ngang
+> ghi c | Định luật cung cầu | can
+c | • | Bên mua đang thắng bên bán
+d | ✓ | Hợp lý
+> cau e | Chưa đủ | Đó mới là bàn tay thứ nhất, chạm vào con voi | vang
+
+@canh 1 | Định luật hai hỏi về quãng đường
+Bàn tay thứ hai là nguyên nhân và kết quả. Nó không cãi lại, nó hỏi thêm. {a}Sự chuẩn bị trước đó có đủ lớn không? {b}Nếu vùng đi ngang chỉ vài tuần, nguyên nhân có thể còn nhỏ, nhịp đi có thể ngắn. {c}Nếu nguồn cung đã bị hấp thụ âm thầm trong nhiều tháng, nhịp tăng có thể còn dài. {:nghiem_tuc}Vậy định luật hai không nói ai thắng. {d}Nó giúp ta ước lượng {e}chiến thắng này có thể đi bao xa.
+> cau a | Nguyên nhân, Kết quả hỏi thêm | Sự chuẩn bị trước đó có đủ lớn không?
+> binh cao=190
+b | 28 | Chỉ vài tuần | Nguyên nhân có thể còn nhỏ, nhịp đi ngắn | den
+c | 85 | Nhiều tháng, có hấp thụ | Nhịp tăng có thể còn dài
+> hang
+> cau d | Không trả lời | Ai đang thắng | den
+> cau e | Mà ước lượng | Chiến thắng này có thể đi bao xa | vang
+> /hang
+
+@canh 1 | Định luật ba soi phiên vượt
+Bàn tay thứ ba là nỗ lực và kết quả. {a}Nó hỏi: khối lượng gấp ba như vậy, giá có phản ứng tương xứng không? {b}Trường hợp một: đóng cửa 28,7, gần sát đỉnh phiên là 28,8. Tương xứng. {c}Trường hợp hai: cũng khối lượng đó, cũng đỉnh đó, mà đóng cửa chỉ còn 27,6. {:lo_lang}Cuối phiên đã bị bán ngược về. {:nghiem_tuc}{d}Hai định luật đầu nhìn hai trường hợp này gần như nhau. {e}Chỉ định luật thứ ba thấy sự khác biệt.
+> hang
+> nen vuotManh nua=1 cao=365 hien=truoc tu=48 den=phien+8 | Trường hợp một
+b | chay | phien | 0.8
+b | sang | phien
+b | nhan | phien-7 | 28.95 | đóng 28,7 | xanh
+> nen vuotYeu nua=1 cao=365 hien=truoc tu=48 den=phien+8 | Trường hợp hai
+c | chay | phien | 0.8
+c | sang | phien
+c | nhan | phien-7 | 28.95 | đóng 27,6 | do
+> /hang
+> hang
+> cau a | Nỗ lực, Kết quả hỏi | Khối lượng gấp ba, giá có phản ứng tương xứng không?
+> cau d | Hai định luật đầu | Nhìn hai trường hợp gần như nhau | den
+> cau e | Chỉ định luật ba | Thấy sự khác biệt | vang
+> /hang
+
+@canh 1 | Ba câu hỏi khác nhau
+Gom lại thành một bảng, bạn nên chép vào sổ. {a}Cung cầu trả lời: ai đang kiểm soát thị trường? {b}Nguyên nhân và kết quả trả lời: vì sao xu hướng này có thể kéo dài? {c}Nỗ lực và kết quả trả lời: có điều gì bất thường đang xảy ra không? {:nghiem_tuc}Ba câu hỏi, không câu nào thay được câu nào. {:than_thien}{d}Ai, vì sao, và có gì lạ. {e}Chỉ cần nhớ sáu chữ này là đủ.
+> bang cot=340,1fr,170 dem=26 co=31 Định luật | Câu hỏi chính | Nhớ gọn
+a,d | Cung cầu | Ai đang kiểm soát thị trường? | *Ai
+b,d | Nguyên nhân, Kết quả | Vì sao xu hướng này có thể kéo dài? | *Vì sao
+c,d | Nỗ lực, Kết quả | Có điều gì bất thường không? | *Có gì lạ
+> cau e | Mang theo khi mở biểu đồ | Chỉ cần nhớ sáu chữ này | vang
+
+@canh 1 | Bỏ đi một định luật thì sao
+{:hoai_nghi}Thử bỏ đi từng định luật, xem hỏng ở đâu. {a}Bỏ cung cầu: bạn thấy một cái nền dài, mà không biết ai đang mạnh hơn, nên mua quá sớm. {b}Bỏ nguyên nhân: bạn thấy bên mua thắng hôm nay, rồi kỳ vọng quá xa, trong khi nền chỉ có ba tuần. {c}Bỏ nỗ lực và kết quả: bạn không nghe thấy chuông, {:lo_lang}và ôm nguyên vị thế qua lúc mọi thứ đã đổi. {:nghiem_tuc}Mỗi định luật, {d}che đi một loại sai lầm.
+> cot cao=330
+a | can | Bỏ cung cầu | Thấy nền dài, không biết ai mạnh hơn, mua quá sớm | do
+b | mam | Bỏ nguyên nhân | Thấy thắng hôm nay, kỳ vọng quá xa | do
+c | canh | Bỏ nỗ lực, kết quả | Không nghe chuông, ôm vị thế quá lâu | do
+> cau d co=36 | Ghi nhớ | Mỗi định luật che đi một loại sai lầm | vang
+
+@canh 2 | Ba định luật không đồng ý
+Bây giờ tới phần khó: khi chúng không đồng ý với nhau. {a}Cung cầu nói: bên mua đang thắng, giá vượt vùng. {b}Nguyên nhân nói: nền gần bốn tháng, khá lớn. {c}Nỗ lực và kết quả nói: khoan đã, khối lượng gấp ba, mà đóng cửa ở nửa dưới cây nến. {:hoai_nghi}Hai phiếu thuận, một phiếu nghi ngờ. {d}Bạn sẽ biểu quyết theo số đông chứ? {:nghiem_tuc}Hãy nghĩ kỹ, rồi viết ra mức tin cậy của bạn.
+> cot cao=290
+a | can | Cung cầu | Bên mua đang thắng, giá vượt vùng
+b | mam | Nguyên nhân | Nền gần bốn tháng, khá lớn
+c | canh | Nỗ lực, Kết quả | Khối lượng gấp ba, đóng cửa ở nửa dưới | do
+> nghi d | Hai thuận, một nghi. Theo số đông chứ?
+
+@canh 2 | Không bỏ phiếu theo số đông
+{a}Không. Ba định luật không phải ba lá phiếu. {:nghiem_tuc}Định luật thứ ba là chuông báo, chuông reo thì phải kiểm tra, dù hai người kia rất tự tin. {b}Vậy tôi hạ mức tin cậy của kịch bản tăng, từ 65 xuống 45, {c}chưa vào thêm, và chờ xem giá có giữ được trên 27,5 không. {d}Và đây là trường hợp hai. Giá lùi lại vào vùng, {e}rồi về dưới 25. {:than_thien}Chuông đã reo, từ ngay phiên đầu tiên.
+> nen vuotYeu hien=phien tu=40
+- | vung | 25 | 27.5
+c | muc | 27.5 | giữ được 27,5? | den | tren | 230
+d | chay | phien+8 | 1
+e | chay | cuoi | 0.8
+e | nhan | cuoi-9 | 24.2 | dưới 25 | do
+||
+> cau a | Không phải ba lá phiếu | Chuông reo thì phải kiểm tra, dù hai người kia rất tự tin | do
+> ghi b | Việc đã làm | viet | den
+b | • | Kịch bản tăng: từ 65% xuống 45%
+c | • | Chưa vào thêm
+c | • | Chờ xem có giữ được 27,5
+
+@canh 2 | Khi cả ba cùng một phía
+Còn đây là trường hợp một, khi cả ba nói cùng một điều. {a}Bên mua thắng, {b}nền đủ lớn, {c}nỗ lực tương xứng với kết quả. {d}Giá đi tiếp, lên trên 32. {:hoai_nghi}Vậy cả ba đồng thuận, thì chắc thắng? {:nghiem_tuc}Không. {e}Mức tin cậy cao hơn, có thể 65 tới 70 phần trăm. {:than_thien}Ba mươi phần trăm còn lại, là chỗ của những ngoại lệ, và của mức vô hiệu bạn đã viết.
+> nen vuotManh hien=phien tu=40
+- | vung | 25 | 27.5
+d | chay | cuoi | 1.6
+d | nhan | cuoi-8 | 33.1 | trên 32 | xanh
+||
+> ghi a | Cùng một phía | dung
+a | ✓ | Bên mua thắng
+b | ✓ | Nền đủ lớn
+c | ✓ | Nỗ lực tương xứng với kết quả
+> cau e | Không phải chắc thắng | Mức tin cậy 65 đến 70%, phần còn lại dành cho ngoại lệ | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh của bài ghép ba định luật. Hai định luật ủng hộ tăng, định luật thứ ba báo có điều bất thường. Cách làm nào hợp lý nhất? {a}A, đa số thắng, cứ mua như kế hoạch. {b}B, hạ mức tin cậy, và kiểm tra điều bất thường trước khi làm thêm. {c}C, bỏ cả ba, vì chúng mâu thuẫn nhau. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Hai định luật ủng hộ tăng, định luật ba báo bất thường. Làm gì? | B
+a | A | Đa số thắng, cứ mua như kế hoạch
+b | B | Hạ mức tin cậy, kiểm tra điều bất thường trước
+c | C | Bỏ cả ba, vì chúng mâu thuẫn nhau
+
+@canh 3 | Đáp án câu hỏi nhanh
+Cách làm hợp lý nhất {r}là B. {b}Mâu thuẫn không phải là lỗi, mâu thuẫn là thông tin. {a}Đáp án A biến ba định luật thành ba lá phiếu. {c}Đáp án C ném cả con voi đi, chỉ vì ba bàn tay sờ thấy ba thứ khác nhau. {:nghiem_tuc}Khi chúng không đồng ý, việc của bạn là tìm hiểu vì sao, không phải chọn phe.
+> dap Hai định luật ủng hộ tăng, định luật ba báo bất thường. Làm gì? | B | r
+a | A | Đa số thắng, cứ mua như kế hoạch | Ba định luật không phải ba lá phiếu
+b | B | Hạ mức tin cậy, kiểm tra điều bất thường trước | Mâu thuẫn là thông tin
+c | C | Bỏ cả ba, vì chúng mâu thuẫn nhau | Ném cả con voi đi
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm khi ghép ba định luật. {a}Hiểu nhầm thứ nhất: mỗi định luật hợp với một loại thị trường. {b}Cả ba dùng được mọi lúc, vì chúng hỏi ba câu khác nhau. {c}Hiểu nhầm thứ hai: cả ba cùng đồng ý mới được làm gì đó. {d}Nếu chờ như vậy, bạn sẽ chờ rất lâu. Hãy để mức tin cậy quyết định quy mô. {e}Hiểu nhầm thứ ba: định luật thứ ba quan trọng nhất. {f}Chuông báo rất cần, nhưng tòa nhà không chỉ có chuông.
+> nham
+a | b | Mỗi định luật hợp với một loại thị trường | Dùng được mọi lúc, vì hỏi ba câu khác nhau
+c | d | Cả ba đồng ý mới được làm | Để mức tin cậy quyết định quy mô
+e | f | Định luật thứ ba quan trọng nhất | Tòa nhà không chỉ có chuông
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, ba định luật nằm chung một tab, là có lý do. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, {c}chọn tab 3 Quy luật. {d}Đọc cả ba dòng, từ trên xuống dưới. {e}Nếu ba dòng khác màu nhau, đó là lúc bạn cần đọc kỹ nhất. {:nghiem_tuc}Rồi sang tab Tổng quan, {f}xem phần ủng hộ và phản biện, để biết vì sao chúng khác nhau.
+> app
+a | Phương pháp Wyckoff
+b | Mã bất kỳ
+c | Tab 3 Quy luật
+> hang
+> ghi d | Đọc cả ba dòng | sach | den
+d | • | Từ trên xuống dưới, không bỏ dòng nào
+> ghi e | Ba dòng khác màu | canh | do
+e | • | Là lúc cần đọc kỹ nhất
+> /hang
+> cau f | Tab Tổng quan | Phần ủng hộ và phản biện cho biết vì sao chúng khác nhau | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ con voi và ba bàn tay. {a}Thứ nhất, ba định luật trả lời ba câu hỏi: ai, vì sao, và có gì lạ. {b}Thứ hai, bỏ định luật nào, bạn hở ra một loại sai lầm. {c}Thứ ba, khi chúng mâu thuẫn, đừng bỏ phiếu. Hãy hạ mức tin cậy, và đi tìm lý do.
+> cot
+a | hoi | Ba câu hỏi | Ai, vì sao, có gì lạ
+b | khien | Thiếu một là hở | Mỗi định luật che một loại sai lầm
+c | can | Mâu thuẫn là thông tin | Hạ mức tin cậy, tìm lý do
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn dùng đủ ba bàn tay. {a}Chọn một mã vừa vượt vùng, hoặc vừa thủng vùng. {b}Trả lời: ai đang kiểm soát? {c}Vì sao nhịp này có thể kéo dài, hay không? {d}Có gì lạ không? {e}So ba câu của bạn với ba dòng trên app. Bài sau, ta ngồi vào ghế của Composite Man, và xem {f}ông ấy hỏi ba câu này theo thứ tự nào? {:vui}Hẹn gặp bạn ở bài 3.20.
+> viec Đủ ba bàn tay
+a | Chọn một mã | Vừa vượt vùng, hoặc vừa thủng vùng
+b | Ai? | Đang kiểm soát thị trường
+c | Vì sao? | Nhịp này có thể kéo dài, hay không
+d | Có gì lạ? | Nỗ lực và kết quả có khớp không
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, tab 3 Quy luật
+> ghi f | Bài sau · 3.20 | sach
+f | ? | Composite Man hỏi theo thứ tự nào?
+> luuy f

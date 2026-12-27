@@ -1,0 +1,177 @@
+@bai 3.15 | Kết quả của nỗ lực là gì?
+@canh 0 | Hai cửa hàng, cùng một chiến dịch
+Hai cửa hàng cùng chi một trăm triệu đồng cho quảng cáo. {a}Cửa hàng thứ nhất, tháng đó khách tăng gấp đôi, {b}và những tháng sau khách vẫn quay lại. {c}Cửa hàng thứ hai, ngày khai trương rất đông, {:lo_lang}{d}rồi tuần sau lại vắng như cũ. {:hoai_nghi}Cùng một số tiền bỏ ra. Nếu chỉ đếm khách của ngày đầu tiên, bạn có phân biệt được hai cửa hàng không? {:nghiem_tuc}{e}Kết quả, phải nhìn cả ngày hôm đó, lẫn những ngày sau đó.
+> bang cot=300,1fr,1fr dem=24 co=30 Cùng chi 100 triệu | Cửa hàng thứ nhất | Cửa hàng thứ hai
+a,c | Ngày đầu | Khách rất đông | Khách rất đông
+b,d | Những tháng sau | +Khách vẫn quay lại | -Vắng như cũ
+> cau e co=36 | Kết quả | Phải nhìn cả ngày hôm đó, lẫn những ngày sau đó | vang
+
+@canh 0 | Bài này học gì
+Bài trước ta đếm mồ hôi, bài này ta đo quãng đường. {a}Bạn sẽ có năm thước đo cho kết quả, chứ không chỉ một chữ tăng hay giảm. {b}Bạn sẽ biết ghép nỗ lực với kết quả thành một bảng bốn ô. {c}Và bạn sẽ thấy một phiên tăng năm phần trăm có thể mang hai ý nghĩa ngược nhau. {:than_thien}Đây là {d}bài thứ hai của phần bốn.
+> cot cao=310
+a | do | Năm thước đo | Không chỉ là tăng hay giảm
+b | so | Bảng bốn ô | Ghép nỗ lực với kết quả | den
+c | hoi | Một phiên +5% | Hai ý nghĩa ngược nhau | do
+> dai d
+
+@canh 1 | Kết quả là phản ứng của giá
+Nếu nỗ lực là mức độ hoạt động, thì kết quả, tiếng Anh là Result, là phản ứng của giá. {a}Nó trả lời một câu hỏi rất cụ thể: {b}sau khi thị trường đã bỏ ra nhiều sức như vậy, giá thay đổi được bao nhiêu? {:nghiem_tuc}Bạn nhớ hai chữ kết quả ở bài 3.10 chứ? {c}Kết quả ở đây là loại trong ngày, trong vài phiên, {d}không phải cả một xu hướng dài. {:than_thien}Tôi nhắc lại, để ta khỏi lẫn hai định luật.
+> cau a | Kết quả, Result | Là phản ứng của giá
+> cau b co=36 | Câu hỏi | Sau khi bỏ ra nhiều sức như vậy, giá thay đổi được bao nhiêu? | vang
+> hang
+> cau c | Ở định luật này | Một phiên, hoặc vài phiên
+> cau d | Không phải | Cả một xu hướng dài | den
+> /hang
+
+@canh 1 | Năm thước đo
+Để đo kết quả, ta có năm thước đo. {a}Một, biên độ: giá tăng hoặc giảm bao nhiêu. {b}Hai, vị trí đóng cửa: gần đỉnh hay gần đáy của phiên. {c}Ba, có vượt được kháng cự không. {d}Bốn, có giữ được hỗ trợ không. {e}Năm, những phiên sau có đi tiếp không. {:nghiem_tuc}Phần lớn mọi người chỉ dùng thước đo đầu tiên. {:than_thien}Bốn thước còn lại, mới là phần giúp bạn nhìn ra chuyện bất thường.
+> buoc co=31 cach=11
+a | do | Biên độ | Giá tăng hoặc giảm bao nhiêu
+b | nen | Vị trí đóng cửa | Gần đỉnh hay gần đáy của phiên
+c | tang | Vượt kháng cự | Có vượt được không
+d | khien | Giữ hỗ trợ | Có giữ được không
+e | lich | Sự tiếp diễn | Những phiên sau có đi tiếp không
+
+@canh 1 | Cùng nỗ lực, khác kết quả
+Trở lại cổ phiếu mô phỏng của bài trước. {a}Phiên này, khối lượng gấp ba, giá từ 20 lên 21, tăng năm phần trăm. {b}Vài phiên sau, cũng gấp ba, {c}mà giá chỉ nhích từ 22,6 lên 22,65. {:bat_ngo}Gần như đứng yên. {:nghiem_tuc}Hai cột khối lượng cao bằng nhau. {d}Nếu chỉ nhìn phần dưới, hai phiên là một. {e}Chỉ khi nhìn thêm phần trên, bạn mới thấy chúng khác nhau hoàn toàn.
+> nen noLuc hien=t2 tu=6
+a | chay | p2 | 0.8
+a | sang | p2
+a | nhan | p2 | 21.55 | +5% | xanh | -10
+b | chay | p3 | 1
+b | sang | p3
+c | nhan | p3 | 23.25 | +0,2% | do | 6
+d | nhan | p2 | vol | 3 lần | den | -16
+d | nhan | p3 | vol | 3 lần | den | 14
+||
+> ghi a | Phiên thứ nhất | tang
+a | • | Khối lượng gấp ba
+a | • | 20 lên 21: đi được xa
+> ghi b | Phiên thứ hai | sai | do
+b | • | Khối lượng cũng gấp ba
+c | • | 22,6 lên 22,65: gần như đứng yên
+> cau e | Chỉ nhìn phần dưới | Hai phiên là một. Nhìn thêm giá, chúng khác hẳn nhau | vang
+
+@canh 1 | Bảng bốn ô
+Ghép hai vế lại, ta có một bảng bốn ô. {a}Nỗ lực lớn, kết quả lớn: tương xứng, xu hướng được xác nhận. {b}Nỗ lực nhỏ, kết quả nhỏ: cũng tương xứng, thị trường đang nghỉ. {c}Nỗ lực lớn, kết quả nhỏ: có lực cản, đó là bài 3.16. {d}Nỗ lực nhỏ, kết quả lớn: đường trống, đó là bài 3.17. {:nghiem_tuc}Hai ô đầu là bình thường. {e}Hai ô sau là lúc bạn cần dừng lại, và suy nghĩ thêm.
+> bang cot=300,1fr,1fr dem=26 co=30 Ghép hai vế | Kết quả lớn | Kết quả nhỏ
+a,c | Nỗ lực lớn | +Xu hướng được xác nhận | -Có lực cản (3.16)
+d,b | Nỗ lực nhỏ | *Đường trống (3.17) | ~Thị trường đang nghỉ
+> cau e co=36 | Hai ô không tương xứng | Là lúc cần dừng lại, và suy nghĩ thêm | vang
+
+@canh 1 | Đo quãng đường nhanh bằng mắt
+{:hoai_nghi}Kết quả thế nào là lớn, thế nào là nhỏ? Cũng như nỗ lực, ta so với chính nó. {a}Lấy biên độ trung bình của hai mươi phiên. {b}Mã này mỗi ngày thường đi 1,5 phần trăm. Hôm nay đi năm phần trăm, là kết quả lớn. {c}Hôm nay đi 0,3 phần trăm, là kết quả nhỏ. {:nghiem_tuc}Rồi nhìn thêm một thứ, là vị trí đóng cửa. {d}Lên năm phần trăm trong phiên, mà cuối ngày trả lại hết, {e}thì kết quả thật sự là gần bằng không.
+> thanh nhan=330 cao=54 Mức thay đổi trong phiên | 5.8 | a | Đơn vị: phần trăm
+a | Trung bình 20 phiên | 1.5 | 1,5% | den
+b | Hôm nay, trường hợp 1 | 5 | 5%: kết quả lớn
+c | Hôm nay, trường hợp 2 | 0.3 | 0,3%: kết quả nhỏ | do
+> hang
+> ghi d | Nhìn thêm vị trí đóng cửa | nen | den
+d | • | Trong phiên lên 5%, cuối ngày trả lại hết
+> cau e | Kết quả thật sự | Gần bằng không | do
+> /hang
+
+@canh 1 | Một phiên tăng năm phần trăm
+Giờ là phần quan trọng nhất của bài. {a}Một cổ phiếu tăng từ 40 lên 42 nghìn, khối lượng gấp hai lần rưỡi. {:vui}Nỗ lực lớn, kết quả lớn, tuyệt vời. {:nghiem_tuc}Nhưng nó có thể mang hai ý nghĩa. {b}Có thể bên mua thật sự rất mạnh. {c}Cũng có thể là phân phối: có người tranh thủ lúc mọi người hào hứng để bán ra. {:hoai_nghi}Chỉ với phiên này, phân biệt được không? {d}Không. {e}Phải chờ thước đo thứ năm, là sự tiếp diễn.
+> nen tang5Tiep hien=truoc tu=10 den=phien+4
+a | chay | phien | 0.8
+a | sang | phien
+a | nhan | phien-5 | 42.7 | 40 lên 42 | xanh
+a | nhan | phien-5 | vol | gấp 2,5 lần | den
+||
+> ghi b | Khả năng một | tang
+b | • | Bên mua thật sự rất mạnh
+> ghi c | Khả năng hai | kho | do
+c | • | Có người tranh thủ bán ra lúc mọi người hào hứng
+> cau d | Chỉ với phiên này | Chưa phân biệt được | den
+> cau e | Phải chờ | Thước đo thứ năm: sự tiếp diễn | vang
+
+@canh 2 | Điều gì sẽ phân biệt hai khả năng
+Đến phần bạn làm. {a}Hôm nay giá đóng cửa 42, gần sát đỉnh của phiên. {b}Phiên trước đó đóng cửa ở 40. {:nghiem_tuc}Bạn hãy viết sẵn hai câu, trước khi biết chuyện gì xảy ra. {c}Câu một: tôi sẽ tin bên mua mạnh, nếu thấy gì? {d}Câu hai: tôi sẽ nghi có người bán ra, nếu thấy gì? {:hoai_nghi}{e}Bạn dừng video, và viết bằng con số nhé.
+> hang
+> ghi a | Phiên tăng 5% | nen | den
+a | • | Đóng cửa 42, gần sát đỉnh phiên
+b | • | Phiên trước đóng cửa 40
+> ghi c | Hai câu cần viết | viet
+c | 1 | Tin bên mua mạnh, nếu...
+d | 2 | Nghi có người bán ra, nếu...
+> /hang
+> nghi e | Viết hai câu, bằng con số
+
+@canh 2 | Hai tương lai của cùng một phiên
+Câu một có thể là: {a}giá giữ được trên 41, rồi vượt hẳn 42,5. Câu hai: {b}giá không qua nổi 42,5, và mất lại mốc 40. {:nghiem_tuc}Đây là hai tương lai, với quá khứ giống hệt nhau. {c}Bên trái, giá giữ trên 41, rồi đi tới hơn 45. {d}Bên phải, giá quẩn quanh ba phiên, rồi lùi về dưới 39. {:than_thien}Cùng một phiên tăng năm phần trăm. {e}Ý nghĩa của nó được viết bởi những phiên sau.
+> hang
+> nen tang5Tiep nua=1 cao=400 hien=phien tu=18 | Giữ được, đi tiếp
+a | muc | 41 | giữ 41 | xanh | duoi
+c | chay | cuoi | 1.6
+> nen tang5Hong nua=1 cao=400 hien=phien tu=18 | Không đi tiếp được
+b | muc | 40 | mất 40 | do | duoi
+d | chay | cuoi | 1.6
+> /hang
+> cau e co=36 | Cùng một phiên tăng 5% | Ý nghĩa của nó được viết bởi những phiên sau | vang
+
+@canh 2 | Phiếu chấm một phiên
+Bây giờ bạn đã đủ hai vế để chấm một phiên. {a}Dòng một, nỗ lực: gấp mấy lần trung bình. {b}Dòng hai, biên độ: gấp mấy lần biên độ thường ngày. {c}Dòng ba, đóng cửa: ở phần nào của cây nến. {d}Dòng bốn, tiếp diễn: để trống, chờ ba tới năm phiên. {:hoai_nghi}Để trống có khó chịu không? {:than_thien}Có chứ. Nhưng {e}ô trống đó chính là chỗ giúp bạn không kết luận sớm.
+> viec Phiếu chấm một phiên
+a | Nỗ lực | Gấp mấy lần khối lượng trung bình
+b | Biên độ | Gấp mấy lần biên độ thường ngày
+c | Đóng cửa | Ở phần nào của cây nến
+d | Tiếp diễn | Để trống, chờ 3 đến 5 phiên
+||
+> cau e | Ô trống | Chính là chỗ giúp bạn không kết luận sớm | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh của bài kết quả. Một phiên, giá lên tới sáu phần trăm, khối lượng gấp ba, nhưng cuối ngày chỉ còn tăng 0,2 phần trăm. Kết quả của phiên này là gì? {a}A, lớn, vì trong phiên đã tăng sáu phần trăm. {b}B, nhỏ, vì phần tăng không giữ được tới lúc đóng cửa. {c}C, không đánh giá được, vì giá vẫn tăng. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trong phiên lên 6%, đóng cửa chỉ còn +0,2%. Kết quả thế nào? | B
+a | A | Lớn, vì trong phiên đã tăng 6%
+b | B | Nhỏ, vì phần tăng không giữ được tới lúc đóng cửa
+c | C | Không đánh giá được, vì giá vẫn tăng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Kết quả của phiên này {r}là B. {b}Đi sáu bước, rồi lùi gần đủ sáu bước, thì quãng đường gần bằng không. {a}Đáp án A nhìn thấy lúc giá ở trên cao, mà quên lúc giá quay về. {c}Đáp án C sai, vì vị trí đóng cửa đã là một thước đo rất rõ. {:nghiem_tuc}Và bạn để ý, đây chính là ô nỗ lực lớn, kết quả nhỏ, chủ đề của bài sau.
+> dap Trong phiên lên 6%, đóng cửa chỉ còn +0,2%. Kết quả thế nào? | B | r
+a | A | Lớn, vì trong phiên đã tăng 6% | Quên lúc giá quay về
+b | B | Nhỏ, vì phần tăng không giữ được tới lúc đóng cửa | Đi sáu bước, lùi gần đủ sáu bước
+c | C | Không đánh giá được, vì giá vẫn tăng | Vị trí đóng cửa là thước đo rất rõ
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm khi đo kết quả. {a}Hiểu nhầm thứ nhất: tăng mạnh là kết quả tốt, khỏi cần xem khối lượng. {b}Tách riêng một vế, là mất hết ý nghĩa của định luật. {c}Hiểu nhầm thứ hai: kết quả chỉ tính trong một phiên. {d}Sự tiếp diễn mới là thước đo quan trọng nhất. {e}Hiểu nhầm thứ ba: nỗ lực lớn, kết quả lớn thì mua ngay. {f}Hãy chờ xem mức giá mới có giữ được không.
+> nham
+a | b | Tăng mạnh thì khỏi xem khối lượng | Tách riêng một vế là mất ý nghĩa
+c | d | Kết quả chỉ tính trong một phiên | Sự tiếp diễn là thước đo quan trọng nhất
+e | f | Lớn và lớn thì mua ngay | Chờ xem mức giá mới có giữ được không
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, dòng thứ ba của tab 3 Quy luật chính là phép ghép này. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, {c}chọn tab 3 Quy luật. {d}Nếu dòng Nỗ lực, Kết quả ghi đồng thuận, thì hai vế tương xứng. {e}Nếu ghi phân kỳ, thì hai vế đang lệch nhau. {:nghiem_tuc}Khi thấy chữ phân kỳ, {f}bạn tự lấy phiếu chấm ra, và chấm lại vài phiên gần nhất.
+> app
+a | Phương pháp Wyckoff
+b | Mã bất kỳ
+c | Tab 3 Quy luật
+> hang
+> ghi d | Đồng thuận | dung
+d | • | Hai vế tương xứng
+> ghi e | Phân kỳ | canh | do
+e | • | Hai vế đang lệch nhau
+> /hang
+> cau f | Khi thấy chữ phân kỳ | Lấy phiếu chấm, chấm lại vài phiên gần nhất | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều để đo quãng đường. {a}Thứ nhất, kết quả là phản ứng của giá, đo bằng năm thước, không chỉ bằng phần trăm. {b}Thứ hai, luôn ghép nỗ lực với kết quả. Hai ô không tương xứng là hai ô đáng suy nghĩ. {c}Thứ ba, một phiên đẹp chưa đủ. Ý nghĩa của nó nằm ở những phiên sau.
+> cot
+a | do | Năm thước đo | Không chỉ là phần trăm tăng giảm
+b | so | Luôn ghép hai vế | Hai ô không tương xứng thì đáng suy nghĩ
+c | lich | Chờ sự tiếp diễn | Ý nghĩa nằm ở những phiên sau
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành dùng lại phiên bạn đã chọn hôm trước. {a}Lấy phiên nhiều nỗ lực nhất trong hai mươi phiên. {b}Chấm biên độ, và vị trí đóng cửa. {c}Xếp phiên đó vào một trong bốn ô. {d}Xem năm phiên sau: có đi tiếp không? {e}Bạn so lại với tab 3 Quy luật trên app. Bài sau, ta vào ô khó chịu nhất: {f}đẩy rất mạnh, mà xe không nhúc nhích, vì sao? {:vui}Hẹn gặp bạn ở bài 3.16.
+> viec Chấm một phiên thật
+a | Chọn phiên | Nhiều nỗ lực nhất trong 20 phiên
+b | Chấm | Biên độ, vị trí đóng cửa
+c | Xếp ô | Một trong bốn ô của bảng
+d | Năm phiên sau | Có đi tiếp không?
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, tab 3 Quy luật
+> ghi f | Bài sau · 3.16 | sach
+f | ? | Đẩy rất mạnh, xe không nhúc nhích?
+> luuy f

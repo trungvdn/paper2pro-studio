@@ -1,0 +1,182 @@
+@bai 3.14 | Nỗ lực là gì?
+@canh 0 | Con đường đẫm mồ hôi
+Sáng sớm, bạn thấy một người chạy qua, áo ướt đẫm mồ hôi. {a}Bạn biết chắc một điều: người này đã bỏ ra rất nhiều sức. {:hoai_nghi}Nhưng người đó chạy được mấy cây số? {b}Có thể là hai mươi. {c}Có thể là hai, vì con đường toàn dốc. {d}Và cũng có thể là không mét nào, vì họ vừa chạy tại chỗ trên máy. {:nghiem_tuc}{e}Mồ hôi cho biết sức đã bỏ ra. Nó không cho biết đã đi được bao xa.
+> cau a | Điều bạn biết chắc | Người này đã bỏ ra rất nhiều sức | den
+> the cot=3 cao=170
+b | tang | 20 cây số | Đường bằng, chạy đều
+c | nui | 2 cây số | Con đường toàn dốc | den
+d | lap | 0 mét | Chạy tại chỗ trên máy | do
+> cau e | Mồ hôi | Cho biết sức đã bỏ ra, không cho biết đã đi được bao xa | vang
+
+@canh 0 | Bài này học gì
+Chào mừng bạn tới phần bốn, định luật cuối cùng: nỗ lực và kết quả. {a}Hôm nay chỉ nói về vế đầu. Nỗ lực, tiếng Anh là Effort, đo bằng gì, và vì sao lại chọn thước đo đó. {b}Bạn sẽ biết cách nói một phiên là nhiều hay ít nỗ lực, mà không cần cảm tính. {c}Và bạn sẽ bỏ được câu: khối lượng càng lớn, xu hướng càng mạnh. {:than_thien}Phần này {d}có năm bài.
+> cot cao=310
+a | vol | Nỗ lực đo bằng gì | Và vì sao chọn thước đo đó
+b | tinh | Nhiều hay ít | Nói bằng con số, không cảm tính | den
+c | sai | Bỏ một câu quen | Khối lượng lớn thì xu hướng mạnh | do
+> dai d
+
+@canh 1 | Nỗ lực đo bằng khối lượng
+Muốn có kết quả lớn, thường phải bỏ ra một nỗ lực tương ứng. {a}Muốn chạy hết đường dài, phải tập nhiều tháng. {b}Muốn dựng một doanh nghiệp, phải dồn vào đó rất nhiều nguồn lực. {:hoai_nghi}Còn trên thị trường, nỗ lực là gì? {:nghiem_tuc}Wyckoff trả lời: {c}là khối lượng giao dịch, là Volume. {d}Khối lượng càng lớn, càng nhiều cổ phiếu đã đổi tay, tức là {e}thị trường đã bỏ ra nhiều sức hơn.
+> hang
+> ghi a | Chạy đường dài | co | den
+a | • | Tập nhiều tháng
+> ghi b | Dựng doanh nghiệp | nha | den
+b | • | Dồn rất nhiều nguồn lực
+> /hang
+> cau c co=42 | Trên thị trường, nỗ lực là | Khối lượng giao dịch, Volume
+> hang
+> cau d | Khối lượng càng lớn | Càng nhiều cổ phiếu đã đổi tay | den
+> cau e | Tức là | Thị trường đã bỏ ra nhiều sức hơn | vang
+> /hang
+
+@canh 1 | Vì sao chọn khối lượng
+{:hoai_nghi}Sao không chọn giá? Vì {a}giá chỉ là kết quả cuối cùng, là tỉ số khi trận đấu đã xong. {b}Khối lượng mới cho biết trận đấu căng thẳng tới mức nào. {:nghiem_tuc}Một phiên có khối lượng rất lớn cho ta biết ba điều. {c}Rất nhiều giao dịch đã diễn ra. {d}Rất nhiều ý kiến trái chiều, vì mỗi cổ phiếu khớp là có một người muốn mua, và một người muốn bán. {e}Và thường là có dòng tiền lớn tham gia.
+> hang
+> cau a | Giá | Tỉ số khi trận đấu đã xong | den
+> cau b | Khối lượng | Trận đấu căng thẳng tới mức nào
+> /hang
+> cot cao=290 so=khong
+c | lap | Nhiều giao dịch | Rất nhiều cổ phiếu đổi tay
+d | canh | Nhiều ý kiến trái chiều | Mỗi cổ phiếu khớp có một người mua, một người bán | den
+e | cap | Dòng tiền lớn | Thường có mặt trong những phiên này
+
+@canh 1 | Nhiều hay ít, so với ai
+Mười triệu cổ phiếu trong một phiên, là nhiều hay ít? {:hoai_nghi}Không trả lời được, vì thiếu một vế để so. {a}Với một mã thường khớp hai triệu, mười triệu là gấp năm lần, rất nhiều. {b}Với một mã thường khớp ba mươi triệu, thì chỉ bằng một phần ba, rất ít. {:nghiem_tuc}Vậy, luôn so với chính nó. {c}Lấy trung bình hai mươi phiên gần nhất làm mốc. {d}Trên hai lần là nỗ lực lớn. Dưới 0,7 lần là nỗ lực nhỏ. {:than_thien}Đây là ngưỡng để thực hành, bạn có thể chỉnh theo từng mã.
+> bang cot=300,1fr,1fr dem=20 co=30 Khớp 10 triệu cổ phiếu | Thường khớp | So với chính nó
+a | Mã thứ nhất | 2 triệu | +Gấp 5 lần: rất nhiều
+b | Mã thứ hai | 30 triệu | -Bằng một phần ba: rất ít
+> hang
+> cau c | Mốc so sánh | Trung bình 20 phiên gần nhất của chính nó | den
+> ghi d | Ngưỡng thực hành | do
+d | • | Nỗ lực lớn: trên 2 lần
+d | • | Nỗ lực nhỏ: dưới 0,7 lần
+> /hang
+
+@canh 1 | Nhìn trên biểu đồ
+Ta nhìn thử một cổ phiếu mô phỏng. {a}Phần lớn các phiên, cột khối lượng cao ngang nhau, đó là nhịp thở bình thường. {b}Phiên này thấp, chỉ bằng nửa trung bình. {c}Phiên này gấp ba. {d}Và phiên này cũng gấp ba. {:nghiem_tuc}Bạn để ý, ta mới nhìn {e}phần dưới của biểu đồ thôi. Chưa nói gì về giá. {:than_thien}Đọc nỗ lực là đọc riêng phần dưới trước, để giá không kéo mắt mình đi.
+> nen noLuc hien=t1
+b | chay | p1 | 0.5
+b | sang | p1
+b | nhan | p1 | vol | 0,5 lần | den | -40
+c | chay | p2 | 0.8
+c | sang | p2
+c | nhan | p2 | vol | 3 lần | xanh | 4
+d | chay | p3 | 0.8
+d | sang | p3
+d | nhan | p3 | vol | 3 lần | xanh | 14
+||
+> ghi a | Nhịp thở bình thường | nhip | den
+a | • | Các cột cao ngang nhau
+> ghi b | Ba phiên khác thường | vol
+b | • | Một phiên bằng nửa trung bình
+c | • | Một phiên gấp ba
+d | • | Thêm một phiên gấp ba
+> cau e | Mẹo đọc | Nhìn riêng phần dưới trước, để giá không kéo mắt mình đi | vang
+
+@canh 1 | Nỗ lực chưa phải là sức mạnh
+Bây giờ tới sai lầm phổ biến nhất. {a}Khối lượng càng lớn, thì xu hướng càng mạnh. {:nghiem_tuc}Không đúng. {b}Khối lượng lớn chỉ cho biết, thị trường đã tiêu tốn nhiều sức. {c}Nó chưa cho biết sức ấy thuộc về bên nào, {d}và đã đẩy được giá đi bao xa. {:than_thien}Hai đội kéo co rất khỏe, kéo nhau tới kiệt sức. {e}Sợi dây có thể vẫn nằm nguyên một chỗ.
+> cau a | Câu quen thuộc | Khối lượng càng lớn, xu hướng càng mạnh | do
+> hang
+> ghi b | Khối lượng cho biết | dung
+b | ✓ | Thị trường đã tiêu tốn bao nhiêu sức
+> ghi c | Chưa cho biết | hoi | do
+c | ? | Sức ấy thuộc về bên nào
+d | ? | Đã đẩy được giá đi bao xa
+> /hang
+> cau e | Hai đội kéo co cùng khỏe | Kiệt sức cả hai, mà sợi dây vẫn nằm nguyên một chỗ | vang
+
+@canh 1 | Những phiên lớn không nói lên gì
+Có những ngày khối lượng lớn, vì lý do rất kỹ thuật. {a}Ngày các quỹ chỉ số cơ cấu lại danh mục. {b}Ngày đáo hạn hợp đồng phái sinh. {c}Hay một giao dịch thỏa thuận lớn giữa hai cổ đông. {:nghiem_tuc}Những phiên đó nỗ lực có thật, {d}nhưng nó không phải cuộc tranh giành giữa cung và cầu. {:than_thien}Vậy nên, trước khi phân tích một cột khối lượng khổng lồ, {e}hãy xem lịch: hôm đó có sự kiện gì không?
+> the cot=3 cao=175
+a | banh | Quỹ chỉ số cơ cấu | Mua bán theo luật của quỹ | den
+b | lich | Đáo hạn phái sinh | Đóng vị thế theo lịch | den
+c | nhom | Thỏa thuận lớn | Hai cổ đông trao tay | den
+> hang
+> cau d | Nỗ lực có thật | Nhưng không phải cuộc tranh giành giữa cung và cầu | do
+> cau e | Việc cần làm trước | Xem lịch: hôm đó có sự kiện gì không? | vang
+> /hang
+
+@canh 2 | Xếp hạng nỗ lực
+Bây giờ bạn làm thử nhé. Có bốn phiên, của bốn cổ phiếu khác nhau. {a}Phiên thứ nhất khớp 40 triệu, trung bình 38 triệu. {b}Phiên thứ hai khớp 900 nghìn, trung bình 300 nghìn. {c}Phiên thứ ba khớp 12 triệu, trung bình 20 triệu. {d}Phiên thứ tư khớp 5 triệu, trung bình 2 triệu. {:hoai_nghi}{e}Phiên nào có nỗ lực lớn nhất? Bạn hãy xếp hạng, từ lớn tới nhỏ.
+> bang cot=260,1fr,1fr dem=22 co=30 Phiên | Khớp trong phiên | Trung bình 20 phiên
+a | Thứ nhất | 40 triệu | 38 triệu
+b | Thứ hai | 900 nghìn | 300 nghìn
+c | Thứ ba | 12 triệu | 20 triệu
+d | Thứ tư | 5 triệu | 2 triệu
+> nghi e | Xếp hạng nỗ lực, từ lớn tới nhỏ
+
+@canh 2 | Nhỏ mà lại lớn nhất
+Ta chia từng cặp. {a}Phiên thứ hai gấp ba lần. {b}Phiên thứ tư gấp hai lần rưỡi. {c}Phiên thứ nhất khoảng 1,05 lần, tức là bình thường. {d}Phiên thứ ba chỉ 0,6 lần, là ít. {:bat_ngo}Phiên có nhiều cổ phiếu nhất, lại chỉ đứng thứ ba. {:nghiem_tuc}Còn phiên chỉ có 900 nghìn cổ phiếu, lại đứng đầu. {e}Nỗ lực là một con số so sánh, không phải một con số tuyệt đối.
+> thanh nhan=230 cao=58 Khối lượng so với trung bình | 3.4 | a | Đơn vị: số lần
+a | Thứ hai | 3 | 3 lần
+b | Thứ tư | 2.5 | 2,5 lần
+c | Thứ nhất | 1.05 | 1,05 lần | den
+d | Thứ ba | 0.6 | 0,6 lần | do
+> cau e | Ghi nhớ | Nỗ lực là con số so sánh, không phải con số tuyệt đối | vang
+
+@canh 2 | Ghi nỗ lực vào nhật ký
+Vậy, khi ghi nhật ký, đừng viết khối lượng lớn. {a}Hãy viết: khối lượng gấp ba trung bình hai mươi phiên. {b}Rồi thêm một dòng: ngày này có sự kiện gì không? {c}Và dừng ở đó. {:hoai_nghi}Không viết thêm là mua hay bán à? {:nghiem_tuc}Chưa. {d}Vì mới có một nửa câu chuyện, nửa còn lại là phản ứng của giá. {:than_thien}Viết đúng một nửa, {e}còn tốt hơn là đoán vội cả hai.
+> buoc co=31 cach=14
+a | viet | Khối lượng gấp mấy lần? | So với trung bình 20 phiên
+b | lich | Có sự kiện gì không? | Cơ cấu quỹ, đáo hạn, thỏa thuận
+c | cho | Dừng ở đó | Chưa viết mua hay bán | do
+||
+> cau d | Vì sao dừng | Mới có một nửa câu chuyện, nửa còn lại là phản ứng của giá | den
+> cau e | Nhớ nhé | Viết đúng một nửa, tốt hơn đoán vội cả hai | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh về nỗ lực đây. Một phiên có khối lượng gấp ba trung bình. Ta biết chắc điều gì? {a}A, bên mua đang thắng. {b}B, xu hướng hiện tại sẽ mạnh lên. {c}C, rất nhiều cổ phiếu đã đổi tay, so với bình thường. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Khối lượng gấp ba trung bình. Ta biết chắc điều gì? | C
+a | A | Bên mua đang thắng
+b | B | Xu hướng hiện tại sẽ mạnh lên
+c | C | Rất nhiều cổ phiếu đã đổi tay, so với bình thường
+
+@canh 3 | Đáp án câu hỏi nhanh
+Điều duy nhất biết chắc {r}là C. {c}Nó là một phép đếm, không phải một lời giải thích. {a}Đáp án A thì chưa thể nói, vì mỗi cổ phiếu khớp đều có một người mua và một người bán. {b}Đáp án B là câu quen thuộc mà ta vừa bỏ đi. {:nghiem_tuc}Muốn đi từ C tới A hay B, phải nhìn thêm giá. {:than_thien}Đó là việc của bài sau.
+> dap Khối lượng gấp ba trung bình. Ta biết chắc điều gì? | C | r
+a | A | Bên mua đang thắng | Mỗi cổ phiếu khớp có cả người mua lẫn người bán
+b | B | Xu hướng hiện tại sẽ mạnh lên | Câu quen thuộc, và sai
+c | C | Rất nhiều cổ phiếu đã đổi tay, so với bình thường | Một phép đếm, không phải lời giải thích
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm quanh chữ nỗ lực. {a}Hiểu nhầm thứ nhất: cột khối lượng xanh là lực mua, cột đỏ là lực bán. {b}Màu chỉ cho biết giá phiên đó tăng hay giảm. Cổ phiếu nào khớp cũng có đủ hai bên. {c}Hiểu nhầm thứ hai: khối lượng nhỏ là không đáng xem. {d}Bài 3.17 sẽ cho bạn thấy, có khi nó rất đáng xem. {e}Hiểu nhầm thứ ba: so khối lượng giữa hai mã khác nhau. {f}Chỉ nên so một mã với chính nó.
+> nham
+a | b | Cột xanh là mua, cột đỏ là bán | Màu chỉ cho biết giá phiên đó tăng hay giảm
+c | d | Khối lượng nhỏ thì không đáng xem | Có khi rất đáng xem, bài 3.17 sẽ nói
+e | f | So khối lượng giữa hai mã khác nhau | Chỉ so một mã với chính nó
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn có hai cách nhìn nỗ lực. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, {c}bật lớp Khối lượng. {d}Cách thứ nhất, so từng cột với các cột xung quanh. {e}Cách thứ hai, bật lớp VSA, tìm chấm Khối lượng đột biến. {:nghiem_tuc}Chấm đó chỉ báo cho bạn biết: phiên này nhiều nỗ lực. {:than_thien}Còn nó có ý nghĩa gì, thì vẫn là việc của bạn.
+> app
+a | Phương pháp Wyckoff
+b | Mã bất kỳ
+c | Lớp Khối lượng
+> hang
+> ghi d | Cách thứ nhất | mat | den
+d | • | So từng cột với các cột xung quanh
+> ghi e | Cách thứ hai | soi
+e | • | Lớp VSA, chấm Khối lượng đột biến
+e | • | Báo: phiên này nhiều nỗ lực
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều mở đầu định luật thứ ba. {a}Thứ nhất, nỗ lực đo bằng khối lượng, tức là số cổ phiếu đã đổi tay. {b}Thứ hai, nhiều hay ít, phải so với trung bình của chính mã đó. {c}Thứ ba, nỗ lực lớn chưa phải là sức mạnh. Nó mới chỉ là mồ hôi, chưa phải quãng đường.
+> cot
+a | vol | Nỗ lực là khối lượng | Số cổ phiếu đã đổi tay
+b | can | So với chính nó | Trung bình 20 phiên gần nhất
+c | nuoc | Chưa phải sức mạnh | Mồ hôi, chưa phải quãng đường
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành hôm nay chỉ làm với phần dưới của biểu đồ. {a}Chọn một mã, xem hai mươi phiên gần nhất. {b}Tìm phiên nhiều nỗ lực nhất, ghi gấp mấy lần trung bình. {c}Tìm phiên ít nỗ lực nhất, cũng ghi như vậy. {d}Xem lịch, hai ngày đó có sự kiện gì. {e}Lớp Khối lượng có sẵn trên app. Bài sau, ta nhìn lên phần trên, và hỏi: {f}bỏ ra từng ấy sức, giá đi được bao xa? {:vui}Hẹn gặp bạn ở bài 3.15.
+> viec Chỉ nhìn phần dưới
+a | Chọn một mã | Xem 20 phiên gần nhất
+b | Nhiều nỗ lực nhất | Gấp mấy lần trung bình?
+c | Ít nỗ lực nhất | Bằng mấy phần trung bình?
+d | Xem lịch | Hai ngày đó có sự kiện gì?
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, lớp Khối lượng
+> ghi f | Bài sau · 3.15 | sach
+f | ? | Bỏ ra từng ấy sức, giá đi được bao xa?
+> luuy f

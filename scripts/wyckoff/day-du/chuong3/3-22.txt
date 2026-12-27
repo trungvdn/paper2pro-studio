@@ -1,0 +1,184 @@
+@bai 3.22 | Tổng kết chương ba
+@canh 0 | Nghe một bản nhạc quen
+Lần đầu nghe một bản nhạc, bạn chỉ nghe thấy giai điệu. {a}Rồi bạn học đàn vài tháng. {b}Nghe lại bản nhạc ấy, {:bat_ngo}bạn bỗng nghe ra tiếng trống giữ nhịp, tiếng đàn trầm ở phía dưới, và cả những chỗ lặng. {:nghiem_tuc}Bản nhạc không đổi. {c}Người nghe đã đổi. {:than_thien}Hôm nay, bạn hãy mở lại một biểu đồ của ngày đầu tiên. {d}Bạn sẽ thấy nhiều hơn những cây nến.
+> hang
+> ghi a | Lần đầu nghe | nguoi | den
+a | • | Chỉ nghe thấy giai điệu
+> ghi b | Sau vài tháng học đàn | xua
+b | • | Tiếng trống giữ nhịp
+b | • | Tiếng đàn trầm ở phía dưới
+b | • | Cả những chỗ lặng
+> /hang
+> hang
+> cau c | Bản nhạc không đổi | Người nghe đã đổi | den
+> cau d | Biểu đồ cũng vậy | Bạn sẽ thấy nhiều hơn những cây nến | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Đây là bài cuối của chương ba. {a}Ta gom hai mươi hai bài về lại ba câu hỏi. {b}Ta làm một bài tập tổng hợp, dùng đủ cả ba định luật cho một phiên giảm mạnh. {c}Và ta nhìn sang chương bốn, nơi những định luật này bắt đầu chuyển động theo chu kỳ. {:than_thien}{d}Bài này dành để ôn, bạn cứ nghe thật thong thả.
+> cot cao=310
+a | sach | Ba câu hỏi | Gom lại từ 22 bài
+b | viet | Một bài tập tổng hợp | Phiên giảm mạnh, đủ ba định luật | den
+c | vong | Nhìn sang chương bốn | Chu kỳ thị trường
+> dai d
+
+@canh 1 | Ba nguyên lý, không phải ba chỉ báo
+Trước hết, nhắc lại điều quan trọng nhất. {a}Ba định luật không phải ba quy tắc giao dịch. {b}Cũng không phải ba chỉ báo kỹ thuật. {:nghiem_tuc}{c}Chúng là ba nguyên lý, giúp giải thích cách thị trường vận động. {:hoai_nghi}Khác nhau ở đâu? {d}Chỉ báo cho bạn một tín hiệu. {e}Nguyên lý cho bạn một câu hỏi tốt. {:than_thien}Tín hiệu thì có lúc sai. Còn câu hỏi tốt, thì dùng được cả đời.
+> hang
+> ghi a | Không phải là | sai | do
+a | ✕ | Ba quy tắc giao dịch
+b | ✕ | Ba chỉ báo kỹ thuật
+> cau c | Mà là | Ba nguyên lý, giải thích cách thị trường vận động
+> /hang
+> hang
+> cau d | Chỉ báo | Cho bạn một tín hiệu, có lúc sai | den
+> cau e | Nguyên lý | Cho bạn một câu hỏi tốt, dùng được cả đời | vang
+> /hang
+
+@canh 1 | Định luật một, trong bốn dòng
+Định luật thứ nhất, cung và cầu. {a}Giá là kết quả, cung cầu là nguyên nhân. {b}Giá chỉ đổi khi một bên thật sự mạnh hơn bên kia. {c}Bán nhiều mà giá không giảm, là có người đang hấp thụ. {d}Mỗi ngày, trả lời năm câu hỏi trước khi kết luận. {:nghiem_tuc}Câu hỏi của định luật này là: {e}ai đang kiểm soát thị trường?
+> buoc co=31 cach=12
+a | tien | Giá là kết quả | Cung cầu là nguyên nhân
+b | can | Phải có bên mạnh hơn | Thì giá mới đổi
+c | nuoc | Bán nhiều mà không giảm | Có người đang hấp thụ
+d | hoi | Năm câu hỏi mỗi ngày | Trước khi kết luận
+||
+> cau e co=40 | Định luật một hỏi | Ai đang kiểm soát thị trường? | vang
+
+@canh 1 | Định luật hai, trong bốn dòng
+Định luật thứ hai, nguyên nhân và kết quả. {a}Xu hướng lớn cần một sự chuẩn bị lớn. {b}Đo bằng lượng hàng đã đổi chủ, không đo bằng số tháng. {c}Lúc mọi người nhìn thấy kết quả, thì phần lớn nguyên nhân đã xong. {d}Và luôn có ngoại lệ, mà ngoại lệ hay gặp nhất là ta đọc sai. {:nghiem_tuc}Câu hỏi của nó là: {e}vì sao xu hướng này có thể tiếp tục, hoặc kết thúc?
+> buoc co=31 cach=12
+a | mam | Chuẩn bị lớn | Thì xu hướng mới có thể lớn
+b | kho | Đo bằng hàng đã đổi chủ | Không đo bằng số tháng
+c | gio | Thấy kết quả | Thì phần lớn nguyên nhân đã xong
+d | rui | Luôn có ngoại lệ | Hay gặp nhất: ta đọc sai | do
+||
+> cau e co=36 | Định luật hai hỏi | Vì sao xu hướng này có thể tiếp tục, hoặc kết thúc? | vang
+
+@canh 1 | Định luật ba, trong bốn dòng
+Định luật thứ ba, nỗ lực và kết quả. {a}Nỗ lực là khối lượng, kết quả là phản ứng của giá. {b}Nỗ lực lớn, kết quả nhỏ: có lực cản ở phía bên kia. {c}Nỗ lực nhỏ, kết quả lớn: có một phía đang vắng người. {d}Lệch nhau là chuông báo, không phải lệnh mua bán. {:nghiem_tuc}Câu hỏi của nó là: {e}có điều gì bất thường, khiến ta phải xem lại giả thuyết không?
+> buoc co=31 cach=12
+a | vol | Khối lượng và phản ứng của giá | Luôn ghép hai vế
+b | nui | Nỗ lực lớn, kết quả nhỏ | Có lực cản ở phía bên kia
+c | nguoi | Nỗ lực nhỏ, kết quả lớn | Có một phía đang vắng người
+d | canh | Lệch nhau là chuông báo | Không phải lệnh mua bán | do
+||
+> cau e co=36 | Định luật ba hỏi | Có điều gì bất thường, khiến ta phải xem lại giả thuyết? | vang
+
+@canh 1 | Bạn đã nhìn thấy những gì
+{:hoai_nghi}Học xong ba định luật, bạn nhìn biểu đồ khác đi chỗ nào? {a}Bạn thấy dòng tiền, thay vì chỉ thấy cây nến. {b}Bạn thấy hành vi của tổ chức. {c}Bạn thấy hàng được hấp thụ, {d}và hàng được phân phối. {e}Bạn thấy cung cầu đang đổi. {f}Và bạn nghe được chuông, trước khi xu hướng đổi chiều. {:nghiem_tuc}Tài liệu gốc coi đó là mục tiêu lớn nhất của cả chương.
+> the cot=3 cao=150
+a | tien | Dòng tiền
+b | nha | Hành vi của tổ chức
+c | nuoc | Hàng được hấp thụ
+d | kho | Hàng được phân phối | | do
+e | can | Cung cầu đang đổi
+f | canh | Chuông báo sớm | | do
+> luuy f
+
+@canh 1 | Từ bằng chứng tới tỷ lệ vốn
+Ba định luật còn là nền của một chuỗi suy luận, mà bạn sẽ dùng suốt khóa học. {a}Bằng chứng, {b}rồi giả thuyết, {c}rồi mức tin cậy, {d}rồi tỷ lệ vốn. {:nghiem_tuc}Mục tiêu cuối cùng không phải là dự đoán giá. {e}Mục tiêu là quyết định tốt hơn. {:hoai_nghi}Quyết định tốt mà vẫn lỗ thì sao? {:than_thien}Vẫn có thể xảy ra. {f}Nhưng làm một trăm lần, thì quyết định tốt sẽ khác với may mắn.
+> chuoi
+a | Bằng chứng
+b | Giả thuyết
+c | Mức tin cậy
+d | Tỷ lệ vốn
+> hang
+> cau e | Mục tiêu cuối cùng | Không phải dự đoán giá, mà là quyết định tốt hơn
+> cau f | Quyết định tốt vẫn có lúc lỗ | Nhưng làm một trăm lần, nó sẽ khác với may mắn | vang
+> /hang
+
+@canh 2 | Bài tập tổng hợp
+Bài tập cuối chương. {a}Cổ phiếu mô phỏng này đi ngang 40 đến 44 gần bốn tháng, {b}vượt lên, tới 52. {c}Hôm nay, giảm gần sáu phần trăm, về 49, khối lượng gần gấp ba. {:lo_lang}Một phiên giảm đáng sợ. {:nghiem_tuc}{d}Đừng chỉ hỏi: cung có đang thắng không. {:hoai_nghi}Hãy hỏi đủ năm câu, và viết xuống. Mời bạn dừng video.
+> nen giamLon hien=het
+a | vung | 40 | 44
+b | chay | truoc | 1.2
+c | chay | phien | 0.7
+c | sang | phien
+c | nhan | phien-9 | 47.4 | giảm gần 6% | do
+c | nhan | phien-10 | vol | gần gấp 3 | den
+||
+> ghi c | Năm câu cần hỏi | hoi
+c | 1 | Cung có đang thắng không?
+c | 2 | Nền trước đó đã đủ lớn chưa?
+c | 3 | Nỗ lực có tương xứng kết quả?
+c | 4 | Các mức tin cậy đổi thế nào?
+c | 5 | Tỷ lệ vốn có cần điều chỉnh?
+> nghi d | Trả lời đủ năm câu
+
+@canh 2 | Năm câu trả lời
+Câu một: {a}hôm nay bên bán thắng, rõ ràng. Câu hai: {b}nền gần bốn tháng, giá mới đi được một đoạn, nguyên nhân có thể chưa dùng hết. Câu ba: {c}khối lượng gần gấp ba, giá giảm gần sáu phần trăm, tương xứng, chưa có gì lạ. Câu bốn: {d}kịch bản tăng, từ 65 xuống 50. Câu năm: {e}giữ, chưa mua thêm, mức vô hiệu ở dưới 48. {:nghiem_tuc}Đó là một câu trả lời, không phải câu trả lời duy nhất.
+> bang cot=430,1fr dem=20 co=29 Câu hỏi | Trả lời trong ngày
+a | Cung có đang thắng không? | -Hôm nay thì có, rõ ràng
+b | Nền đã đủ lớn chưa? | +Gần bốn tháng, có thể chưa dùng hết
+c | Nỗ lực và kết quả? | ~Tương xứng, chưa có gì lạ
+d | Các mức tin cậy? | Kịch bản tăng: từ 65% xuống 50%
+e | Tỷ lệ vốn? | *Giữ, chưa mua thêm, vô hiệu dưới 48
+> luuy e
+
+@canh 2 | Và rồi, những phiên sau
+Ba phiên tiếp theo, {a}giá không xuống dưới mức thấp nhất của phiên đó, khối lượng nhỏ hẳn. {b}Bên bán không đi tiếp được. {:nghiem_tuc}Ta nâng kịch bản tăng lên lại 60. {c}Rồi giá dần lấy lại, lên trên 53. {:hoai_nghi}Nếu nó thủng 48 thì sao? {d}Thì ta thoát, và cũng là một quyết định tốt. {:than_thien}{e}Kết quả khác nhau, còn quy trình thì giống nhau. Đó chính là điều cả chương muốn nói.
+> nen giamLon hien=phien tu=50
+- | muc | 48 | vô hiệu dưới 48 | do | duoi | 120
+a | chay | sau | 1
+a | nhan | sau+3 | vol | nhỏ hẳn | den | 16
+c | chay | cuoi | 1.2
+c | nhan | cuoi-7 | 54.3 | trên 53 | xanh
+||
+> ghi a | Ba phiên tiếp theo | dung
+a | • | Giữ được đáy của phiên giảm
+b | • | Bên bán không đi tiếp được
+> cau d | Nếu thủng 48 | Ta thoát, và cũng là một quyết định tốt | den
+> cau e | Điều cả chương muốn nói | Kết quả khác nhau, quy trình thì giống nhau | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh cuối cùng của chương ba. Giá trị lớn nhất của ba định luật là gì? {a}A, giúp dự đoán chính xác đỉnh và đáy. {b}B, cho ba tín hiệu mua bán độc lập. {c}C, giúp đặt đúng câu hỏi, và cập nhật quyết định khi có bằng chứng mới. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Giá trị lớn nhất của ba định luật là gì? | C
+a | A | Giúp dự đoán chính xác đỉnh và đáy
+b | B | Cho ba tín hiệu mua bán độc lập
+c | C | Giúp đặt đúng câu hỏi, cập nhật khi có bằng chứng mới
+
+@canh 3 | Đáp án câu hỏi nhanh
+Giá trị lớn nhất {r}là C. {c}Đó là một cách suy nghĩ, dùng được khi mọi thứ còn chưa chắc chắn. {a}Đáp án A là lời hứa mà không phương pháp nào giữ được. {b}Đáp án B quên bài 3.19, ba định luật không đứng riêng. {:vui}Nếu bạn chọn C ngay từ đầu, thì chương này đã làm xong việc của nó.
+> dap Giá trị lớn nhất của ba định luật là gì? | C | r
+a | A | Giúp dự đoán chính xác đỉnh và đáy | Không phương pháp nào giữ được lời hứa này
+b | B | Cho ba tín hiệu mua bán độc lập | Ba định luật không đứng riêng
+c | C | Giúp đặt đúng câu hỏi, cập nhật khi có bằng chứng mới | Một cách suy nghĩ khi chưa chắc chắn
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm hay mang theo khi rời chương này. {a}Hiểu nhầm thứ nhất: học xong định luật là đọc được mọi biểu đồ. {b}Có những biểu đồ không đủ bằng chứng, và chưa rõ là câu trả lời đúng. {c}Hiểu nhầm thứ hai: phải nhớ hết hai mươi hai bài. {d}Nhớ ba câu hỏi, còn lại mở sổ ra xem. {e}Hiểu nhầm thứ ba: giờ thì đã đủ để vào tiền lớn. {f}Hãy thử trên tài khoản giả lập, cho tới khi quy trình thành thói quen.
+> nham
+a | b | Học xong là đọc được mọi biểu đồ | Chưa rõ cũng là câu trả lời đúng
+c | d | Phải nhớ hết 22 bài | Nhớ ba câu hỏi, còn lại mở sổ
+e | f | Đã đủ để vào tiền lớn | Tập trên tài khoản giả lập trước
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn hãy làm một bài ôn thật ngắn. {a}Mở trang Khóa học, xem lại bài nào bạn còn thấy mơ hồ. {b}Mở trang Phương pháp Wyckoff, đọc tab 3 Quy luật cho ba mã bạn đang theo dõi. {c}Với mỗi mã, tự trả lời ba câu hỏi trước, rồi mới đọc. {d}Ghi lại chỗ khác nhau. {:nghiem_tuc}{e}Chỗ khác nhau đó, là bài học tiếp theo của riêng bạn.
+> buoc co=32
+a | sach | Trang Khóa học | Xem lại bài còn thấy mơ hồ
+b | nen | Trang Phương pháp Wyckoff | Tab 3 Quy luật, cho ba mã
+c | viet | Tự trả lời ba câu hỏi trước | Rồi mới đọc
+d | soi | Ghi lại chỗ khác nhau | Giữa bạn và hệ thống
+||
+> cau e | Chỗ khác nhau đó | Là bài học tiếp theo của riêng bạn | vang
+
+@canh 5 | Ba điều cần nhớ
+Nếu chỉ mang theo ba điều từ chương ba, hãy mang theo ba câu hỏi. {a}Một, ai đang kiểm soát thị trường? {b}Hai, vì sao xu hướng này có thể tiếp tục, hoặc kết thúc? {c}Ba, có gì lạ, khiến mình phải xem lại không?
+> cot
+a | can | Ai? | Đang kiểm soát thị trường
+b | mam | Vì sao? | Xu hướng có thể tiếp tục, hoặc kết thúc
+c | canh | Có gì lạ? | Khiến mình phải xem lại giả thuyết
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành cuối chương. {a}Mở lại trang nhật ký đầu tiên của bạn, ở chương một. {b}Viết lại phần phân tích đó, với ba câu hỏi hôm nay. {c}So hai bản, tìm ba chỗ bạn đã khác. {d}Giữ cả hai bản lại. {e}Bài tập và biểu đồ vẫn có trên app. Chương bốn, ta học chu kỳ thị trường: {f}bốn giai đoạn nối nhau thế nào, và mình đang đứng ở đâu? {:vui}Cảm ơn bạn đã đi hết chương ba. Hẹn gặp bạn ở chương bốn.
+> viec Viết lại trang đầu tiên
+a | Mở lại | Trang nhật ký đầu tiên, chương một
+b | Viết lại | Với ba câu hỏi hôm nay
+c | So hai bản | Tìm ba chỗ bạn đã khác
+d | Giữ cả hai | Để sau này đọc lại
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Trang Khóa học và Phương pháp Wyckoff
+> ghi f | Chương bốn | vong
+f | ? | Bốn giai đoạn nối nhau thế nào?
+> luuy f

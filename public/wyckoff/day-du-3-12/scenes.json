@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-12",
+ "title": "Vì sao phân phối càng lâu thì giảm càng mạnh?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Bữa tiệc và những người ra về",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Lật ngược bài trước",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Vì sao phải bán từ từ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Hàng sang tay ai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Người đỡ đã rời đi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Khoảng trống của cầu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Giá phải đi tìm người mua mới",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Phân biệt hai vùng đi ngang",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Nghiêng về phân phối, và còn chừa chỗ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Nếu bạn là khách của bữa tiệc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+@bai 3.4 | Bản chất của cung và cầu
+@canh 0 | Hai xe dưa hấu ở chợ
+Sáu giờ sáng, hai xe dưa hấu cùng đổ xuống hai khu chợ, mỗi xe năm tấn. {a}Ở chợ thứ nhất, các quán ăn đã chờ sẵn, một tiếng sau hết sạch, giá không đổi. {b}Ở chợ thứ hai, chỉ có vài người hỏi mua, tới trưa người bán phải hạ giá một nửa. {:hoai_nghi}Cùng năm tấn dưa. {c}Vậy điều gì làm giá rơi? {:nghiem_tuc}Không phải số dưa, {d}mà là chợ có đủ sức mua hết hay không. Giữ hình ảnh này lại, vì cả bài hôm nay nằm trong đó.
+> bang cot=320,1fr,1fr dem=26 co=34 Năm tấn dưa | Ai chờ mua | Giá
+a | Chợ thứ nhất | Các quán ăn chờ sẵn | +Không đổi
+b | Chợ thứ hai | Vài người hỏi mua | -Hạ một nửa
+> hang
+> cau c | Cùng năm tấn | Vậy điều gì làm giá rơi? | den
+> cau d | Câu trả lời | Chợ có đủ sức mua hết hay không | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Ta mở phần hai: định luật cung và cầu. Nhiều người cho rằng, nếu chỉ được giữ một định luật, Wyckoff sẽ giữ luật này. {a}Bạn sẽ hiểu cung là gì, và vì sao nó không phải số cổ phiếu đang chào bán. {b}Bạn sẽ hiểu cầu là gì, qua chữ hấp thụ. {c}Và bạn sẽ thấy giá sinh ra từ đâu, khi hai bên lệch nhau. {:than_thien}Phần hai {d}có năm bài, và bài này là nền của cả năm.
+> cot cao=310
+a | kho | Cung là gì | Không phải số cổ phiếu chào bán
+b | nuoc | Cầu là gì | Nằm ở chữ hấp thụ
+c | can | Giá từ đâu ra | Khi hai bên lệch nhau
+> dai d
+
+@canh 1 | Câu đúng nhưng chưa đủ
+Sách kinh tế nào cũng có câu này. {a}Cầu lớn hơn cung thì giá tăng, cung lớn hơn cầu thì giá giảm. {:nghiem_tuc}Câu đó đúng. Nhưng thử đem ra dùng xem. {b}Giá đã tăng rồi, bạn mới biết cầu lớn hơn, thì muộn mất. {:hoai_nghi}Câu hỏi có ích hơn là: {c}điều gì đang làm cầu mạnh lên, {d}hay điều gì đang làm cung yếu đi? {:than_thien}Wyckoff không nghiên cứu giá. Ông nghiên cứu {e}sự thay đổi của cán cân, còn giá chỉ là kết quả cuối cùng.
+> hang
+> cau a | Câu trong sách | Cầu lớn hơn cung thì giá tăng, và ngược lại | den
+> cau b | Chưa đủ, vì | Giá tăng rồi mới biết thì đã muộn | do
+> /hang
+> hang
+> ghi c | Câu hỏi có ích hơn | hoi
+c | ? | Điều gì đang làm cầu mạnh lên?
+d | ? | Điều gì đang làm cung yếu đi?
+> cau e | Wyckoff nghiên cứu | Sự thay đổi của cán cân, còn giá là kết quả cuối cùng | vang
+> /hang
+
+@canh 1 | Cung là áp lực bán
+Vậy cung, tiếng Anh là Supply, là gì? {a}Không đơn giản là số cổ phiếu đang chào bán. {b}Cung là áp lực bán thật sự, có khả năng làm giá giảm. {:nghiem_tuc}Hãy nghĩ thế này: {c}một người bán một triệu cổ phiếu, và có một quỹ mua hết ngay trong buổi sáng. Giá gần như không đổi. {d}Lượng bán thì có, nhưng nó không còn sức chi phối thị trường. {:than_thien}Giống như xe dưa ở chợ thứ nhất, {e}đổ xuống bao nhiêu cũng có người chờ.
+> hang
+> cau a | Cung không phải | Số cổ phiếu đang chào bán | do
+> cau b | Cung là | Áp lực bán thật sự, có khả năng làm giá giảm
+> /hang
+> chuoi
+c | Bán một triệu cổ phiếu
+c | Một quỹ mua hết
+c | Giá gần như không đổi
+> hang
+> cau d | Đọc là | Lượng bán có, nhưng không còn sức chi phối | den
+> cau e | Như chợ thứ nhất | Đổ xuống bao nhiêu cũng có người chờ | vang
+> /hang
+
+@canh 1 | Cầu là khả năng hấp thụ
+Cầu, tiếng Anh là Demand, cũng không phải số lệnh mua. {a}Cầu là khả năng mua hết lượng bán ra, mà giá không yếu đi. {b}Chữ chuyên môn gọi là hấp thụ. {c}Bạn hãy nghĩ tới miếng bọt biển. Đổ một cốc nước vào miếng bọt khô, nước biến mất. {d}Đổ vào miếng đã sũng, nước tràn ra bàn ngay. {:nghiem_tuc}Lượng nước như nhau, {e}khác nhau ở sức chứa còn lại.
+> hang
+> cau a | Cầu là | Khả năng mua hết lượng bán ra, mà giá không yếu đi
+> cau b | Chữ chuyên môn | Hấp thụ | den
+> /hang
+> binh cao=190
+c | 25 | Miếng bọt khô | Đổ một cốc, nước biến mất
+d | 96 | Miếng bọt đã sũng | Đổ một cốc, nước tràn ra bàn | do
+> cau e | Lượng nước như nhau | Khác nhau ở sức chứa còn lại | vang
+
+@canh 1 | Cầu mạnh, cầu yếu trông ra sao
+Vậy nhìn vào đâu để biết sức hấp thụ? Nhìn phản ứng của giá, mỗi khi có người bán. {a}Nếu mỗi lần bị bán, giá nhanh chóng hồi lại, thì cầu đang mạnh. {b}Nếu chỉ một lượng bán nhỏ cũng làm giá rơi sâu, thì cầu đang yếu. {:hoai_nghi}Người quản lý quỹ không hỏi có bao nhiêu người đặt mua. {c}Họ hỏi: thị trường có đủ sức nuốt lượng bán hôm nay không? {:than_thien}Cùng một câu hỏi với {d}người chở dưa.
+> phac cao=400
+a | Cầu mạnh | Bị bán, giá hồi lại nhanh | Người mua chờ sẵn | xanh | spring
+b | Cầu yếu | Bán ít mà giá rơi sâu | Không có ai đỡ | do | giam
+> hang
+> cau c | Câu hỏi của người quản lý quỹ | Thị trường có đủ sức nuốt lượng bán hôm nay không?
+> cau d | Nói cách khác | Chợ này có mua hết năm tấn dưa không? | vang
+> /hang
+
+@canh 1 | Khi hai bên cân nhau
+Ghép hai định nghĩa lại, ta hiểu giá sinh ra từ đâu. {a}Khi mua và bán được hấp thụ đều đặn, giá đi trong một khoảng hẹp. {b}Khi cầu vượt quá lượng hàng bên bán chịu đưa ra, giá phải tăng, để tìm thêm người bán. {c}Khi cung vượt quá sức hấp thụ của bên mua, giá phải giảm, để tìm thêm người mua. {:nghiem_tuc}Đọc kỹ lại, bạn sẽ thấy: {d}giá không tạo ra cung và cầu. Giá đi tìm chỗ cho hai bên gặp nhau.
+> bang cot=300,1fr,1fr dem=22 co=30 Cán cân | Chuyện gì xảy ra | Giá đi tìm
+a | Cân bằng | ~Khoảng giá hẹp | ~Không cần đi đâu
+b | Cầu trội hơn | +Giá tăng | Thêm người bán
+c | Cung trội hơn | -Giá giảm | Thêm người mua
+> cau d co=36 | Nhớ chiều mũi tên | Giá không tạo ra cung cầu. Giá đi tìm chỗ cho hai bên gặp nhau. | vang
+
+@canh 1 | Lực cũng thay đổi theo ngày
+Một điều nữa, trước khi làm mẫu. {a}Cung và cầu không đứng yên. {b}Người mua lúc sáng có thể thành người bán lúc chiều. {c}Người đang ôm hàng ở giá cao sẽ thành người bán, khi giá về lại chỗ họ mua. {d}Người đứng ngoài sẽ thành người mua, khi giá đủ rẻ với họ. {:nghiem_tuc}Vì vậy, đừng hỏi cổ phiếu này cầu mạnh hay yếu, như hỏi chiều cao. {e}Hãy hỏi: hôm nay so với tháng trước, mạnh lên hay yếu đi?
+> buoc co=30 cach=12
+b | vong | Người mua sáng, bán chiều | Đổi vai trong cùng một ngày
+c | kho | Người ôm hàng giá cao | Bán khi giá về lại chỗ họ mua
+d | xu | Người đứng ngoài | Mua khi giá đủ rẻ với họ
+||
+> cau a | Cung và cầu | Không đứng yên | den
+> cau e | Câu hỏi đúng | So với tháng trước, mạnh lên hay yếu đi? | vang
+
+@canh 2 | Hai phiên bán trên cùng biểu đồ
+Mời bạn nhìn một cổ phiếu mô phỏng, giá quanh 24 đến 26 nghìn. {a}Phiên thứ nhất, khối lượng gấp hai lần rưỡi trung bình, mà giá chỉ lùi từ 25 xuống 24,95. {b}Một tháng sau, phiên thứ hai. Khối lượng chỉ bằng trung bình, {c}mà giá rơi từ 25 xuống 24, tức là 4 phần trăm. {:hoai_nghi}Câu hỏi cho bạn: {d}ở phiên nào, cầu đang mạnh hơn? Đừng nhìn màu nến, hãy nhìn sức nuốt hàng.
+> nen haiPhien hien=truoc1
+a | chay | p1 | 0.5
+a | sang | p1
+a | nhan | p1 | 26.75 | phiên 1 | den
+b | chay | p2 | 1.8
+b | sang | p2
+c | nhan | p2-4 | 23.75 | phiên 2: −4% | do
+||
+> ghi a | Phiên thứ nhất | vol | den
+a | • | Khối lượng gấp 2,5 lần
+a | • | Giá: 25 xuống 24,95
+> ghi b | Phiên thứ hai | giam | do
+b | • | Khối lượng bằng trung bình
+c | • | Giá: 25 xuống 24, giảm 4%
+> nghi d | Phiên nào cầu mạnh hơn?
+
+@canh 2 | Phiên bán nhiều lại là phiên cầu mạnh
+Câu trả lời ngược với cảm giác ban đầu. {a}Phiên thứ nhất, hàng đổ ra rất nhiều, mà giá gần như đứng yên. Vậy là có người nuốt hết. {b}Phiên thứ hai, hàng ra chẳng nhiều hơn ngày thường, mà giá rơi 4 phần trăm. Vậy là gần như không ai đỡ. {:nghiem_tuc}{c}Ta cho chạy tiếp vài phiên, giá trôi xuống quanh 23. {d}Khối lượng nói có bao nhiêu hàng đổ ra. {e}Giá mới nói thị trường nuốt được bao nhiêu.
+> nen haiPhien hien=p2
+- | nhan | p1 | 26.75 | phiên 1 | den
+- | sang | p1
+- | sang | p2
+c | chay | cuoi | 1.2
+||
+> ghi a | Phiên thứ nhất | nuoc
+a | ✓ | Hàng ra nhiều, giá gần đứng yên: có người nuốt hết
+> ghi b | Phiên thứ hai | sai | do
+b | ✕ | Hàng ra bình thường, giá rơi 4%: không ai đỡ
+> ghi d | Hai thước đo | do | den
+d | • | Khối lượng: bao nhiêu hàng đổ ra
+e | • | Giá: thị trường nuốt được bao nhiêu
+
+@canh 2 | Viết lại cho đúng
+Bây giờ ta tập viết nhận xét. {a}Bản cũ: phiên một bán rất mạnh, xấu. Phiên hai giảm nhẹ khối lượng, không đáng lo. {b}Bản mới: ở phiên một, lượng bán lớn được hấp thụ gần hết. {c}Ở phiên hai, sức hấp thụ đã yếu đi rõ, dù lượng bán không lớn. {:nghiem_tuc}Bản mới nói về sự thay đổi. {d}Tháng trước nuốt được, tháng này thì không. {:than_thien}Và chính sự thay đổi đó, chứ không phải một phiên riêng lẻ, {e}mới là điều đáng ghi vào sổ.
+> bang cot=200,1fr dem=22 co=30 Bản | Nhận xét
+a | Cũ | -Phiên 1 bán mạnh, xấu. Phiên 2 khối lượng thường, không đáng lo
+b | Mới | +Phiên 1: lượng bán lớn được hấp thụ gần hết
+c | Mới | +Phiên 2: sức hấp thụ yếu đi rõ, dù lượng bán không lớn
+> hang
+> cau d | Điều đã đổi | Tháng trước nuốt được, tháng này thì không
+> cau e | Ghi vào sổ | Sự thay đổi, không phải một phiên riêng lẻ | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Kiểm tra lại định nghĩa bằng một câu hỏi nhanh nhé. Trường hợp nào cho thấy cầu đang mạnh? {a}A, bảng điện có rất nhiều lệnh đặt mua. {b}B, giá tăng ba phiên liên tiếp. {c}C, hàng bán ra nhiều, mà giá hầu như không giảm. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trường hợp nào cho thấy cầu đang mạnh? | C
+a | A | Bảng điện có rất nhiều lệnh đặt mua
+b | B | Giá tăng ba phiên liên tiếp
+c | C | Hàng bán ra nhiều mà giá hầu như không giảm
+
+@canh 3 | Đáp án câu hỏi nhanh
+Trường hợp cho thấy cầu mạnh {r}là C. {c}Đó đúng là miếng bọt biển còn khô: đổ bao nhiêu cũng thấm. {a}Đáp án A nói về lệnh chờ, có thể bị hủy bất cứ lúc nào, bài sau ta nói kỹ. {b}Đáp án B có thể đúng, mà cũng có thể chỉ vì người bán đang nghỉ. {:nghiem_tuc}Cầu thật sự chỉ lộ ra khi nó bị thử thách, tức là khi có người bán.
+> dap Trường hợp nào cho thấy cầu đang mạnh? | C | r
+a | A | Bảng điện có rất nhiều lệnh đặt mua | Lệnh chờ có thể bị hủy bất cứ lúc nào
+b | B | Giá tăng ba phiên liên tiếp | Có thể chỉ vì người bán đang nghỉ
+c | C | Hàng bán ra nhiều mà giá hầu như không giảm | Miếng bọt biển còn khô
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về hai chữ cung cầu. {a}Hiểu nhầm thứ nhất: khối lượng lớn nghĩa là cung lớn. {b}Mỗi cổ phiếu bán ra đều có người mua vào. Phải xem giá, mới biết bên nào ép bên nào. {c}Hiểu nhầm thứ hai: giá giảm làm người ta bán, nên giá tạo ra cung. {d}Giá có thể khơi gợi cảm xúc, nhưng lý do bán đã nằm sẵn trong tay người giữ hàng. {e}Hiểu nhầm thứ ba: cầu mạnh thì giá phải tăng ngay. {f}Cầu mạnh có khi chỉ hiện ra bằng việc giá không giảm.
+> nham
+a | b | Khối lượng lớn nghĩa là cung lớn | Phải xem giá mới biết bên nào ép bên nào
+c | d | Giá tạo ra cung | Lý do bán đã nằm sẵn ở người giữ hàng
+e | f | Cầu mạnh thì giá phải tăng ngay | Có khi chỉ hiện ra bằng việc giá không giảm
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, dòng Cung cầu nằm ngay đầu tab 3 Quy luật. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, {c}chọn tab 3 Quy luật. {d}Hệ thống so khối lượng trung bình của những phiên tăng, với những phiên giảm. {:nghiem_tuc}Đó là một cách đo đơn giản, nên {e}bạn hãy kiểm tra thêm bằng mắt. Tìm phiên có khối lượng lớn nhất, rồi hỏi: giá đi được bao xa?
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Tab 3 Quy luật
+> hang
+> ghi d | App so sánh | dulieu | den
+d | • | Khối lượng trung bình của phiên tăng
+d | • | Với khối lượng trung bình của phiên giảm
+> ghi e | Bạn tự kiểm tra | mat
+e | • | Tìm phiên khối lượng lớn nhất
+e | • | Giá đi được bao xa?
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều cốt lõi của bài nền này. {a}Thứ nhất, cung là áp lực bán đủ sức làm giá giảm, không phải số cổ phiếu chào bán. {b}Thứ hai, cầu là sức hấp thụ, tức là mua hết lượng bán ra mà giá không yếu đi. {c}Thứ ba, giá là kết quả, nên hãy theo dõi cán cân đang đổi thế nào, hôm nay so với trước đây.
+> cot
+a | kho | Cung là áp lực | Đủ sức làm giá giảm hay không
+b | nuoc | Cầu là sức hấp thụ | Mua hết mà giá không yếu đi
+c | can | Giá là kết quả | Theo dõi cán cân đang đổi thế nào
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tìm hai phiên đối nghịch của cùng một mã. {a}Một phiên khối lượng lớn, mà giá gần như đứng yên. {b}Một phiên khối lượng thường, mà giá đi rất xa. {c}Với mỗi phiên, viết một câu: thị trường nuốt được, hay không nuốt được. {d}Ghi ngày của từng phiên. {e}Bạn mở app, kéo biểu đồ khoảng sáu tháng là đủ. Bài sau, ta mở bảng điện, và trả lời: {f}nhiều lệnh mua thì có phải là cầu mạnh? {:vui}Hẹn gặp bạn ở bài 3.5.
+> viec Hai phiên đối nghịch
+a | Phiên một | Khối lượng lớn, giá gần đứng yên
+b | Phiên hai | Khối lượng thường, giá đi rất xa
+c | Viết một câu | Nuốt được, hay không nuốt được?
+d | Ghi thêm | Ngày của từng phiên
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, khoảng sáu tháng
+> ghi f | Bài sau · 3.5 | sach
+f | ? | Nhiều lệnh mua có phải là cầu mạnh?
+> luuy f
