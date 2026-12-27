@@ -60,6 +60,8 @@ export type BpLessonDef = {
   badge: string;
   /** Phần của bài (chỉ số trong `PARTS`) theo cảnh. */
   parts: Record<string, number>;
+  /** Tên các phần khi khác `PARTS` (khóa Wyckoff không có phần "Số liệu thật"). */
+  partNames?: readonly string[];
   /** Biểu cảm người dẫn theo lời đọc từng cảnh. */
   host: Record<string, AIHostCue[]>;
   renderers: Record<string, SceneRenderer>;
@@ -91,7 +93,7 @@ export const bpLesson = (def: BpLessonDef): React.FC<LessonProps> => {
             </Sequence>
           );
         })}
-        <Header badge={def.badge} partAt={partAt} />
+        <Header badge={def.badge} partAt={partAt} names={def.partNames ?? PARTS} />
         <Subtitle words={allWords} />
         <NarratorCircle beats={beats.length ? beats : [{ at: 0, expression: "than_thien" }]} words={allWords} />
         <Progress />
@@ -123,7 +125,7 @@ const PaperBackground: React.FC = () => (
   />
 );
 
-const Header: React.FC<{ badge: string; partAt: { from: number; part: number }[] }> = ({ badge, partAt }) => {
+const Header: React.FC<{ badge: string; partAt: { from: number; part: number }[]; names: readonly string[] }> = ({ badge, partAt, names }) => {
   const frame = useCurrentFrame();
   const current = partAt.filter((p) => p.from <= frame).pop()?.part ?? 0;
   return (
@@ -134,7 +136,7 @@ const Header: React.FC<{ badge: string; partAt: { from: number; part: number }[]
         <div style={{ fontSize: 22, fontWeight: 700, letterSpacing: 4, textTransform: "uppercase", color: BP.muted }}>{badge}</div>
       </div>
       <div style={{ position: "absolute", top: 38, right: 64, display: "flex", alignItems: "center", gap: 10 }}>
-        {PARTS.map((name, i) => {
+        {names.map((name, i) => {
           const done = i < current;
           const now = i === current;
           return (

@@ -8,6 +8,7 @@
 Khóa Phân tích cơ bản doanh nghiệp: thêm `--course co-ban` (`public/co-ban/`, composition `CoBan-<mã bài>`, `out/co-ban-<mã bài>.mp4`).
 Khóa Phương pháp Wyckoff: `--course wyckoff` (`public/wyckoff/`, composition `Wyckoff-<mã bài>`), ghi thẳng vào
 `<WYCKOFF_COURSE_SLIDES_DIR>/video/` (khóa này không có thư mục con) và thay video dựng từ slide của bài đó.
+Bản giảng đầy đủ của khóa Wyckoff: thêm `--ban day-du` (`public/wyckoff/day-du-<mã bài>/`) để thay video bài `<mã bài>`.
 Đầu ra: `<WYCKOFF_COURSE_SLIDES_DIR>/nhap-mon/video/<mã bài>.{mp4,vtt,json}`, không commit; lên server bằng
 `scripts/sync_course.py` (bỏ `--no-video`).
 """
@@ -30,9 +31,11 @@ REMOTION = ROOT  # Studio: gốc repo chính là project Remotion
 VOICE = "Gemini Zephyr"
 
 
-def export(course: str, lesson_id: str, slides_dir: Path, ffmpeg: str, dry_run: bool, voice: str = VOICE) -> int:
-    src = REMOTION / "public" / course / lesson_id
-    mp4 = REMOTION / "out" / f"{course}-{lesson_id}.mp4"
+def export(course: str, lesson_id: str, slides_dir: Path, ffmpeg: str, dry_run: bool, voice: str = VOICE,
+           ban: str = "") -> int:
+    source_id = f"{ban}-{lesson_id}" if ban else lesson_id  # bản khác của cùng một bài, ghi vào app theo mã bài gốc
+    src = REMOTION / "public" / course / source_id
+    mp4 = REMOTION / "out" / f"{course}-{source_id}.mp4"
     spec = json.loads((src / "scenes.json").read_text(encoding="utf-8"))
     scenes = spec["scenes"]
     seconds = [probe_duration(ffmpeg, src / f"{s['id']}.mp3") for s in scenes]
@@ -72,6 +75,7 @@ def main() -> int:
     ap.add_argument("lessons", nargs="+", help="mã bài, ví dụ 1-1")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--voice", default=VOICE, help=f"tên giọng ghi vào manifest, mặc định \"{VOICE}\"")
+    ap.add_argument("--ban", default="", help="lấy bản khác của bài làm nguồn, ví dụ day-du: public/<khóa>/day-du-1-1 thay video bài 1-1")
     args = ap.parse_args()
     import imageio_ffmpeg
 
@@ -82,7 +86,7 @@ def main() -> int:
         return 2
     if args.course != "wyckoff":
         slides_dir = slides_dir / args.course
-    return max(export(args.course, x, slides_dir, ffmpeg, args.dry_run, args.voice) for x in args.lessons)
+    return max(export(args.course, x, slides_dir, ffmpeg, args.dry_run, args.voice, args.ban) for x in args.lessons)
 
 
 if __name__ == "__main__":

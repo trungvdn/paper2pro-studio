@@ -12,7 +12,7 @@ các cảnh nghe như nhiều người đọc. Ở đây:
 3. Cắt bài thành từng cảnh ở khoảng lặng gần ranh giới dự kiến (tính theo số âm tiết), ghi sceneN.mp3,
    sceneN.wav và thời gian từng từ sceneN.json (cách của `align_captions.py`).
 
-Gói miễn phí của Gemini cho 3 lượt mỗi phút: lỗi 429 thì chờ 25 giây rồi thử lại.
+Gói miễn phí của Gemini cho 3 lượt mỗi phút: lỗi 429 thì chờ 25 giây rồi thử lại. Hết 10 lượt trong ngày thì dừng ngay.
 """
 
 from __future__ import annotations
@@ -66,6 +66,9 @@ def synthesize_retry(text: str, voice: str, model: str) -> bytes:
         except Exception as exc:  # google.genai.errors.ClientError
             if "429" not in str(exc) and "503" not in str(exc):
                 raise
+            if "PerDay" in str(exc):  # hết lượt trong ngày, chờ vài phút cũng không được
+                cho = re.search(r"retry in ([\dhms.]+)", str(exc))
+                raise SystemExit(f"Gemini hết lượt trong ngày{', mở lại sau ' + cho[1].rstrip('.') if cho else ''}") from exc
             # 429: hết lượt trong phút; 503: model đang quá tải, thường hết sau ít phút
             print(f"  Gemini {'429 hết lượt trong phút' if '429' in str(exc) else '503 quá tải'}, chờ 25 giây")
             time.sleep(25)

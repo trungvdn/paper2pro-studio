@@ -217,7 +217,7 @@ export const FormulaLine: React.FC<{ terms: Term[]; at: number[]; strikeAt?: num
 // ---------- Dừng lại tự tính ----------
 
 /** Thẻ mời người học tạm dừng: vòng đếm ngược `seconds` giây bắt đầu ở frame `countFrom`. */
-export const PauseAndTry: React.FC<{ at: number; countFrom: number; seconds?: number; prompt: string }> = ({ at, countFrom, seconds = 5, prompt }) => {
+export const PauseAndTry: React.FC<{ at: number; countFrom: number; seconds?: number; prompt: string; label?: string }> = ({ at, countFrom, seconds = 5, prompt, label = "Dừng lại tự tính" }) => {
   const frame = useCurrentFrame();
   const { fps } = useVideoConfig();
   const a = useAppear(at);
@@ -248,7 +248,7 @@ export const PauseAndTry: React.FC<{ at: number; countFrom: number; seconds?: nu
         </text>
       </svg>
       <div>
-        <div style={{ fontSize: 22, fontWeight: 900, letterSpacing: 4, textTransform: "uppercase", color: "#FFD24A" }}>Dừng lại tự tính</div>
+        <div style={{ fontSize: 22, fontWeight: 900, letterSpacing: 4, textTransform: "uppercase", color: "#FFD24A" }}>{label}</div>
         <div style={{ fontFamily: BP.serif, fontSize: 36, fontWeight: 700, lineHeight: 1.25, marginTop: 10 }}>{prompt}</div>
       </div>
     </div>
