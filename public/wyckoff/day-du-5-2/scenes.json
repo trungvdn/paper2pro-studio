@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-2",
+ "title": "Bài toán của Composite Man",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Con voi trong cửa hàng gốm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Một trăm triệu, và mười nghìn tỷ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Dấu chân trên cát",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bốn thứ họ thiếu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Năm bài toán giằng nhau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Vùng đi ngang là một thanh tiến độ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Khói và lửa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Cổ phiếu nào chứa nổi bạn",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Lãi nhất chưa chắc mua được",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Lợi thế của con kiến",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

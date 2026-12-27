@@ -1,0 +1,187 @@
+@bai 5.7 | Phase A: Stop the Downtrend
+
+@canh 0 | Cơn sốt đã hạ chưa
+Em bé trong nhà sốt cao cả tuần. {a}Tối nay, nhiệt độ lên tới bốn mươi độ, {b}rồi sáng ra, xuống còn ba mươi bảy độ rưỡi. {:hoai_nghi}Khỏi bệnh chưa? {:nghiem_tuc}Người có kinh nghiệm không vội mừng. {c}Trưa đo lại, tối đo lại. {d}Nếu có nóng lên, mà chỉ hơi hơi, thì mới bớt lo. {e}Một lần hạ sốt là tin tốt. Hạ rồi không tăng lại, mới là bằng chứng.
+> chuoi
+a | Tối: 40 độ
+b | Sáng: 37,5 độ
+c | Trưa: đo lại
+c | Tối: đo lại
+> cau d | Có nóng lên, mà chỉ hơi hơi | Thì mới bớt lo | den
+> cau e co=36 | Một lần hạ sốt là tin tốt | Hạ rồi không tăng lại, mới là bằng chứng | vang
+
+@canh 0 | Bài này học gì
+Phase A cũng là một lần theo dõi cơn sốt, cơn sốt giảm giá. {a}Bạn sẽ hiểu câu hỏi duy nhất của giai đoạn này. {b}Bạn sẽ nhìn ba sự kiện quen thuộc, như ba lần đo nhiệt độ. {c}Và bạn sẽ thấy, vì sao Phase A không phải là lệnh mua. {:than_thien}Đây là {d}bài hai của phần hai, chặng đầu tiên trên bản đồ.
+> cot cao=310
+a | hoi | Một câu hỏi duy nhất | Đà giảm đã dừng chưa?
+b | nhiet | Ba lần đo | Ba sự kiện quen thuộc | den
+c | cam | Chưa phải lệnh mua | Chỉ là bắt đầu quan sát
+> dai d
+
+@canh 1 | Không chặn, chỉ xem đã dừng chưa
+Tên của giai đoạn này là Stop the Downtrend, tức là đà giảm dừng lại. {a}Nghe như có ai đó đứng ra chặn giá. {:nghiem_tuc}Không phải. {b}Người mua lớn không dùng tiền của mình để chặn cả thị trường. {c}Họ chỉ xem, thị trường đã tự đổi chưa. {:hoai_nghi}Vì sao phải thận trọng như thế? {:nghiem_tuc}{d}Vì khi người ta còn đang bán ào ào, thì lệnh mua nào đưa vào, cũng bị cuốn trôi.
+> hang
+> ghi a | Dễ hiểu nhầm | sai | do
+a | ✕ | Có ai đó đứng ra chặn giá
+> ghi b | Đúng hơn | dung
+b | ✓ | Không dùng tiền để chặn thị trường
+c | ✓ | Chỉ xem thị trường đã tự đổi chưa
+> /hang
+> cau d co=36 | Vì sao phải thận trọng? | Người ta còn bán ào ào, thì lệnh mua nào cũng bị cuốn trôi | vang
+
+@canh 1 | Đo những gì
+Vậy họ nhìn vào đâu? {:nghiem_tuc}Không tìm tín hiệu mua, họ đo sáu thứ. {a}Lực bán có còn dồn dập không? {b}Khối lượng thế nào? {c}Giá dao động rộng, hay đang hẹp lại? {d}Mỗi lần rơi xong, giá hồi được bao nhiêu? {e}Tốc độ giảm có chậm lại không? {f}Và có ai đang nhận hết lượng bán ra không? {:than_thien}Sáu câu, đều là {g}đo nhiệt độ, chưa câu nào là kê thuốc.
+> bang cot=0.9fr,1.5fr dem=8 co=30 Đo cái gì | Hỏi thế nào
+a | Lực bán | Có còn dồn dập không?
+b | Khối lượng | Lớn dần, hay nhỏ dần?
+c | Độ dao động | Rộng, hay đang hẹp lại?
+d | Khả năng hồi | Rơi xong, hồi được bao nhiêu?
+e | Tốc độ giảm | Có chậm lại không?
+f | Mức hấp thụ | Có ai nhận hết lượng bán ra không?
+> cau g | Sáu câu này | Là đo nhiệt độ, chưa câu nào là kê thuốc | vang
+
+@canh 1 | Lần đo thứ nhất: Selling Climax
+Lần đo thứ nhất. {a}Phiên này giá xuống 20 nghìn, khối lượng gấp ba lần trung bình. {b}Đó là Selling Climax, cao trào bán. {:nghiem_tuc}Sách thường tả: phiên giảm mạnh, khối lượng rất lớn. Đúng, nhưng chưa đủ. {c}Câu cần hỏi là: đây có phải lần cuối, người bán đông đến thế không? {:hoai_nghi}Bản thân phiên đó không trả lời được. {:nghiem_tuc}{d}Phải xem chuyện xảy ra sau nó.
+> nen tichLuy tu=6 hien=truoc den=sc+10
+a | chay | sc | 0.5
+a | nhan | sc | 26.6 | xuống 20 | do
+a | nhan | sc | vol | gấp 3 lần | do | -30 | -10
+||
+> cau b | Selling Climax | Cao trào bán | den
+> ghi c | Câu cần hỏi | hoi
+c | ? | Đây có phải lần cuối, người bán đông đến thế?
+> cau d | Bản thân phiên đó không trả lời được | Phải xem chuyện xảy ra sau nó | vang
+
+@canh 1 | Lần đo thứ hai: Automatic Rally
+Lần đo thứ hai, là nhịp hồi ngay sau đó. {a}Bảy phiên, giá từ 20,8 lên trên 23. {b}Tên của nó là Automatic Rally, tức là nhịp hồi tự nhiên. {:hoai_nghi}Vì sao gọi là tự nhiên? {:nghiem_tuc}{c}Vì người cần bán gấp đã bán xong, nên chỉ cần lượng mua bình thường, giá cũng bật lên. {d}Nó nói rằng, cán cân bắt đầu đổi. {e}Nó chưa nói, xu hướng tăng đã bắt đầu. {:than_thien}Hạ sốt lần đầu, đừng vội mừng.
+> nen tichLuy tu=6 hien=sc den=ar+8
+a | chay | ar | 1.4
+a | nhan | ar | 26.2 | trên 23 | xanh | 10
+a | nhan | sc | 18.6 | 20,8 | den
+||
+> cau b | Automatic Rally | Nhịp hồi tự nhiên | den
+> ghi c | Vì sao bật lên? | tang
+c | • | Người cần bán gấp đã bán xong
+c | • | Lượng mua bình thường cũng đủ
+> ghi d | Nó nói được gì? | can
+d | ✓ | Cán cân bắt đầu đổi
+e | ✕ | Chưa nói xu hướng tăng đã bắt đầu
+
+@canh 1 | Lần đo thứ ba: Secondary Test
+Lần đo thứ ba, giá quay lại vùng đáy, gọi là Secondary Test, lần kiểm tra lại. {a}Giá về 20,4, rất gần đáy cũ. {b}Khối lượng chỉ bằng một phần tư phiên bán tháo. {c}Biên độ cũng hẹp hẳn. {:than_thien}Nóng lên một chút, mà chỉ hơi hơi. {:nghiem_tuc}{d}Nếu lần này khối lượng lại lớn, giá lại rơi nhanh, {e}thì phải quay về câu hỏi đầu tiên: đà giảm đã dừng chưa?
+> nen tichLuy tu=6 hien=ar den=st+10
+a | chay | st | 1
+a | nhan | st | 25.6 | về 20,4 | xanh | 10
+b | nhan | st | vol | một phần tư | xanh | 0 | -26
+b | nhan | sc | vol | bán tháo | do | -20 | -10
+||
+> ghi b | So với phiên bán tháo | soi
+b | ✓ | Khối lượng nhỏ hơn
+c | ✓ | Biên độ hẹp hơn
+> cau d | Nếu khối lượng lại lớn, giá lại rơi nhanh | Quay về câu hỏi: đà giảm đã dừng chưa? | vang
+> cau e | Lần đo xấu | Cũng là thông tin tốt cho quyết định | den
+
+@canh 1 | Phase A không phải lệnh mua
+Đây là chỗ nhiều người học sai. {a}Họ nhớ: có Selling Climax, là mua. {:nghiem_tuc}{b}Chuỗi đúng dài hơn. Quan sát, bằng chứng, giả thuyết, rồi mức tin cậy tăng lên một chút. {c}Ví dụ, xong Phase A, giả thuyết tích lũy mới được khoảng 40 phần trăm. {d}Phần vốn dùng tới cũng chỉ khoảng 10 phần trăm kế hoạch. {:than_thien}Con số chỉ để minh họa. {e}Nhưng ý thì rõ: đo xong ba lần đẹp, vẫn chỉ được phép thử nhỏ.
+> chuoi do
+a | Selling Climax
+a | Mua
+> chuoi
+b | Quan sát
+b | Bằng chứng
+b | Giả thuyết
+b | Tin cậy tăng một chút
+> hang
+> cau c | Mức tin cậy, ví dụ | Khoảng 40% | den
+> cau d | Phần vốn dùng tới, ví dụ | Khoảng 10% kế hoạch | den
+> /hang
+> cau e | Ba lần đo đều đẹp | Vẫn chỉ được phép thử nhỏ | vang
+
+@canh 2 | Đọc bệnh án của cổ phiếu G
+Giờ tới lượt bạn. Cổ phiếu G giảm từ 60 về 41. {a}Phiên thấp nhất, khối lượng gấp ba lần trung bình. {b}Sau đó, giá hồi năm phiên, chỉ lên được 43. {c}Rồi giá quay lại 41, khối lượng gấp hai lần rưỡi, và đóng cửa ở 40,5. {:hoai_nghi}{d}Đà giảm đã dừng chưa? Bạn ghi mấy phần trăm cho giả thuyết tích lũy? {:nghiem_tuc}Dừng video, đọc từng lần đo nhé.
+> bang cot=1fr,1.4fr dem=21 co=31 Lần đo | Cổ phiếu G, giảm từ 60 về 41
+a | Phiên thấp nhất | Khối lượng gấp 3 lần
+b | Nhịp hồi | Năm phiên, chỉ lên được 43
+c | Quay lại đáy | Khối lượng gấp 2,5 lần, đóng cửa 40,5
+||
+> ghi d | Trả lời | nhiet
+d | 1 | Đà giảm đã dừng chưa?
+d | 2 | Giả thuyết tích lũy: mấy phần trăm?
+> nghi d | Đọc từng lần đo
+
+@canh 2 | Cơn sốt chưa hạ
+{a}Lần một, khối lượng lớn: có nhiều người bán, mới chỉ biết thế. {b}Lần hai, hồi yếu, từ 41 lên 43, chưa tới 5 phần trăm. Người mua chưa mạnh. {c}Lần ba, xấu nhất: khối lượng vẫn lớn, mà giá đóng cửa thấp hơn đáy cũ. {:nghiem_tuc}{d}Người bán chưa cạn, đà giảm có vẻ chưa dừng. {e}Giả thuyết tích lũy, có lẽ chỉ nên để khoảng 15 phần trăm. {:than_thien}Bạn ghi thấp hơn cũng ổn. Việc cần làm là chờ thêm lần đo mới.
+> bang cot=0.9fr,1.2fr,1fr dem=19 co=30 Lần đo | Thấy gì | Đọc thế nào
+a | Phiên thấp nhất | Khối lượng gấp 3 lần | ~Nhiều người bán, mới biết thế
+b | Nhịp hồi | Chưa tới 5% | -Người mua chưa mạnh
+c | Quay lại đáy | Khối lượng lớn, đóng cửa thấp hơn | -Người bán chưa cạn
+> hang
+> cau d | Đà giảm | Có vẻ chưa dừng | den
+> cau e | Giả thuyết tích lũy | Khoảng 15%, và chờ thêm | vang
+> /hang
+
+@canh 2 | Cùng ba lần đo, hai kết quả
+Đặt hai cổ phiếu cạnh nhau. {a}Cả hai cùng có một phiên bán tháo, khối lượng gấp ba. {b}Cổ phiếu của ta hồi hơn 12 phần trăm, cổ phiếu G hồi chưa tới 5. {c}Khi quay lại đáy, một bên khối lượng còn một phần tư, một bên vẫn gấp hai lần rưỡi trung bình. {:bat_ngo}Phiên bán tháo thì giống hệt, {:nghiem_tuc}{d}mà chuyện sau đó khác hẳn. {e}Nên đừng bao giờ kết luận, chỉ từ một phiên.
+> bang cot=1fr,1.1fr,1.1fr dem=19 co=30 Lần đo | Cổ phiếu của ta | Cổ phiếu G
+a | Phiên bán tháo | Khối lượng gấp 3 | Khối lượng gấp 3
+b | Nhịp hồi | +Hơn 12% | -Chưa tới 5%
+c | Quay lại đáy | +Bằng một phần tư | -Vẫn rất lớn
+> hang
+> cau d | Phiên bán tháo giống hệt | Chuyện sau đó khác hẳn | den
+> cau e | Nhớ nhé | Đừng kết luận chỉ từ một phiên | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Vừa có một phiên giảm rất mạnh, khối lượng kỷ lục. Việc hợp lý nhất là gì? {a}A, mua mạnh, vì đáy đã hình thành. {b}B, bỏ qua, vì cổ phiếu quá xấu. {c}C, ghi lại, rồi xem giá phản ứng ra sao những phiên sau. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vừa có phiên giảm mạnh, khối lượng kỷ lục. Việc hợp lý nhất? | C
+a | A | Mua mạnh, vì đáy đã hình thành
+b | B | Bỏ qua, vì cổ phiếu quá xấu
+c | C | Ghi lại, rồi xem phản ứng những phiên sau
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Phiên đó mới là lần đo thứ nhất, còn hai lần nữa phải chờ. {a}Đáp án A là đoán đáy, cổ phiếu G vừa cho thấy vì sao nguy hiểm. {b}Đáp án B thì lại bỏ mất {:than_thien}một chỗ đáng theo dõi. {:nghiem_tuc}Không mua, không có nghĩa là không nhìn.
+> dap Vừa có phiên giảm mạnh, khối lượng kỷ lục. Việc hợp lý nhất? | C | r
+a | A | Mua mạnh, vì đáy đã hình thành | Là đoán đáy, giống cổ phiếu G
+b | B | Bỏ qua, vì cổ phiếu quá xấu | Bỏ mất một chỗ đáng theo dõi
+c | C | Ghi lại, rồi xem phản ứng những phiên sau | Mới là lần đo thứ nhất
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về Phase A. {a}Hiểu nhầm thứ nhất: khối lượng kỷ lục là đáy. {b}Chỉ là có rất nhiều người bán, sau đó còn bán nữa hay không thì chưa biết. {c}Hiểu nhầm thứ hai: giá hồi mạnh là xu hướng đã đổi. {d}Mới chỉ là cán cân bắt đầu đổi. {e}Hiểu nhầm thứ ba: qua Phase A rồi thì giá không thủng đáy nữa. {f}Vẫn có thể, nên lúc nào cũng cần mức vô hiệu.
+> nham
+a | b | Khối lượng kỷ lục là đáy | Chưa biết sau đó còn bán nữa không
+c | d | Giá hồi mạnh là xu hướng đã đổi | Mới chỉ là cán cân bắt đầu đổi
+e | f | Qua Phase A thì không thủng đáy nữa | Vẫn có thể, luôn cần mức vô hiệu
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tập đo nhiệt độ một cổ phiếu vừa giảm sâu. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã giảm lâu ngày, {c}bật lớp Sự kiện. {d}Tìm nhãn Selling Climax gần nhất, nếu có. {e}Rồi so khối lượng phiên đó, với lần giá quay lại gần đáy. {:nghiem_tuc}{f}Lần sau nhỏ hơn hẳn, hay vẫn lớn như cũ? {:than_thien}Đó là lần đo quan trọng nhất trong ba lần.
+> app
+a | Phương pháp Wyckoff
+b | Mã giảm lâu ngày
+c | Lớp Sự kiện
+> hang
+> ghi d | Ba lần đo | nhiet | den
+d | 1 | Phiên bán tháo: khối lượng bao nhiêu?
+e | 2 | Quay lại đáy: khối lượng bao nhiêu?
+> cau f | Tự hỏi | Lần sau nhỏ hơn hẳn, hay vẫn lớn như cũ? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ cơn sốt. {a}Thứ nhất, Phase A chỉ trả lời một câu: đà giảm đã dừng chưa? {b}Thứ hai, ba lần đo là phiên bán tháo, nhịp hồi, và lần kiểm tra lại, trong đó lần thứ ba nói nhiều nhất. {c}Thứ ba, đo đẹp cả ba lần, cũng mới chỉ được thử nhỏ.
+> cot
+a | hoi | Một câu hỏi | Đà giảm đã dừng chưa?
+b | nhiet | Ba lần đo | Bán tháo, hồi, kiểm tra lại
+c | cam | Chưa phải lệnh mua | Đẹp cả ba, cũng chỉ thử nhỏ
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn lập một bảng đo nhiệt độ. {a}Chọn một mã đã giảm trên 30 phần trăm. {b}Ghi khối lượng phiên giảm mạnh nhất. {c}Ghi giá hồi được bao nhiêu phần trăm. {d}Ghi khối lượng lần quay lại đáy, hoặc viết: chưa có. {e}Biểu đồ có trên app. Bài sau, cơn sốt đã hạ, việc lớn mới bắt đầu: {f}làm sao mua hàng triệu cổ phiếu mà giá không chạy? {:vui}Hẹn gặp bạn ở bài 5.8.
+> viec Bảng đo nhiệt độ
+a | Chọn một mã | Đã giảm trên 30%
+b | Lần một | Khối lượng phiên giảm mạnh nhất
+c | Lần hai | Hồi được bao nhiêu phần trăm?
+d | Lần ba | Khối lượng lần quay lại đáy
+||
+> ghi e | Trên app Paper2Pro | nhiet | den
+e | → | Phương pháp Wyckoff, lớp Sự kiện
+> ghi f | Bài sau · 5.8 | sach
+f | ? | Mua hàng triệu cổ phiếu, mà giá không chạy?
+> luuy f

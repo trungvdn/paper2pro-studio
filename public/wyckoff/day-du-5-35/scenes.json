@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-35",
+ "title": "Distribution ngụy trang",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Hai chị em sinh đôi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Vì sao hai vùng giống nhau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Che nửa trái, là chịu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bối cảnh đứng trước mẫu hình",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Bốn dấu vết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Bốn dấu vết, trên cùng biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Kho đang đầy lên, hay vơi đi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ba vùng đi ngang",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một cách chia điểm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Lỡ mua ở vùng hai rồi thì sao",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

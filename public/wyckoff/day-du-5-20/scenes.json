@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-20",
+ "title": "FOMO bắt đầu từ đâu?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Hàng người trước quán trà sữa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Bước một và bước hai: nghi, rồi lung lay",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Bước ba: mình sắp lỡ mất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Hai nỗi sợ là hai anh em",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "FOMO tới sau cùng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Xếp hàng vì ly trà, hay vì nhau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Thứ FOMO lấy mất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Bạn đang đứng ở 41",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Được bốn, mất tám",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Ba câu trước khi chạy theo",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

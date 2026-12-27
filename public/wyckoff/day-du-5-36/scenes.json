@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-36",
+ "title": "Re-Accumulation",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Chiếu nghỉ cầu thang",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Vì sao đà tăng phải nghỉ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Một chiếu nghỉ trên biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Khác tích lũy ở chỗ nào",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Hai vùng ngang, sau một đà tăng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Không phải một chiến dịch, mà nhiều chiến dịch",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Người đang giữ hàng nghĩ gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Hai cổ phiếu cùng dừng ở tầng năm",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một mã thở đều, một mã thở dốc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Có nên mua ở chiếu nghỉ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

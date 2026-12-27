@@ -1,0 +1,188 @@
+@bai 5.8 | Phase B: Build Inventory
+
+@canh 0 | Thay nước bể cá
+Bạn có một bể cá, nước đã cũ. {a}Thay hết một lần, thì cá sốc. {b}Nên mỗi ngày, bạn múc ra một ca nước cũ, đổ vào một ca nước mới. {c}Người khách ghé chơi, ngày nào cũng thấy mực nước y nguyên, và bảo: bể này có gì thay đổi đâu. {:than_thien}Một tháng sau, {d}mực nước vẫn thế, {:bat_ngo}{e}mà nước trong bể đã gần như là nước khác.
+> hang
+> ghi a | Thay hết một lần | sai | do
+a | ✕ | Cá sốc
+> ghi b | Mỗi ngày một ca | nuoc
+b | ✓ | Múc ra một ca cũ, đổ vào một ca mới
+> /hang
+> cau c | Khách ghé chơi, ngày nào cũng nói | Bể này có gì thay đổi đâu | den
+> hang
+> cau d | Một tháng sau | Mực nước vẫn thế | den
+> cau e | Mà | Nước trong bể đã gần như là nước khác | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Mực nước là giá, còn nước trong bể là người đang giữ cổ phiếu. {a}Bạn sẽ hiểu vì sao Phase B là giai đoạn dài nhất, và quan trọng nhất. {b}Bạn sẽ học cách nhận ra hàng đang sang tay, khi giá gần như đứng yên. {c}Và biết vì sao khối lượng lớn ở đây, chưa chắc là tin xấu. {:than_thien}Đây là {d}bài ba của phần hai.
+> cot cao=310
+a | gio | Vì sao dài nhất | Và cũng quan trọng nhất
+b | nuoc | Hàng đang sang tay | Khi giá gần như đứng yên | den
+c | vol | Khối lượng lớn | Chưa chắc là tin xấu
+> dai d
+
+@canh 1 | Còn thiếu 85 phần trăm
+Nhớ quỹ cần 100 triệu cổ phiếu chứ? {a}Xong Phase A, họ mới có khoảng 15 triệu. {b}Còn thiếu 85 triệu. {:hoai_nghi}Lúc này, điều tệ nhất có thể xảy ra là gì? {:bat_ngo}{c}Là giá tăng mạnh. {:nghiem_tuc}Vì 85 triệu kia sẽ đắt lên hết. {d}Nên việc của họ ở Phase B là mua tiếp, thật kiên nhẫn, {e}ở nơi có đủ ba thứ: thời gian, thanh khoản, và người bán. {:than_thien}Vùng đi ngang có đủ cả ba.
+> thanh nhan=330 cao=54 Kho hàng sau Phase A | 110 | a | Triệu cổ phiếu, ví dụ minh họa
+a | Đã có | 15 | 15 triệu
+b | Còn thiếu | 85 | 85 triệu | do
+> hang
+> cau c | Điều tệ nhất lúc này | Là giá tăng mạnh | vang
+> cau d | Việc cần làm | Mua tiếp, thật kiên nhẫn | den
+> /hang
+> cau e | Vùng đi ngang có đủ cả ba | Thời gian, thanh khoản, và người bán | den
+
+@canh 1 | Hàng đổi chủ, giá đứng yên
+Trong những tháng ấy, bên dưới mặt giá, có một dòng chảy. {a}Người mua ở vùng cao năm ngoái, chờ mãi, chán, bán ra. {b}Người cần tiền gấp, bán ra. {c}Và có người lặng lẽ nhận lấy. {:nghiem_tuc}Giá gần như không đổi, {d}mà người đang giữ cổ phiếu thì đã khác. {e}Từ những người muốn bán ngay, sang những người chịu chờ lâu. {:than_thien}Đây là bản chất của tích lũy, {f}một cuộc chuyển giao quyền sở hữu.
+> hang
+> ghi a | Người bán ra | nhom | do
+a | • | Mua ở vùng cao, chờ mãi, chán
+b | • | Cần tiền gấp
+> ghi c | Người nhận lấy | kho
+c | • | Lặng lẽ mua từng ít một
+e | • | Chịu chờ lâu
+> /hang
+> hang
+> cau d | Giá gần như không đổi | Mà người đang giữ thì đã khác | den
+> cau f | Bản chất của tích lũy | Một cuộc chuyển giao quyền sở hữu | vang
+> /hang
+
+@canh 1 | Người bán là nguồn hàng
+Có một điều nghe rất ngược. {a}Ta thường sợ những phiên bị bán mạnh. {b}Người đang gom, thì lại cần những phiên như thế. {:hoai_nghi}Không ai bán, thì họ mua của ai? {:nghiem_tuc}Nên khi giá về đáy vùng, có tin không vui, nhiều người bán, {c}thì với họ, đó là một ngày làm việc tốt. {d}Cùng một phiên giao dịch, {:than_thien}mà người này gọi là đáng sợ, người kia gọi là có hàng.
+> hang
+> ghi a | Ta nhìn phiên bán mạnh | nguoi | do
+a | ✕ | Thấy sợ
+> ghi b | Người đang gom nhìn phiên ấy | kho
+b | ✓ | Không ai bán, thì mua của ai?
+c | ✓ | Một ngày làm việc tốt
+> /hang
+> cau d co=36 | Cùng một phiên giao dịch | Người này gọi là đáng sợ, người kia gọi là có hàng | vang
+
+@canh 1 | Khối lượng lớn mà giá không rơi
+Vậy tìm dấu vết ở đâu? Nhìn cổ phiếu mô phỏng thứ hai. {a}Vùng 40 tới 46. {b}Lần đầu về gần 40, khối lượng gấp 2,4 lần, giá đóng cửa vẫn trên 41. {c}Lần hai, khối lượng lại lớn, giá lại giữ được. {d}Lần ba, cũng vậy. {:hoai_nghi}Bán nhiều thế, sao giá không rơi? {:nghiem_tuc}{e}Có thể vì có người đang nhận hết. Đây là hấp thụ, {f}nỗ lực lớn mà kết quả nhỏ, bạn đã học ở chương ba.
+> nen hapThu hien=vung+2 den=cuoi+2
+a | vung | 40 | 46
+b | chay | h1 | 0.6
+b | nhan | h1 | vol | gấp 2,4 lần | xanh | 0 | -10
+c | chay | h2 | 1
+c | nhan | h2 | vol | lại lớn | xanh | 0 | -12
+d | chay | h3 | 1
+d | nhan | h3 | vol | cũng vậy | xanh | 0 | -14
+e | chay | cuoi | 0.5
+||
+> ghi b | Ba lần về gần 40 | soi | den
+b | 1 | Khối lượng lớn, đóng cửa trên 41
+c | 2 | Lại lớn, lại giữ được
+d | 3 | Cũng vậy
+> cau e | Có thể | Có người đang nhận hết | vang
+> cau f | Hấp thụ | Nỗ lực lớn, kết quả nhỏ | den
+
+@canh 1 | Hoặc là người bán ít dần
+Dấu vết thứ hai thì ngược lại, trông rất yên. {a}Trên cổ phiếu chính của ta, tháng đầu Phase B, mỗi phiên giao dịch khoảng 3,9 triệu cổ phiếu. {b}Tới tháng cuối, chỉ còn hơn 2 triệu. {c}Giá vẫn về sát đáy vùng, mà người bán vơi hẳn. {:nghiem_tuc}Hai dấu vết, hai chuyện khác nhau. {d}Một bên, người bán còn đông nhưng có người nhận. {e}Một bên, người bán đã thưa. {:than_thien}Đi cùng nhau, thì càng đáng tin.
+> nen tichLuy tu=sc-4 hien=st den=hetB+4
+a | vung | 20 | 24
+a | chay | st+24 | 0.8
+a | nhan | st+12 | vol | khoảng 3,9 triệu | den | 0 | -30
+b | chay | hetB | 1.4
+b | nhan | hetB-10 | vol | hơn 2 triệu | xanh | 0 | -14
+||
+> ghi c | Dấu vết thứ hai | soi
+c | • | Giá về sát đáy, người bán vơi hẳn
+> cau d | Hấp thụ | Người bán còn đông, nhưng có người nhận | den
+> cau e | Cạn dần | Người bán đã thưa | vang
+
+@canh 1 | Vì sao kéo dài, và khi nào hết
+Phase B dài bao lâu? {a}Nếu ba tháng mới xong 40 phần trăm, thì họ mua tiếp. {b}Nếu sáu tháng đã đủ, thì có thể kết thúc. {:nghiem_tuc}Kho hàng quyết định, không phải tờ lịch. {:than_thien}Với người đứng ngoài, {c}nên ghi mức tin cậy tăng dần, chứ đừng đếm ngày. {d}Ví dụ, tích lũy 70 phần trăm, đi ngang tiếp 20, phân phối 10. {e}Và phần vốn dùng tới, khoảng 35 phần trăm kế hoạch. {:nghiem_tuc}Vẫn chưa phải tất cả, vì còn một câu hỏi chưa có lời đáp.
+> hang
+> cau a | Ba tháng, mới xong 40% | Thì mua tiếp | den
+> cau b | Sáu tháng, đã đủ | Thì có thể kết thúc | den
+> /hang
+> cau c | Người đứng ngoài | Ghi mức tin cậy, đừng đếm ngày | vang
+> chia d
+70 | Tích lũy | xanh
+20 | Đi ngang tiếp | den
+10 | Phân phối | do
+> cau e | Phần vốn dùng tới, ví dụ | Khoảng 35% kế hoạch | den
+
+@canh 2 | Hai vùng đi ngang giống nhau
+Giờ bạn phân biệt hai vùng. {a}Cổ phiếu S và cổ phiếu T, cùng đi ngang bốn tháng, biên độ như nhau. {b}Ở S, những phiên giảm có khối lượng lớn dần, và mỗi lần hồi lại thấp hơn lần trước. {c}Ở T, những phiên giảm có khối lượng nhỏ dần, và mỗi lần về đáy đều bật lên khá nhanh. {:hoai_nghi}{d}Vùng nào giống đang có người gom hơn? {:nghiem_tuc}Dừng video, và viết ra bằng chứng.
+> bang cot=1.1fr,1fr,1fr dem=21 co=30 Quan sát | S | T
+a | Đi ngang | Bốn tháng | Bốn tháng
+b,c | Khối lượng phiên giảm | Lớn dần | Nhỏ dần
+b,c | Mỗi lần hồi | Thấp hơn lần trước | Bật khá nhanh
+||
+> ghi d | Trả lời | nuoc
+d | 1 | Vùng nào giống đang có người gom?
+d | 2 | Bằng chứng nào?
+> nghi d | Nhìn hai dòng cuối
+
+@canh 2 | Mực nước giống, nước khác
+{a}T giống đang có người gom hơn. {b}Bán ra ít dần, và cứ về đáy là có người mua lên. {c}Còn ở S, người bán ngày càng đông, người mua ngày càng yếu. {:nghiem_tuc}{d}Vùng đi ngang ấy có thể chỉ là chỗ nghỉ, trước khi giảm tiếp. {:hoai_nghi}Bạn thấy điều nguy hiểm không? {:nghiem_tuc}{e}Nhìn lướt, hai biểu đồ gần như y hệt. {:than_thien}Mực nước giống nhau, mà nước trong bể thì khác hẳn.
+> bang cot=0.6fr,1.6fr,1.1fr dem=21 co=31 Vùng | Bằng chứng | Nghiêng về
+a,b | T | +Bán ít dần, về đáy là có người mua lên | +Đang được gom
+c,d | S | -Người bán đông dần, người mua yếu dần | -Nghỉ trước khi giảm tiếp
+> cau e co=36 | Nhìn lướt, hai biểu đồ gần như y hệt | Mực nước giống nhau, nước trong bể khác hẳn | vang
+
+@canh 2 | Nếu bạn đang giữ cổ phiếu ấy
+Giờ thử đặt mình vào chỗ khó hơn. {a}Bạn mua T từ hai tháng trước, giá vẫn đi ngang. {:lo_lang}{b}Trong khi đó, mã khác tăng 20 phần trăm. {:hoai_nghi}Bạn có bán T không? {:nghiem_tuc}{c}Nếu lý do mua còn đúng, bằng chứng vẫn tốt, thì chán không phải là một lý do. {d}Nếu lý do đã hỏng, thì bán, và bán vì lý do hỏng, không phải vì chán. {:than_thien}Phần lớn hàng ở Phase B, đến từ những người bán vì chán.
+> cau a | Tình huống | Giữ T hai tháng, giá vẫn đi ngang | den
+> cau b | Trong khi đó | Mã khác đã tăng 20% | den
+> bang cot=1.2fr,1fr dem=20 co=31 Tự hỏi | Thì
+c | Lý do mua còn đúng, bằng chứng còn tốt | +Giữ, chán không phải lý do
+d | Lý do mua đã hỏng | -Bán, vì lý do hỏng
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Trong Phase B, thứ gì thay đổi nhiều nhất? {a}A, người đang giữ cổ phiếu. {b}B, giá cổ phiếu. {c}C, tên của doanh nghiệp. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trong Phase B, thứ gì thay đổi nhiều nhất? | A
+a | A | Người đang giữ cổ phiếu
+b | B | Giá cổ phiếu
+c | C | Tên của doanh nghiệp
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Hàng chuyển từ tay người muốn bán ngay, sang tay người chịu chờ lâu. {b}Giá ở đáp án B, thì gần như đứng yên, {:than_thien}nên người ta mới tưởng không có gì xảy ra. {c}Còn đáp án C, {:vui}thì chắc bạn đã loại từ đầu. {:nghiem_tuc}Mực nước không kể hết chuyện trong bể.
+> dap Trong Phase B, thứ gì thay đổi nhiều nhất? | A | r
+a | A | Người đang giữ cổ phiếu | Từ người muốn bán ngay, sang người chịu chờ
+b | B | Giá cổ phiếu | Gần như đứng yên
+c | C | Tên của doanh nghiệp | Không liên quan
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về Phase B. {a}Hiểu nhầm thứ nhất: tích lũy thì khối lượng phải nhỏ. {b}Có thể có nhiều phiên khối lượng lớn, quan trọng là giá phản ứng ra sao. {c}Hiểu nhầm thứ hai: đi ngang là lãng phí thời gian. {d}Với người chưa đủ hàng, thời gian là thứ họ cần nhất. {e}Hiểu nhầm thứ ba: đi ngang nào cũng là tích lũy. {f}Cổ phiếu S vừa rồi là một ví dụ ngược lại.
+> nham
+a | b | Tích lũy thì khối lượng phải nhỏ | Quan trọng là giá phản ứng ra sao
+c | d | Đi ngang là lãng phí thời gian | Người chưa đủ hàng cần nhất là thời gian
+e | f | Đi ngang nào cũng là tích lũy | Cổ phiếu S là ví dụ ngược lại
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tìm hai dấu vết hôm nay. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đang đi ngang, {c}bật lớp VSA. {d}Đếm chấm Hấp thụ cung, đó là dấu vết thứ nhất. {e}Đếm chấm Cạn cung, đó là dấu vết thứ hai. {:nghiem_tuc}{f}Rồi xem các chấm ấy nằm gần đáy vùng, hay nằm rải rác. {:than_thien}Gần đáy vùng thì có ý nghĩa hơn nhiều.
+> app
+a | Phương pháp Wyckoff
+b | Mã đang đi ngang
+c | Lớp VSA
+> hang
+> ghi d | Đếm hai loại chấm | soi | den
+d | 1 | Hấp thụ cung
+e | 2 | Cạn cung
+> cau f | Rồi xem | Các chấm nằm gần đáy vùng, hay nằm rải rác? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ bể cá. {a}Thứ nhất, Phase B là giai đoạn xây kho hàng, giá đi ngang chỉ là bề mặt. {b}Thứ hai, có hai dấu vết: khối lượng lớn mà giá không rơi, và người bán vơi dần. {c}Thứ ba, độ dài của Phase B do kho hàng quyết định, và đi ngang không phải lúc nào cũng là tích lũy.
+> cot
+a | kho | Xây kho hàng | Giá đi ngang chỉ là bề mặt
+b | soi | Hai dấu vết | Hấp thụ, và người bán vơi dần
+c | can | Kiểm tra lại | Không phải vùng nào cũng là tích lũy
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn xem nước trong bể. {a}Chọn một mã đi ngang từ hai tháng trở lên. {b}Tìm ba lần giá về gần đáy vùng. {c}Ghi khối lượng, và giá đóng cửa của ba lần đó. {d}Kết luận: hấp thụ, cạn dần, hay người bán đông lên? {e}Lớp Khối lượng có trên app. Bài sau, kho gần đầy rồi, còn một câu hỏi: {f}người bán đã thật sự hết chưa? {:vui}Hẹn gặp bạn ở bài 5.9.
+> viec Xem nước trong bể
+a | Chọn một mã | Đi ngang từ hai tháng trở lên
+b | Tìm | Ba lần giá về gần đáy vùng
+c | Ghi lại | Khối lượng và giá đóng cửa
+d | Kết luận | Hấp thụ, cạn dần, hay bán đông lên?
+||
+> ghi e | Trên app Paper2Pro | vol | den
+e | → | Phương pháp Wyckoff, lớp Khối lượng
+> ghi f | Bài sau · 5.9 | sach
+f | ? | Người bán đã thật sự hết chưa?
+> luuy f

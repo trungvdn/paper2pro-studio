@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-16",
+ "title": "Tư duy trong Phase E",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Giờ quay đầu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Cuộc họp thứ năm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Danh sách theo dõi mới",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Kho càng đáng tiền, càng dễ đau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Không yêu xu hướng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Nghĩ lối ra, khi vừa mới vào đà",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Ba việc của người giữ đà",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Cổ phiếu ấy bây giờ nặng bao nhiêu",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Không mua thêm, mà nặng thêm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Viết giờ quay đầu của bạn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

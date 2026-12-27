@@ -1,0 +1,185 @@
+@bai 5.36 | Re-Accumulation
+
+@canh 0 | Chiếu nghỉ cầu thang
+Thang máy hỏng, bạn leo bộ lên tầng mười. {a}Tới tầng năm, bạn dừng ở chiếu nghỉ, thở một lúc. {:hoai_nghi}Người đứng dưới nhìn lên, thấy bạn đứng yên. Họ nghĩ gì? {:than_thien}{b}Có người nói: bỏ cuộc rồi. {c}Có người nói: đang lấy sức. {:nghiem_tuc}Muốn biết ai đúng, thì nhìn hai điều. {d}Bạn đang thở đều dần, hay thở dốc hơn? {e}Và bạn có bước tiếp không?
+> hang
+> ghi b | Bỏ cuộc rồi | giam | do
+b | • | Đứng yên là hết sức
+> ghi c | Đang lấy sức | tang
+c | • | Đứng yên để đi tiếp
+> /hang
+> cau a | Dừng ở tầng năm | Đứng yên, thở một lúc | den
+> hang
+> cau d | Nhìn một | Thở đều dần, hay thở dốc hơn? | vang
+> cau e | Nhìn hai | Có bước tiếp không? | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Vùng nghỉ giữa một đà tăng, có tên là Re-Accumulation, tích lũy lại. {a}Bạn sẽ thấy vì sao đà tăng lớn cần những chiếu nghỉ. {b}Bạn sẽ phân biệt ba vùng đi ngang trông giống nhau. {c}Và bạn thấy, nhiều chiếu nghỉ nối lại, đưa giá đi rất xa. {:than_thien}Bài trước dạy ta nghi ngờ. {d}Bài này dạy ta, đừng nghi ngờ quá.
+> cot cao=310
+a | gio | Vì sao phải nghỉ? | Giữa một đà tăng
+b | lop | Ba vùng giống nhau | Phân biệt bằng gì? | den
+c | nui | Nhiều chiếu nghỉ | Mới lên được cao
+> dai d
+
+@canh 1 | Vì sao đà tăng phải nghỉ
+Đi lên, sao không đi một mạch? {a}Giả sử giá đã tăng 80 phần trăm. {b}Người mua từ dưới, bắt đầu muốn chốt lời. {c}Người chưa mua, thì chê đắt, đứng nhìn. {:nghiem_tuc}Bán thì nhiều lên, mua thì ít đi, giá phải dừng. {d}Đi ngang một thời gian, người muốn chốt lời, chốt xong. {:than_thien}{e}Người mới, quen dần với mức giá mới. Rồi mới có sức đi tiếp.
+> buoc
+a | tang | Giá đã tăng 80% | Một đoạn dài
+b | tien | Người cũ chốt lời | Bán nhiều lên
+c | mat | Người mới chê đắt | Mua ít đi
+d | gio | Đi ngang một thời gian | Chốt lời xong dần
+||
+> cau e co=34 | Người mới quen với giá mới | Rồi mới có sức đi tiếp | vang
+
+@canh 1 | Một chiếu nghỉ trên biểu đồ
+Xem cổ phiếu này. {a}Giá tăng từ 20 lên 37. {b}Rồi đi ngang hai tháng, giữa 33 và 38. {c}Khối lượng nhỏ dần đi. Thở đều dần. {d}Có một cú thủng nhẹ, xuống 32,4, rồi quay về ngay. {e}Một phiên vượt lên 39, khối lượng gấp 2,2. {f}Và giá đi tới 48. {:than_thien}Bạn để ý không, trong chiếu nghỉ này, có đủ những sự kiện, ta vừa học ở phần năm.
+> nen taiTichLuy hien=2 den=cuoi+3
+a | chay | vung | 0.9
+b | chay | het | 1
+b | vung | 33 | 38
+c | nhan | het-6 | vol | nhỏ dần | xanh | -10 | -14
+d | chay | rung | 0.3
+d | nhan | rung | 30.4 | thủng nhẹ | den | -20
+e | chay | vuot | 0.7
+f | chay | cuoi | 0.9
+f | nhan | cuoi | 47.6 | 48 | xanh | -60
+||
+> ghi a | Từng bậc một | tang
+a | 1 | Tăng từ 20 lên 37
+b | 2 | Đi ngang hai tháng, 33 tới 38
+c | 3 | Khối lượng nhỏ dần
+d | 4 | Thủng nhẹ, quay về ngay
+e | 5 | Vượt lên 39, khối lượng gấp 2,2
+> cau f | Trong chiếu nghỉ | Có đủ những sự kiện của phần năm | vang
+
+@canh 1 | Khác tích lũy ở chỗ nào
+Vậy nó khác tích lũy thường ở đâu? {a}Khác lớn nhất, là bối cảnh. Một cái ở sau đà giảm, một cái ở giữa đà tăng. {b}Khác thứ hai, là việc đang làm. Tích lũy là bắt đầu một chiến dịch. Còn đây, là mua thêm, hoặc chuyển hàng cho người mới. {c}Khác thứ ba, thường ngắn hơn, vì không phải gom lại từ đầu. {:than_thien}Còn cách đọc, {d}thì vẫn là quan sát, bằng chứng, giả thuyết.
+> bang cot=1fr,1.4fr,1.4fr dem=17 co=30 So sánh | Tích lũy | Tích lũy lại
+a | Bối cảnh | Sau đà giảm dài | +Giữa đà tăng
+b | Việc đang làm | Bắt đầu một chiến dịch | Mua thêm, hoặc chuyển cho người mới
+c | Thời gian | Thường dài | Thường ngắn hơn
+> cau d co=36 | Cách đọc thì vẫn vậy | Quan sát, bằng chứng, giả thuyết | vang
+
+@canh 1 | Hai vùng ngang, sau một đà tăng
+Giờ mới khó. {a}Bài trước, vùng đi ngang sau đà tăng, là phân phối. {b}Bài này, cũng sau đà tăng, lại là nghỉ chân. {:hoai_nghi}Vậy biết đường nào? {:nghiem_tuc}{c}Nhìn hơi thở. Nghỉ chân, thì phiên giảm vắng dần. {d}Phân phối, thì phiên giảm vẫn đông, và mỗi lần vượt lên là bị đẩy xuống. {:than_thien}{e}Và nhìn đáy: nghỉ chân, thường không để mất nhiều phần đã leo.
+> bang cot=1.1fr,1.3fr,1.4fr dem=17 co=30 Nhìn | Nghỉ chân | Phân phối
+c,d | Phiên giảm | +Vắng dần | -Vẫn đông
+d | Vượt lên đỉnh vùng | +Giữ được | -Bị đẩy xuống
+e | Phần đã leo | +Mất ít | -Mất nhiều dần
+> hang
+> cau a | Bài trước | Sau đà tăng, là phân phối | den
+> cau b | Bài này | Cũng sau đà tăng, là nghỉ chân | den
+> /hang
+
+@canh 1 | Không phải một chiến dịch, mà nhiều chiến dịch
+Vì sao có cổ phiếu, tăng gấp năm, gấp mười lần? {a}Hiếm khi nhờ một lần tích lũy. {b}Thường là leo một đoạn, nghỉ, leo tiếp, lại nghỉ. {:nghiem_tuc}Thử tính nhé. {c}Mỗi đoạn tăng 50 phần trăm, bốn đoạn liền, là gấp hơn năm lần. {:bat_ngo}Không đoạn nào phi thường cả. {:than_thien}{d}Chỉ là, sau mỗi chiếu nghỉ, doanh nghiệp vẫn xứng đáng để leo tiếp.
+> thanh nhan=200 cao=36 Giá, nghìn đồng, mỗi đoạn tăng 50%, số giả định | 60 | c | Nghìn đồng
+c | Bắt đầu | 10 | 10
+c | Đoạn một | 15 | 15
+c | Đoạn hai | 22.5 | 22,5
+c | Đoạn ba | 33.8 | 33,8
+c | Đoạn bốn | 50.6 | 50,6
+> hang
+> cau a | Tăng gấp năm, gấp mười | Hiếm khi nhờ một lần tích lũy | den
+> cau b | Thường là | Leo, nghỉ, leo tiếp, lại nghỉ | den
+> /hang
+> cau d co=36 | Sau mỗi chiếu nghỉ | Doanh nghiệp vẫn xứng đáng để leo tiếp | vang
+
+@canh 1 | Người đang giữ hàng nghĩ gì
+Đang giữ cổ phiếu có lời, mà giá đi ngang hai tháng. {a}Ta hay nghĩ: đà tăng hết rồi, bán thôi. {b}Người mua lớn hỏi: xu hướng lớn còn không? {c}Lý do mua còn không? {d}Hơi thở trong vùng, đều dần hay dốc hơn? {:nghiem_tuc}{e}Ba câu đều ổn, thì họ coi đó là nghỉ. {:than_thien}Bán một cổ phiếu tốt, chỉ vì nó đứng thở, là lỗi rất tiếc.
+> hang
+> ghi a | Ta hay nghĩ | nguoi | do
+a | • | Đà tăng hết rồi, bán thôi
+> ghi b | Người mua lớn hỏi | hoi
+b | 1 | Xu hướng lớn còn không?
+c | 2 | Lý do mua còn không?
+d | 3 | Hơi thở đều dần, hay dốc hơn?
+> /hang
+> cau e co=36 | Ba câu đều ổn | Coi đó là nghỉ, không phải hết | vang
+
+@canh 2 | Hai cổ phiếu cùng dừng ở tầng năm
+Tới lượt bạn. Hai cổ phiếu, cùng tăng gấp đôi, cùng đi ngang ba tháng. {a}Cổ phiếu S: khối lượng tháng đầu 5 triệu, tháng hai 3,5, tháng ba 2. Lợi nhuận vẫn tăng. {b}Cổ phiếu T: khối lượng 5 triệu, rồi 5,5, rồi 6. Hai lần vượt đỉnh đều hỏng. {:hoai_nghi}{c}Mã nào đang lấy sức? {d}Bạn cần thấy thêm gì, để tin hơn? {:nghiem_tuc}Dừng video và nghĩ nhé.
+> bang cot=0.8fr,0.6fr,0.6fr,0.6fr,1.3fr dem=16 co=29 Mã | Tháng 1 | Tháng 2 | Tháng 3 | Thêm
+a | S | 5 triệu | 3,5 | 2 | Lợi nhuận vẫn tăng
+b | T | 5 triệu | 5,5 | 6 | Vượt đỉnh, hỏng hai lần
+||
+> ghi c | Nghe hơi thở | nhip
+c | 1 | Mã nào đang lấy sức?
+d | 2 | Cần thấy thêm gì?
+> nghi d | S, hay T?
+
+@canh 2 | Một mã thở đều, một mã thở dốc
+{a}S thở đều dần. Khối lượng giảm hơn một nửa, lợi nhuận vẫn tăng, nghiêng về nghỉ chân. {b}T thở dốc. Khối lượng lớn dần, mà giá không lên nổi, nghĩa là có người bán ra không ngừng. {:nghiem_tuc}{c}Với S, chờ thêm phiên vượt vùng, có khối lượng, rồi lùi mà giữ được. {d}Với T, chuẩn bị sẵn mức vô hiệu. {:than_thien}Cùng đứng ở tầng năm, {e}mà một người sắp lên, một người sắp xuống.
+> bang cot=0.4fr,1fr,1.6fr,1.6fr dem=17 co=29 Mã | Hơi thở | Có vẻ là | Việc tiếp theo
+a,c | S | +Đều dần | +Nghỉ chân | Chờ vượt vùng, rồi lùi giữ được
+b,d | T | -Dốc hơn | -Có người bán ra không ngừng | Chuẩn bị sẵn mức vô hiệu
+> cau e co=36 | Cùng đứng ở tầng năm | Một mã sắp lên, một mã sắp xuống | vang
+
+@canh 2 | Có nên mua ở chiếu nghỉ
+{:hoai_nghi}Lỡ tích lũy rồi, mua ở chiếu nghỉ được không? {:nghiem_tuc}{a}Được, nếu dùng đúng quy trình cũ. {b}Vẫn chờ khối lượng nhỏ dần, chờ phép thử, chờ vượt vùng. {c}Nhưng nhớ hai điểm khác. Giá đã cao hơn, nên phần rơi cũng dài hơn. {d}Và càng lên cao, chiếu nghỉ càng dễ là điểm dừng cuối. {:than_thien}Nên chiếu nghỉ thứ nhất, {e}thường đáng tin hơn chiếu nghỉ thứ tư.
+> cau a | Lỡ tích lũy, mua ở chiếu nghỉ? | Được, nếu dùng đúng quy trình cũ | vang
+> ghi b co=25 | Quy trình cũ | viet
+b | ✓ | Khối lượng nhỏ dần, phép thử, vượt vùng
+> hang
+> ghi c | Khác một | giam | do
+c | ! | Giá cao hơn, phần rơi dài hơn
+> ghi d | Khác hai | nui | do
+d | ! | Càng cao, càng dễ là điểm dừng cuối
+> /hang
+> cau e | Chiếu nghỉ thứ nhất | Thường đáng tin hơn chiếu nghỉ thứ tư | den
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Giá tăng gấp đôi, rồi đi ngang. Điều gì cho thấy, đây có vẻ là nghỉ chân? {a}A, có người trên mạng nói còn lên. {b}B, khối lượng phiên giảm ngày càng lớn. {c}C, khối lượng nhỏ dần, giá không mất nhiều phần đã tăng. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Giá gấp đôi, rồi đi ngang. Điều gì cho thấy là nghỉ chân? | C
+a | A | Có người trên mạng nói còn lên
+b | B | Khối lượng phiên giảm ngày càng lớn
+c | C | Khối lượng nhỏ dần, giá không mất nhiều phần đã tăng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Thở đều dần, và không tụt xuống mấy bậc, là đang lấy sức. {b}Đáp án B là thở dốc, dấu hiệu có người bán ra. {a}Còn đáp án A, {:than_thien}người đứng dưới sân, thì hô cố lên lúc nào chẳng được.
+> dap Giá gấp đôi, rồi đi ngang. Điều gì cho thấy là nghỉ chân? | C | r
+a | A | Có người trên mạng nói còn lên | Ý kiến, chưa phải bằng chứng
+b | B | Khối lượng phiên giảm ngày càng lớn | Thở dốc, có người bán ra
+c | C | Khối lượng nhỏ dần, giá không mất nhiều phần đã tăng | Đang lấy sức
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về tích lũy lại. {a}Hiểu nhầm thứ nhất: giá đi ngang, là đà tăng đã chết. {b}Có khi chỉ đang nghỉ. {c}Hiểu nhầm thứ hai: chu kỳ nào cũng đúng bốn đoạn thẳng hàng. {d}Giữa đà tăng, có thể có nhiều chiếu nghỉ. {e}Hiểu nhầm thứ ba: đã là nghỉ, thì thế nào cũng lên tiếp. {f}Nghỉ rồi đi xuống, vẫn xảy ra thường xuyên.
+> nham
+a | b | Đi ngang là đà tăng đã chết | Có khi chỉ đang nghỉ
+c | d | Chu kỳ luôn đúng bốn đoạn | Giữa đà tăng, nhiều chiếu nghỉ
+e | f | Đã nghỉ thì thế nào cũng lên | Nghỉ rồi đi xuống, vẫn xảy ra
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, có sẵn một bản đồ. {a}Mở trang Toàn cảnh Wyckoff, {b}xem Bản đồ chu kỳ, {c}tìm vùng Re-accumulation. {d}Chọn một mã trong đó, mở biểu đồ, bấm 1W. {e}Đếm xem, đây là chiếu nghỉ thứ mấy, kể từ đáy? {:nghiem_tuc}{f}Rồi nhìn khối lượng: đều dần, hay dốc hơn? {:than_thien}Hai câu thôi, là đủ cho một mã.
+> app
+a | Toàn cảnh Wyckoff
+b | Bản đồ chu kỳ
+c | Vùng Re-accumulation
+> hang
+> ghi d | Với một mã, bấm 1W | nui | den
+e | 1 | Chiếu nghỉ thứ mấy, kể từ đáy?
+f | 2 | Khối lượng đều dần, hay dốc hơn?
+> cau f | Hai câu thôi | Là đủ cho một mã | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ chiếu nghỉ cầu thang. {a}Thứ nhất, đà tăng lớn cần nghỉ, để người cũ chốt lời, và người mới làm quen. {b}Thứ hai, phân biệt nghỉ chân với phân phối, bằng hơi thở của khối lượng. {c}Thứ ba, càng lên cao, càng phải nghi ngờ chiếu nghỉ hơn một chút.
+> cot
+a | gio | Đà tăng cần nghỉ | Người cũ chốt lời, người mới làm quen
+b | nhip | Nghe hơi thở | Khối lượng đều dần, hay dốc hơn
+c | nui | Càng lên cao | Càng nghi ngờ thêm một chút
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đếm chiếu nghỉ. {a}Chọn một mã đã tăng rất nhiều, trong vài năm. {b}Đánh dấu từng vùng đi ngang trên đường lên. {c}Mỗi vùng, ghi: kéo dài mấy tháng, khối lượng ra sao? {d}Tìm vùng cuối cùng, nó khác những vùng trước ở đâu? {e}Toàn cảnh Wyckoff có trên app. Bài sau, khúc cua nhiều vết quẹt sơn: {f}bảy lỗi ai cũng từng mắc. {:vui}Hẹn gặp bạn ở bài 5.37.
+> viec Đếm chiếu nghỉ
+a | Chọn một mã | Tăng rất nhiều, trong vài năm
+b | Đánh dấu | Từng vùng đi ngang trên đường lên
+c | Mỗi vùng | Mấy tháng, khối lượng ra sao?
+d | Vùng cuối cùng | Khác những vùng trước ở đâu?
+||
+> ghi e | Trên app Paper2Pro | nui | den
+e | → | Toàn cảnh Wyckoff
+> ghi f | Bài sau · 5.37 | sach
+f | ? | Bảy lỗi ai cũng từng mắc?
+> luuy f

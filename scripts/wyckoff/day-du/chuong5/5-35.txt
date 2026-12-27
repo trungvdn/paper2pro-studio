@@ -1,0 +1,193 @@
+@bai 5.35 | Distribution ngụy trang
+
+@canh 0 | Hai chị em sinh đôi
+Hàng xóm nhà tôi có hai chị em sinh đôi, giống nhau như đúc. {a}Cùng khuôn mặt, cùng mái tóc, cùng đôi giày. {:hoai_nghi}Nhìn ảnh, chịu, không ai phân biệt được. {:than_thien}{b}Nhưng hỏi một câu là ra ngay: hôm qua, em đi đâu về? {c}Một người đi học đàn, một người đi đá bóng. {:nghiem_tuc}Khuôn mặt không nói được, {d}thì chuyện hôm qua sẽ nói.
+> hang
+> ghi a | Nhìn ảnh | mat | den
+a | • | Cùng khuôn mặt, mái tóc, đôi giày
+a | ✕ | Không phân biệt được
+> ghi b | Hỏi chuyện | noi
+b | ? | Hôm qua, em đi đâu về?
+c | ✓ | Người học đàn, người đá bóng
+> /hang
+> cau d co=38 | Khuôn mặt không nói được | Chuyện hôm qua sẽ nói | vang
+
+@canh 0 | Bài này học gì
+Học xong tích lũy, ta dễ thấy tích lũy ở khắp nơi. {a}Bài này cho bạn thấy, một vùng đi ngang khác, giống tới từng nếp nhăn: phân phối. {b}Bạn sẽ học hỏi chuyện hôm qua, tức là bối cảnh. {c}Và bạn có bốn dấu vết, để nghi ngờ đúng lúc. {:nghiem_tuc}Nhầm hai chị em, thì chỉ hơi ngượng. {:than_thien}{d}Nhầm hai vùng này, thì mất tiền.
+> cot cao=310
+a | nhom | Giống như đúc | Tích lũy, và phân phối
+b | bando | Hỏi bối cảnh | Trước đó, giá đi đâu? | den
+c | soi | Bốn dấu vết | Để nghi ngờ đúng lúc
+> dai d
+
+@canh 1 | Vì sao hai vùng giống nhau
+Tích lũy, là có người gom hàng. {a}Phân phối, là có người bán hàng ra. {:hoai_nghi}Ngược nhau vậy, sao lại giống? {:nghiem_tuc}{b}Vì cả hai, đều cần thời gian. {c}Cả hai, đều cần thật nhiều người ở phía bên kia. {d}Và cả hai, đều không muốn giá chạy đi khi chưa xong việc. {:than_thien}Kết quả là, {e}giá đi ngang, có lúc thủng, có lúc vượt, y hệt nhau.
+> hang
+> cau a | Tích lũy | Có người gom hàng vào | den
+> cau a | Phân phối | Có người bán hàng ra | den
+> /hang
+> ghi b co=26 | Giống nhau ở ba nhu cầu | nhom | den
+b | 1 | Cần thời gian
+c | 2 | Cần nhiều người ở phía bên kia
+d | 3 | Không muốn giá chạy khi chưa xong việc
+> cau e co=36 | Kết quả | Giá đi ngang, có lúc thủng, có lúc vượt, y hệt nhau | vang
+
+@canh 1 | Che nửa trái, là chịu
+Thử nhé. Bạn lấy tay, che nửa bên trái biểu đồ này đi. {a}Còn lại một vùng, từ 56 tới 64, {b}có một lần thủng nhẹ, rồi quay về ngay. {:vui}Spring! {:hoai_nghi}Chắc chưa? {:nghiem_tuc}{c}Giờ bỏ tay ra. {d}Trước vùng này, giá đã tăng từ 38 lên hơn 62. {:lo_lang}{e}Ở sau một đà tăng dài, câu hỏi đầu tiên phải là: ai đang bán ra?
+> nen phanPhoi hien=vung den=hoi+4
+a | chay | het | 1
+a | vung | 56 | 64
+b | chay | rung | 0.4
+b | nhan | rung | 53.6 | thủng nhẹ, quay về | xanh | -40
+d | nhan | 12 | 44 | từ 38 lên hơn 62 | do | 130
+||
+> ghi a | Che nửa bên trái | mat | den
+b | • | Trông y như một cú Spring
+> ghi c | Mở nửa bên trái | bando | do
+d | • | Trước đó, tăng từ 38 lên hơn 62
+> cau e | Sau một đà tăng dài | Hỏi trước: ai đang bán ra? | vang
+
+@canh 1 | Bối cảnh đứng trước mẫu hình
+Nên thứ tự phải là thế này. {a}Nhiều người đi: mẫu hình, rồi quyết định. {b}Người mua lớn đi: bối cảnh, bằng chứng, rồi mới quyết định. {:nghiem_tuc}{c}Vùng đi ngang sau một đà giảm dài: nghiêng về tích lũy. {d}Vùng đi ngang sau một đà tăng dài: nghiêng về phân phối, hoặc chỉ là nghỉ. {:than_thien}Nghiêng thôi nhé, {e}chưa phải kết luận.
+> chuoi do
+a | Mẫu hình
+a | Quyết định
+> chuoi
+b | Bối cảnh
+b | Bằng chứng
+b | Quyết định
+> hang
+> cau c | Sau đà giảm dài | Nghiêng về tích lũy | den
+> cau d | Sau đà tăng dài | Nghiêng về phân phối, hoặc chỉ là nghỉ | den
+> /hang
+> cau e | Nghiêng thôi | Chưa phải kết luận | vang
+
+@canh 1 | Bốn dấu vết
+Trong lúc giá đi ngang, có bốn dấu vết để nghi ngờ. {a}Dấu một, vượt đỉnh vùng rồi bị đẩy xuống ngay, khối lượng lớn. Wyckoff gọi là Upthrust. {b}Dấu hai, giá hồi lên, mà khối lượng rất nhỏ. {c}Dấu ba, đỉnh sau thấp hơn đỉnh trước. {d}Dấu bốn, phiên giảm thì đông, phiên tăng thì vắng. {:nghiem_tuc}Một dấu thì bỏ qua được. {:than_thien}{e}Ba dấu trở lên, thì nên đổi câu chuyện.
+> bang cot=0.3fr,1.5fr,1.2fr dem=17 co=30 Dấu | Nhìn thấy gì | Có vẻ nghĩa là
+a | 1 | Vượt đỉnh rồi bị đẩy xuống, khối lượng lớn | -Upthrust: có người bán ra
+b | 2 | Hồi lên, khối lượng rất nhỏ | Người mua vắng
+c | 3 | Đỉnh sau thấp hơn đỉnh trước | Sức mua yếu dần
+d | 4 | Phiên giảm đông, phiên tăng vắng | -Người bán đang áp đảo
+> cau e co=36 | Một dấu thì bỏ qua được | Ba dấu trở lên, nên đổi câu chuyện | vang
+
+@canh 1 | Bốn dấu vết, trên cùng biểu đồ
+Tìm bốn dấu ấy, trên biểu đồ vừa rồi. {a}Phiên vượt lên 65,6, đóng cửa còn 62,4, khối lượng gấp hơn hai lần rưỡi. {b}Sau cú thủng nhẹ, giá hồi lên 60,5, khối lượng rất nhỏ. {c}Đỉnh này, thấp hơn hẳn đỉnh trước. {d}Rồi giá rơi về 54,6, khối lượng lại lớn. {:lo_lang}{e}Và xuống tới 47. {:nghiem_tuc}Cú thủng nhẹ kia, không phải Spring. {:than_thien}Nó chỉ giống Spring thôi.
+> nen phanPhoi tu=vung hien=truocUt den=cuoi+3
+a | chay | ut | 0.4
+a | nhan | ut | 65.2 | Upthrust | do | 100
+b | chay | hoi | 1
+b | nhan | hoi | vol | rất nhỏ | den | -10 | -14
+c | nhan | hoi | 63.4 | đỉnh thấp hơn | den | 10
+d | chay | vo | 0.6
+d | nhan | vo | vol | lớn | do | 30 | -4
+e | chay | cuoi | 0.8
+e | nhan | cuoi | 50.6 | 47 | do | 0
+||
+> ghi a | Bốn dấu, đủ cả bốn | soi | do
+a | 1 | Upthrust, khối lượng lớn
+b | 2 | Hồi lên, khối lượng rất nhỏ
+c | 3 | Đỉnh sau thấp hơn
+d | 4 | Giảm thì đông
+> cau e | Cú thủng nhẹ kia | Chỉ giống Spring thôi | vang
+
+@canh 1 | Kho đang đầy lên, hay vơi đi
+Người mua lớn không hỏi: có Spring không? {a}Họ hỏi: kho hàng của tay chơi lớn, đang đầy lên, hay đang vơi đi? {:hoai_nghi}Ta đâu có thấy kho? {:nghiem_tuc}{b}Đúng, ta chỉ thấy dấu chân. {c}Giá xuống mà bán ít dần, có vẻ kho đang đầy lên. {d}Giá lên mà mua ít dần, còn giá xuống thì đông, có vẻ kho đang vơi đi. {:than_thien}Vẫn là chữ có vẻ, {e}nhưng hỏi đúng câu, là đã đi được nửa đường.
+> cau a co=36 | Câu hỏi đúng | Kho hàng đang đầy lên, hay đang vơi đi? | vang
+> hang
+> ghi c | Có vẻ đầy lên | kho
+c | • | Giá xuống, bán ít dần
+> ghi d | Có vẻ vơi đi | giam | do
+d | • | Giá lên, mua ít dần
+d | • | Giá xuống thì đông
+> /hang
+> hang
+> cau b | Ta không thấy kho | Chỉ thấy dấu chân | den
+> cau e | Hỏi đúng câu | Là đã đi được nửa đường | den
+> /hang
+
+@canh 2 | Ba vùng đi ngang
+Tới lượt bạn. Ba vùng đi ngang, cùng dài bốn tháng. {a}Vùng một: trước đó giảm 50 phần trăm. Khối lượng nhỏ dần. {b}Vùng hai: trước đó tăng gấp ba. Hai lần vượt đỉnh, đều bị đẩy xuống với khối lượng lớn. {c}Vùng ba: trước đó tăng 30 phần trăm. Khối lượng nhỏ dần, không có dấu vết nào. {:hoai_nghi}{d}Chia 100 điểm cho mỗi vùng, giữa tích lũy và phân phối. {:nghiem_tuc}Dừng video nhé.
+> bang cot=0.4fr,1.1fr,1.9fr dem=16 co=30 Vùng | Trước đó | Trong vùng
+a | 1 | Giảm 50% | Khối lượng nhỏ dần
+b | 2 | Tăng gấp ba | Hai lần vượt đỉnh, đều bị đẩy xuống
+c | 3 | Tăng 30% | Khối lượng nhỏ dần, không dấu vết
+||
+> ghi d | Chia 100 điểm mỗi vùng | can
+d | ? | Tích lũy bao nhiêu, phân phối bao nhiêu?
+> nghi d | Ba vùng, ba cách chia
+
+@canh 2 | Một cách chia điểm
+Đây là một cách chia. {a}Vùng một: tích lũy 70, phân phối 30. {b}Vùng hai: tích lũy 20, phân phối 80. Bối cảnh và dấu vết, cùng chỉ về một phía. {c}Vùng ba: 60, 40, nghiêng nhẹ về phía nghỉ ngơi rồi đi tiếp. {:nghiem_tuc}Bài sau, ta nói kỹ về vùng ba. {:than_thien}{d}Để ý nhé: không vùng nào được 100. {e}Kể cả khi hai chị em, đã trả lời câu hỏi.
+> thanh nhan=280 cao=50 Điểm cho phía tích lũy, ví dụ | 100 | a | Điểm
+a | Vùng một | 70 | 70 tích lũy, 30 phân phối
+b | Vùng hai | 20 | 20 tích lũy, 80 phân phối | do
+c | Vùng ba | 60 | 60 tích lũy, 40 phân phối
+> hang
+> cau d | Không vùng nào | Được 100 điểm | den
+> cau e | Kể cả khi hai chị em | Đã trả lời câu hỏi | vang
+> /hang
+
+@canh 2 | Lỡ mua ở vùng hai rồi thì sao
+{:hoai_nghi}Bạn đang giữ một mã, và nhận ra, nó giống vùng hai? {:nghiem_tuc}{a}Bước một, đừng mua thêm, dù giá có lùi về đáy vùng. {b}Bước hai, dùng nhịp hồi để bớt, vì trong vùng đi ngang, vẫn còn nhịp hồi. {c}Bước ba, đặt mức vô hiệu, ngay dưới đáy vùng. {:than_thien}Bạn không cần đoán đúng phân phối. {d}Chỉ cần đừng là người mua hàng, vào lúc người khác đang bán ra.
+> buoc
+a | canh | Đừng mua thêm | Dù giá lùi về đáy vùng
+b | giam | Dùng nhịp hồi để bớt | Trong vùng vẫn còn nhịp hồi
+c | khien | Đặt mức vô hiệu | Ngay dưới đáy vùng
+||
+> cau d co=34 | Không cần đoán đúng phân phối | Chỉ đừng mua lúc người khác đang bán ra | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Muốn phân biệt vùng tích lũy và vùng phân phối, nên nhìn gì đầu tiên? {a}A, có cú thủng đáy rồi quay về không. {b}B, trước vùng đó, giá đã đi đâu. {c}C, vùng đó đẹp hay xấu. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Phân biệt tích lũy và phân phối, nhìn gì đầu tiên? | B
+a | A | Có cú thủng đáy rồi quay về không
+b | B | Trước vùng đó, giá đã đi đâu
+c | C | Vùng đó đẹp hay xấu
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Hỏi chuyện hôm qua trước, rồi mới nhìn khuôn mặt. {a}Đáp án A thì hai chị em đều có, ví dụ vừa rồi là bằng chứng. {c}Còn đáp án C, {:than_thien}thì vùng phân phối, nhiều khi còn đẹp hơn, vì đang cần người mua mà.
+> dap Phân biệt tích lũy và phân phối, nhìn gì đầu tiên? | B | r
+a | A | Có cú thủng đáy rồi quay về không | Cả hai vùng đều có
+b | B | Trước vùng đó, giá đã đi đâu | Hỏi chuyện hôm qua trước
+c | C | Vùng đó đẹp hay xấu | Vùng phân phối có khi còn đẹp hơn
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm hay gặp ở đây. {a}Hiểu nhầm thứ nhất: cứ đi ngang là có người gom hàng. {b}Đi ngang chỉ nói, hai bên đang cân nhau. {c}Hiểu nhầm thứ hai: khối lượng lớn là tiền lớn đang vào. {d}Có người mua, thì cũng có người bán, phải nhìn giá đi đâu. {e}Hiểu nhầm thứ ba: cứ sau đà tăng là phân phối. {f}Cũng có khi, chỉ là nghỉ chân.
+> nham
+a | b | Cứ đi ngang là có người gom | Chỉ là hai bên đang cân nhau
+c | d | Khối lượng lớn là tiền lớn vào | Nhìn xem giá đi đâu
+e | f | Sau đà tăng là phân phối | Cũng có khi chỉ là nghỉ chân
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tập hỏi chuyện hôm qua. {a}Mở trang Phương pháp Wyckoff, {b}ở danh sách mã, chọn bộ lọc Phân phối. {c}Mở một mã, bấm nút 1W, xem phần bên trái của vùng. {d}Bật lớp VSA, tìm chấm Cạn cầu, và Áp lực bán. {e}Rồi mở một mã ở bộ lọc Pha C, làm y như vậy. {:nghiem_tuc}{f}Đặt hai mã cạnh nhau, chúng khác nhau ở chỗ nào?
+> app
+a | Phương pháp Wyckoff
+b | Bộ lọc Phân phối
+c | Nút 1W
+> hang
+> ghi d | So hai mã | soi | den
+d | 1 | Mã ở bộ lọc Phân phối: tìm Cạn cầu, Áp lực bán
+e | 2 | Mã ở bộ lọc Pha C: làm y như vậy
+> cau f | Đặt cạnh nhau | Khác nhau ở chỗ nào? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ hai chị em sinh đôi. {a}Thứ nhất, hình dạng vùng đi ngang, không đủ để biết ai đang mua, ai đang bán. {b}Thứ hai, hỏi bối cảnh trước, rồi tìm bằng chứng, rồi mới nghĩ tới mẫu hình. {c}Thứ ba, thấy từ ba dấu vết trở lên, thì nên đổi câu chuyện.
+> cot
+a | nhom | Hình dạng là chưa đủ | Hai vùng giống như đúc
+b | bando | Bối cảnh trước | Mẫu hình sau
+c | soi | Ba dấu vết trở lên | Nên đổi câu chuyện
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn chơi trò che nửa trái. {a}Nhờ một người bạn, mở một vùng đi ngang, che phần bên trái. {b}Bạn đoán: tích lũy, hay phân phối? {c}Mở phần bên trái, rồi đoán lại. {d}Ghi: bạn có đổi ý không? {e}Bộ lọc Phân phối có trên app. Bài sau, leo cầu thang mệt quá, dừng ở chiếu nghỉ: {f}là bỏ cuộc, hay lấy sức? {:vui}Hẹn gặp bạn ở bài 5.36.
+> viec Trò che nửa trái
+a | Nhờ một người bạn | Che phần bên trái của một vùng
+b | Đoán lần một | Tích lũy, hay phân phối?
+c | Mở phần bên trái | Đoán lại
+d | Ghi | Bạn có đổi ý không?
+||
+> ghi e | Trên app Paper2Pro | nhom | den
+e | → | Phương pháp Wyckoff, bộ lọc Phân phối
+> ghi f | Bài sau · 5.36 | sach
+f | ? | Dừng ở chiếu nghỉ: bỏ cuộc, hay lấy sức?
+> luuy f

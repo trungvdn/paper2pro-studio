@@ -1,0 +1,179 @@
+@bai 5.6 | Tổng quan Campaign
+
+@canh 0 | May một chiếc áo dài
+Bạn đặt may một chiếc áo dài để mặc Tết. {a}Đầu tiên, thợ đo người. {b}Rồi cắt và may, đây là phần lâu nhất. {c}Rồi mời bạn tới thử, xem còn chật chỗ nào. {d}Rồi sửa nốt, là phẳng. {e}Và cuối cùng, bạn mặc ra đường. {:hoai_nghi}Đứng ngoài cửa tiệm nhìn vào, ngày nào cũng thấy người thợ ngồi đó, y như nhau. {:nghiem_tuc}Nhưng thật ra, {f}mỗi bước đang trả lời một câu hỏi khác nhau.
+> chuoi
+a | Đo người
+b | Cắt và may
+c | Thử áo
+d | Sửa, là phẳng
+e | Mặc ra đường
+> cau f co=38 | Đứng ngoài nhìn vào, ngày nào cũng như nhau | Nhưng mỗi bước đang trả lời một câu hỏi khác nhau | vang
+
+@canh 0 | Bài này học gì
+Bắt đầu phần hai, ta mở bản vẽ của cả một chiến dịch tích lũy. {a}Bạn sẽ thấy năm giai đoạn, là năm bài toán nối nhau. {b}Bạn sẽ biết vì sao đo tiến độ bằng lượng hàng, chứ không bằng số tháng. {c}Và bạn tập nói thứ tiếng của phòng họp, thay cho việc gọi tên mẫu hình. {:than_thien}Phần hai có sáu bài, {d}bài này là bản đồ, năm bài sau là từng chặng.
+> cot cao=310
+a | lop | Năm giai đoạn | Năm bài toán nối nhau
+b | kho | Đo bằng lượng hàng | Không đo bằng số tháng | den
+c | noi | Tiếng nói phòng họp | Thay cho gọi tên mẫu hình
+> dai d
+
+@canh 1 | Không phải một vùng giá
+Tích lũy là gì? {a}Nhiều người trả lời: là vùng giá đi ngang. {:nghiem_tuc}Nhìn hình thì đúng, bản chất thì chưa. {b}Tích lũy là một chiến dịch xây kho hàng, giá đi ngang chỉ là hệ quả. {c}Và chiến dịch ấy, lại nằm trong một hành trình dài hơn. Nghiên cứu, phê duyệt, rồi mới gom hàng. {d}Sau đó là nhịp tăng, phân phối, thu tiền về, {:than_thien}rồi tìm một chiến dịch mới. {e}Vùng đi ngang ta nhìn thấy, chỉ là một khúc giữa.
+> hang
+> cau a | Nhìn hình | Là vùng giá đi ngang | den
+> cau b | Bản chất | Là một chiến dịch xây kho hàng | vang
+> /hang
+> chuoi
+c | Nghiên cứu
+c | Phê duyệt
+c | Gom hàng
+d | Nhịp tăng
+d | Phân phối
+d | Thu tiền về
+> cau e co=36 | Vùng đi ngang ta nhìn thấy | Chỉ là một khúc giữa của cả hành trình | vang
+
+@canh 1 | Năm giai đoạn, năm câu hỏi
+Wyckoff chia khúc giữa ấy thành năm giai đoạn, gọi là Phase A tới Phase E. {:nghiem_tuc}Đừng học tên trước, hãy học câu hỏi. {a}Phase A: đà giảm đã dừng chưa? {b}Phase B: làm sao mua đủ hàng? {c}Phase C: còn ai muốn bán nhiều nữa không? {d}Phase D: đã sẵn sàng đi lên chưa? {e}Phase E: rời vùng giá cũ, và đi có vững không? {:than_thien}Đo người, may, thử, sửa, và mặc ra đường, đúng năm bước.
+> bang cot=0.6fr,1.6fr,1fr dem=17 co=31 Giai đoạn | Câu hỏi cần trả lời | Giống bước may áo
+a | Phase A | Đà giảm đã dừng chưa? | ~Đo người
+b | Phase B | Làm sao mua đủ hàng? | ~Cắt và may
+c | Phase C | Còn ai muốn bán nhiều nữa không? | ~Thử áo
+d | Phase D | Đã sẵn sàng đi lên chưa? | ~Sửa, là phẳng
+e | Phase E | Rời vùng giá cũ, đi có vững không? | ~Mặc ra đường
+
+@canh 1 | Năm giai đoạn trên biểu đồ
+Đặt lên cổ phiếu mô phỏng của ta. {a}Phase A, từ phiên bán tháo xuống 20, tới lần quay lại kiểm tra. {b}Phase B, dài nhất, hơn ba tháng đi ngang. {c}Phase C, một lần thủng đáy vùng, rồi quay lại ngay. {d}Phase D, giá vượt 24, rồi lùi nhẹ. {e}Phase E, giá rời hẳn vùng cũ, lên trên 32. {:nghiem_tuc}Trên biểu đồ thật, ranh giới không rõ như vậy đâu. {:than_thien}{f}Người ta thường chỉ nhận ra một giai đoạn, khi nó đã đi được một đoạn rồi.
+> nen tichLuy tu=truoc-14 hien=truoc den=cuoi+3
+a | chay | st | 0.8
+a | vung | 20 | 24
+a | nhan | sc+7 | 26.4 | A | den
+b | chay | hetB | 1.6
+b | nhan | st+36 | 26.4 | B | den
+c | chay | hetC-6 | 0.8
+c | nhan | spring+4 | 26.4 | C | xanh
+d | chay | hetD | 0.8
+d | nhan | sos+4 | 28 | D | xanh
+e | chay | cuoi | 1.2
+e | nhan | e1 | 32.4 | E | xanh
+||
+> ghi a | Mỗi chữ là một câu hỏi | hoi | den
+a | • | A: đà giảm đã dừng chưa?
+b | • | B: làm sao mua đủ hàng?
+c | • | C: còn ai muốn bán nhiều nữa không?
+d | • | D: đã sẵn sàng đi lên chưa?
+e | • | E: đi có vững không?
+> cau f | Lưu ý | Thường chỉ nhận ra một giai đoạn, khi nó đã đi được một đoạn | vang
+
+@canh 1 | Tên gọi đến sau câu hỏi
+Bạn sẽ gặp rất nhiều tên tiếng Anh. {a}Selling Climax, Automatic Rally, Secondary Test, Spring, Sign of Strength, Last Point of Support. {:lo_lang}Nghe đã thấy mệt. {:than_thien}Nhưng khi biết câu hỏi, thì mỗi cái tên chỉ là {b}một mẩu bằng chứng giúp trả lời. {c}Ba tên đầu, giúp trả lời đà giảm dừng chưa. {d}Spring, giúp trả lời còn ai muốn bán không. {e}Hai tên cuối, giúp trả lời đã sẵn sàng đi lên chưa. {:nghiem_tuc}Phần năm của chương sẽ mổ xẻ từng tên một.
+> cau b co=36 | Mỗi cái tên | Chỉ là một mẩu bằng chứng, giúp trả lời câu hỏi | vang
+> bang cot=1.6fr,1.2fr dem=18 co=30 Những cái tên | Giúp trả lời câu nào?
+a,c | Selling Climax, Automatic Rally, Secondary Test | A: đà giảm dừng chưa?
+a,d | Spring | C: còn ai muốn bán không?
+a,e | Sign of Strength, Last Point of Support | D: sẵn sàng đi lên chưa?
+
+@canh 1 | Đo bằng hàng, không đo bằng tháng
+Một chiến dịch kéo dài bao lâu? {a}Có thể sáu tháng, {b}có thể mười tám tháng. {:nghiem_tuc}Không có con số chuẩn, vì họ không làm việc theo lịch. {c}Kho hàng đủ, thì chuyển bước. Kho chưa đủ, thì chờ tiếp. {:than_thien}Cũng như chiếc áo dài, {d}thợ không nói: đã mười ngày, nên áo xong. {:nghiem_tuc}{e}Vì vậy, thấy một vùng đi ngang đã lâu, mà kết luận sắp tăng, là đo sai thước.
+> hang
+> cau a | Có chiến dịch | Sáu tháng | den
+> cau b | Có chiến dịch | Mười tám tháng | den
+> /hang
+> ghi c | Thước đo của họ | kho
+c | ✓ | Kho hàng đủ, thì chuyển bước
+c | → | Kho chưa đủ, thì chờ tiếp
+d | ✕ | Không nói: đã mười ngày, nên áo xong
+> cau e co=36 | Đi ngang lâu rồi, nên sắp tăng? | Là đo sai thước | vang
+
+@canh 1 | Tiếng nói của phòng họp
+Giờ nghe hai cách nói. {a}Người mới học nói: cổ phiếu này đang ở Phase B. {b}Trong phòng họp, họ nói: kho mới xong 45 phần trăm, cần nhận thêm hàng. {c}Người mới học nói: có Spring rồi. {d}Phòng họp nói: người bán có vẻ đã cạn, cần kiểm tra thêm một lần. {:nghiem_tuc}Một bên gọi tên, một bên nói việc cần làm. {:than_thien}{e}Tên gọi thì để ghi nhớ. Còn việc cần làm, mới là thứ ra quyết định.
+> bang cot=1fr,1.4fr dem=24 co=31 Cách gọi tên | Tiếng nói phòng họp
+a,b | ~Đang ở Phase B | *Kho mới xong 45%, cần nhận thêm hàng
+c,d | ~Có Spring rồi | *Người bán có vẻ đã cạn, cần kiểm tra thêm một lần
+> cau e co=34 | Tên gọi để ghi nhớ | Việc cần làm, mới là thứ ra quyết định | vang
+
+@canh 2 | Bốn câu trong biên bản họp
+Bạn thử đoán giai đoạn, chỉ qua biên bản họp nhé. {a}Câu một: mỗi lần giá giảm, khối lượng nhỏ hẳn đi, nhưng ta chưa mua nhiều. {b}Câu hai: kho mới xong gần một nửa, giá về đáy vùng, có người bán, ta nhận. {c}Câu ba: hôm qua giá thủng đáy vùng, hôm nay đã quay lại, bán ra rất ít. {d}Câu bốn: kho gần đầy, giá vượt đỉnh vùng rồi lùi nhẹ. {:hoai_nghi}{e}Mỗi câu thuộc giai đoạn nào? {:nghiem_tuc}Dừng video nhé.
+> ghi a | Biên bản họp | giay | den
+a | 1 | Mỗi lần giảm, khối lượng nhỏ hẳn, nhưng chưa mua nhiều
+b | 2 | Kho xong gần một nửa, giá về đáy vùng, có người bán, ta nhận
+c | 3 | Hôm qua thủng đáy vùng, hôm nay quay lại, bán ra rất ít
+d | 4 | Kho gần đầy, giá vượt đỉnh vùng rồi lùi nhẹ
+||
+> ghi e | Mỗi câu thuộc giai đoạn nào? | hoi
+e | ? | A, B, C, D, hay E
+> nghi e | Tìm câu hỏi đứng sau mỗi dòng
+
+@canh 2 | Tìm câu hỏi đứng sau
+{a}Câu một, họ đang xem đà giảm đã dừng chưa. Phase A. {b}Câu hai, họ đang mua cho đủ hàng. Phase B. {c}Câu ba, họ đang xem còn ai muốn bán nữa không. Phase C. {d}Câu bốn, hàng đã đủ, họ xem giá có sẵn sàng đi lên không. Phase D. {:than_thien}Bạn thấy không, chẳng câu nào nhắc tới tên giai đoạn, {e}mà ta vẫn đoán ra, vì mỗi giai đoạn có một nỗi lo riêng.
+> bang cot=0.5fr,1.6fr,0.8fr dem=18 co=31 Câu | Nỗi lo đứng sau | Giai đoạn
+a | 1 | Đà giảm đã dừng chưa? | *Phase A
+b | 2 | Mua sao cho đủ hàng? | *Phase B
+c | 3 | Còn ai muốn bán nữa không? | *Phase C
+d | 4 | Đã sẵn sàng đi lên chưa? | *Phase D
+> cau e co=36 | Vì sao đoán ra được? | Mỗi giai đoạn có một nỗi lo riêng | vang
+
+@canh 2 | Khi bản vẽ không theo thứ tự
+Bản vẽ thì đẹp, ngoài đời thì không ngay ngắn thế. {a}Có chiến dịch không có lần thủng đáy nào, đi thẳng từ B sang D. {b}Có khi tưởng đã tới D, rồi giá quay lại, và ta nhận ra vẫn còn ở B. {c}Có khi dừng hẳn ở A, vì đà giảm chưa hết. {:nghiem_tuc}{d}Nên hãy coi năm giai đoạn là năm câu hỏi để kiểm tra, không phải năm ga tàu, ga nào cũng phải dừng.
+> buoc co=32 cach=14
+a | toi | Không có lần thủng đáy nào | Đi thẳng từ B sang D
+b | lap | Tưởng đã tới D | Giá quay lại, hóa ra vẫn ở B | vang
+c | cam | Dừng hẳn ở A | Vì đà giảm chưa hết | do
+||
+> cau d co=36 | Năm giai đoạn | Là năm câu hỏi để kiểm tra, không phải năm ga tàu | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Năm giai đoạn trong vùng tích lũy, được phân biệt với nhau bằng gì? {a}A, bằng số ngày đã trôi qua. {b}B, bằng bài toán cần giải ở mỗi chặng. {c}C, bằng màu của các cây nến. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Năm giai đoạn được phân biệt với nhau bằng gì? | B
+a | A | Bằng số ngày đã trôi qua
+b | B | Bằng bài toán cần giải ở mỗi chặng
+c | C | Bằng màu của các cây nến
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Đổi bài toán, là đổi giai đoạn. {a}Đáp án A không dùng được, vì có vùng sáu tháng, có vùng mười tám tháng. {c}Còn màu nến ở đáp án C, {:than_thien}ngày xanh ngày đỏ thì giai đoạn nào cũng có. {:nghiem_tuc}Khi phân vân, bạn cứ hỏi: lúc này, nỗi lo lớn nhất là gì?
+> dap Năm giai đoạn được phân biệt với nhau bằng gì? | B | r
+a | A | Bằng số ngày đã trôi qua | Có vùng 6 tháng, có vùng 18 tháng
+b | B | Bằng bài toán cần giải ở mỗi chặng | Đổi bài toán, là đổi giai đoạn
+c | C | Bằng màu của các cây nến | Giai đoạn nào cũng có ngày xanh, ngày đỏ
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về bản đồ năm giai đoạn. {a}Hiểu nhầm thứ nhất: phải đủ cả năm mới là tích lũy. {b}Có chiến dịch bỏ qua một chặng, có chiến dịch dừng giữa đường. {c}Hiểu nhầm thứ hai: biết đang ở Phase nào, là biết giá sẽ đi đâu. {d}Chỉ biết nên kiểm tra điều gì tiếp theo. {e}Hiểu nhầm thứ ba: mỗi Phase dài bằng nhau. {f}Phase B thường dài nhất, còn Phase C có khi chỉ vài phiên.
+> nham
+a | b | Phải đủ cả năm mới là tích lũy | Có thể bỏ qua, có thể dừng giữa đường
+c | d | Biết Phase nào, là biết giá đi đâu | Chỉ biết nên kiểm tra gì tiếp theo
+e | f | Mỗi Phase dài bằng nhau | B thường dài nhất, C có khi vài phiên
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bản đồ này nằm ngay cạnh biểu đồ. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, {c}xem tab Tiến trình. {d}Có năm bước: Dừng giảm, Xây nguyên nhân, Spring và Test, SOS và LPS, rồi Markup. {:nghiem_tuc}Đó chính là năm giai đoạn hôm nay. {e}Bạn thử che tên đi, và hỏi: ở bước này, nỗi lo lớn nhất là gì? {:than_thien}Trả lời được, là bạn đã nắm bản đồ.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Tab Tiến trình
+> chuoi
+d | Dừng giảm
+d | Xây nguyên nhân
+d | Spring / Test
+d | SOS / LPS
+d | Markup
+> cau e co=36 | Che tên đi, và hỏi | Ở bước này, nỗi lo lớn nhất là gì? | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ tiệm may. {a}Thứ nhất, tích lũy là một chiến dịch xây kho hàng, không phải một vùng giá. {b}Thứ hai, năm giai đoạn là năm câu hỏi: dừng chưa, đủ chưa, còn ai bán không, sẵn sàng chưa, đi có vững không. {c}Thứ ba, thước đo là lượng hàng, không phải số tháng.
+> cot
+a | kho | Một chiến dịch | Xây kho hàng, không phải vùng giá
+b | hoi | Năm câu hỏi | Mỗi giai đoạn một nỗi lo
+c | gio | Đo bằng lượng hàng | Không đo bằng số tháng
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn viết biên bản họp. {a}Chọn một mã đang đi ngang. {b}Viết một câu, không dùng chữ Phase, tả nỗi lo của người đang gom. {c}Rồi mới đoán đó là giai đoạn nào. {d}Ghi thêm một điều khiến bạn đổi ý. {e}Đối chiếu ở tab Tiến trình trên app. Bài sau, ta vào chặng đầu tiên: {f}làm sao biết đà giảm đã dừng? {:vui}Hẹn gặp bạn ở bài 5.7.
+> viec Viết biên bản họp
+a | Chọn một mã | Đang đi ngang
+b | Viết một câu | Tả nỗi lo, không dùng chữ Phase
+c | Rồi mới đoán | Đó là giai đoạn nào?
+d | Ghi thêm | Một điều khiến bạn đổi ý
+||
+> ghi e | Trên app Paper2Pro | bando | den
+e | → | Phương pháp Wyckoff, tab Tiến trình
+> ghi f | Bài sau · 5.7 | sach
+f | ? | Làm sao biết đà giảm đã dừng?
+> luuy f

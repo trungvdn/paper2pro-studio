@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-32",
+ "title": "Allocation",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Xuống một cái hồ lạ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Đổi một câu hỏi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Tin bao nhiêu, đặt bấy nhiêu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bốn lần đặt tiền, trên một biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Hưng phấn không phải mức tin cậy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Đây chính là quản lý rủi ro",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Vòng lặp khép lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Nhảy ùm, hay từng bước",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một trăm hai mươi, và một trăm tám mươi sáu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Bảng phân bổ của riêng bạn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

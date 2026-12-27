@@ -1,0 +1,189 @@
+@bai 5.20 | FOMO bắt đầu từ đâu?
+
+@canh 0 | Hàng người trước quán trà sữa
+Đầu ngõ nhà bạn có quán trà sữa mới mở. {a}Tuần đầu, quán vắng tanh. Bạn đi ngang, nghĩ: chắc dở. {b}Tuần thứ ba, có mười người đứng xếp hàng. {c}Bạn dừng xe lại, {:vui}và đứng vào thành người thứ mười một. {:hoai_nghi}Trà có ngon hơn không? {:nghiem_tuc}{d}Bạn đâu có biết, bạn chưa uống ly nào. {e}Thứ thay đổi không phải ly trà, mà là hàng người.
+> hang
+> ghi a | Tuần đầu, quán vắng | xua | den
+a | • | Chắc dở, đi thẳng
+> ghi b | Tuần thứ ba, mười người xếp hàng | nhom
+c | • | Dừng xe, thành người thứ mười một
+> /hang
+> cau d | Trà có ngon hơn không? | Chưa uống ly nào, làm sao biết | den
+> cau e co=38 | Thứ thay đổi | Không phải ly trà, mà là hàng người | vang
+
+@canh 0 | Bài này học gì
+Cảm giác ấy, trong đầu tư gọi là FOMO, nỗi sợ bỏ lỡ. {a}Bạn sẽ thấy nó không tới một lần, mà đi qua ba bước. {b}Bạn sẽ hiểu, nỗi sợ này, và nỗi sợ thua lỗ, là hai anh em. {c}Và bạn học một câu hỏi, để biết hàng người kia, đang xếp vì ly trà, hay vì nhau. {:than_thien}Đây là {d}bài cuối của phần bốn.
+> cot cao=310
+a | tang | Ba bước | FOMO không tới một lần
+b | tim | Hai nỗi sợ anh em | Sợ mất tiền, sợ mất cơ hội | den
+c | hoi | Một câu hỏi | Xếp hàng vì ly trà, hay vì nhau?
+> dai d
+
+@canh 1 | Bước một và bước hai: nghi, rồi lung lay
+Xem trên một cổ phiếu mô phỏng khác. {a}Giá vượt 24, lên 28. Bạn nghĩ: bẫy thôi, đợi nó giảm. {:nghiem_tuc}Đây chưa phải FOMO, đây là nghi ngờ. {b}Giá nghỉ một chút, rồi lên 32. {c}Bạn bè khoe có lời, báo bắt đầu viết. {d}Trong đầu có một câu mới: có lẽ mình sai. {:than_thien}Bạn vẫn chưa mua, {e}nhưng ngày nào cũng mở ra xem giá.
+> nen hungPhan hien=het den=dinh+4
+a | vung | 20 | 24
+a | chay | nghi | 0.8
+a | nhan | nghi | 30.4 | bẫy thôi | den | -30
+b | chay | sai | 0.9
+d | nhan | sai | 34.6 | có lẽ mình sai | den | -50
+||
+> ghi a | Bước một: nghi ngờ | hoi | den
+a | • | Đợi nó giảm đã
+> ghi c | Bước hai: lung lay | noi
+c | • | Bạn bè khoe lời, báo bắt đầu viết
+e | • | Chưa mua, mà ngày nào cũng mở ra xem
+
+@canh 1 | Bước ba: mình sắp lỡ mất
+Rồi giá đi nhanh hẳn. {a}Từ hơn 31 lên 41, chỉ trong chín phiên. {b}Khối lượng tăng vọt. {c}Trong đầu chỉ còn một câu: mình sắp lỡ mất. {:lo_lang}{d}Bạn mua ở 41. {:nghiem_tuc}{e}Mười lăm phiên sau, giá về 33. {:than_thien}Bạn đã không mua ở 25, vì chưa chắc, rồi mua ở 41, vì sợ không kịp. {:hoai_nghi}Doanh nghiệp, có gì khác giữa hai ngày đó không?
+> nen hungPhan tu=het-10 hien=sai+3 den=cuoi+3
+a | vung | 20 | 24
+a | chay | dinh | 1
+b | nhan | dinh-4 | vol | tăng vọt | xanh | -60 | 0
+d | nhan | dinh | 43.4 | mua 41 | do | -40
+e | chay | cuoi | 1.2
+e | nhan | cuoi | 30.4 | về 33 | do | -30
+||
+> ghi c | Bước ba: FOMO | canh | do
+c | ! | Mình sắp lỡ mất
+d | • | Mua ở 41
+e | ✕ | Mười lăm phiên sau, giá về 33
+> cau e | Không mua ở 25, vì chưa chắc | Mua ở 41, vì sợ không kịp | vang
+
+@canh 1 | Hai nỗi sợ là hai anh em
+So bài này với bài 5.18 nhé. {a}Ở đáy, ta sợ mất tiền, nên bán. {b}Ở trên cao, ta sợ mất cơ hội, nên mua. {:hoai_nghi}Nhìn thì ngược nhau. {:nghiem_tuc}{c}Nhưng cả hai đều là sợ, và đều bắt ta làm ngay. {d}Để ý câu hỏi trong đầu: ở đáy, ta hỏi có chắc chưa. Ở trên cao, ta hỏi còn kịp không. {e}Không câu nào hỏi tới doanh nghiệp, hay tới người bán, người mua.
+> hang
+> ghi a | Ở đáy | giam | do
+a | • | Sợ mất tiền, nên bán
+d | ? | Có chắc chưa?
+> ghi b | Ở trên cao | tang
+b | • | Sợ mất cơ hội, nên mua
+d | ? | Còn kịp không?
+> /hang
+> cau c | Hai anh em | Đều là sợ, và đều bắt ta làm ngay | den
+> cau e co=36 | Không câu nào hỏi tới | Doanh nghiệp, người bán, hay người mua | vang
+
+@canh 1 | FOMO tới sau cùng
+Nhiều người nói, giá tăng là vì FOMO. {:nghiem_tuc}Thứ tự thường là ngược lại. {a}Người bán cạn dần. {b}Kho hàng được xây xong. {c}Người mua mới tới, giá đi lên. {d}Rồi FOMO mới xuất hiện. {e}Nó không tạo ra đà tăng, nó làm đà tăng kéo dài thêm. {:than_thien}Giống hàng người trước quán: {f}hàng dài kéo thêm người tới, nhưng phải có ai đó đứng đầu tiên, vì ly trà ngon thật.
+> chuoi
+a | Người bán cạn
+b | Kho xây xong
+c | Người mua mới tới
+c | Giá đi lên
+d | FOMO | vang
+> cau e co=36 | FOMO không tạo ra đà tăng | Nó làm đà tăng kéo dài thêm | vang
+> cau f | Phải có người đứng đầu tiên | Vì ly trà ngon thật | den
+
+@canh 1 | Xếp hàng vì ly trà, hay vì nhau
+Lúc đám đông ùa vào, trong phòng họp, họ không reo lên. {a}Họ hỏi: người mua mới này, mua vì điều gì? {b}Vì lợi nhuận doanh nghiệp tăng, vì quỹ lớn mua, vì kinh tế tốt lên? {c}Vậy đà tăng có thể còn đi xa. {d}Hay chỉ mua, vì thấy giá đang tăng? {:lo_lang}{e}Vậy hết người tới sau, là giá quay đầu. {:nghiem_tuc}Cùng một hàng dài, mà hai loại rất khác nhau.
+> cau a co=36 | Câu hỏi của họ | Người mua mới này, mua vì điều gì? | vang
+> hang
+> ghi b | Vì ly trà | dung
+b | • | Lợi nhuận tăng, quỹ lớn mua, kinh tế tốt lên
+c | ✓ | Có thể còn đi xa
+> ghi d | Vì hàng người | canh | do
+d | • | Thấy giá đang tăng, nên mua
+e | ✕ | Hết người tới sau, là quay đầu
+> /hang
+
+@canh 1 | Thứ FOMO lấy mất
+Mua cao chưa phải điều đáng sợ nhất. {:nghiem_tuc}{a}Đáng sợ hơn, là FOMO làm ta ngừng nghĩ. {b}Bình thường có năm bước: quan sát, bằng chứng, giả thuyết, mức tin cậy, rồi phân bổ vốn. {c}Lúc FOMO, năm bước còn đúng một: ai cũng mua, thì mua. {:hoai_nghi}Vì sao người mua lớn ít bị vậy? {:than_thien}{d}Vì họ đã có hàng từ trước, nên không còn vội. Người đang cầm ly trà trên tay, thì đâu cần chạy tới xếp hàng.
+> chuoi
+b | Quan sát
+b | Bằng chứng
+b | Giả thuyết
+b | Mức tin cậy
+b | Phân bổ vốn
+> chuoi do
+c | Ai cũng mua
+c | Mua
+> hang
+> cau a | Đáng sợ hơn mua cao | Là ngừng nghĩ | vang
+> cau d | Người mua lớn ít bị | Vì đã có hàng từ trước, không còn vội | den
+> /hang
+
+@canh 2 | Bạn đang đứng ở 41
+Giờ quay lại đúng ngày giá 41. {a}Mục tiêu người ta hay nhắc, là 45. {b}Đáy của nhịp nghỉ gần nhất, là 31. {c}Bạn đặt mức vô hiệu ở 33 cho gần. {:hoai_nghi}{d}Được bao nhiêu, mất bao nhiêu? {e}Phải đúng hơn mấy lần trên mười, thì mới hòa vốn? {:nghiem_tuc}Dừng video và tính. Chỉ một phép chia này thôi, đã cứu được rất nhiều người.
+> bang cot=1.4fr,1fr dem=22 co=32 Ngày giá 41 | Con số
+a | Mục tiêu hay nghe | 45
+b | Đáy nhịp nghỉ gần nhất | 31
+c | Mức vô hiệu bạn đặt | 33
+||
+> ghi d | Tính trước khi mua | tinh
+d | 1 | Được bao nhiêu, mất bao nhiêu?
+e | 2 | Đúng mấy lần trên mười thì hòa vốn?
+> nghi e | Một phép chia thôi
+
+@canh 2 | Được bốn, mất tám
+{a}Lên 45, được 4 nghìn. {b}Về 33, mất 8 nghìn. {c}Lấy 8 chia cho 12, là gần 67 phần trăm. {:nghiem_tuc}Tức là phải đúng gần bảy lần trên mười, chỉ để hòa vốn. {d}Còn ở 25, với mức vô hiệu 23, và cùng mục tiêu 45, thì được 20, mất 2. {:bat_ngo}{e}Đúng một lần trên mười, là đã hòa vốn. {:nghiem_tuc}Cùng một cổ phiếu, mà là hai bài toán khác hẳn.
+> bang cot=1.3fr,1fr,1fr dem=20 co=32 Cùng mục tiêu 45 | Mua ở 25 | Mua ở 41
+a | Được | +20 nghìn | 4 nghìn
+b | Mất | +2 nghìn | -8 nghìn
+c,d | Phải đúng, để hòa vốn | +Khoảng 9% | -Gần 67%
+> cau e co=36 | Cùng một cổ phiếu | Mà là hai bài toán khác hẳn | vang
+
+@canh 2 | Ba câu trước khi chạy theo
+Vậy lúc tay đã đặt lên nút mua, làm gì? {a}Tự hỏi ba câu. {b}Một, nếu hôm qua giá không tăng, mình có muốn mua mã này không? {c}Hai, sai thì mình thoát ở đâu, mất bao nhiêu? {d}Ba, mình lấy lý do này từ doanh nghiệp, hay từ hàng người? {:than_thien}Trả lời xong vẫn muốn mua, thì mua phần nhỏ. {:nghiem_tuc}{e}Còn nếu lỡ thật, thì thôi. {:than_thien}Thị trường mở cửa cả ngày mai nữa.
+> buoc so=1 co=32 cach=14
+b | hoi | Hôm qua không tăng, mình có muốn mua? | Câu của lý do
+c | khien | Sai thì thoát ở đâu? | Câu của số tiền
+d | nhom | Lý do từ doanh nghiệp, hay từ hàng người? | Câu của bằng chứng
+||
+> cau a | Tay đã đặt lên nút mua | Tự hỏi ba câu | den
+> cau e co=36 | Lỡ thật, thì thôi | Thị trường mở cửa cả ngày mai nữa | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. FOMO thường xuất hiện lúc nào trong một chiến dịch? {a}A, ngay từ Phase A, khi giá vừa ngừng giảm. {b}B, giữa Phase B, khi giá đi ngang. {c}C, khá muộn, khi giá đã tăng một đoạn dài. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi FOMO thường xuất hiện lúc nào trong một chiến dịch? | C
+a | A | Ngay từ Phase A, khi giá vừa ngừng giảm
+b | B | Giữa Phase B, khi giá đi ngang
+c | C | Khá muộn, khi giá đã tăng một đoạn dài
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Phải có hàng người đủ dài, thì ta mới sợ lỡ. {a}Ở Phase A, đáp án A, cảm xúc phổ biến là sợ thua lỗ. {b}Còn giữa Phase B, {:than_thien}thì quán vắng tanh, chẳng ai thèm ngó.
+> dap FOMO thường xuất hiện lúc nào trong một chiến dịch? | C | r
+a | A | Ngay từ Phase A, khi giá vừa ngừng giảm | Lúc đó là sợ thua lỗ
+b | B | Giữa Phase B, khi giá đi ngang | Quán vắng, chẳng ai ngó
+c | C | Khá muộn, khi giá đã tăng một đoạn dài | Phải có hàng người đủ dài
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về FOMO. {a}Hiểu nhầm thứ nhất: chỉ người mới mới bị FOMO. {b}Ai cũng bị, người có quy trình thì dừng lại kịp. {c}Hiểu nhầm thứ hai: thấy đám đông mua, là phải bán ngay. {d}Đà tăng có thể còn dài, nếu người mua có lý do thật. {e}Hiểu nhầm thứ ba: lỡ một mã là mất cơ hội. {f}Mỗi năm đều có những vùng tích lũy mới.
+> nham
+a | b | Chỉ người mới mới bị FOMO | Ai cũng bị, có quy trình thì dừng kịp
+c | d | Đám đông mua là phải bán ngay | Đà tăng có thể còn dài
+e | f | Lỡ một mã là mất cơ hội | Mỗi năm đều có vùng tích lũy mới
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn thử nếm ly trà, trước khi xếp hàng. {a}Mở trang Phân tích cơ bản, {b}nhập mã mà ai cũng đang nhắc. {c}Xem lợi nhuận mấy quý gần đây. {d}Lợi nhuận tăng bao nhiêu, giá tăng bao nhiêu? {:nghiem_tuc}{e}Giá chạy xa hơn lợi nhuận rất nhiều, thì hàng người đang xếp vì nhau. {:than_thien}{f}Mất ba phút, và bạn đã quay lại bước quan sát.
+> app
+a | Phân tích cơ bản
+b | Mã ai cũng nhắc
+c | Lợi nhuận mấy quý
+> hang
+> ghi d | So hai con số | can | den
+d | 1 | Lợi nhuận tăng bao nhiêu?
+d | 2 | Giá tăng bao nhiêu?
+> cau e | Giá chạy xa hơn lợi nhuận rất nhiều | Hàng người đang xếp vì nhau | vang
+> /hang
+> cau f | Mất ba phút | Bạn đã quay lại bước quan sát | den
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ quán trà sữa. {a}Thứ nhất, FOMO đi qua ba bước: nghi ngờ, lung lay, rồi sợ lỡ. {b}Thứ hai, nó tới muộn, và không tạo ra đà tăng, chỉ làm đà tăng dài thêm. {c}Thứ ba, cái giá đắt nhất của nó, là khiến ta ngừng nghĩ.
+> cot
+a | tang | Ba bước | Nghi ngờ, lung lay, sợ lỡ
+b | gio | Tới muộn | Không tạo ra đà tăng
+c | hoi | Giá đắt nhất | Là ngừng nghĩ
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tìm lại một lần mua vội. {a}Chọn một lần bạn mua, vì sợ không kịp. {b}Ghi giá mua, và giá một tháng trước đó. {c}Tính: lúc ấy, được bao nhiêu, mất bao nhiêu? {d}Viết ba câu hỏi, dán cạnh màn hình. {e}Trang Phân tích cơ bản có trên app. Vậy là xong phần bốn. Phần năm, ta mổ xẻ từng sự kiện: {f}Selling Climax thật sự là gì? {:vui}Hẹn gặp bạn ở bài 5.21.
+> viec Tìm lại một lần mua vội
+a | Chọn một lần | Mua vì sợ không kịp
+b | Ghi lại | Giá mua, và giá một tháng trước
+c | Tính | Được bao nhiêu, mất bao nhiêu?
+d | Dán cạnh màn hình | Ba câu hỏi
+||
+> ghi e | Trên app Paper2Pro | dulieu | den
+e | → | Phân tích cơ bản
+> ghi f | Bài sau · 5.21 | sach
+f | ? | Selling Climax thật sự là gì?
+> luuy f

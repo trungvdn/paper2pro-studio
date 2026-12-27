@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-8",
+ "title": "Phase B: Build Inventory",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Thay nước bể cá",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Còn thiếu 85 phần trăm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Hàng đổi chủ, giá đứng yên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Người bán là nguồn hàng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Khối lượng lớn mà giá không rơi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Hoặc là người bán ít dần",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Vì sao kéo dài, và khi nào hết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Hai vùng đi ngang giống nhau",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Mực nước giống, nước khác",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Nếu bạn đang giữ cổ phiếu ấy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

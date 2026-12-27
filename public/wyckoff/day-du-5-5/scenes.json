@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-5",
+ "title": "Khi nào bắt đầu một chiến dịch Accumulation?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Người thợ đào giếng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Đất mềm chưa phải lý do",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Điều kiện một và hai: có nước không",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Điều kiện ba và bốn: đào được không",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Lực bán yếu đi trông thế nào",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Điều kiện năm: nếu sai thì mất bao nhiêu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Mười bước, và phòng họp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ba hồ sơ trên bàn",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Duyệt một, chờ một, loại một",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Nếu một điều kiện thay đổi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

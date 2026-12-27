@@ -1,0 +1,183 @@
+@bai 5.5 | Khi nào bắt đầu một chiến dịch Accumulation?
+
+@canh 0 | Người thợ đào giếng
+Một người thợ đào giếng được mời tới một mảnh vườn. {a}Đất rất mềm, trông rất dễ đào. {b}Vậy mà người thợ chưa cầm xẻng. {c}Hỏi xem quanh đây giếng nào có nước, mùa khô có cạn không, {d}đào tới mười mét mà chưa có nước, thì có dừng không. {:hoai_nghi}Chủ nhà sốt ruột: đất mềm thế này, sao không đào luôn? {:nghiem_tuc}{e}Đất dễ đào là một chuyện. Bên dưới có nước hay không, lại là chuyện khác.
+> cau a | Nhìn trên mặt đất | Đất rất mềm, trông rất dễ đào | den
+> ghi b | Người thợ chưa cầm xẻng, mà hỏi trước | hoi
+c | ? | Quanh đây giếng nào có nước?
+c | ? | Mùa khô có cạn không?
+d | ? | Đào mười mét chưa có nước, thì có dừng không?
+> cau e co=36 | Đất dễ đào là một chuyện | Bên dưới có nước hay không, lại là chuyện khác | vang
+
+@canh 0 | Bài này học gì
+Đây là bài cuối của phần một. {a}Bạn sẽ biết năm điều kiện, trước khi một chiến dịch bắt đầu. {b}Bạn sẽ thấy một chiến dịch được duyệt qua mười bước ra sao. {c}Và bạn sẽ tự duyệt ba hồ sơ, như một hội đồng đầu tư thật. {:than_thien}Đây là {d}bài năm. Bài sau, ta mới bước vào từng giai đoạn của vùng đi ngang.
+> cot cao=310
+a | dung | Năm điều kiện | Trước khi bắt đầu
+b | so | Mười bước duyệt | Từ nghiên cứu tới lần mua đầu | den
+c | bua | Ba hồ sơ | Bạn ngồi ghế hội đồng
+> dai d
+
+@canh 1 | Đất mềm chưa phải lý do
+Nhiều người bắt đầu thế này: {a}mở biểu đồ, thấy đẹp, {b}rồi mua. {:nghiem_tuc}Biểu đồ đẹp chính là đất mềm. {c}Người quản lý vốn lớn thì ngược lại. Họ nghiên cứu trước, {d}viết ra lý do, {e}tính rủi ro, {f}rồi mới mở biểu đồ để chọn lúc. {:than_thien}Cùng nhìn một biểu đồ, {g}mà với người này, nó là câu trả lời, còn với người kia, nó chỉ là bước cuối.
+> hang
+> dong Cách thường gặp | do
+a | Mở biểu đồ, thấy đẹp
+b | Mua
+> dong Cách của người quản lý vốn lớn
+c | Nghiên cứu doanh nghiệp
+d | Viết ra lý do mua
+e | Tính rủi ro
+f | Mở biểu đồ, chọn lúc
+> /hang
+> cau g co=36 | Cùng một biểu đồ | Người này coi là câu trả lời, người kia coi là bước cuối | vang
+
+@canh 1 | Điều kiện một và hai: có nước không
+{a}Điều kiện thứ nhất, có luận điểm đầu tư, tức là một lý do mua viết được thành lời. {b}Ví dụ: doanh nghiệp này sắp có nhà máy mới, lợi nhuận hai năm tới có thể tăng. {c}Điều kiện thứ hai, giá thấp hơn giá trị ước tính. {d}Ước tính đáng 30 nghìn, mà giá đang 21, thì còn khoảng cách để sai. {:nghiem_tuc}{e}Giá đang 29, thì gần như không còn chỗ cho sai lầm. {:than_thien}Hai điều kiện này trả lời câu hỏi: bên dưới có nước không?
+> hang
+> ghi a | 1. Luận điểm đầu tư | giay
+a | • | Lý do mua, viết được thành lời
+b | • | Ví dụ: sắp có nhà máy mới, lợi nhuận có thể tăng
+> ghi c | 2. Giá thấp hơn giá trị | can
+d | ✓ | Đáng 30, giá 21: còn khoảng cách để sai
+e | ✕ | Đáng 30, giá 29: gần như không còn chỗ
+> /hang
+> cau a | Hai điều kiện này trả lời | Bên dưới có nước không? | vang
+
+@canh 1 | Điều kiện ba và bốn: đào được không
+{a}Điều kiện thứ ba, đủ thanh khoản, {b}để mua được số hàng cần, và sau này bán ra được. {c}Điều kiện thứ tư, lực bán bắt đầu yếu đi. {d}Giá vẫn có thể giảm, nhưng mỗi lần giảm, người bán lại ít hơn. {:hoai_nghi}Vì sao phải chờ điều này? {:nghiem_tuc}{e}Vì doanh nghiệp tốt tới đâu, mà người ta vẫn đang bán ào ào, thì mua vào lúc ấy vẫn có thể lỗ thêm rất sâu.
+> hang
+> ghi a | 3. Đủ thanh khoản | nuoc
+b | • | Mua được số hàng cần
+b | • | Sau này bán ra được
+> ghi c | 4. Lực bán yếu đi | giam
+d | • | Giá có thể vẫn giảm
+d | • | Nhưng mỗi lần giảm, người bán lại ít hơn
+> /hang
+> cau e co=36 | Vì sao phải chờ? | Người ta còn bán ào ào, thì mua vào vẫn có thể lỗ thêm rất sâu | vang
+
+@canh 1 | Lực bán yếu đi trông thế nào
+Điều kiện thứ tư nhìn được trên biểu đồ. {a}Đây là phiên bán tháo của cổ phiếu mô phỏng. Giá xuống 20 nghìn, {b}khối lượng gấp ba lần trung bình. {c}Mười lăm phiên sau, giá quay lại gần đúng chỗ đó, về 20,4. {:bat_ngo}{d}Mà khối lượng chỉ bằng khoảng một phần tư. {:nghiem_tuc}Cùng mức giá, người muốn bán đã ít hẳn. {:than_thien}{e}Đây mới là bằng chứng đầu tiên thôi, và ta sẽ học kỹ nó ở phần hai, và phần năm.
+> nen tichLuy tu=2 hien=truoc den=st+10
+a | chay | sc | 0.4
+a | nhan | sc | 25.4 | xuống 20 | do | 14
+b | nhan | sc | vol | gấp 3 lần | do | 0 | -10
+c | chay | st | 1.4
+c | nhan | st | 25.4 | về 20,4 | xanh
+d | nhan | st | vol | một phần tư | xanh | 0 | -26
+d | chay | st+8 | 0.8
+||
+> ghi c | Cùng mức giá, hai lần | soi | den
+c | 1 | Lần đầu: ai cũng muốn bán
+d | 2 | Lần sau: người bán đã ít hẳn
+> cau e | Lưu ý | Đây mới là bằng chứng đầu tiên thôi | vang
+
+@canh 1 | Điều kiện năm: nếu sai thì mất bao nhiêu
+Điều kiện thứ năm, rủi ro chấp nhận được. {:nghiem_tuc}Câu hỏi không phải là: có sai không? {a}Câu hỏi là: nếu sai, thì mất bao nhiêu? {b}Ví dụ, mua quanh 21, và đặt mức vô hiệu ở 19. {c}Sai, thì mất gần 10 phần trăm phần tiền đã mua. {d}Nếu mới mua một phần năm kế hoạch, thì so với cả kế hoạch, chỉ mất khoảng 2 phần trăm. {:than_thien}{e}Biết trước con số đó, thì mới ngủ ngon được. Giống người thợ, đào mười mét chưa có nước, thì dừng.
+> cau a co=38 | Câu hỏi của điều kiện thứ năm | Nếu sai, thì mất bao nhiêu? | vang
+> bang cot=1.3fr,1fr dem=20 co=31 Ví dụ | Con số
+b | Mua quanh 21, mức vô hiệu ở 19 | Cách gần 10%
+c | Sai, mất trên phần đã mua | -Gần 10%
+d | Mới mua một phần năm kế hoạch | +Mất khoảng 2% kế hoạch
+> cau e | Biết trước con số đó | Thì mới ngủ ngon được | den
+
+@canh 1 | Mười bước, và phòng họp
+Ghép lại, một chiến dịch thường đi qua mười bước. {a}Nghiên cứu, giá trị, lợi nhuận kỳ vọng, thanh khoản, rủi ro. {b}Rồi bằng chứng, giả thuyết, mức tin cậy, phê duyệt. {c}Và bước thứ mười, mới là bắt đầu tích lũy. {:bat_ngo}Chín bước đầu, chưa có một lệnh mua nào. {:nghiem_tuc}Nên khi ta nhìn thấy vùng đi ngang, {d}thì chiến dịch, nếu có, đã bắt đầu từ trước đó rồi. {e}Nó bắt đầu trong phòng họp, không phải trên biểu đồ.
+> chuoi
+a | Nghiên cứu
+a | Giá trị
+a | Kỳ vọng
+a | Thanh khoản
+a | Rủi ro
+> chuoi vang
+b | Bằng chứng
+b | Giả thuyết
+b | Tin cậy
+b | Phê duyệt
+c | Tích lũy
+> hang
+> cau d | Khi ta nhìn thấy vùng đi ngang | Chiến dịch, nếu có, đã bắt đầu từ trước | den
+> cau e | Nơi bắt đầu | Trong phòng họp, không phải trên biểu đồ | vang
+> /hang
+
+@canh 2 | Ba hồ sơ trên bàn
+Giờ mời bạn vào ghế hội đồng. Có ba hồ sơ. {a}Hồ sơ K: lý do mua rõ, giá thấp hơn giá trị 30 phần trăm, thanh khoản tốt, nhưng tuần nào cũng bị bán mạnh. {b}Hồ sơ L: biểu đồ rất đẹp, lực bán đã yếu, mà phần lý do mua để trống. {c}Hồ sơ M: lý do rõ, giá thấp hơn 25 phần trăm, lực bán yếu dần, sai thì mất 2 phần trăm. {:hoai_nghi}{d}Bạn duyệt hồ sơ nào? {:nghiem_tuc}Dừng video, và ghi quyết định cho cả ba.
+> bang cot=1.35fr,0.75fr,0.75fr,0.75fr dem=17 co=29 Điều kiện | K | L | M
+a,b,c | 1. Lý do mua | +Rõ | -Để trống | +Rõ
+a,b,c | 2. Giá so với giá trị | +Thấp hơn 30% | ~Chưa tính | +Thấp hơn 25%
+a,b,c | 3. Thanh khoản | +Tốt | +Tốt | +Tốt
+a,b,c | 4. Lực bán | -Còn mạnh | +Đã yếu | +Yếu dần
+a,b,c | 5. Nếu sai thì mất | ~Chưa rõ | ~Chưa rõ | +2%
+||
+> ghi d | Quyết định cho từng hồ sơ | bua
+d | ? | Duyệt, chờ, hay loại?
+> nghi d | Ghi quyết định cho cả ba
+
+@canh 2 | Duyệt một, chờ một, loại một
+{a}Hồ sơ K: chưa duyệt, nhưng giữ trên bàn. Doanh nghiệp tốt, chỉ là lực bán chưa yếu. Chờ. {b}Hồ sơ L: loại. {:nghiem_tuc}Không có lý do mua, thì khi giá giảm, không biết nên giữ hay nên bán. {c}Hồ sơ M: duyệt, {d}nhưng duyệt để bắt đầu nhỏ, không phải mua hết. {:than_thien}Bạn để ý, {e}L là hồ sơ có biểu đồ đẹp nhất, mà lại bị loại đầu tiên. Đất mềm, chưa chắc có nước.
+> bang cot=0.8fr,0.9fr,1.7fr dem=22 co=31 Hồ sơ | Quyết định | Vì sao
+a | K | *Chờ | Doanh nghiệp tốt, nhưng lực bán chưa yếu
+b | L | -Loại | Không có lý do mua, giá giảm sẽ không biết làm gì
+c,d | M | +Duyệt | Đủ năm điều kiện, bắt đầu nhỏ
+> cau e co=36 | Hồ sơ biểu đồ đẹp nhất | Lại bị loại đầu tiên | vang
+
+@canh 2 | Nếu một điều kiện thay đổi
+Hồ sơ M được duyệt rồi. {:hoai_nghi}Hai tháng sau, có tin nhà máy mới bị hoãn ba năm. Giờ sao? {:nghiem_tuc}{a}Biểu đồ vẫn đẹp, lực bán vẫn yếu. {b}Nhưng điều kiện thứ nhất vừa mất. {c}Hội đồng phải họp lại, và rất có thể sẽ dừng. {:than_thien}Phê duyệt không phải là lời thề. {d}Năm điều kiện phải đúng lúc bắt đầu, {e}và phải còn đúng trong suốt chiến dịch.
+> bang cot=1.2fr,1fr dem=20 co=31 Hai tháng sau | Còn đúng không?
+a | Biểu đồ, lực bán | +Vẫn tốt
+b | Lý do mua: nhà máy mới | -Bị hoãn ba năm
+c | Việc cần làm | *Họp lại, có thể dừng
+> hang
+> cau d | Năm điều kiện | Phải đúng lúc bắt đầu | den
+> cau e | Và | Phải còn đúng trong suốt chiến dịch | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Theo thứ tự hợp lý, việc nào nên làm trước tiên? {a}A, nghiên cứu, và viết ra lý do mua. {b}B, tìm một biểu đồ có vùng đi ngang đẹp. {c}C, mua một ít, rồi tính sau. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Theo thứ tự hợp lý, việc nào nên làm trước tiên? | A
+a | A | Nghiên cứu, và viết ra lý do mua
+b | B | Tìm một biểu đồ có vùng đi ngang đẹp
+c | C | Mua một ít, rồi tính sau
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Có lý do viết sẵn, thì sau này mới biết khi nào mình sai. {b}Đáp án B dùng để chọn lúc mua, nên đứng ở phía sau. {c}Đáp án C rất phổ biến, {:than_thien}và hay kết thúc bằng câu: không biết sao mình lại đang giữ mã này.
+> dap Theo thứ tự hợp lý, việc nào nên làm trước tiên? | A | r
+a | A | Nghiên cứu, và viết ra lý do mua | Có lý do, mới biết khi nào mình sai
+b | B | Tìm một biểu đồ có vùng đi ngang đẹp | Để chọn lúc mua, đứng ở phía sau
+c | C | Mua một ít, rồi tính sau | Dễ quên vì sao mình đang giữ
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về lúc bắt đầu. {a}Hiểu nhầm thứ nhất: đủ năm điều kiện thì giá sẽ tăng. {b}Đủ điều kiện chỉ đáng để bắt đầu nhỏ, vẫn có thể sai. {c}Hiểu nhầm thứ hai: phải đợi giá đúng đáy mới bắt đầu. {d}Không ai biết đáy ở đâu, chỉ biết lực bán đang yếu dần. {e}Hiểu nhầm thứ ba: phân tích kỹ rồi thì cứ giữ. {f}Một điều kiện mất đi, là phải xem lại từ đầu.
+> nham
+a | b | Đủ năm điều kiện thì giá sẽ tăng | Chỉ đáng để bắt đầu nhỏ
+c | d | Phải đợi giá đúng đáy | Chỉ biết lực bán đang yếu dần
+e | f | Phân tích kỹ rồi thì cứ giữ | Mất một điều kiện, phải xem lại
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn có thể kiểm tra gần đủ năm điều kiện. {a}Điều kiện một và hai, xem phần phân tích cơ bản của doanh nghiệp. {b}Điều kiện ba, xem lớp Khối lượng ở trang Phương pháp Wyckoff. {c}Điều kiện bốn, bật lớp VSA, tìm chấm Cạn cung. {d}Điều kiện năm, mở tab Kịch bản, xem mức vô hiệu. {:nghiem_tuc}Còn lý do mua, {e}thì không app nào viết hộ bạn được. {:than_thien}Bạn viết một câu thôi, cũng đủ.
+> app
+a | Phân tích cơ bản
+b | Lớp Khối lượng
+c | Lớp VSA
+d | Tab Kịch bản
+> cau e co=38 | Không app nào viết hộ | Lý do mua của chính bạn, một câu cũng đủ | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ người thợ đào giếng. {a}Thứ nhất, năm điều kiện: lý do mua, giá thấp hơn giá trị, thanh khoản, lực bán yếu dần, rủi ro chấp nhận được. {b}Thứ hai, chiến dịch bắt đầu trong phòng họp, biểu đồ chỉ giúp chọn lúc. {c}Thứ ba, duyệt rồi vẫn phải xem lại, khi một điều kiện thay đổi.
+> cot
+a | dung | Năm điều kiện | Đủ thì mới bắt đầu nhỏ
+b | bank | Bắt đầu trong phòng họp | Biểu đồ giúp chọn lúc
+c | vong | Luôn xem lại | Khi một điều kiện thay đổi
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn lập một hồ sơ thật. {a}Chọn một mã bạn đang quan tâm. {b}Kẻ năm dòng, cho năm điều kiện. {c}Mỗi dòng ghi: đạt, chưa đạt, hoặc chưa biết. {d}Có một dòng chưa đạt, thì hồ sơ nằm chờ. {e}Số liệu có trên app. Vậy là xong phần một. Bài sau, ta mở bản vẽ của cả chiến dịch: {f}năm giai đoạn, và năm bài toán. {:vui}Hẹn gặp bạn ở bài 5.6.
+> viec Hồ sơ của chính bạn
+a | Chọn một mã | Bạn đang quan tâm
+b | Kẻ năm dòng | Cho năm điều kiện
+c | Mỗi dòng ghi | Đạt, chưa đạt, hoặc chưa biết
+d | Có dòng chưa đạt | Hồ sơ nằm chờ
+||
+> ghi e | Trên app Paper2Pro | soi | den
+e | → | Phân tích cơ bản, Phương pháp Wyckoff
+> ghi f | Bài sau · 5.6 | sach
+f | ? | Năm giai đoạn, và năm bài toán của cả chiến dịch
+> luuy f

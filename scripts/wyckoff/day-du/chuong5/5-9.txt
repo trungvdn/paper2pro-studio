@@ -1,0 +1,192 @@
+@bai 5.9 | Phase C: Final Test
+
+@canh 0 | Ba mươi xe tải giữa cầu
+Một cây cầu vừa xây xong. {a}Trước ngày thông xe, người ta cho ba mươi chiếc xe tải chở đầy đá, chạy lên đứng giữa cầu. {:hoai_nghi}Có phải họ muốn làm sập cầu không? {:nghiem_tuc}{b}Không. Họ muốn biết cầu có chịu nổi không. {c}Mặt cầu võng xuống một chút, rồi trở về như cũ, thì cầu tốt. {d}Võng xuống mà không trở lại, thì dừng tất cả. {e}Phép thử phải làm trước ngày thông xe, sau đó thì đã muộn.
+> hang
+> cau a | Trước ngày thông xe | 30 xe tải chở đầy đá, đứng giữa cầu | den
+> cau b | Để làm gì? | Để biết cầu có chịu nổi không | den
+> /hang
+> hang
+> ghi c | Võng xuống, rồi trở lại | dung
+c | ✓ | Cầu tốt
+> ghi d | Võng xuống, không trở lại | canh | do
+d | ✕ | Dừng tất cả
+> /hang
+> cau e co=36 | Phép thử phải làm trước ngày thông xe | Sau đó thì đã muộn | vang
+
+@canh 0 | Bài này học gì
+Phase C là phép thử tải của cả chiến dịch. {a}Bạn sẽ hiểu câu hỏi cuối cùng, trước khi giá đi lên. {b}Bạn sẽ phân biệt Spring thành công, và Spring thất bại, bằng phản ứng sau đó. {c}Và biết vì sao không phải chiến dịch nào cũng có Spring. {:than_thien}Đây là {d}bài bốn của phần hai, và là giai đoạn hay bị hiểu sai nhất.
+> cot cao=310
+a | hoi | Câu hỏi cuối cùng | Người bán đã thật sự hết chưa?
+b | can | Thành công, hay thất bại | Nhìn phản ứng sau đó | den
+c | loc | Không bắt buộc | Có chiến dịch không có Spring
+> dai d
+
+@canh 1 | Họ cũng không biết chắc
+Sau nhiều tháng, kho gần đầy. {a}Nhưng có một thứ, người mua lớn cũng không nhìn thấy. {b}Là số người đang âm thầm chờ bán. {:hoai_nghi}Nếu họ đẩy giá lên ngay bây giờ, mà số người ấy còn đông, thì sao? {:nghiem_tuc}{c}Giá vừa lên, {d}hàng cũ đổ ra, {e}giá không đi được, {f}và cả chiến dịch hỏng. {:than_thien}Thà chậm thêm vài tuần để kiểm tra. {g}Đây là chỗ dễ quên: họ không phải người biết trước, họ cũng phải thử.
+> hang
+> cau a | Thứ họ không nhìn thấy | Bao nhiêu người đang âm thầm chờ bán | den
+> cau b | Nếu còn đông | Mà đẩy giá lên ngay? | den
+> /hang
+> chuoi do
+c | Giá vừa lên
+d | Hàng cũ đổ ra
+e | Giá không đi được
+f | Chiến dịch hỏng
+> cau g co=36 | Chỗ dễ quên | Họ không phải người biết trước, họ cũng phải thử | vang
+
+@canh 1 | Spring là gì
+Phép thử hay gặp nhất, tên là Spring. {a}Về hình dạng: giá thủng đáy vùng, rồi quay lại trong vùng rất nhanh. {b}Về ý nghĩa: một phép kiểm tra, xem lượng hàng muốn bán còn lại bao nhiêu. {:hoai_nghi}Bạn có thể từng nghe: Spring là cú lừa để cướp hàng. {:nghiem_tuc}{c}Cách nói đó quá đơn giản. Ta không biết ai làm giá thủng đáy, cũng không chứng minh được ý định của ai. {d}Thứ ta xem được, là phản ứng sau đó.
+> hang
+> ghi a | Hình dạng | nen
+a | • | Giá thủng đáy vùng
+a | • | Rồi quay lại trong vùng rất nhanh
+> ghi b | Ý nghĩa | soi
+b | • | Phép kiểm tra
+b | • | Hàng muốn bán còn lại bao nhiêu?
+> /hang
+> cau c | Spring là cú lừa để cướp hàng? | Quá đơn giản, ta không chứng minh được ý định của ai | den
+> cau d co=36 | Thứ ta xem được | Là phản ứng sau đó | vang
+
+@canh 1 | Vì sao thử ở dưới đáy vùng
+{:hoai_nghi}Sao không kiểm tra ngay ở đáy vùng, mà phải thủng xuống dưới? {:nghiem_tuc}Vì khi giá chưa thủng, nhiều người vẫn ôm và chờ, lượng bán ấy còn ẩn. {a}Khi giá thủng, lệnh cắt lỗ đặt sẵn được kích hoạt. {b}Người đã mòn kiên nhẫn, bán nốt. {c}Người tin rằng sẽ giảm tiếp, cũng bán. {d}Lượng bán ẩn hiện ra hết một lượt. {:than_thien}{e}Nếu tất cả số đó được nhận hết, mà giá vẫn quay lại được, thì câu hỏi cuối cùng đã có lời đáp.
+> buoc so=1 co=32 cach=13
+a | giam | Lệnh cắt lỗ đặt sẵn | Được kích hoạt | do
+b | tim | Người mòn kiên nhẫn | Bán nốt | do
+c | nguoi | Người tin sẽ giảm tiếp | Cũng bán | do
+||
+> cau d | Khi giá thủng | Lượng bán ẩn hiện ra hết một lượt | den
+> cau e | Nhận hết, mà giá vẫn quay lại được | Câu hỏi cuối cùng đã có lời đáp | vang
+
+@canh 1 | Khi mặt cầu trở về như cũ
+Trên cổ phiếu chính của ta. {a}Phiên này giá xuống 19,3, dưới đáy cũ 20 nghìn, {b}nhưng đóng cửa ở 20,4, đã quay lại trong vùng. {c}Năm phiên sau, giá lên 21,7. {d}Rồi lùi về gần 21, với khối lượng rất nhỏ. {:nghiem_tuc}Đây là một Spring có vẻ thành công. {e}Quan trọng nhất không phải lúc thủng, mà là lúc quay lại. {:than_thien}Hồi càng nhanh, bán ra càng ít, thì mức tin cậy càng tăng.
+> nen tichLuy tu=st+44 hien=hetB den=hetC+3
+a | vung | 20 | 24
+a | chay | spring | 0.4
+a | nhan | spring | 18.6 | xuống 19,3 | do | -20
+b | nhan | spring | 23 | đóng cửa 20,4 | xanh | -70
+c | chay | bat | 0.8
+c | nhan | bat | 23 | lên 21,7 | xanh | 26
+d | chay | test | 0.8
+d | nhan | test | vol | rất nhỏ | xanh | 0 | -20
+||
+> ghi a | Phép thử | soi | den
+a | • | Giá xuống dưới đáy cũ
+b | ✓ | Đóng cửa đã quay lại trong vùng
+c | ✓ | Năm phiên sau, giá đi lên
+d | ✓ | Lùi lại, khối lượng rất nhỏ
+> cau e | Quan trọng nhất | Không phải lúc thủng, mà là lúc quay lại | vang
+
+@canh 1 | Khi mặt cầu không trở lại
+Đây là một cổ phiếu khác. {a}Đi ngang hơn ba tháng, từ 50 tới 58. {b}Rồi giá thủng đáy, đóng cửa 48,8, khối lượng gấp 2,6 lần. {c}Bốn phiên sau, giá không về lại nổi mốc 50, mà khối lượng vẫn lớn. {d}Rồi giảm tiếp, xuống dưới 43. {:nghiem_tuc}Lúc vừa thủng, nó cũng giống hệt một Spring. {:lo_lang}{e}Nhưng người bán vẫn còn rất đông, giả thuyết tích lũy phải bỏ.
+> nen springHong tu=vung-2 hien=vung+30 den=cuoi+2
+a | vung | 50 | 58
+a | chay | het | 1
+b | chay | thung | 0.4
+b | nhan | thung | vol | gấp 2,6 lần | do | -40 | -10
+c | chay | sau | 0.8
+c | nhan | sau | 52.6 | không về lại 50 | do | -10
+d | chay | cuoi | 1
+||
+> ghi b | Phép thử | soi | do
+b | • | Thủng đáy, khối lượng rất lớn
+c | ✕ | Bốn phiên không về lại được vùng
+d | ✕ | Giảm tiếp, xuống dưới 43
+> cau e | Người bán vẫn còn rất đông | Giả thuyết tích lũy phải bỏ | vang
+
+@canh 1 | Phòng kiểm định, không phải nơi ăn mừng
+Vậy Spring thành công, có phải là tín hiệu mua? {:nghiem_tuc}Đúng hơn, nó là bằng chứng làm tăng mức tin cậy. {a}Ví dụ, giả thuyết tích lũy từ 70, lên khoảng 80 phần trăm. {b}Phần vốn dùng tới, từ 35 lên khoảng 60 phần trăm kế hoạch. {c}Thất bại, thì cả hai con số cùng đi xuống. {:than_thien}Bạn thấy không, {d}không có chỗ nào nhảy từ không biết, sang biết chắc. Chỉ có tin hơn một chút, hoặc bớt tin đi.
+> bang cot=1.3fr,1fr,1fr dem=22 co=31 Con số minh họa | Trước phép thử | Sau, nếu thành công
+a | Giả thuyết tích lũy | 70% | +Khoảng 80%
+b | Phần vốn dùng tới | 35% kế hoạch | +Khoảng 60% kế hoạch
+> hang
+> cau c | Nếu thất bại | Cả hai con số cùng đi xuống | den
+> cau d | Không có chỗ nào biết chắc | Chỉ tin hơn một chút, hoặc bớt tin đi | vang
+> /hang
+
+@canh 2 | Ba buổi sáng hôm sau
+Giờ bạn làm người chấm phép thử. {a}Cổ phiếu V, vùng 70 tới 80. Hôm qua giá xuống 68, đóng cửa 69. Mức tin cậy đang là 70 phần trăm. {:hoai_nghi}Hôm nay có thể rẽ ba hướng. {b}Hướng một: đóng cửa 72, bán ra không nhiều. {c}Hướng hai: đóng cửa 67, khối lượng rất lớn. {d}Hướng ba: đóng cửa 70, khối lượng nhỏ. {:nghiem_tuc}{e}Mỗi hướng, bạn sửa con số 70 thành bao nhiêu?
+> cau a | Cổ phiếu V, vùng 70 tới 80 | Hôm qua đóng cửa 69, tin cậy đang là 70% | den
+> bang cot=0.8fr,1fr,1.2fr dem=20 co=30 Hướng | Hôm nay đóng cửa | Khối lượng
+b | Một | 72 | Bán ra không nhiều
+c | Hai | 67 | Rất lớn
+d | Ba | 70 | Nhỏ
+||
+> ghi e | Với mỗi hướng | can
+e | ? | Sửa 70% thành bao nhiêu?
+> nghi e | Ghi ba con số
+
+@canh 2 | Ba con số khác nhau
+{a}Hướng một: quay lại trong vùng ngay, bán ra ít. Nâng lên khoảng 80. {b}Hướng hai: xuống tiếp, người bán đông. {:nghiem_tuc}Hạ mạnh, còn khoảng 30, và dừng mua thêm. {c}Hướng ba: vừa đúng mép vùng, khối lượng nhỏ. Bán không nhiều, nhưng mua cũng chưa rõ. {d}Giữ 70, chờ thêm vài phiên. {:than_thien}Bạn để ý, {e}giữ nguyên con số cũng là một quyết định. Không phải hôm nào cũng cần đổi ý.
+> bang cot=0.6fr,1.7fr,1fr dem=20 co=30 Hướng | Đọc thế nào | Tin cậy mới
+a | Một | +Quay lại trong vùng ngay, bán ra ít | +Khoảng 80%
+b | Hai | -Xuống tiếp, người bán đông | -Khoảng 30%, dừng mua thêm
+c,d | Ba | Bán không nhiều, mua cũng chưa rõ | *Giữ 70%, chờ thêm
+> cau e co=36 | Giữ nguyên con số | Cũng là một quyết định | vang
+
+@canh 2 | Nếu chẳng có Spring nào cả
+Còn nếu chờ mãi, giá không thủng đáy vùng thì sao? {:hoai_nghi}Có phải là không có tích lũy? {:nghiem_tuc}{a}Không phải vậy. {b}Nhiều chiến dịch đi thẳng từ Phase B sang Phase D. {c}Bằng chứng ở Phase B đã đủ mạnh, người bán đã thưa từ trước, thì không cần thử thêm. {:than_thien}Cây cầu nhỏ trong xóm, cũng đâu cần ba mươi xe tải. {d}Đi tìm Spring bằng mọi giá, rất dễ thấy Spring ở chỗ không có.
+> cau a co=36 | Không có Spring | Không có nghĩa là không có tích lũy | vang
+> hang
+> ghi b | Đi thẳng từ B sang D | toi
+c | ✓ | Bằng chứng ở Phase B đã đủ mạnh
+c | ✓ | Người bán đã thưa từ trước
+> ghi d | Đi tìm Spring bằng mọi giá | canh | do
+d | ✕ | Rất dễ thấy Spring ở chỗ không có
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Giá vừa thủng đáy vùng tích lũy. Điều gì đáng xem nhất trong những phiên tiếp theo? {a}A, giá đã thủng sâu bao nhiêu phần trăm. {b}B, giá có quay lại nhanh không, và người bán còn đông không. {c}C, cây nến hôm đó có hình gì. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Giá vừa thủng đáy vùng. Điều gì đáng xem nhất sau đó? | B
+a | A | Giá đã thủng sâu bao nhiêu phần trăm
+b | B | Giá có quay lại nhanh không, người bán còn đông không
+c | C | Cây nến hôm đó có hình gì
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Phản ứng sau đó, mới là kết quả của phép thử. {a}Thủng sâu hay nông ở đáp án A, chỉ cho biết xe tải nặng cỡ nào. {c}Hình cây nến ở đáp án C, {:than_thien}thì giống như chụp ảnh lúc xe đang đứng trên cầu, {:nghiem_tuc}mà chưa đợi xem mặt cầu có trở về như cũ không.
+> dap Giá vừa thủng đáy vùng. Điều gì đáng xem nhất sau đó? | B | r
+a | A | Giá đã thủng sâu bao nhiêu phần trăm | Chỉ biết xe tải nặng cỡ nào
+b | B | Giá có quay lại nhanh không, người bán còn đông không | Là kết quả của phép thử
+c | C | Cây nến hôm đó có hình gì | Mới là ảnh chụp giữa chừng
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về Phase C. {a}Hiểu nhầm thứ nhất: cứ thủng đáy là Spring. {b}Phải quay lại trong vùng, và người bán phải vơi đi. {c}Hiểu nhầm thứ hai: Spring là cú lừa dành cho nhà đầu tư nhỏ. {d}Nó là phép thử, chính người mua lớn cũng cần câu trả lời. {e}Hiểu nhầm thứ ba: có Spring rồi thì dồn hết vốn. {f}Mức tin cậy tăng, nhưng vẫn cần một mức vô hiệu rõ ràng.
+> nham
+a | b | Cứ thủng đáy là Spring | Phải quay lại, và người bán vơi đi
+c | d | Spring là cú lừa nhà đầu tư nhỏ | Là phép thử, họ cũng cần câu trả lời
+e | f | Có Spring rồi thì dồn hết vốn | Vẫn cần mức vô hiệu rõ ràng
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, có sẵn một bộ lọc cho giai đoạn này. {a}Mở trang Phương pháp Wyckoff, {b}nhìn danh sách mã bên cạnh biểu đồ, {c}bấm bộ lọc Pha C. {d}Đó là những mã hệ thống thấy có vẻ đang kiểm tra cung. {:nghiem_tuc}Chọn một mã, {e}rồi tự chấm: giá đã quay lại vùng chưa, mất mấy phiên, khối lượng ra sao? {:than_thien}Danh sách trống cũng là chuyện thường, {f}vì giai đoạn này rất ngắn.
+> app
+a | Phương pháp Wyckoff
+b | Danh sách mã
+c | Bộ lọc Pha C
+> hang
+> ghi d | Tự chấm phép thử | soi | den
+e | 1 | Giá đã quay lại vùng chưa?
+e | 2 | Mất mấy phiên?
+e | 3 | Khối lượng ra sao?
+> cau f | Danh sách trống | Là chuyện thường, vì giai đoạn này rất ngắn | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ cây cầu. {a}Thứ nhất, Phase C trả lời câu hỏi cuối cùng: người bán đã hết chưa? {b}Thứ hai, Spring là phép thử, và kết quả nằm ở phản ứng sau đó, không nằm ở lúc thủng. {c}Thứ ba, thành công thì tin hơn, thất bại thì sửa giả thuyết, còn không có Spring thì cũng không sao.
+> cot
+a | hoi | Câu hỏi cuối cùng | Người bán đã hết chưa?
+b | can | Nhìn lúc quay lại | Không nhìn lúc thủng
+c | sua | Sửa mức tin cậy | Lên hoặc xuống, theo kết quả
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn chấm hai phép thử cũ. {a}Tìm một mã từng thủng đáy vùng, rồi quay lại. {b}Tìm một mã từng thủng, rồi đi luôn. {c}Che phần bên phải, chỉ để lộ năm phiên sau khi thủng. {d}Từ năm phiên đó, đã thấy khác nhau chưa? {e}Biểu đồ có trên app. Bài sau, cầu đã chịu được tải: {f}khi nào thì cho xe chạy? {:vui}Hẹn gặp bạn ở bài 5.10.
+> viec Chấm hai phép thử cũ
+a | Mã thứ nhất | Từng thủng đáy vùng, rồi quay lại
+b | Mã thứ hai | Từng thủng, rồi đi luôn
+c | Che bên phải | Chỉ để lộ năm phiên sau khi thủng
+d | So sánh | Đã thấy khác nhau chưa?
+||
+> ghi e | Trên app Paper2Pro | soi | den
+e | → | Phương pháp Wyckoff, bộ lọc Pha C
+> ghi f | Bài sau · 5.10 | sach
+f | ? | Khi nào thì cho xe chạy?
+> luuy f

@@ -1,0 +1,189 @@
+@bai 5.37 | Bảy sai lầm phổ biến
+
+@canh 0 | Khúc cua nhiều vết quẹt sơn
+Trong hầm gửi xe nhà tôi, có một khúc cua. {a}Trên cây cột, đầy vết quẹt sơn, đủ màu. {:hoai_nghi}Đỏ, trắng, xanh, đen. Vậy là ai lái dở? {:nghiem_tuc}{b}Không phải. Nhiều người giỏi cùng quẹt vào một chỗ, thì chỗ đó khó. {:than_thien}{c}Biết trước có khúc cua, bạn sẽ tự đi chậm lại. {d}Hôm nay, tôi dẫn bạn đi xem bảy khúc cua như vậy, trong vùng tích lũy.
+> ghi a co=28 | Khúc cua trong hầm xe | xe | den
+a | • | Cây cột đầy vết quẹt, đủ màu sơn
+> hang
+> cau b | Nhiều người giỏi cùng quẹt | Thì chỗ đó khó | den
+> cau c | Biết trước | Tự đi chậm lại | den
+> /hang
+> cau d co=36 | Hôm nay | Bảy khúc cua, trong vùng tích lũy | vang
+
+@canh 0 | Bài này học gì
+Bảy lỗi này, không phải do thiếu thông minh. {a}Bạn sẽ thấy, ba lỗi đến từ mắt, tức là nhìn thiếu. {b}Bốn lỗi, đến từ lòng, tức là muốn quá. {c}Và mỗi lỗi, có một câu hỏi để chặn lại. {:than_thien}Vừa nghe, bạn vừa đếm nhé: {d}mình đã quẹt mấy vết rồi? Tôi thì đủ cả bảy.
+> cot cao=310
+a | mat | Ba lỗi của mắt | Nhìn thiếu
+b | tim | Bốn lỗi của lòng | Muốn quá | den
+c | hoi | Bảy câu hỏi | Để chặn lại
+> dai d
+
+@canh 1 | Lỗi một: học thuộc hình dáng
+Lỗi thứ nhất, học thuộc hình dáng. {a}Bán tháo, hồi, thử lại, Spring, vượt vùng. Đủ năm, là mua. {b}Nhưng thị trường, chưa bao giờ lặp lại y nguyên. {c}Có vùng không có Spring. Có vùng thử lại tới bốn lần. {:nghiem_tuc}Người thuộc hình, thì thấy thiếu một cái tên, là bối rối. {:than_thien}{d}Người hiểu chuyện, thì hỏi: người bán, còn đông không?
+> chuoi do
+a | Bán tháo
+a | Hồi
+a | Thử lại
+a | Spring
+a | Vượt vùng
+> hang
+> cau b | Thị trường | Chưa bao giờ lặp lại y nguyên | den
+> cau c | Có vùng | Không Spring, có vùng thử bốn lần | den
+> /hang
+> cau d co=36 | Hỏi thay vào đó | Người bán còn đông không? | vang
+
+@canh 1 | Lỗi hai: chỉ nhìn giá
+Lỗi thứ hai, chỉ nhìn giá. {a}Hai lần giá về cùng mức 20 nghìn. {b}Lần đầu, gần 14 triệu cổ phiếu. {c}Lần sau, chỉ khoảng một phần tư. {:nghiem_tuc}Nhìn mỗi giá, thì hai lần giống hệt nhau. {d}Nhìn thêm khối lượng, thì một lần là hoảng loạn, một lần là thưa người. {:than_thien}Bốn thứ phải đi cùng nhau: {e}giá, khối lượng, độ rộng cây nến, và chỗ nó đang đứng.
+> nen tichLuy tu=sc-12 hien=sc den=st+14
+a | muc | 20.4 | cùng một mức | den | net
+b | nhan | sc | vol | gần 14 triệu | do | -30 | -4
+c | chay | st+3 | 0.8
+c | nhan | st | vol | một phần tư | xanh | 20 | -12
+||
+> ghi b | Chỉ nhìn giá | sai | do
+b | ✕ | Hai lần giống hệt nhau
+> ghi d | Nhìn thêm khối lượng | dung
+d | 1 | Lần đầu: hoảng loạn
+d | 2 | Lần sau: thưa người
+> cau e | Bốn thứ đi cùng nhau | Giá, khối lượng, độ rộng nến, chỗ đứng | vang
+
+@canh 1 | Lỗi ba: quên bối cảnh
+Lỗi thứ ba, quên nhìn quanh. {a}Thấy đi ngang, là nói tích lũy. {:hoai_nghi}Có thật không? {:nghiem_tuc}{b}Một vùng đi ngang, có tới bốn khả năng. {c}Tích lũy, sau đà giảm. {d}Phân phối, sau đà tăng. {e}Tích lũy lại, giữa đà tăng. {f}Và khả năng thứ tư, hay bị quên nhất: {:than_thien}chẳng có gì cả. Chỉ là, chưa ai quan tâm.
+> bang cot=0.3fr,1.3fr,1.4fr dem=18 co=31 Số | Khả năng | Thường ở đâu
+c | 1 | Tích lũy | Sau một đà giảm dài
+d | 2 | Phân phối | Sau một đà tăng dài
+e | 3 | Tích lũy lại | Giữa đà tăng
+f | 4 | *Không có gì cả | Ở đâu cũng gặp
+> hang
+> cau a | Thấy đi ngang | Là nói tích lũy? | den
+> cau b | Một vùng đi ngang | Có tới bốn khả năng | vang
+> /hang
+
+@canh 1 | Lỗi bốn: luôn muốn bắt đáy
+Giờ tới lỗi của lòng. Lỗi thứ tư, muốn mua đúng đáy. {a}Cổ phiếu này, từ 60 rơi xuống 41. {:vui}Đáy đây rồi! {b}Hồi lên 43, càng tin. {:lo_lang}{c}Rồi xuống dưới 34. {:nghiem_tuc}{d}Đáy, chỉ nhìn thấy được khi quay đầu lại. {:than_thien}Người mua lớn không cần giá thấp nhất. {e}Họ cần giá vốn trung bình tốt, và bằng chứng đủ dày.
+> nen dayGia hien=ban den=cuoi+2
+a | nhan | ban | 45.4 | đáy đây rồi! | xanh | -90
+b | chay | hoi | 0.5
+b | nhan | hoi | 47.4 | lên 43 | den | 60
+c | chay | cuoi | 1
+c | nhan | cuoi | 36.8 | dưới 34 | do | -10
+||
+> ghi a | Muốn đúng đáy | tim | do
+a | ✕ | Mua ở 41, càng tin khi lên 43
+> cau d | Đáy | Chỉ thấy được khi quay đầu lại | den
+> cau e | Họ cần | Giá vốn trung bình tốt, bằng chứng đủ dày | vang
+
+@canh 1 | Lỗi năm và sáu: không nhận sai, và dồn hết
+Lỗi thứ năm, không chịu nhận mình sai. {a}Giá thủng đáy, thì nói rung lắc thôi. {b}Hết năm, thì nói đầu tư dài hạn. {:than_thien}Nghe quen không? {:nghiem_tuc}Lỗi thứ sáu, dồn hết tiền quá sớm. {c}Vừa bán tháo xong, bằng chứng mới một mẩu, mà tiền đã vào đủ. {d}Còn cách đi từng bước, thì tới lần lùi sau khi vượt vùng, mới gần đủ. {:nghiem_tuc}{e}Hai lỗi này, hay đi cùng nhau. Dồn hết rồi, thì càng khó nhận sai.
+> hang
+> ghi a | Lỗi năm: không nhận sai | noi | do
+a | • | Thủng đáy: rung lắc thôi
+b | • | Hết năm: đầu tư dài hạn
+> cau e | Hay đi cùng nhau | Dồn hết rồi, càng khó nhận sai | vang
+> /hang
+> thanh nhan=400 cao=42 Lỗi sáu: tiền đã vào, phần trăm số dự định | 100 | c | Ví dụ từng bước: 5, 20, 50, 80, 100
+c | Dồn hết, sau bán tháo | 100 | 100% | do
+d | Từng bước: bán tháo | 5 | 5%
+d | Từng bước: vượt vùng | 80 | 80%
+
+@canh 1 | Lỗi bảy: nghĩ đây là phép đoán
+Lỗi cuối cùng, và lớn nhất: nghĩ Wyckoff là để đoán giá. {a}Mai tăng hay giảm? Bao giờ chạy? Lên tới đâu? {:nghiem_tuc}Hỏi vậy, thì lúc nào cũng thấp thỏm. {b}Đổi thành ba câu này. {c}Bằng chứng nào vừa đổi? {d}Mức tin cậy bây giờ bao nhiêu? {e}Số tiền đang đặt, có hợp với mức đó không? {:than_thien}{f}Ba câu sau, hôm nào bạn cũng trả lời được.
+> ghi a co=26 | Hỏi để đoán | sai | do
+a | ? | Mai tăng hay giảm? Bao giờ chạy? Lên tới đâu?
+> ghi b co=28 | Hỏi để cập nhật | dung
+c | 1 | Bằng chứng nào vừa đổi?
+d | 2 | Mức tin cậy bây giờ bao nhiêu?
+e | 3 | Số tiền đang đặt, có hợp với mức đó không?
+> cau f co=34 | Ba câu sau | Hôm nào cũng trả lời được | vang
+
+@canh 2 | Một trang nhật ký đầy vết quẹt
+Tới lượt bạn. Đây là nhật ký của một người, tôi chép lại. {a}Thứ hai: giá rơi sâu, chắc đáy rồi, mua hết tiền. {b}Thứ tư: đi ngang ba hôm, đúng là tích lũy. {c}Thứ sáu: thủng đáy, khối lượng gấp đôi, chắc Spring thôi. {d}Tháng sau: lỗ 20 phần trăm, chuyển sang giữ dài hạn. {:hoai_nghi}{e}Bạn đếm được mấy lỗi? {:nghiem_tuc}Dừng video và đếm nhé.
+> bang cot=0.6fr,2.6fr dem=17 co=30 Ngày | Nhật ký
+a | Thứ hai | Giá rơi sâu, chắc đáy rồi, mua hết tiền
+b | Thứ tư | Đi ngang ba hôm, đúng là tích lũy
+c | Thứ sáu | Thủng đáy, khối lượng gấp đôi, chắc Spring thôi
+d | Tháng sau | Lỗ 20%, chuyển sang giữ dài hạn
+||
+> ghi e | Đếm vết quẹt | but
+e | ? | Bạn đếm được mấy lỗi?
+> nghi e | Bốn dòng, mấy lỗi?
+
+@canh 2 | Đủ sáu trên bảy
+{a}Thứ hai, hai lỗi: bắt đáy, và dồn hết. {b}Thứ tư, một lỗi: quên bối cảnh. Ba hôm đi ngang, chưa nói được gì. {c}Thứ sáu, hai lỗi: gắn tên theo hình dáng, và chỉ nhìn giá, bỏ qua khối lượng. {d}Tháng sau, một lỗi: không nhận sai. {:bat_ngo}{e}Sáu trên bảy, chỉ trong bốn dòng. {:than_thien}Mà người này rất chăm chỉ đấy. {f}Chăm mà không có câu hỏi, thì chỉ quẹt đều hơn thôi.
+> bang cot=0.8fr,2.4fr,0.5fr dem=17 co=30 Ngày | Lỗi | Số
+a | Thứ hai | Bắt đáy, và dồn hết | -2
+b | Thứ tư | Quên bối cảnh | -1
+c | Thứ sáu | Gắn tên theo hình dáng, chỉ nhìn giá | -2
+d | Tháng sau | Không nhận sai | -1
+> hang
+> cau e | Sáu trên bảy | Chỉ trong bốn dòng | den
+> cau f | Chăm mà không có câu hỏi | Chỉ quẹt đều hơn thôi | vang
+> /hang
+
+@canh 2 | Dán bảy câu lên cây cột
+Người ta chống quẹt xe, bằng cách dán miếng phản quang lên cột. {a}Bạn cũng dán, bảy câu hỏi ngắn. {b}Người bán còn đông không? {c}Khối lượng nói gì? {d}Trước vùng này, giá đi đâu? {e}Có phải mình đang tìm đáy không? {f}Điều gì sẽ khiến mình nhận sai? {g}Tiền có đi sau bằng chứng không? {h}Và mình đang đoán, hay đang cập nhật?
+> bang cot=1fr,1.5fr dem=12 co=27 Khúc cua | Miếng phản quang
+b | 1. Thuộc hình dáng | Người bán còn đông không?
+c | 2. Chỉ nhìn giá | Khối lượng nói gì?
+d | 3. Quên bối cảnh | Trước vùng này, giá đi đâu?
+e | 4. Muốn bắt đáy | Mình có đang tìm đáy không?
+f | 5. Không nhận sai | Điều gì khiến mình nhận sai?
+g | 6. Dồn hết quá sớm | Tiền có đi sau bằng chứng?
+h | 7. Nghĩ là phép đoán | Mình đoán, hay cập nhật?
+||
+> cau a | Dán lên cây cột | Bảy câu hỏi ngắn | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Trong bảy lỗi, lỗi nào là gốc của nhiều lỗi khác? {a}A, nghĩ Wyckoff là để đoán giá. {b}B, dùng màu nến không đẹp. {c}C, học quá nhiều bài. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Lỗi nào là gốc của nhiều lỗi khác? | A
+a | A | Nghĩ Wyckoff là để đoán giá
+b | B | Dùng màu nến không đẹp
+c | C | Học quá nhiều bài
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Đã coi là đoán, thì phải đoán đúng đáy, phải dồn hết, và khó nhận sai. {b}Đáp án B thì vô hại, nến màu hồng cũng được. {c}Còn đáp án C, {:than_thien}bạn đã học tới bài thứ ba mươi bảy của chương năm, xin đừng dừng lúc này.
+> dap Lỗi nào là gốc của nhiều lỗi khác? | A | r
+a | A | Nghĩ Wyckoff là để đoán giá | Kéo theo bắt đáy, dồn hết, khó nhận sai
+b | B | Dùng màu nến không đẹp | Vô hại
+c | C | Học quá nhiều bài | Đừng dừng lúc này
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về chuyện mắc lỗi. {a}Hiểu nhầm thứ nhất: biết tên bảy lỗi rồi, thì hết mắc. {b}Biết tên chỉ giúp nhận ra sớm hơn. {c}Hiểu nhầm thứ hai: lỗ là vì mắc lỗi. {d}Có khi làm đúng hết, vẫn lỗ. {e}Hiểu nhầm thứ ba: lãi là vì làm đúng. {f}Có khi mắc cả sáu lỗi, vẫn lãi, và đó mới là lúc nguy hiểm.
+> nham
+a | b | Biết tên lỗi rồi thì hết mắc | Chỉ giúp nhận ra sớm hơn
+c | d | Lỗ là vì mắc lỗi | Có khi làm đúng hết, vẫn lỗ
+e | f | Lãi là vì làm đúng | Mắc sáu lỗi vẫn lãi, mới nguy hiểm
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi tìm vết quẹt của mình. {a}Mở Đầu tư giả lập, vào tab Danh mục, {b}chọn mã đang lỗ nhiều nhất. {c}Mở mã đó, trong trang Phương pháp Wyckoff. {d}Hỏi: lúc mua, mình đã quẹt khúc cua nào? {e}Rồi xem một mã đang lãi, hỏi đúng câu đó. {:nghiem_tuc}{f}Câu thứ hai khó hơn, vì chẳng ai muốn hỏi lúc đang lãi.
+> app
+a | Đầu tư giả lập, tab Danh mục
+b | Mã lỗ nhiều nhất
+c | Phương pháp Wyckoff
+> hang
+> ghi d | Tìm vết quẹt | xe | den
+d | 1 | Mã đang lỗ: lúc mua, quẹt khúc cua nào?
+e | 2 | Mã đang lãi: hỏi đúng câu đó
+> cau f | Câu thứ hai khó hơn | Chẳng ai muốn hỏi lúc đang lãi | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ khúc cua trong hầm xe. {a}Thứ nhất, lỗi phổ biến không phải vì bạn kém, mà vì chỗ đó khó. {b}Thứ hai, ba lỗi của mắt thì nhìn thêm, bốn lỗi của lòng thì hỏi thêm. {c}Thứ ba, đổi câu hỏi từ đoán sang cập nhật, là tránh được phần lớn khúc cua.
+> cot
+a | xe | Chỗ đó khó | Không phải vì bạn kém
+b | mat | Mắt thì nhìn thêm | Lòng thì hỏi thêm
+c | lap | Đổi từ đoán sang cập nhật | Tránh được phần lớn khúc cua
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tự đếm vết quẹt. {a}Lấy ba lần mua gần nhất, thật hay giả lập đều được. {b}Mỗi lần, đánh dấu vào bảng bảy lỗi. {c}Tìm lỗi bạn mắc nhiều nhất. {d}Chép câu hỏi của lỗi đó, dán ở chỗ hay nhìn. {e}Tab Danh mục có trên app. Bài sau, một tờ giấy đi chợ: {f}vì sao có danh sách, mà vẫn quên mua muối? {:vui}Hẹn gặp bạn ở bài 5.38.
+> viec Đếm vết quẹt của mình
+a | Ba lần mua gần nhất | Thật, hay giả lập
+b | Mỗi lần | Đánh dấu vào bảng bảy lỗi
+c | Tìm | Lỗi mắc nhiều nhất
+d | Chép câu hỏi | Dán ở chỗ hay nhìn
+||
+> ghi e | Trên app Paper2Pro | xe | den
+e | → | Đầu tư giả lập, tab Danh mục
+> ghi f | Bài sau · 5.38 | sach
+f | ? | Có danh sách, mà vẫn quên mua muối?
+> luuy f

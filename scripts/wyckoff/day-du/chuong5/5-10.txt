@@ -1,0 +1,185 @@
+@bai 5.10 | Phase D: Markup Preparation
+
+@canh 0 | Một tuần mở cửa thử
+Một quán phở sắp khai trương. {a}Bếp đã xong, gạo thịt đã đầy kho. {b}Trước ngày khai trương lớn, chủ quán mở cửa thử một tuần. {:hoai_nghi}Để làm gì? {:nghiem_tuc}Câu hỏi bây giờ, không còn là mua thêm bao nhiêu gạo. {c}Câu hỏi là, có khách bước vào không? {d}Và khách ăn rồi, hôm sau có quay lại không? {:than_thien}{e}Kho đầy mà không có khách, thì cái kho ấy lại thành gánh nặng.
+> hang
+> ghi a | Trước đây lo | kho | den
+a | ✓ | Bếp xong
+a | ✓ | Gạo thịt đầy kho
+> ghi b | Tuần mở thử, lo chuyện khác | nhom
+c | ? | Có khách bước vào không?
+d | ? | Hôm sau khách có quay lại không?
+> /hang
+> cau e co=36 | Kho đầy mà không có khách | Thì cái kho ấy lại thành gánh nặng | vang
+
+@canh 0 | Bài này học gì
+Phase D chính là tuần mở cửa thử. {a}Bạn sẽ thấy mục tiêu của người mua lớn đổi hẳn, từ cần hàng, sang cần giá trị. {b}Bạn sẽ gặp hai bằng chứng quen tên, SOS và LPS, nhưng nhìn theo cách khác. {c}Và bạn sẽ nhận ra một lần vượt vùng không đáng tin. {:than_thien}Đây là {d}bài năm của phần hai.
+> cot cao=310
+a | lap | Mục tiêu đổi hẳn | Từ cần hàng, sang cần giá trị
+b | dung | SOS và LPS | Hai bằng chứng quen tên | den
+c | canh | Vượt vùng không đáng tin | Nhận ra từ sớm
+> dai d
+
+@canh 1 | Hết mua hàng, bắt đầu cần khách
+Kho chưa chắc đủ một trăm phần trăm, nhưng đã đủ để mua thêm không còn quan trọng. {a}Trước đây, giá tăng làm họ khó chịu, vì hàng đắt lên. {b}Bây giờ, giá tăng làm cả kho hàng có giá hơn. {c}Trước đây, câu hỏi là mua thêm bao nhiêu. {d}Bây giờ, là người mua mới có tới không, và cần giữ vùng giá nào. {:nghiem_tuc}Vẫn con người ấy, {e}mà từ người đi mua, đã thành người trông coi một tài sản.
+> bang cot=1fr,1fr dem=23 co=31 Trước đây | Bây giờ
+a,b | Giá tăng, thấy khó chịu | +Giá tăng, cả kho có giá hơn
+c,d | Mua thêm bao nhiêu? | +Người mua mới có tới không?
+c,d | Làm sao mua được rẻ? | +Cần giữ vùng giá nào?
+> cau e co=36 | Vẫn con người ấy | Từ người đi mua, thành người trông coi một tài sản | vang
+
+@canh 1 | Ba việc của Phase D
+Giai đoạn này có ba việc. {a}Việc thứ nhất, xác nhận người bán đã cạn, không chỉ một phiên, mà qua nhiều tuần. {c}Việc thứ hai, đưa giá ra khỏi vùng đi ngang, vì vùng ấy đã xong nhiệm vụ. {e}Việc thứ ba, thử xem người mua mới có đủ đông không. {:hoai_nghi}Vì sao phải lo việc thứ ba? {:nghiem_tuc}{f}Vì một mình người mua lớn, không thể tự mua cho giá lên mãi được.
+> buoc so=1 co=32 cach=14
+a | nuoc | Người bán đã cạn | Qua nhiều tuần, không chỉ một phiên
+c | toi | Giá ra khỏi vùng | Vùng ấy đã xong nhiệm vụ
+e | nhom | Người mua mới đủ đông | Thử xem khách có vào không
+||
+> cau f co=36 | Vì sao lo việc thứ ba? | Một mình người mua lớn, không thể tự mua cho giá lên mãi | vang
+
+@canh 1 | Khách bước vào: SOS
+Bằng chứng thứ nhất. {a}Giá đóng cửa ở 24,9, vượt đỉnh vùng 24, {b}khối lượng gấp 2,3 lần trung bình. {c}Wyckoff gọi là Sign of Strength, dấu hiệu sức mạnh, viết tắt SOS. {:nghiem_tuc}Điều quan trọng không phải là giá tăng. {d}Điều quan trọng, là lần đầu tiên sau nhiều tháng, người mua thắng ở đúng chỗ, nơi trước đây họ luôn chịu thua.
+> nen tichLuy tu=st+30 hien=hetC den=hetD+4
+a | vung | 20 | 24
+a | chay | sos | 0.5
+a | nhan | sos | 27 | đóng cửa 24,9 | xanh | -20
+b | nhan | sos | vol | gấp 2,3 lần | xanh | -20 | -10
+||
+> cau c | Sign of Strength, SOS | Dấu hiệu sức mạnh | den
+> cau d | Điều quan trọng | Người mua thắng ở đúng chỗ, nơi trước đây họ luôn chịu thua | vang
+
+@canh 1 | Khách quay lại: LPS
+Bằng chứng thứ hai, tới sau vài phiên. {a}Giá từ trên 25,5, lùi về quanh 24,5. {b}Khối lượng những phiên lùi ấy, chưa bằng một nửa lúc tăng. {c}Và giá không rơi lại vào vùng cũ. {:nghiem_tuc}Đây là Last Point of Support, viết tắt LPS, {d}lần đầu tiên người mua phải bảo vệ xu hướng mới. {:than_thien}Khách ăn thử hôm khai trương là một chuyện. {e}Hôm sau họ quay lại, mới là chuyện đáng mừng.
+> nen tichLuy tu=st+30 hien=dinhD den=hetD+4
+a | vung | 20 | 24
+a | chay | lps | 0.8
+a | nhan | lps | 27.4 | lùi về 24,5 | xanh | -10
+b | nhan | lps-2 | vol | khối lượng nhỏ | xanh | 0 | -26
+e | chay | hetD | 0.6
+||
+> cau a | Last Point of Support, LPS | Lần đầu phải bảo vệ xu hướng mới | den
+> ghi b | Nhìn gì ở lần lùi này | soi
+b | ✓ | Khối lượng chưa bằng một nửa lúc tăng
+c | ✓ | Không rơi lại vào vùng cũ
+d | ✓ | Người mua chịu mua ở giá cao hơn
+> cau e | Hôm sau họ quay lại | Mới là chuyện đáng mừng | vang
+
+@canh 1 | Lúc này, ta đang nghĩ gì
+Trong khi đó, phần lớn chúng ta nghĩ khác. {a}Giá tăng rồi, chờ giảm hẵng mua. {b}Chắc lại là cú vượt giả thôi. {:than_thien}Nghĩ vậy cũng dễ hiểu. Suốt mấy tháng, {c}lần nào giá lên mép trên, rồi cũng quay xuống. {:nghiem_tuc}Ta đã quen với nhịp cũ. {d}Nên khi nhịp đổi thật, ta là người nhận ra sau cùng. {e}Không cần mua đuổi. Chỉ cần tự hỏi: lần này, có gì khác những lần trước không?
+> hang
+> ghi a | Ta thường nghĩ | nguoi | den
+a | • | Giá tăng rồi, chờ giảm hẵng mua
+b | • | Chắc lại là cú vượt giả
+> ghi c | Vì sao dễ hiểu | xua
+c | • | Mấy tháng nay, lần nào cũng quay xuống
+d | • | Nên khi nhịp đổi thật, ta nhận ra sau cùng
+> /hang
+> cau e co=36 | Không cần mua đuổi, chỉ cần tự hỏi | Lần này, có gì khác những lần trước không? | vang
+
+@canh 1 | Tin hơn, nhưng vẫn chừa một khe cửa
+Tới đây, bằng chứng đã nhiều lớp. {a}Ví dụ, khả năng đi lên 85 phần trăm, tích lũy thêm 10, vượt giả 5. {b}Phần vốn dùng tới, khoảng 85 phần trăm kế hoạch. {:nghiem_tuc}Mức tin cậy tăng, không phải vì giá tăng, {c}mà vì từng bằng chứng, từ Phase A tới giờ, đều nói cùng một chuyện. {:than_thien}{d}Còn 5 phần trăm kia, đừng xóa đi. Bài tập ngay sau đây, sẽ cho bạn thấy vì sao.
+> chia a
+85 | Đi lên | xanh
+10 | Tích lũy thêm | den
+5 | Vượt giả | do
+> hang
+> cau b | Phần vốn dùng tới, ví dụ | Khoảng 85% kế hoạch | den
+> cau c | Tin hơn, không phải vì giá tăng | Mà vì các bằng chứng nói cùng một chuyện | den
+> /hang
+> cau d co=36 | Còn 5 phần trăm kia | Đừng xóa đi | vang
+
+@canh 2 | Một lần vượt vùng khác
+Đây là cổ phiếu mô phỏng khác. {a}Đi ngang gần ba tháng, từ 30 tới 34. {b}Hôm nay, giá đóng cửa ở 34,6, vượt đỉnh vùng. {c}Nhưng khối lượng chỉ bằng 0,8 lần trung bình. {:hoai_nghi}{d}Bạn chấm lần mở cửa này mấy điểm, và bạn sẽ đợi thấy điều gì, trước khi tin hơn? {:nghiem_tuc}Dừng video, và viết ra ít nhất hai điều.
+> nen capHong hien=vung+4 den=cuoi+2
+a | vung | 30 | 34
+a | chay | het | 1.4
+b | chay | vuot | 0.4
+b | nhan | vuot | 35.8 | đóng cửa 34,6 | xanh | -20
+c | nhan | vuot | vol | chỉ 0,8 lần | do | -20 | -16
+||
+> ghi d | Trả lời | hoi
+d | 1 | Bạn chấm mấy điểm?
+d | 2 | Đợi thấy điều gì, trước khi tin hơn?
+> nghi d | Viết ra ít nhất hai điều
+
+@canh 2 | Quán mở cửa, mà vắng khách
+{a}Vượt đỉnh vùng mà khối lượng dưới trung bình, giống như quán mở cửa mà ít người vào. Điểm thấp. {b}Hai điều cần đợi: lần lùi có giữ được trên 34 không, và người mua có đông lên không. {c}Bốn phiên sau, giá đã quay lại trong vùng, {:lo_lang}{d}rồi về tận 31. {:nghiem_tuc}Ai mua đuổi ở 34,6, thì đang lỗ khoảng 10 phần trăm. {e}Ai đợi hai điều kia, thì chưa mất đồng nào.
+> nen capHong hien=vuot den=cuoi+2
+a | vung | 30 | 34
+c | chay | ve | 1
+c | nhan | ve | 35.8 | quay lại vùng | do | -10
+d | chay | cuoi | 1
+d | nhan | cuoi | 29.6 | về 31 | do | -20
+||
+> ghi a | Chấm điểm | bua | do
+a | ✕ | Khối lượng dưới trung bình: điểm thấp
+> ghi b | Hai điều cần đợi | gio
+b | 1 | Lần lùi có giữ được trên 34 không?
+b | 2 | Người mua có đông lên không?
+> cau e | Ai đợi hai điều kia | Thì chưa mất đồng nào | vang
+
+@canh 2 | Năm dấu hiệu để dừng lại
+Từ ví dụ ấy, ta gom được năm dấu hiệu cảnh báo ở Phase D. {a}Vượt vùng với khối lượng yếu. {b}Giá nhanh chóng quay lại vùng cũ. {c}Lần lùi đầu tiên, mà khối lượng lại lớn. {d}Mức của lần lùi ấy bị thủng. {e}Và người bán bỗng đông trở lại. {:nghiem_tuc}Gặp một dấu hiệu, thì hạ mức tin cậy. {f}Gặp hai, ba, thì quay về bước bằng chứng, coi như chưa từng có Phase D.
+> buoc so=1 co=30 cach=10
+a | vol | Vượt vùng, khối lượng yếu | Quán mở, mà vắng khách | do
+b | lap | Quay lại vùng cũ rất nhanh | Chưa ở được mức giá mới | do
+c | giam | Lần lùi đầu, khối lượng lớn | Người bán vẫn còn | do
+d | xay | Mức của lần lùi bị thủng | Không ai bảo vệ | do
+e | nhom | Người bán đông trở lại | Phải xem lại từ đầu | do
+||
+> cau f co=36 | Gặp hai, ba dấu hiệu | Quay về bước bằng chứng, coi như chưa từng có Phase D | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Ở Phase D, người mua lớn quan tâm nhất tới điều gì? {a}A, người mua mới có đủ đông, để giữ giá ở mức cao hơn không. {b}B, làm sao mua thêm thật nhiều hàng giá rẻ. {c}C, làm sao kéo dài vùng đi ngang. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Ở Phase D, người mua lớn quan tâm nhất tới điều gì? | A
+a | A | Người mua mới có đủ đông, để giữ giá cao hơn không
+b | B | Làm sao mua thêm thật nhiều hàng giá rẻ
+c | C | Làm sao kéo dài vùng đi ngang
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Kho đã đầy, giờ cần khách. {b}Đáp án B là nỗi lo của Phase B, {c}và đáp án C cũng vậy. {:nghiem_tuc}Hai câu ấy từng đúng, mấy tháng trước. {:than_thien}Cái khó của người theo dõi, là nhận ra câu hỏi đã đổi, trong khi biểu đồ trông vẫn gần như cũ.
+> dap Ở Phase D, người mua lớn quan tâm nhất tới điều gì? | A | r
+a | A | Người mua mới có đủ đông, để giữ giá cao hơn không | Kho đã đầy, giờ cần khách
+b | B | Làm sao mua thêm thật nhiều hàng giá rẻ | Là nỗi lo của Phase B
+c | C | Làm sao kéo dài vùng đi ngang | Cũng là của Phase B
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về Phase D. {a}Hiểu nhầm thứ nhất: vượt đỉnh vùng là đủ. {b}Phải xem lần lùi sau đó có giữ được không. {c}Hiểu nhầm thứ hai: người mua lớn vẫn đang mua đẩy giá. {d}Lực đẩy chính lúc này, là người mua mới. {e}Hiểu nhầm thứ ba: LPS là một điểm mua chắc ăn. {f}Nó là một phép thử, và phép thử nào cũng có thể trượt.
+> nham
+a | b | Vượt đỉnh vùng là đủ | Xem lần lùi sau đó có giữ được không
+c | d | Người mua lớn vẫn mua đẩy giá | Lực đẩy chính là người mua mới
+e | f | LPS là một điểm mua chắc ăn | Là phép thử, phép thử nào cũng có thể trượt
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi tìm những quán đang mở cửa thử. {a}Mở trang Phương pháp Wyckoff, {b}ở danh sách mã, bấm bộ lọc Pha D. {c}Chọn một mã, bật lớp Sự kiện, tìm nhãn SOS và LPS. {d}So khối lượng phiên vượt vùng, với trung bình. {e}So khối lượng lúc lùi, với lúc tăng. {:nghiem_tuc}{f}Hai phép so ấy đều đẹp, thì hẵng đọc tiếp. {:than_thien}Một cái xấu, thì ghi vào sổ và chờ.
+> app
+a | Phương pháp Wyckoff
+b | Bộ lọc Pha D
+c | Lớp Sự kiện
+> hang
+> ghi d | Hai phép so | vol | den
+d | 1 | Phiên vượt vùng, so với trung bình
+e | 2 | Lúc lùi, so với lúc tăng
+> cau f | Cả hai đều đẹp | Thì hẵng đọc tiếp, một cái xấu thì chờ | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ tuần mở cửa thử. {a}Thứ nhất, Phase D đổi mục tiêu, từ cần hàng, sang cần người mua mới. {b}Thứ hai, SOS là khách bước vào, LPS là khách quay lại, thiếu cái thứ hai thì chưa đủ. {c}Thứ ba, luôn chừa chỗ cho khả năng vượt giả, và biết trước dấu hiệu nào khiến mình dừng lại.
+> cot
+a | lap | Đổi mục tiêu | Từ cần hàng, sang cần khách
+b | dung | SOS rồi LPS | Khách vào, và khách quay lại
+c | canh | Chừa chỗ cho vượt giả | Biết trước lúc nào dừng
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn chấm điểm một lần vượt vùng. {a}Tìm một mã vừa vượt đỉnh vùng đi ngang. {b}Khối lượng phiên vượt: lớn hơn trung bình mấy lần? {c}Lần lùi đầu tiên: giữ được trên mép vùng không? {d}Mỗi câu một điểm, và ghi điều sẽ khiến bạn dừng. {e}Bộ lọc Pha D có trên app. Bài sau, giá rời hẳn vùng cũ: {f}lúc đẹp nhất, có phải lúc tốt nhất để mua? {:vui}Hẹn gặp bạn ở bài 5.11.
+> viec Chấm điểm một lần vượt vùng
+a | Tìm một mã | Vừa vượt đỉnh vùng đi ngang
+b | Câu một | Khối lượng lớn hơn trung bình mấy lần?
+c | Câu hai | Lần lùi có giữ được trên mép vùng?
+d | Ghi thêm | Điều gì sẽ khiến bạn dừng?
+||
+> ghi e | Trên app Paper2Pro | soi | den
+e | → | Phương pháp Wyckoff, bộ lọc Pha D
+> ghi f | Bài sau · 5.11 | sach
+f | ? | Lúc đẹp nhất, có phải lúc tốt nhất để mua?
+> luuy f

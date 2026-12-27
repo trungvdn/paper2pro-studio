@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-37",
+ "title": "Bảy sai lầm phổ biến",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Khúc cua nhiều vết quẹt sơn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Lỗi một: học thuộc hình dáng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Lỗi hai: chỉ nhìn giá",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Lỗi ba: quên bối cảnh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Lỗi bốn: luôn muốn bắt đáy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Lỗi năm và sáu: không nhận sai, và dồn hết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Lỗi bảy: nghĩ đây là phép đoán",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Một trang nhật ký đầy vết quẹt",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đủ sáu trên bảy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Dán bảy câu lên cây cột",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

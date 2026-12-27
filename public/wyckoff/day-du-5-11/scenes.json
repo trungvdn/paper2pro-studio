@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-11",
+ "title": "Phase E: Leave Trading Range",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Móng đã xong",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Ba mong muốn đảo chiều",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Rời vùng trông ra sao",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Ai đang mua lúc này",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Điều gì giữ cho nhà đứng vững",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Tin nhất, mà không rẻ nhất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Vẫn chưa phải là chắc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ba người mua, một ngôi nhà",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Tin hơn, mà được ít hơn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Lỡ rồi, thì làm gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

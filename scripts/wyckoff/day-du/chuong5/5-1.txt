@@ -1,0 +1,177 @@
+@bai 5.1 | Không ai mua được hàng triệu cổ phiếu trong một ngày
+
+@canh 0 | Phiên chợ một trăm ký gạo
+Một phiên chợ sáng, cả chợ chỉ có {a}một trăm ký gạo để bán. {b}Một gia đình mua năm ký. Chẳng ai để ý, giá vẫn thế. {c}Rồi một doanh nghiệp tới, cần tám mươi ký. {:bat_ngo}{d}Mới mua tới ký thứ ba mươi, người bán đã nâng giá. Người mua khác thấy vậy, cũng vội mua theo. {:nghiem_tuc}Vẫn phiên chợ ấy, vẫn loại gạo ấy. {e}Cái khác duy nhất, là cỡ của người mua.
+> cau a | Cả chợ sáng nay | Chỉ có 100 ký gạo để bán | den
+> hang
+> ghi b | Một gia đình, mua 5 ký | nguoi
+b | ✓ | Chẳng ai để ý, giá vẫn thế
+> ghi c | Một doanh nghiệp, cần 80 ký | bank | do
+d | ✕ | Mới mua 30 ký, người bán đã nâng giá
+d | ✕ | Người khác thấy vậy, vội mua theo
+> /hang
+> cau e co=38 | Cái khác duy nhất | Là cỡ của người mua | vang
+
+@canh 0 | Bài này học gì
+Chào mừng bạn đến với chương năm, Accumulation, tức là tích lũy. {a}Bài đầu tiên trả lời câu hỏi: vì sao người mua lớn không thể mua xong trong một ngày. {b}Bạn sẽ thấy, chính lệnh mua của họ làm giá tăng. {c}Và bạn sẽ tự tính, họ cần bao nhiêu tháng. {:than_thien}Đây là {d}bài đầu tiên trong năm bài của phần một, phần nói về bài toán của người mua lớn.
+> cot cao=310
+a | hoi | Vì sao không mua xong ngay | Dù họ có rất nhiều tiền
+b | tang | Lệnh của mình đẩy giá | Nghịch lý của người mua lớn | den
+c | tinh | Cần bao nhiêu tháng | Tự tính bằng một phép chia
+> dai d
+
+@canh 1 | Bạn mua, và một quỹ mua
+Bạn muốn mua hai nghìn cổ phiếu. {a}Mã ấy mỗi ngày giao dịch mười triệu cổ phiếu. {b}Lệnh của bạn chỉ bằng hai phần vạn. Khớp xong, thị trường không hề hay biết. {c}Giờ đổi vai. Một quỹ cần một trăm triệu cổ phiếu, {d}của một mã mỗi ngày giao dịch ba triệu. {:hoai_nghi}{e}Kể cả mua sạch mọi cổ phiếu được bán ra, họ cũng cần hơn ba mươi phiên.
+> hang
+> ghi a | Bạn: cần 2.000 cổ phiếu | nguoi | den
+a | • | Mã này giao dịch 10 triệu mỗi ngày
+b | ✓ | Lệnh của bạn bằng hai phần vạn
+> ghi c | Quỹ: cần 100 triệu cổ phiếu | bank
+d | • | Mã này giao dịch 3 triệu mỗi ngày
+d | ✕ | Cần nhiều hơn cả tháng giao dịch cộng lại
+> /hang
+> cau e co=36 | Kể cả mua sạch mọi thứ được bán ra | Vẫn cần hơn 30 phiên | vang
+
+@canh 1 | Nghịch lý của người mua lớn
+Mà đó là khi giá chịu đứng yên. {:hoai_nghi}Giá có đứng yên không? Không. {a}Có người gom mạnh, {b}thì người bán sẽ nâng giá. {c}Lệnh sau khớp ở giá cao hơn lệnh trước. {d}Giá vốn cứ thế nhích lên. {:bat_ngo}{e}Thành ra, người đẩy giá lên lại chính là người đang muốn mua rẻ. {:nghiem_tuc}Đây là nghịch lý lớn nhất của họ: {f}càng cần nhiều, càng mua nhanh, thì càng phải trả đắt.
+> chuoi do
+a | Đặt lệnh mua lớn
+b | Người bán nâng giá
+c | Lệnh sau đắt hơn
+d | Giá vốn tăng
+> cau e | Người đẩy giá lên | Lại chính là người đang muốn mua rẻ | den
+> cau f co=38 | Nghịch lý | Càng cần nhiều, càng mua nhanh, thì càng phải trả đắt | vang
+
+@canh 1 | Ba phần trăm là bao nhiêu tiền
+Đắt thêm một chút thì có sao? Ta tính thử nhé. {a}Bạn mua hai nghìn cổ phiếu, giá 22 nghìn. Đắt thêm ba phần trăm, {b}là thêm hơn một triệu đồng. {c}Quỹ mua một trăm triệu cổ phiếu, cũng giá ấy, tổng cộng 2.200 tỷ. {:bat_ngo}{d}Đắt thêm ba phần trăm, là thêm 66 tỷ. {:nghiem_tuc}Cùng một con số phần trăm. {e}Với quỹ, nó đủ lớn để phải lập hẳn một kế hoạch.
+> bang cot=1.2fr,1fr,1fr dem=22 co=32 Giá 22.000 | Tổng tiền | Đắt thêm 3%
+a,b | Bạn, 2.000 cổ phiếu | 44 triệu | Hơn 1,3 triệu
+c,d | Quỹ, 100 triệu cổ phiếu | 2.200 tỷ | -66 tỷ
+> cau e co=36 | Cùng một con số phần trăm | Với quỹ, nó đủ lớn để phải lập hẳn một kế hoạch | vang
+
+@canh 1 | Chia nhỏ lệnh ra là xong?
+Vậy thì chia nhỏ ra, mỗi ngày mua một ít, là xong chứ gì? {:hoai_nghi}Đúng, nhưng chưa đủ. {a}Ngày nào cũng có người mua đều đều, giá sẽ nhích dần, và sẽ có người nhận ra. {b}Nhà đầu tư nhỏ mua theo. {c}Người đánh theo đà mua theo. {d}Quỹ khác cũng vào. {:lo_lang}{e}Thế là người mua đầu tiên, phải tranh hàng với chính những người đi theo mình. {:nghiem_tuc}Nên ngoài chia nhỏ, {f}họ còn cần thị trường không thấy gì đáng chú ý.
+> cau a | Chia nhỏ, nhưng mua đều đều | Giá nhích dần, và sẽ có người nhận ra | den
+> buoc co=32 cach=14
+b | nguoi | Nhà đầu tư nhỏ | Mua theo | do
+c | tang | Người đánh theo đà | Mua theo | do
+d | bank | Quỹ khác | Cũng vào | do
+||
+> cau e | Kết quả | Phải tranh hàng với chính những người đi theo mình | den
+> cau f co=36 | Họ cần thêm | Thị trường không thấy gì đáng chú ý | vang
+
+@canh 1 | Nhìn trên biểu đồ
+Một chiến dịch như thế trông ra sao? Đây là cổ phiếu mô phỏng ta dùng suốt chương. {a}Giá giảm từ 34 về 20. {b}Rồi đi ngang, từ khoảng 20 tới 24, hơn một trăm phiên. {c}Khối lượng nhỏ dần. {:nghiem_tuc}{d}Điều ta nhìn thấy, chỉ là một vùng giá đi ngang. {e}Điều ta suy ra, là có thể ai đó đang mua dần. {:than_thien}Hai việc ấy khác nhau, và {f}cả chương này là để đi từ việc thứ nhất tới việc thứ hai, có bằng chứng.
+> nen tichLuy hien=2 den=hetC
+a | chay | sc | 1.6
+b | vung | 20 | 24
+b | chay | hetB | 2.2
+c | nhan | st+52 | vol | nhỏ dần | den | 0 | -14
+||
+> ghi d | Nhìn thấy | mat | den
+d | • | Một vùng giá đi ngang
+> ghi e | Suy ra | nao
+e | ? | Có thể ai đó đang mua dần
+> cau f | Cả chương này | Đi từ việc nhìn thấy, tới việc suy ra, có bằng chứng | vang
+
+@canh 1 | Năm mục tiêu cùng một lúc
+Gom lại, người mua lớn phải cùng lúc đạt năm mục tiêu. {a}Mua đủ hàng. {b}Giá vốn thấp. {c}Không gây chú ý. {d}Nhận hết lượng hàng người khác muốn bán. {e}Và chuẩn bị cho nhịp tăng giá sau đó, tên tiếng Anh là Markup. {:hoai_nghi}Thử kéo mạnh một mục tiêu xem. {f}Mua thật nhanh cho đủ, thì giá vốn tăng, và ai cũng thấy. {:nghiem_tuc}{g}Không có lời giải đẹp cho từng mục tiêu, chỉ có một lời giải vừa phải cho cả năm.
+> buoc so=1 co=31 cach=11
+a | kho | Mua đủ hàng | Đủ số cổ phiếu cần
+b | xu | Giá vốn thấp | Tính bình quân cả chiến dịch
+c | mat | Không gây chú ý | Để không ai tranh
+d | nuoc | Nhận hết hàng muốn bán | Cho nguồn cung cạn dần
+e | tang | Chuẩn bị cho Markup | Nhịp tăng giá sau đó
+||
+> cau f | Thử kéo mạnh một mục tiêu | Mua thật nhanh, thì giá vốn tăng, và ai cũng thấy | den
+> cau g co=36 | Lời giải | Vừa phải cho cả năm, không đẹp cho riêng mục tiêu nào | vang
+
+@canh 2 | Ba thời hạn, một phép tính
+Giờ bạn làm người lập kế hoạch. {a}Cần 100 triệu cổ phiếu, thị trường giao dịch 3 triệu mỗi phiên. {b}Phương án một, mua trong một tháng, 20 phiên. {c}Phương án hai, ba tháng, 60 phiên. {d}Phương án ba, sáu tháng, 120 phiên. {:hoai_nghi}{e}Với mỗi phương án, mỗi phiên phải mua bao nhiêu phần trăm lượng giao dịch của cả thị trường? {:nghiem_tuc}Dừng video, và thử tính nhé.
+> cau a | Đề bài | Cần 100 triệu cổ phiếu, thị trường giao dịch 3 triệu mỗi phiên | den
+> bang cot=1fr,1fr dem=22 Phương án | Thời hạn
+b | Một | 1 tháng, 20 phiên
+c | Hai | 3 tháng, 60 phiên
+d | Ba | 6 tháng, 120 phiên
+||
+> ghi e | Cần tính cho mỗi phương án | tinh
+e | 1 | Mỗi phiên mua bao nhiêu cổ phiếu?
+e | 2 | Bằng bao nhiêu % lượng giao dịch?
+> nghi e | Tính ra giấy nhé
+
+@canh 2 | Đổi thời gian lấy giá
+{a}Một tháng: mỗi phiên 5 triệu cổ phiếu, bằng 167 phần trăm thị trường. {:bat_ngo}Tức là mua sạch cũng không đủ. {b}Ba tháng: gần 1,7 triệu, bằng 56 phần trăm. {:nghiem_tuc}Hơn một nửa lượng giao dịch là của một người, thì khó mà giấu được. {c}Sáu tháng: khoảng 830 nghìn, bằng 28 phần trăm. Vẫn nhiều, nhưng đã bắt đầu làm được. {d}Họ chờ không phải vì thích chờ. {e}Thời gian là thứ họ dùng để đổi lấy giá.
+> thanh nhan=330 cao=58 Phần của quỹ trong lượng giao dịch mỗi phiên | 180 | a | Cần 100 triệu, thị trường 3 triệu mỗi phiên
+a | 1 tháng | 167 | 167% | do
+b | 3 tháng | 56 | 56% | vang
+c | 6 tháng | 28 | 28%
+> hang
+> cau d | Họ chờ | Không phải vì thích chờ | den
+> cau e | Thời gian | Là thứ họ dùng để đổi lấy giá | vang
+> /hang
+
+@canh 2 | Đi ngược lại thì không được
+Giờ ta thử đi ngược lại. {a}Vùng đi ngang trên biểu đồ dài hơn một trăm phiên, gần với phương án ba. {:hoai_nghi}Vậy có kết luận được là có quỹ đang gom không? {:nghiem_tuc}{b}Chưa. Phép tính chỉ nói: nếu có người mua lớn, thì họ cần chừng ấy thời gian. {c}Nó không nói: cứ có chừng ấy thời gian, là có người mua lớn. {:than_thien}Một cổ phiếu bị bỏ quên, cũng đi ngang rất lâu. {d}Muốn phân biệt, phải xem giá phản ứng ra sao, mỗi lần có người bán mạnh.
+> cau a | Thử đi ngược | Đi ngang hơn 100 phiên, vậy là có quỹ đang gom? | den
+> hang
+> ghi b | Phép tính có nói | dung
+b | ✓ | Nếu có người mua lớn, họ cần nhiều thời gian
+> ghi c | Phép tính không nói | sai | do
+c | ✕ | Có nhiều thời gian, là có người mua lớn
+> /hang
+> cau d co=36 | Muốn phân biệt | Xem giá phản ứng ra sao, mỗi lần có người bán mạnh | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Vì sao một quỹ cần 100 triệu cổ phiếu không mua hết trong vài phiên? {a}A, vì quỹ không đủ tiền. {b}B, vì luật không cho mua nhiều. {c}C, vì chính lệnh mua của họ sẽ đẩy giá lên. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vì sao quỹ không mua hết 100 triệu cổ phiếu trong vài phiên? | C
+a | A | Vì quỹ không đủ tiền
+b | B | Vì luật không cho mua nhiều
+c | C | Vì chính lệnh mua của họ sẽ đẩy giá lên
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Mua càng gấp, giá vốn càng cao, và càng nhiều người tới tranh. {a}Đáp án A không đúng, tiền là thứ họ có sẵn. {b}Còn đáp án B, luật có yêu cầu công bố khi sở hữu nhiều, {:than_thien}nhưng đó không phải lý do chính ở đây. Lý do chính nằm ngay trong phiên chợ gạo đầu bài.
+> dap Vì sao quỹ không mua hết 100 triệu cổ phiếu trong vài phiên? | C | r
+a | A | Vì quỹ không đủ tiền | Tiền là thứ họ có sẵn
+b | B | Vì luật không cho mua nhiều | Luật yêu cầu công bố, không phải lý do chính
+c | C | Vì chính lệnh mua của họ sẽ đẩy giá lên | Mua càng gấp, giá vốn càng cao
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về người mua lớn. {a}Hiểu nhầm thứ nhất: nhiều tiền thì muốn mua bao nhiêu cũng được. {b}Thứ họ thiếu là người bán, không phải tiền. {c}Hiểu nhầm thứ hai: giá đi ngang là không có gì xảy ra. {d}Có thể hàng đang sang tay, cũng có thể không, phải tìm bằng chứng. {e}Hiểu nhầm thứ ba: người mua lớn luôn mua được đúng đáy. {f}Họ chỉ nhắm giá vốn bình quân thấp, không nhắm đúng một ngày.
+> nham
+a | b | Nhiều tiền thì mua bao nhiêu cũng được | Thứ họ thiếu là người bán
+c | d | Giá đi ngang là không có gì xảy ra | Có thể hàng đang sang tay, phải tìm bằng chứng
+e | f | Người mua lớn luôn mua đúng đáy | Họ nhắm giá vốn bình quân thấp
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn thử làm phép tính của quỹ với một mã thật. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã bạn quen, {c}bật lớp Khối lượng. {d}Ước lượng xem, trung bình mỗi phiên mã này giao dịch bao nhiêu. {e}Rồi lấy một trăm triệu chia cho con số đó. {:nghiem_tuc}{f}Kết quả là số phiên ít nhất, nếu mua sạch mọi thứ được bán ra. {:than_thien}Với nhiều mã, con số ấy có thể làm bạn ngạc nhiên.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Lớp Khối lượng
+> hang
+> ghi d | Phép tính của quỹ | tinh | den
+d | 1 | Trung bình mỗi phiên giao dịch bao nhiêu?
+e | 2 | Lấy 100 triệu chia cho con số đó
+> cau f | Kết quả | Là số phiên ít nhất, nếu mua sạch mọi thứ được bán ra | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ phiên chợ gạo. {a}Thứ nhất, người mua lớn không mua xong trong một ngày được, vì chính lệnh của họ đẩy giá lên. {b}Thứ hai, họ dùng thời gian để đổi lấy giá. {c}Thứ ba, tích lũy là một bài toán tối ưu năm mục tiêu cùng lúc, không phải một hình vẽ trên biểu đồ.
+> cot
+a | tang | Lệnh của mình đẩy giá | Càng gấp, càng đắt
+b | gio | Thời gian đổi lấy giá | Nên cần nhiều tháng
+c | dich | Năm mục tiêu cùng lúc | Là bài toán, không phải hình vẽ
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đổi luôn câu hỏi của mình. {a}Chọn một mã đang đi ngang. {b}Đừng hỏi: có đẹp không? {c}Hãy hỏi: nếu mình cần 100 triệu cổ phiếu này, mình có mua giống thế này không? {d}Viết ra một lý do có, và một lý do không. {e}Biểu đồ có sẵn trên app. Bài sau, ta đi sâu vào bài toán ấy: {f}đối thủ lớn nhất của người mua lớn là ai? {:vui}Hẹn gặp bạn ở bài 5.2.
+> viec Đổi câu hỏi của mình
+a | Chọn một mã | Đang đi ngang
+b | Đừng hỏi | Biểu đồ này có đẹp không?
+c | Hãy hỏi | Nếu cần 100 triệu, mình có mua thế này không?
+d | Viết ra | Một lý do có, một lý do không
+||
+> ghi e | Trên app Paper2Pro | vol | den
+e | → | Phương pháp Wyckoff, nhập mã
+> ghi f | Bài sau · 5.2 | sach
+f | ? | Đối thủ lớn nhất của người mua lớn là ai?
+> luuy f

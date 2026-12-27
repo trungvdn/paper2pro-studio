@@ -1,0 +1,181 @@
+@bai 5.14 | Tư duy trong Phase C
+
+@canh 0 | Làm đề thi thử để làm gì
+Còn một tuần nữa là thi. Hai bạn học cùng làm một đề thi thử. {a}Bạn thứ nhất làm xong, đếm câu đúng, chụp ảnh khoe. {b}Bạn thứ hai làm xong, chỉ nhìn vào những câu sai. {:hoai_nghi}Ai sẽ thi tốt hơn? {:nghiem_tuc}{c}Đề thi thử, không phải để biết mình giỏi. {d}Nó để tìm ra chỗ hổng, khi vẫn còn kịp sửa. {:than_thien}Tìm thấy một câu sai hôm nay, {e}là đỡ mất điểm ngày thi thật.
+> hang
+> ghi a | Bạn thứ nhất | xua | den
+a | • | Đếm câu đúng, chụp ảnh khoe
+> ghi b | Bạn thứ hai | soi
+b | • | Chỉ nhìn vào những câu sai
+> /hang
+> cau d co=36 | Đề thi thử để làm gì? | Tìm ra chỗ hổng, khi vẫn còn kịp sửa | vang
+> hang
+> cau c | Không phải để | Biết mình giỏi | den
+> cau e | Một câu sai tìm thấy hôm nay | Đỡ mất điểm ngày thi thật | den
+> /hang
+
+@canh 0 | Bài này học gì
+Phase C, trong đầu người mua lớn, là một đề thi thử. {a}Bạn sẽ học cách đi tìm bằng chứng chống lại chính mình. {b}Bạn sẽ tính được, bằng phép chia đơn giản, vì sao Spring đẹp cũng chỉ đưa mức tin cậy lên khoảng 80. {c}Và bạn phân biệt phản ứng, với suy luận. {:than_thien}Đây là {d}cuộc họp thứ ba, cũng là cuộc họp căng nhất.
+> cot cao=310
+a | loc | Tìm chỗ mình sai | Bằng chứng chống lại chính mình
+b | tinh | Vì sao chỉ khoảng 80? | Tính bằng phép chia | den
+c | can | Phản ứng, hay suy luận | Hai cách rất khác nhau
+> dai d
+
+@canh 1 | Cuộc họp thứ ba
+Kho gần đầy. Trong phòng họp, không ai hỏi: có Spring chưa? {a}Câu hỏi là: nếu sáng mai giá bắt đầu đi lên, mình đã sẵn sàng chưa? {:nghiem_tuc}{b}Có hai đường. Một, gom tiếp thêm vài tuần. {c}Hai, thôi gom, để giá đi. {:lo_lang}Chọn sai đường nào cũng đau. {d}Đi quá sớm, người bán còn đông, giá quay đầu. {e}Đi quá muộn, giá chạy mất, kho vẫn thiếu. {:than_thien}Nên hôm nay, không ai vội giơ tay.
+> cau a co=36 | Câu hỏi của cuộc họp | Nếu sáng mai giá đi lên, mình đã sẵn sàng chưa? | vang
+> hang
+> ghi b | Gom tiếp vài tuần | kho | den
+e | ✕ | Nếu quá muộn: giá chạy mất, kho vẫn thiếu
+> ghi c | Thôi gom, để giá đi | toi | den
+d | ✕ | Nếu quá sớm: người bán còn đông, giá quay đầu
+> /hang
+
+@canh 1 | Thử, vì chưa tin hẳn
+{:hoai_nghi}Nhiều người nghĩ, thấy Spring là người mua lớn tự tin lắm. {:nghiem_tuc}{a}Ngược lại mới đúng. {b}Vì chưa đủ tự tin, nên họ mới cần xem một phép thử. {:than_thien}Bạn chắc chắn nhớ số điện thoại của mẹ, thì đâu cần mở danh bạ ra kiểm tra. {c}Người chịu kiểm tra, là người biết mình có thể sai. {:nghiem_tuc}Và đó là lúc họ làm một việc rất ít người làm.
+> hang
+> cau a | Thấy Spring là họ rất tự tin? | Ngược lại mới đúng | den
+> cau b | Vì chưa đủ tự tin | Nên mới cần xem một phép thử | den
+> /hang
+> cau c co=38 | Người chịu kiểm tra | Là người biết mình có thể sai | vang
+
+@canh 1 | Đi tìm bằng chứng chống lại mình
+Việc ấy là gì? {a}Là đi tìm bằng chứng cho thấy mình sai. {:nghiem_tuc}Bình thường, ta làm ngược lại. {b}Đã nghĩ là tích lũy, thì mắt chỉ thấy những thứ giống tích lũy. {c}Trong phòng họp tốt, có một người được giao việc cãi. {d}Người ấy phải trả lời ba câu. Người bán còn đông ở đâu? {e}Chỗ nào không giống tích lũy? {f}Nếu đây là phân phối, thì biểu đồ sẽ trông khác thế nào?
+> hang
+> ghi a | Tìm chỗ mình sai | loc
+a | ✓ | Việc rất ít người làm
+> ghi b | Bình thường, ta làm ngược lại | mat | do
+b | ✕ | Chỉ thấy những thứ giống ý mình
+> /hang
+> ghi c | Người được giao việc cãi, trả lời ba câu | noi
+d | 1 | Người bán còn đông ở đâu?
+e | 2 | Chỗ nào không giống tích lũy?
+f | 3 | Nếu là phân phối, biểu đồ sẽ khác thế nào?
+
+@canh 1 | Đọc phép thử, bằng con mắt nghi ngờ
+Trên cổ phiếu chính của ta. {a}Giá xuống 19,3 rồi đóng cửa 20,4. {b}Người lạc quan reo lên. Người được giao cãi thì hỏi: {:hoai_nghi}lỡ mai lại xuống thì sao? {:nghiem_tuc}{c}Mười phiên sau, giá không về lại 20. {d}Người cãi hỏi tiếp: lúc giá lùi, bán có đông không? {e}Khối lượng rất nhỏ. {:than_thien}Tới đây, người cãi hết câu để hỏi. {f}Không tìm được chỗ sai, thì mức tin cậy mới đáng được nâng lên.
+> nen tichLuy tu=st+48 hien=spring den=hetC+2
+a | vung | 20 | 24
+a | nhan | spring | 18.7 | xuống 19,3 | do | -10
+c | chay | test+1 | 1.4
+c | nhan | bat | 23 | không về lại 20 | xanh | 10
+e | sang | bat+1 | test
+e | nhan | test-1 | vol | rất nhỏ | xanh | 0 | -20
+||
+> ghi b | Người được giao việc cãi | noi | den
+b | ? | Lỡ mai lại xuống thì sao?
+d | ? | Lúc lùi, bán có đông không?
+> cau f | Không tìm được chỗ sai | Mức tin cậy mới đáng được nâng lên | vang
+
+@canh 1 | Từ 70 lên 82, không lên 100
+Nâng lên bao nhiêu? Ta đếm thử, trên một trăm vùng đi ngang giống thế này. {a}70 vùng là tích lũy thật, 30 vùng thì không. {b}Giả sử trong 70 vùng thật, 10 lần thì 8 lần thử tốt, được 56. {c}Còn trong 30 vùng kia, 10 lần cũng có 4 lần trông rất đẹp, được 12. {d}Vậy có tất cả 68 lần thử đẹp, trong đó 56 lần là thật. {:bat_ngo}{e}Tức là 82 phần trăm. {:nghiem_tuc}Đẹp tới mấy, vẫn còn 12 lần đẹp giả.
+> bang cot=1.5fr,0.8fr,1.2fr,0.8fr dem=17 co=31 Trong 100 vùng, số giả định | Số vùng | Thử trông đẹp | Được
+a,b | Tích lũy thật | 70 | 8 trên 10 | +56
+a,c | Không phải tích lũy | 30 | 4 trên 10 | -12
+d | *Cộng những lần đẹp | | | *68
+> cau e co=38 | 56 trên 68 | Khoảng 82%, vẫn còn 12 lần đẹp giả | vang
+
+@canh 1 | Nói sao cho khỏi yêu vị thế
+Cách nói trong phòng họp cũng khác. {a}Không ai nói: tôi chắc chắn đúng. {b}Họ nói: tới hôm nay, bằng chứng đang ủng hộ giả thuyết này. {:hoai_nghi}Khác gì nhau, cũng là tin thôi mà? {:nghiem_tuc}{c}Khác ở chỗ, câu sau có sẵn lối ra. {d}Mai bằng chứng đổi, bạn đổi theo, mà không thấy mất mặt. {:than_thien}Còn nếu lỡ nói chắc chắn, {e}thì bạn sẽ bận bảo vệ câu nói, thay vì bảo vệ tiền.
+> hang
+> ghi a | Câu khóa cửa | canh | do
+a | ✕ | Tôi chắc chắn đúng
+e | • | Rồi bận bảo vệ câu nói
+> ghi b | Câu có lối ra | toi
+b | ✓ | Tới hôm nay, bằng chứng đang ủng hộ giả thuyết này
+d | • | Mai bằng chứng đổi, thì đổi theo
+> /hang
+> cau c co=36 | Khác nhau ở chỗ | Câu sau có sẵn lối ra | vang
+
+@canh 2 | Bạn là người được giao việc cãi
+Giờ tới bạn. Cả phòng đang vui, vì cổ phiếu K vừa có Spring. {a}Họ đưa bốn bằng chứng. Giá đi ngang bốn tháng. {b}Thủng đáy, rồi quay lại sau một phiên. {c}Giá hồi 7 phần trăm trong một tuần. {d}Và, khối lượng lúc hồi, thấp hơn lúc giảm. {:hoai_nghi}{e}Việc của bạn là cãi. Bằng chứng nào yếu nhất, và bạn muốn xem thêm gì? {:nghiem_tuc}Dừng video, viết hai câu hỏi khó nhất.
+> bang cot=0.4fr,2fr dem=18 co=31 Số | Bằng chứng của cổ phiếu K
+a | 1 | Giá đi ngang bốn tháng
+b | 2 | Thủng đáy, quay lại sau một phiên
+c | 3 | Hồi 7% trong một tuần
+d | 4 | Khối lượng lúc hồi, thấp hơn lúc giảm
+||
+> ghi e | Việc của bạn: cãi | noi
+e | 1 | Bằng chứng nào yếu nhất?
+e | 2 | Muốn xem thêm gì?
+> nghi e | Hai câu hỏi khó nhất
+
+@canh 2 | Hai câu hỏi khó
+{a}Bằng chứng yếu nhất là số bốn. Giá hồi mà khối lượng nhỏ, thì người mua chưa nhiều. {b}Bằng chứng số một cũng không nói được gì, vì vùng phân phối cũng đi ngang bốn tháng. {:nghiem_tuc}Hai câu hỏi khó. {c}Nếu giá lùi lại đáy, người bán có đông lên không? {d}Và trong bốn tháng qua, mỗi lần hồi, giá có lên thấp dần không? {:than_thien}{e}Cãi xong, có thể bạn vẫn đồng ý. Nhưng đồng ý ở mức 72, chứ không phải 90.
+> hang
+> ghi a | Hai chỗ yếu | canh | do
+a | 4 | Hồi mà khối lượng nhỏ: người mua chưa nhiều
+b | 1 | Đi ngang bốn tháng: vùng phân phối cũng vậy
+> ghi c | Hai câu hỏi khó | hoi
+c | ? | Nếu lùi lại đáy, người bán có đông lên?
+d | ? | Bốn tháng qua, đỉnh hồi có thấp dần?
+> /hang
+> cau e co=36 | Cãi xong, có thể vẫn đồng ý | Nhưng ở mức 72%, không phải 90% | vang
+
+@canh 2 | Phản ứng, hay suy luận
+Sau phép thử, giá bật mạnh. Hai câu nói vang lên. {a}Câu thứ nhất: đáy rồi, mua ngay. {b}Câu thứ hai: nhịp hồi này có bền không, cần thấy thêm gì? {:nghiem_tuc}{c}Câu đầu là phản ứng, nó đi thẳng từ mắt xuống tay. {d}Câu sau là suy luận, nó dừng lại một nhịp ở đầu. {:than_thien}Cách đơn giản để có nhịp dừng ấy: {e}trước khi đặt lệnh, viết ra một điều có thể khiến mình sai.
+> hang
+> dong Phản ứng: mắt xuống tay | do
+a | Thấy giá bật mạnh
+c | Đáy rồi, mua ngay
+> dong Suy luận: dừng một nhịp | xanh
+b | Thấy giá bật mạnh
+d | Có bền không, cần thấy thêm gì?
+d | Rồi mới quyết định
+> /hang
+> cau e co=36 | Trước khi đặt lệnh | Viết ra một điều có thể khiến mình sai | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Trong Phase C, người mua lớn chủ yếu đi tìm điều gì? {a}A, một tín hiệu mua thật đẹp. {b}B, một bài báo nói mình đúng. {c}C, bằng chứng cho thấy mình có thể đang sai. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trong Phase C, người mua lớn chủ yếu đi tìm điều gì? | C
+a | A | Một tín hiệu mua thật đẹp
+b | B | Một bài báo nói mình đúng
+c | C | Bằng chứng cho thấy mình có thể đang sai
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Tìm kỹ mà không thấy, thì mới đáng tin hơn. {a}Đáp án A, thì tín hiệu đẹp cũng có 12 lần đẹp giả, như ta vừa đếm. {b}Còn đáp án B, {:than_thien}thì muốn tìm lúc nào cũng có, mà chẳng giúp được gì. {:nghiem_tuc}Bằng chứng tốt, là thứ có thể làm bạn đổi ý.
+> dap Trong Phase C, người mua lớn chủ yếu đi tìm điều gì? | C | r
+a | A | Một tín hiệu mua thật đẹp | Vẫn có những lần đẹp giả
+b | B | Một bài báo nói mình đúng | Lúc nào cũng tìm được, mà không giúp gì
+c | C | Bằng chứng cho thấy mình có thể đang sai | Tìm kỹ mà không thấy, mới đáng tin
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về cách nghĩ ở Phase C. {a}Hiểu nhầm thứ nhất: nghi ngờ mình là yếu đuối. {b}Nghi ngờ có phương pháp, là một phần của công việc. {c}Hiểu nhầm thứ hai: Spring thành công nghĩa là mình đã đúng. {d}Chỉ là tin hơn trước, từ 70 lên khoảng 80. {e}Hiểu nhầm thứ ba: phép thử hỏng là thất bại. {f}Biết mình sai lúc này, rẻ hơn biết sau ba tháng rất nhiều.
+> nham
+a | b | Nghi ngờ mình là yếu đuối | Nghi ngờ có phương pháp, là công việc
+c | d | Spring thành công là mình đã đúng | Chỉ là tin hơn trước một chút
+e | f | Phép thử hỏng là thất bại | Biết sai lúc này, rẻ hơn biết muộn
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, có sẵn một người chuyên cãi. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã bạn đang thích, {c}rồi chọn phần Phản biện. {d}Đó là những lý do chống lại nhận định của hệ thống. {:nghiem_tuc}Đọc phần này trước phần Tổng quan. {e}Rồi tự hỏi: có lý do nào, mình chưa từng nghĩ tới không? {:than_thien}Nếu thấy hơi khó chịu, {f}thì có khi đó là lý do đáng đọc nhất.
+> app
+a | Phương pháp Wyckoff
+b | Mã bạn đang thích
+c | Phản biện
+> hang
+> ghi d | Đọc Phản biện trước Tổng quan | noi | den
+e | ? | Lý do nào mình chưa từng nghĩ tới?
+> cau f | Thấy hơi khó chịu | Có khi đó là lý do đáng đọc nhất | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ đề thi thử. {a}Thứ nhất, ở Phase C, việc chính là đi tìm chỗ mình sai. {b}Thứ hai, phép thử đẹp đưa mức tin cậy từ 70 lên khoảng 80, không lên 100. {c}Thứ ba, trước khi hành động, viết ra một điều có thể khiến mình đổi ý.
+> cot
+a | loc | Tìm chỗ mình sai | Là việc chính của Phase C
+b | can | Từ 70 lên khoảng 80 | Không lên 100
+c | but | Viết trước một điều | Có thể khiến mình đổi ý
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tự cãi với mình. {a}Chọn một mã bạn đang thích nhất. {b}Viết ba lý do bạn thích nó. {c}Rồi viết ba lý do, để người khác không thích nó. {d}Bên nào viết khó hơn, thì bạn cần đọc thêm bên đó. {e}Phần Phản biện trên app sẽ giúp bạn. Bài sau, kho đã đầy: {f}người đi mua, đổi thành người trông coi ra sao? {:vui}Hẹn gặp bạn ở bài 5.15.
+> viec Tự cãi với mình
+a | Chọn một mã | Bạn đang thích nhất
+b | Viết ba lý do | Bạn thích nó
+c | Viết ba lý do | Người khác không thích nó
+d | So sánh | Bên nào khó viết hơn?
+||
+> ghi e | Trên app Paper2Pro | noi | den
+e | → | Phương pháp Wyckoff, Phản biện
+> ghi f | Bài sau · 5.15 | sach
+f | ? | Người đi mua, đổi thành người trông coi ra sao?
+> luuy f

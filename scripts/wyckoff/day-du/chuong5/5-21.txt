@@ -1,0 +1,193 @@
+@bai 5.21 | Selling Climax
+
+@canh 0 | Tiệm treo biển xả hàng
+Một tiệm quần áo treo biển thật to: thanh lý, bán bằng mọi giá. {a}Cả ngày hôm đó, khách ra vào nườm nượp, hàng bán gấp ba ngày thường. {:hoai_nghi}Tối về, bạn có biết trong kho tiệm còn bao nhiêu không? {:nghiem_tuc}{b}Không. Bạn chỉ biết, hôm nay hàng ra rất nhiều. {c}Có khi đã sạch kho. {d}Có khi mai lại treo biển tiếp. {:than_thien}Muốn biết, {e}thì phải ghé lại vài hôm sau.
+> cau a co=36 | Biển ghi: bán bằng mọi giá | Hàng bán gấp ba ngày thường | den
+> hang
+> ghi c | Có khi | kho
+c | • | Đã sạch kho
+> ghi d | Có khi | lap | do
+d | • | Mai lại treo biển tiếp
+> /hang
+> hang
+> cau b | Hôm nay bạn chỉ biết | Hàng ra rất nhiều | den
+> cau e | Muốn biết kho còn không | Ghé lại vài hôm sau | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Phần năm, ta mổ xẻ từng sự kiện, bằng hai con số: giá và khối lượng. {a}Bài này là Selling Climax, cao trào bán. Bạn sẽ học ba dấu hiệu để đo nó. {b}Bạn sẽ phân biệt nó, với một ngày bán lớn khác, trông rất giống. {c}Và bạn chấm được, nó nói được gì, và chưa nói được gì. {:than_thien}Phần năm có bảy bài, {d}mỗi bài một sự kiện.
+> cot cao=310
+a | giam | Ba dấu hiệu | Để đo cao trào bán
+b | can | Rất giống, mà khác | Hai ngày bán lớn | den
+c | noi | Nói được gì? | Và chưa nói được gì
+> dai d
+
+@canh 1 | Hai thứ duy nhất ta nhìn thấy
+Trước hết, một lời nhắc. {a}Ta không vào được phòng họp của quỹ. {b}Không thấy kho hàng, không thấy kế hoạch của họ. {c}Thứ duy nhất ta có, là giá và khối lượng. {:nghiem_tuc}{d}Nên hai con số này là bằng chứng, chứ không phải tín hiệu bấm nút. {:than_thien}Mỗi phiên giao dịch, giống như một câu trả lời của thị trường. {e}Việc của ta là nghe cho hết câu, rồi mới đoán ý.
+> hang
+> ghi b | Ta không thấy | mat | den
+a | ✕ | Phòng họp của quỹ
+b | ✕ | Kho hàng, kế hoạch
+> ghi c | Ta chỉ có | nen
+c | ✓ | Giá
+c | ✓ | Khối lượng
+> /hang
+> cau d co=36 | Hai con số này là bằng chứng | Không phải tín hiệu bấm nút | vang
+> cau e | Việc của ta | Nghe cho hết câu, rồi mới đoán ý | den
+
+@canh 1 | Ba dấu hiệu để đo
+Selling Climax trông thế nào? {a}Dấu hiệu một, giá đã giảm một đoạn dài trước đó. Ở đây, từ 34 về hơn 21. {b}Dấu hiệu hai, phiên giảm rất nhanh, biên độ rộng hơn hẳn. {c}Dấu hiệu ba, khối lượng cao nhất trong nhiều tuần, ở đây gấp ba lần trung bình. {:nghiem_tuc}Thiếu dấu hiệu một, thì chưa nên gọi tên. {:than_thien}Vì cao trào, {d}phải có một đoạn leo thang ở phía trước đã.
+> nen tichLuy tu=truoc-34 hien=truoc-20 den=ar+2
+a | chay | truoc | 1
+a | nhan | truoc-20 | 32.6 | từ 34 về hơn 21 | den | 60
+b | chay | sc | 0.4
+b | nhan | sc | 24.6 | giảm nhanh | do | -10
+c | nhan | sc | vol | gấp 3 | do | -30 | -4
+||
+> ghi a | Ba dấu hiệu | soi
+a | 1 | Đã giảm một đoạn dài
+b | 2 | Giảm nhanh, biên độ rộng
+c | 3 | Khối lượng cao nhất nhiều tuần
+> cau d | Thiếu dấu hiệu một | Thì chưa nên gọi tên | vang
+
+@canh 1 | Vì sao khối lượng lớn đến thế
+Phía sau cây nến đỏ ấy là ai? {a}Là những người đã đi hết năm chặng: hy vọng, lo, sợ, hoảng, rồi buông tay. {b}Hàng nghìn người, cùng một buổi sáng, cùng một chữ: bán. {:hoai_nghi}Có phải ai đó tạo ra phiên này không? {:nghiem_tuc}{c}Theo Wyckoff, thứ tạo ra nó là sự hoảng loạn. {d}Còn mỗi cổ phiếu bán ra, đều có một người mua. {:than_thien}Khối lượng không cho biết tên người mua ấy.
+> chuoi
+a | Hy vọng
+a | Lo
+a | Sợ
+a | Hoảng
+a | Buông tay
+> hang
+> cau b | Hàng nghìn người, một buổi sáng | Cùng một chữ: bán | den
+> cau c | Thứ tạo ra phiên này | Là sự hoảng loạn | den
+> /hang
+> cau d co=36 | Mỗi cổ phiếu bán ra, đều có một người mua | Khối lượng không cho biết tên người ấy | vang
+
+@canh 1 | Cùng cột khối lượng, khác chỗ đứng
+Giờ xem một cổ phiếu khác. {a}Nó đang đi ngang quanh 50, {b}bỗng một phiên rơi về 46, khối lượng gấp ba lần rưỡi. {:hoai_nghi}Đây có phải cao trào bán không? {:nghiem_tuc}{c}Không. Vì trước đó giá đâu có giảm. {d}Và sau đó, giá đi tiếp xuống 37. {:lo_lang}Đây là phiên mở đầu một đà giảm, chứ không phải phiên kết thúc. {:than_thien}{e}Cùng một cột khối lượng, đứng khác chỗ, thì nghĩa khác hẳn.
+> nen tinDau hien=vung+6 den=cuoi+2
+a | chay | het | 0.8
+b | chay | tin | 0.4
+b | nhan | tin | vol | gấp 3,5 | do | -10 | -4
+c | nhan | vung+10 | 47.2 | trước đó đi ngang | den
+d | chay | cuoi | 1.2
+d | nhan | cuoi | 41.4 | xuống 37 | do | -30
+||
+> ghi c | Vì sao không phải cao trào? | hoi | do
+c | ✕ | Trước đó giá chưa giảm
+d | ✕ | Sau đó giá đi tiếp xuống
+> cau e | Cùng một cột khối lượng | Đứng khác chỗ, nghĩa khác hẳn | vang
+
+@canh 1 | Giá đóng cửa ở đâu trong ngày
+Còn một chi tiết nhỏ, rất đáng xem. {a}Phiên cao trào trên cổ phiếu của ta, thấp nhất là 20 nghìn, {b}mà đóng cửa ở 20,8. {:nghiem_tuc}Tức là, có người đã mua ở dưới đáy, kéo giá lên khỏi mức thấp nhất. {c}Nếu giá đóng cửa sát đáy ngày, thì người bán vẫn còn thắng tới phút cuối. {:than_thien}{d}Bật lên cuối ngày là dấu cộng, nhưng chỉ là dấu cộng nhỏ. {e}Phần lớn câu trả lời, vẫn ở những phiên sau.
+> hang
+> ghi a | Bật lên khỏi đáy ngày | tang
+a | • | Thấp nhất 20
+b | ✓ | Đóng cửa 20,8: có người mua ở dưới
+> ghi c | Đóng cửa sát đáy ngày | giam | do
+c | ✕ | Người bán thắng tới phút cuối
+> /hang
+> cau d | Bật lên cuối ngày | Là dấu cộng, nhưng chỉ là dấu cộng nhỏ | den
+> cau e co=36 | Phần lớn câu trả lời | Vẫn ở những phiên sau | vang
+
+@canh 1 | Nó nói được gì, và chưa nói được gì
+Vậy một Selling Climax, nói được gì? {a}Nói được rằng: một lượng hàng rất lớn, vừa được tung ra. {b}Nói được rằng: người bán có thể sắp mệt. {:nghiem_tuc}Còn ba điều, nó chưa nói. {c}Hàng đã hết chưa. {d}Đây có phải đáy không. {e}Và ngày mai giá đi đâu. {:than_thien}Mức tin cậy vì thế chỉ nhích lên một chút, {f}ví dụ từ 25 lên 35 phần trăm.
+> hang
+> ghi a | Nói được | noi
+a | ✓ | Hàng vừa được tung ra rất nhiều
+b | ✓ | Người bán có thể sắp mệt
+> ghi c | Chưa nói được | mat | do
+c | ? | Hàng đã hết chưa?
+d | ? | Đây có phải đáy không?
+e | ? | Ngày mai giá đi đâu?
+> /hang
+> cau f co=36 | Mức tin cậy chỉ nhích lên một chút | Ví dụ từ 25 lên 35 phần trăm | vang
+
+@canh 2 | Ngày nào là cao trào bán
+Giờ tới bạn. Ba phiên bán lớn, ở ba cổ phiếu. {a}Phiên một: giá đã giảm 40 phần trăm trong bốn tháng, hôm nay giảm sâu, khối lượng gấp ba, đóng cửa cao hơn đáy ngày. {b}Phiên hai: giá đang ở đỉnh một năm, bỗng giảm mạnh, khối lượng gấp bốn. {c}Phiên ba: giá đã giảm 35 phần trăm, hôm nay giảm nhẹ, khối lượng bình thường. {:hoai_nghi}{d}Phiên nào giống Selling Climax nhất? {:nghiem_tuc}Dùng ba dấu hiệu để chấm nhé.
+> bang cot=0.5fr,1.2fr,1.1fr,0.8fr dem=17 co=30 Phiên | Trước đó | Hôm nay | Khối lượng
+a | Một | Giảm 40%, bốn tháng | Giảm sâu, đóng trên đáy ngày | Gấp 3
+b | Hai | Đang ở đỉnh một năm | Giảm mạnh | Gấp 4
+c | Ba | Giảm 35% | Giảm nhẹ | Bình thường
+||
+> ghi d | Chấm bằng ba dấu hiệu | bua
+d | ? | Phiên nào giống cao trào bán nhất?
+> nghi d | Mỗi phiên, mấy dấu hiệu?
+
+@canh 2 | Chấm bằng ba dấu hiệu
+{a}Phiên một, đủ cả ba dấu hiệu. Có thể gọi là Selling Climax, và bắt đầu theo dõi. {b}Phiên hai, thiếu dấu hiệu một. Bán lớn ở đỉnh, có khi là chuyện ngược hẳn: hàng đang được trao ra. {c}Phiên ba, thiếu hai dấu hiệu. Giá giảm lặng lẽ, chưa ai buông tay cả. {:than_thien}{d}Gọi đúng tên, chỉ để biết ngày mai cần nhìn gì. {:nghiem_tuc}Chứ chưa phải để mua.
+> bang cot=0.5fr,0.8fr,0.8fr,0.8fr,1.4fr dem=17 co=29 Phiên | Đã giảm dài | Giảm nhanh | Khối lượng | Đọc thế nào
+a | Một | +Có | +Có | +Có | +Giống cao trào bán
+b | Hai | -Không | +Có | +Có | -Có khi là phân phối
+c | Ba | +Có | -Không | -Không | Chưa ai buông tay
+> cau d co=36 | Gọi đúng tên | Để biết ngày mai cần nhìn gì, chưa phải để mua | vang
+
+@canh 2 | Khi không có cao trào nào
+{:hoai_nghi}Có đáy nào, mà không có Selling Climax không? {:nghiem_tuc}{a}Có. Có những cổ phiếu giảm chậm dần, khối lượng nhỏ dần, rồi nằm im. {b}Người bán không hoảng, chỉ bỏ cuộc từng người một. {c}Tiệm ấy không treo biển xả hàng, mà cứ vắng dần, rồi hết hàng. {:than_thien}Nên đừng bắt buộc phải thấy một cột khối lượng khổng lồ. {d}Câu hỏi vẫn là một câu duy nhất: người bán còn đông không?
+> hang
+> ghi a | Có cao trào | giam
+a | • | Hoảng, bán ồ ạt trong vài phiên
+> ghi b | Không có cao trào | gio | den
+a | • | Giảm chậm dần, khối lượng nhỏ dần
+b | • | Bỏ cuộc từng người một
+> /hang
+> cau c | Giống tiệm vắng dần | Rồi hết hàng, không cần treo biển | den
+> cau d co=36 | Câu hỏi vẫn là một | Người bán còn đông không? | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Một phiên giảm mạnh, khối lượng gấp ba. Điều gì cần kiểm tra đầu tiên, trước khi gọi là Selling Climax? {a}A, trước đó giá đã giảm một đoạn dài chưa. {b}B, cây nến có màu đỏ không. {c}C, báo chí nói gì về phiên này. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Giảm mạnh, khối lượng gấp ba. Kiểm tra gì đầu tiên? | A
+a | A | Trước đó giá đã giảm một đoạn dài chưa?
+b | B | Cây nến có màu đỏ không?
+c | C | Báo chí nói gì về phiên này?
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Vị trí quyết định ý nghĩa của cột khối lượng. {b}Đáp án B, thì phiên giảm nào chẳng đỏ. {:than_thien}Biết nó đỏ, cũng như biết trời mưa thì ướt. {:nghiem_tuc}{c}Còn báo chí ở đáp án C, thường chỉ kể lại chuyện vừa xảy ra, bằng giọng lo lắng hơn.
+> dap Giảm mạnh, khối lượng gấp ba. Kiểm tra gì đầu tiên? | A | r
+a | A | Trước đó giá đã giảm một đoạn dài chưa? | Vị trí quyết định ý nghĩa
+b | B | Cây nến có màu đỏ không? | Phiên giảm nào chẳng đỏ
+c | C | Báo chí nói gì về phiên này? | Kể lại chuyện vừa xảy ra
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về Selling Climax. {a}Hiểu nhầm thứ nhất: Selling Climax là đáy. {b}Nó là lúc hàng ra nhiều nhất, còn đáy thì phải chờ mới biết. {c}Hiểu nhầm thứ hai: khối lượng lớn luôn là tốt. {d}Còn tùy ai bán, ai mua, và giá đang đứng ở đâu. {e}Hiểu nhầm thứ ba: thấy Selling Climax thì mua. {f}Thấy nó, thì mở sổ, và bắt đầu quan sát.
+> nham
+a | b | Selling Climax là đáy | Là lúc hàng ra nhiều nhất
+c | d | Khối lượng lớn luôn là tốt | Tùy giá đang đứng ở đâu
+e | f | Thấy Selling Climax thì mua | Thấy nó, thì bắt đầu quan sát
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi tìm những ngày treo biển xả hàng. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã từng giảm sâu, {c}bật lớp VSA. {d}Tìm chấm Khối lượng đột biến, hoặc Áp lực bán. {e}Với mỗi chấm, hỏi: trước đó giá đã giảm dài chưa? {f}Mười phiên sau, giá ở trên, hay ở dưới? {:than_thien}Làm vài lần, bạn sẽ thấy chỗ đứng quan trọng tới mức nào.
+> app
+a | Phương pháp Wyckoff
+b | Mã từng giảm sâu
+c | Lớp VSA
+> hang
+> ghi d | Tìm hai loại chấm | soi | den
+d | • | Khối lượng đột biến
+d | • | Áp lực bán
+> ghi e | Với mỗi chấm, hỏi | hoi
+e | 1 | Trước đó giá đã giảm dài chưa?
+f | 2 | Mười phiên sau, giá ở trên hay dưới?
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ tiệm xả hàng. {a}Thứ nhất, đo bằng ba dấu hiệu: đã giảm dài, giảm nhanh, khối lượng rất lớn. {b}Thứ hai, cùng một cột khối lượng, đứng ở đầu đà giảm hay cuối đà giảm, nghĩa trái ngược. {c}Thứ ba, nó mở đầu việc quan sát, chưa kết thúc điều gì.
+> cot
+a | soi | Ba dấu hiệu | Giảm dài, giảm nhanh, khối lượng lớn
+b | ngam | Chỗ đứng quyết định | Đầu, hay cuối đà giảm?
+c | mat | Mở đầu quan sát | Chưa kết thúc điều gì
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn sưu tầm ba phiên bán lớn. {a}Tìm ba phiên có khối lượng trên gấp đôi trung bình. {b}Ghi: trước đó giá đã giảm bao nhiêu phần trăm? {c}Ghi: đóng cửa ở đâu trong ngày? {d}Ghi: mười phiên sau thì sao? {e}Lớp VSA có trên app. Bài sau, tiệm xả hàng xong, giá bật lên: {f}có phải vì người mua mạnh hơn không? {:vui}Hẹn gặp bạn ở bài 5.22.
+> viec Sưu tầm ba phiên bán lớn
+a | Tìm ba phiên | Khối lượng trên gấp đôi trung bình
+b | Trước đó | Giá đã giảm bao nhiêu?
+c | Trong ngày | Đóng cửa ở đâu?
+d | Mười phiên sau | Giá ra sao?
+||
+> ghi e | Trên app Paper2Pro | soi | den
+e | → | Phương pháp Wyckoff, lớp VSA
+> ghi f | Bài sau · 5.22 | sach
+f | ? | Giá bật lên, vì người mua mạnh hơn?
+> luuy f

@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-12",
+ "title": "Tư duy trong Phase A",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Ngọn lửa vừa tắt",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Kéo ghế ngồi vào phòng họp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Biên bản cuộc họp thứ nhất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Có lẽ, nhưng chưa chắc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Vì sao họ sợ đáy giả",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Thấp là đúng, không phải là kém",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Hai người đã quyết, một người chưa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Tới lượt bạn chủ trì",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một biên bản mẫu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Viết trước điều mình cần thấy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

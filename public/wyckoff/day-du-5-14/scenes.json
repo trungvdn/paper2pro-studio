@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-14",
+ "title": "Tư duy trong Phase C",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Làm đề thi thử để làm gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Cuộc họp thứ ba",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Thử, vì chưa tin hẳn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Đi tìm bằng chứng chống lại mình",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Đọc phép thử, bằng con mắt nghi ngờ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Từ 70 lên 82, không lên 100",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Nói sao cho khỏi yêu vị thế",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Bạn là người được giao việc cãi",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Hai câu hỏi khó",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Phản ứng, hay suy luận",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

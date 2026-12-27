@@ -1,0 +1,185 @@
+@bai 5.15 | Tư duy trong Phase D
+
+@canh 0 | Ngày tháo cọc chống cây
+Một người trồng cây xoài. {a}Hai năm đầu, cây còn yếu, phải buộc vào cọc chống. {b}Ngày nào người ấy cũng lo bón phân, tưới nước, cho cây lớn. {:hoai_nghi}Rồi tới một ngày, tháo cọc ra. {:nghiem_tuc}{c}Từ hôm đó, câu hỏi đổi hẳn. Không còn là làm sao cho cây lớn. {d}Mà là, cây có tự đứng được trước gió không? {:than_thien}{e}Và người trồng cây, bắt đầu lo giữ cây, thay vì lo trồng cây.
+> hang
+> ghi a | Hai năm đầu | mam | den
+a | • | Cây yếu, buộc vào cọc
+b | • | Lo tưới, lo bón, cho cây lớn
+> ghi c | Từ ngày tháo cọc | gio
+d | ? | Cây có tự đứng trước gió không?
+> /hang
+> cau e co=38 | Người trồng cây | Lo giữ cây, thay vì lo trồng cây | vang
+
+@canh 0 | Bài này học gì
+Phase D là ngày tháo cọc. {a}Bạn sẽ thấy cùng một biến động giá, mà Phase B thì mừng, Phase D thì lo. {b}Bạn sẽ tính xem, phần đã có và phần còn thiếu, phần nào đáng lo hơn. {c}Và bạn hiểu vì sao họ chịu mua thêm, dù giá đã cao hơn. {:than_thien}Đây là {d}cuộc họp thứ tư của phần ba.
+> cot cao=310
+a | lap | Một biến động, hai cách đọc | Phase B thì mừng, Phase D thì lo
+b | tinh | Phần nào đáng lo hơn? | Đã có, hay còn thiếu | den
+c | tang | Mua thêm, dù giá cao hơn | Vì sao?
+> dai d
+
+@canh 1 | Cuộc họp thứ tư
+Không khí phòng họp khác hẳn. {a}Câu hỏi quen thuộc, còn thiếu bao nhiêu hàng, gần như biến mất. {b}Thay vào đó là: người mua mới có đang tới không? {c}Giá mới có được chấp nhận không? {d}Rủi ro lớn nhất bây giờ là gì? {:nghiem_tuc}Kho hàng, trước đây là mục tiêu. {e}Giờ nó là tài sản, và tài sản thì phải giữ. {:than_thien}Người đi chợ, vừa thành người giữ kho.
+> hang
+> ghi a | Câu hỏi biến mất | xua | den
+a | • | Còn thiếu bao nhiêu hàng?
+> ghi b | Câu hỏi mới | hoi
+b | 1 | Người mua mới có đang tới?
+c | 2 | Giá mới có được chấp nhận?
+d | 3 | Rủi ro lớn nhất bây giờ là gì?
+> /hang
+> cau e co=38 | Kho hàng, trước là mục tiêu | Giờ là tài sản, và tài sản thì phải giữ | vang
+
+@canh 1 | Cùng một cú lùi, hai cảm xúc
+Lấy ví dụ này. Giá lùi từ 24 về 22, nằm giữa vùng cũ. {a}Nếu đang ở Phase B, họ mừng, vì mua thêm được hàng rẻ. {b}Nếu đang ở Phase D, họ lo. {:hoai_nghi}Cùng một con số, sao lại khác? {:nghiem_tuc}{c}Vì vùng cũ đã xong nhiệm vụ. Giá quay lại đó, nghĩa là người mua mới chưa đủ đông. {d}Hoặc có điều gì, mình đã đánh giá sai. {:than_thien}{e}Cây tháo cọc rồi mà vẫn ngả, thì phải ra xem gốc.
+> hang
+> cau a | Giá lùi về 22, ở Phase B | Mừng, mua thêm được hàng rẻ | den
+> cau b | Giá lùi về 22, ở Phase D | Lo | vang
+> /hang
+> ghi c | Ở Phase D, giá quay lại vùng cũ nói gì? | hoi | do
+c | 1 | Người mua mới chưa đủ đông
+d | 2 | Hoặc mình đã đánh giá sai điều gì đó
+> cau e | Tháo cọc rồi mà cây vẫn ngả | Phải ra xem gốc | den
+
+@canh 1 | Từ nhìn người bán, sang nhìn người mua
+Mắt nhìn biểu đồ cũng đổi. {a}Trước đây, họ nhìn người bán, còn đông hay đã thưa. {b}Bây giờ, họ nhìn người mua. {c}Khối lượng lúc vượt vùng có lớn không? {d}Đỉnh sau có cao hơn đỉnh trước? {e}Đáy sau có cao hơn đáy trước? {:nghiem_tuc}Trên cổ phiếu của ta, sau khi vượt 24, {:than_thien}cả ba câu đều trả lời là có. {f}Cây đang tự đứng.
+> nen tichLuy tu=st+48 hien=sos-1 den=hetD+3
+a | vung | 20 | 24
+c | chay | sos | 0.4
+c | nhan | sos-1 | vol | gấp 2,3 lần | xanh | -30 | -8
+d | chay | hetD | 1.2
+d | nhan | dinhD | 26.8 | đỉnh sau cao hơn | xanh | -50
+e | nhan | lps | 22.9 | đáy sau cao hơn | den | -10
+||
+> ghi b | Giờ nhìn người mua | nhom
+c | ✓ | Khối lượng lúc vượt vùng lớn
+d | ✓ | Đỉnh sau cao hơn đỉnh trước
+e | ✓ | Đáy sau cao hơn đáy trước
+> cau f | Cả ba câu đều có | Cây đang tự đứng | vang
+
+@canh 1 | Chịu mua đắt hơn, vì sao
+Ở Phase B, họ mua vì rẻ. {:hoai_nghi}Vậy mà ở Phase D, giá cao hơn, họ vẫn có thể mua thêm một ít. Có mâu thuẫn không? {:nghiem_tuc}{a}Ở vùng 21, giá rẻ, mà bằng chứng còn thiếu. {b}Ở vùng 25, giá cao hơn, mà bằng chứng đã nhiều. {c}Họ trả thêm tiền, để đổi lấy bớt bất định. {:than_thien}Như mua vé máy bay sớm thì rẻ, mua sát ngày thì đắt, {d}nhưng sát ngày, bạn biết chắc mình đi được.
+> bang cot=1fr,1fr,1.4fr dem=22 co=32 Mua ở đâu | Giá | Bằng chứng
+a | Phase B, quanh 21 | +Rẻ | -Còn thiếu
+b | Phase D, quanh 25 | -Cao hơn | +Đã nhiều lớp
+> hang
+> cau c | Họ trả thêm tiền | Để đổi lấy bớt bất định | vang
+> cau d | Vé máy bay sát ngày | Đắt hơn, nhưng biết chắc mình đi được | den
+> /hang
+
+@canh 1 | Nỗi sợ đổi tên
+Mỗi giai đoạn, họ sợ một thứ. {a}Phase A, sợ đáy giả. {b}Phase B, sợ giá lên quá sớm. {c}Phase C, sợ người bán chưa hết. {d}Tới Phase D, nỗi sợ là vượt giả. {:nghiem_tuc}Vì lúc này, kho đã đầy, tiền đã nằm trong hàng. {e}Nếu giá vượt lên mà không ai mua theo, thì cả kho hàng mắc kẹt. {:lo_lang}Khi đó phải họp lại từ đầu, {:than_thien}dù chẳng ai muốn.
+> buoc so=1 co=32 cach=13
+a | canh | Phase A | Sợ đáy giả
+b | canh | Phase B | Sợ giá lên quá sớm
+c | canh | Phase C | Sợ người bán chưa hết
+d | canh | Phase D | Sợ vượt giả | do
+||
+> cau e co=36 | Vượt lên, mà không ai mua theo | Thì cả kho hàng mắc kẹt | vang
+
+@canh 1 | 85, hay 90, nhưng không phải 100
+Bằng chứng tới lúc này đã nhiều. {a}Mức tin cậy khoảng 85 tới 90 phần trăm, phần vốn dùng tới cũng gần đó. {:hoai_nghi}Sao không ghi luôn 100? {:nghiem_tuc}{b}Vì ghi 100 nghĩa là: không gì có thể khiến tôi đổi ý nữa. Mà người giữ kho, thì ngày nào cũng phải sẵn sàng đổi ý. {:than_thien}Mấy phần trăm còn lại, {d}chính là chỗ để đặt mức vô hiệu.
+> tin cao=330 Mức tin cậy qua các cuộc họp
+a | 40 | Phase A | den
+a | 70 | Phase B | den
+a | 80 | Phase C | xanh
+a | 85 | Phase D | xanh
+> hang
+> cau b | Ghi 100 nghĩa là | Không gì khiến tôi đổi ý nữa | den
+> cau d | Mấy phần trăm còn lại | Là chỗ để đặt mức vô hiệu | vang
+> /hang
+
+@canh 2 | Lo mười, hay lo chín mươi
+Giờ làm toán nhé. Kế hoạch cần 100 triệu cổ phiếu, bạn đã có 90 triệu, giá đang là 25 nghìn. {a}Người thứ nhất nói: chờ giá lùi một nghìn, mua nốt 10 triệu cho rẻ. {b}Người thứ hai nói: nếu giá giảm một nghìn, thì kho hàng sẽ ra sao? {:hoai_nghi}{c}Với mỗi một nghìn đồng, việc nào nặng hơn, và nặng hơn mấy lần? {:nghiem_tuc}Dừng video, tính bằng tỷ đồng.
+> so
+a | 90 triệu | Đã có trong kho | cổ phiếu
+a | 10 triệu | Còn thiếu | cổ phiếu
+> hang
+> cau a | Người thứ nhất | Chờ lùi 1 nghìn, mua nốt 10 triệu | den
+> cau b | Người thứ hai | Giảm 1 nghìn, kho sẽ ra sao? | den
+> /hang
+||
+> ghi c | Với mỗi 1 nghìn đồng | tinh
+c | ? | Việc nào nặng hơn?
+c | ? | Nặng hơn mấy lần?
+> nghi c | Tính bằng tỷ đồng
+
+@canh 2 | Nặng gấp chín lần
+{a}Mua nốt 10 triệu rẻ hơn một nghìn, tiết kiệm 10 tỷ đồng. {b}Còn 90 triệu trong kho, giá giảm một nghìn, thì mất 90 tỷ. {:bat_ngo}{c}Gấp chín lần. {:nghiem_tuc}Mong giá lùi để mua nốt cho rẻ, là mong mất 90, để được 10. {d}Vì vậy, cả phòng họp chuyển sang lo phần đã có. {:than_thien}Đó là lúc, {e}người đi mua thật sự thành người quản lý danh mục.
+> thanh nhan=380 cao=62 Mỗi 1 nghìn đồng thay đổi | 100 | a | Tỷ đồng
+a | Mua nốt 10 triệu, rẻ hơn | 10 | 10 tỷ
+b | Kho 90 triệu, mất đi | 90 | 90 tỷ | do
+> hang
+> cau c | Chênh nhau | Gấp chín lần | vang
+> cau d | Vì vậy | Cả phòng họp lo phần đã có | den
+> /hang
+> cau e | Lúc này | Người đi mua thành người quản lý danh mục | den
+
+@canh 2 | Còn danh mục của bạn
+Bạn thử soi lại chính mình. {a}Mỗi tuần, bạn dành bao nhiêu giờ tìm mã mới để mua? {b}Và bao nhiêu giờ, xem lại những mã đang giữ? {:than_thien}Nhiều người trả lời: năm giờ, và mười phút. {:nghiem_tuc}{c}Mà tiền thì đang nằm ở những mã đang giữ. {d}Thử một quy tắc nhỏ: trước khi tìm mã mới, xem lại từng mã cũ, lý do mua còn đúng không, mức vô hiệu ở đâu. Mỗi mã, chỉ hai phút.
+> hang
+> ghi a | Tìm mã mới | soi | den
+a | ? | Mỗi tuần mấy giờ?
+> ghi b | Xem lại mã đang giữ | kho
+b | ? | Mỗi tuần mấy giờ?
+> /hang
+> cau c co=36 | Tiền đang nằm ở đâu? | Ở những mã đang giữ | vang
+> ghi d | Quy tắc hai phút cho mỗi mã cũ | gio
+d | 1 | Lý do mua còn đúng không?
+d | 2 | Mức vô hiệu ở đâu?
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Đang ở Phase D, giá quay lại sâu vào vùng cũ. Người mua lớn nghĩ gì? {a}A, tốt quá, mua thêm được hàng rẻ. {b}B, người mua mới có đủ mạnh không, hay mình đánh giá sai? {c}C, không sao, kho đầy rồi thì kệ. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Ở Phase D, giá quay lại sâu vào vùng cũ. Họ nghĩ gì? | B
+a | A | Tốt quá, mua thêm được hàng rẻ
+b | B | Người mua mới có đủ mạnh, hay mình đánh giá sai?
+c | C | Không sao, kho đầy rồi thì kệ
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Cây đã tháo cọc mà ngả, thì phải ra xem gốc. {a}Đáp án A là cách nghĩ của Phase B, mang nhầm sang Phase D. {c}Còn đáp án C, {:than_thien}thì kho càng đầy, càng không kệ được. {:nghiem_tuc}Ta vừa tính rồi, mỗi một nghìn đồng, là 90 tỷ.
+> dap Ở Phase D, giá quay lại sâu vào vùng cũ. Họ nghĩ gì? | B | r
+a | A | Tốt quá, mua thêm được hàng rẻ | Cách nghĩ của Phase B, mang nhầm sang
+b | B | Người mua mới có đủ mạnh, hay mình đánh giá sai? | Cây ngả thì phải ra xem gốc
+c | C | Không sao, kho đầy rồi thì kệ | Kho càng đầy, càng không kệ được
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về cách nghĩ ở Phase D. {a}Hiểu nhầm thứ nhất: họ mua thêm vì giá đang tăng. {b}Họ mua thêm vì bằng chứng mạnh hơn. {c}Hiểu nhầm thứ hai: mua đủ hàng là xong việc. {d}Giữ được giá trị của hàng, mới là việc chính. {e}Hiểu nhầm thứ ba: giá cao hơn thì luôn rủi ro hơn. {f}Có khi giá thấp mà bất định lớn, lại rủi ro hơn.
+> nham
+a | b | Mua thêm vì giá đang tăng | Mua thêm vì bằng chứng mạnh hơn
+c | d | Mua đủ hàng là xong việc | Giữ giá trị của hàng, mới là việc chính
+e | f | Giá cao hơn thì luôn rủi ro hơn | Giá thấp mà bất định lớn, có khi rủi ro hơn
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đổi vai, từ người mua sang người giữ. {a}Mở trang Đầu tư giả lập, vào tab Danh mục. {b}Chọn mã chiếm nhiều tiền nhất. {c}Rồi mở mã đó, ở trang Phương pháp Wyckoff, xem tab Kịch bản. {d}Tìm kịch bản xấu, và điều kiện để nó xảy ra. {:nghiem_tuc}{e}So với giá hôm nay: còn cách bao xa? {:than_thien}Mã nhiều tiền nhất, {f}đáng được xem lại đầu tiên.
+> app
+a | Tab Danh mục
+b | Mã nhiều tiền nhất
+c | Tab Kịch bản
+> hang
+> ghi d | Kịch bản xấu | rui | den
+d | 1 | Điều kiện để nó xảy ra?
+e | 2 | Còn cách giá hôm nay bao xa?
+> cau f | Mã nhiều tiền nhất | Đáng được xem lại đầu tiên | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ người trồng xoài. {a}Thứ nhất, ở Phase D, kho hàng từ mục tiêu, thành tài sản cần giữ. {b}Thứ hai, cùng một cú lùi giá, ý nghĩa đổi theo giai đoạn. {c}Thứ ba, phần đã có nặng hơn phần còn thiếu, nên xem lại mã đang giữ, trước khi tìm mã mới.
+> cot
+a | kho | Mục tiêu thành tài sản | Và tài sản thì phải giữ
+b | lap | Ý nghĩa đổi theo giai đoạn | Cùng một cú lùi giá
+c | can | Phần đã có nặng hơn | Xem mã đang giữ trước
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn làm người giữ kho. {a}Liệt kê các mã đang giữ, kể cả giả lập. {b}Sắp theo số tiền, nhiều nhất lên đầu. {c}Mỗi mã, viết một câu: lý do mua còn đúng không? {d}Và một con số: mức vô hiệu. {e}Danh mục có trên app. Bài sau, cuộc họp cuối: {f}giá vừa bắt đầu tăng, sao họ đã nghĩ tới lối ra? {:vui}Hẹn gặp bạn ở bài 5.16.
+> viec Làm người giữ kho
+a | Liệt kê | Các mã đang giữ, kể cả giả lập
+b | Sắp xếp | Nhiều tiền nhất lên đầu
+c | Một câu | Lý do mua còn đúng không?
+d | Một con số | Mức vô hiệu
+||
+> ghi e | Trên app Paper2Pro | kho | den
+e | → | Đầu tư giả lập, tab Danh mục
+> ghi f | Bài sau · 5.16 | sach
+f | ? | Vừa bắt đầu tăng, sao đã nghĩ tới lối ra?
+> luuy f

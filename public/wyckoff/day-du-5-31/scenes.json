@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-31",
+ "title": "Confidence",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Đội nhà đang dẫn hai bàn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Mức tin cậy là của câu chuyện",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Đường đi lên, theo bằng chứng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Không phải vì đã chờ lâu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Tin tưởng, và tin cậy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Lên từng nấc, xuống cả tầng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Vì sao không có số một trăm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Chấm mức tin cậy qua năm tuần",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Hai tuần đứng yên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Tự chấm mình",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

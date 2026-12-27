@@ -1,0 +1,184 @@
+@bai 5.28 | Quan sát (Observation)
+
+@canh 0 | Người ngắm chim
+Hai người đi rừng, thấy một con chim vụt qua. {a}Người thứ nhất kêu lên: chim sâu đấy! {b}Người thứ hai mở sổ, ghi: lông xanh, đuôi dài, đậu cành thấp, hót ba tiếng. {:hoai_nghi}Tối về tra sách, ai biết đúng tên con chim? {:nghiem_tuc}{c}Người thứ nhất, chỉ còn nhớ cái tên mình đã đoán. {d}Người thứ hai, còn nguyên những gì đã thấy. {:than_thien}Đoán sai, {e}thì còn tra lại được.
+> hang
+> ghi a | Người thứ nhất | noi | den
+a | • | Chim sâu đấy!
+c | ✕ | Chỉ còn nhớ cái tên đã đoán
+> ghi b | Người thứ hai | but
+b | • | Lông xanh, đuôi dài, cành thấp, hót ba tiếng
+d | ✓ | Còn nguyên những gì đã thấy
+> /hang
+> cau e co=38 | Ghi lại điều đã thấy | Đoán sai, thì còn tra lại được | vang
+
+@canh 0 | Bài này học gì
+Phần sáu, là xương sống của cả chương. {a}Bạn sẽ gặp năm bước, đi từ một biểu đồ, tới một quyết định. {b}Bài này là bước đầu tiên: quan sát. Bạn sẽ tách được, điều mắt thấy, với điều đầu nghĩ. {c}Và bạn viết được một trang quan sát, mà không có một lời đoán nào. {:than_thien}Nghe thì dễ. {d}Nhưng đây là bước, hay bị nhảy qua nhất.
+> cot cao=310
+a | nhip | Năm bước | Từ biểu đồ, tới quyết định
+b | mat | Thấy, hay nghĩ? | Tách hai thứ ra | den
+c | but | Một trang quan sát | Không một lời đoán
+> dai d
+
+@canh 1 | Năm bước, một vòng lặp
+Đây là toàn bộ phần sáu, gói trong một hàng. {a}Quan sát: chuyện gì đã xảy ra? {b}Bằng chứng: nó có nghĩa gì? {c}Giả thuyết: câu chuyện nào hợp lý nhất? {d}Mức tin cậy: mình tin bao nhiêu? {e}Phân bổ vốn: vậy đặt bao nhiêu tiền? {:nghiem_tuc}Cách xếp năm bước này, là cách khóa học diễn đạt lại tinh thần của Wyckoff. {f}Xong bước năm, thì quay lại bước một.
+> buoc
+a | mat | Quan sát | Chuyện gì đã xảy ra?
+b | soi | Bằng chứng | Nó có nghĩa gì?
+c | hoi | Giả thuyết | Câu chuyện nào hợp lý nhất?
+d | nhiet | Mức tin cậy | Mình tin bao nhiêu?
+e | tien | Phân bổ vốn | Đặt bao nhiêu tiền?
+||
+> cau f co=32 | Xong bước năm | Quay lại bước một | vang
+
+@canh 1 | Quan sát là gì
+Quan sát, là những thứ đo được, đếm được. {a}Giá đóng cửa bao nhiêu. {b}Khối lượng bao nhiêu. {c}Biên độ trong ngày rộng hay hẹp. {d}Cổ phiếu tăng hay giảm nhiều hơn thị trường chung. {:nghiem_tuc}Có một cách kiểm tra rất nhanh. {e}Đưa cho hai người lạ, nếu cả hai đều đọc ra cùng một con số, thì đó là quan sát. {:than_thien}{f}Nếu họ bắt đầu cãi nhau, thì đã là ý kiến.
+> bang cot=1fr,1.4fr dem=17 co=31 Thứ đo được | Câu trả lời là một con số
+a | Giá đóng cửa | Bao nhiêu nghìn đồng?
+b | Khối lượng | Bao nhiêu cổ phiếu?
+c | Biên độ ngày | Cao nhất trừ thấp nhất?
+d | So với thị trường | Hơn, kém mấy phần trăm?
+> hang
+> cau e | Hai người đọc ra cùng một số | Là quan sát | vang
+> cau f | Hai người bắt đầu cãi nhau | Đã là ý kiến | den
+> /hang
+
+@canh 1 | Thấy, và nghĩ
+Thử với cổ phiếu quen thuộc. {a}Khối lượng phiên này, gần 14 triệu cổ phiếu. Là quan sát. {b}Giá đóng cửa 20,8, thấp nhất ngày 20. Là quan sát. {c}Bảy phiên sau, giá ở 23,65. Vẫn là quan sát. {:hoai_nghi}{d}Còn câu: quỹ lớn đang gom hàng? {:nghiem_tuc}Không phải. Bạn không hề thấy quỹ nào trên biểu đồ. {:than_thien}Đó là điều bạn nghĩ, {e}và nó phải chờ tới bước ba.
+> nen tichLuy tu=truoc-16 hien=truoc den=ar+5
+a | chay | sc | 0.4
+a | nhan | sc | vol | gần 14 triệu | den | -120 | -4
+b | nhan | sc | 18.8 | đóng 20,8, thấp 20 | den | 130
+c | chay | ar | 0.8
+c | nhan | ar | 25.4 | 23,65 | den | -10
+||
+> ghi a | Mắt thấy | mat
+a | ✓ | Khối lượng gần 14 triệu
+b | ✓ | Đóng cửa 20,8, thấp nhất 20
+c | ✓ | Bảy phiên sau: 23,65
+> ghi d | Đầu nghĩ | nao | do
+d | ✕ | Quỹ lớn đang gom hàng
+> cau e | Điều bạn nghĩ | Phải chờ tới bước ba | vang
+
+@canh 1 | Vì sao ta hay nhảy qua bước này
+Đầu óc ta rất thích kết luận nhanh. {a}Thấy giá tăng, là nghĩ ngay: tốt. {b}Thấy giá giảm, là nghĩ ngay: xấu. {:nghiem_tuc}{c}Từ con số nhảy thẳng tới kết luận, bỏ qua ba bước ở giữa. {:hoai_nghi}Có hại gì đâu? {:nghiem_tuc}Có. {d}Khi đã kết luận rồi, mắt chỉ còn thấy những thứ hợp với kết luận ấy. {:than_thien}Người ngắm chim đã gọi là chim sâu, {e}thì cái đuôi dài kia, tự nhiên biến mất.
+> dong Cách đầu óc hay làm | do
+a | Giá tăng: tốt
+b | Giá giảm: xấu
+> ghi c co=25 | Nhảy cóc | canh | do
+c | • | Từ con số, nhảy thẳng tới kết luận
+d | ✕ | Mắt chỉ còn thấy những thứ hợp với kết luận
+> cau e co=36 | Đã gọi là chim sâu | Thì cái đuôi dài, tự nhiên biến mất | vang
+
+@canh 1 | Bốn sự kiện, viết bằng quan sát
+Bốn sự kiện bạn vừa học, viết lại chỉ bằng quan sát, thì trông thế nào? {a}Cao trào bán: khối lượng gấp ba trung bình, giá giảm mạnh. {b}Nhịp hồi: tăng gần 14 phần trăm, trong bảy phiên. {c}Thử lại: khối lượng bằng một phần tư lần trước. {d}Spring: xuống 19,3, đóng cửa 20,4. {:nghiem_tuc}{e}Không có chữ tốt, chữ xấu, chữ gom hàng nào cả. {:than_thien}Khô khan, mà rất đáng tin.
+> bang cot=1fr,2.2fr dem=18 co=30 Sự kiện | Chỉ viết điều mắt thấy
+a | Cao trào bán | Khối lượng gấp ba trung bình, giá giảm mạnh
+b | Nhịp hồi | Tăng gần 14%, trong bảy phiên
+c | Thử lại | Khối lượng bằng một phần tư lần trước
+d | Spring | Xuống 19,3, đóng cửa 20,4
+> cau e co=36 | Không có chữ tốt, xấu, hay gom hàng | Khô khan, mà rất đáng tin | vang
+
+@canh 1 | Sai từ gốc, thì sai tới ngọn
+Vì sao phải khó tính ở bước đầu tiên vậy? {a}Vì bốn bước sau, đều xây lên trên nó. {b}Ghi nhầm khối lượng, thì bằng chứng sai. {c}Bằng chứng sai, thì câu chuyện sai. {d}Câu chuyện sai, thì tiền đặt sai chỗ. {:nghiem_tuc}Mà lỗi ở bước đầu, là lỗi khó tìm nhất, vì ai cũng nghĩ mình nhìn đúng rồi. {:than_thien}Người mua lớn, {e}dành rất nhiều thời gian để nhìn, và rất ít thời gian để kết luận.
+> chuoi
+b | Quan sát sai
+b | Bằng chứng sai
+c | Câu chuyện sai
+d | Tiền đặt sai chỗ
+> cau a | Vì sao khó tính ở bước đầu? | Bốn bước sau đều xây lên trên nó | den
+> cau e co=36 | Người mua lớn | Nhìn rất nhiều, kết luận rất ít | vang
+
+@canh 2 | Gạch những câu không phải quan sát
+Tới lượt bạn. Đây là sáu câu, trong sổ của một người. {a}Câu một, giá đóng cửa 31,2. {b}Câu hai, lực bán đã cạn. {c}Câu ba, khối lượng thấp nhất trong hai tháng. {d}Câu bốn, giá sắp bật lên. {e}Câu năm, ba phiên liền giảm dưới 1 phần trăm. {f}Câu sáu, có người cố tình đè giá. {:hoai_nghi}{g}Câu nào là quan sát, câu nào là ý kiến? {:nghiem_tuc}Dừng video và gạch nhé.
+> bang cot=0.4fr,2.4fr dem=14 co=31 Câu | Trong sổ ghi
+a | 1 | Giá đóng cửa 31,2
+b | 2 | Lực bán đã cạn
+c | 3 | Khối lượng thấp nhất trong hai tháng
+d | 4 | Giá sắp bật lên
+e | 5 | Ba phiên liền giảm dưới 1%
+f | 6 | Có người cố tình đè giá
+||
+> ghi g | Chia làm hai nhóm | viet
+g | ? | Câu nào mắt thấy, câu nào đầu nghĩ?
+> nghi g | Gạch những câu là ý kiến
+
+@canh 2 | Ba câu thấy, ba câu nghĩ
+{a}Câu một, ba, năm, là quan sát. Ai mở biểu đồ, cũng đọc ra được. {b}Câu hai, là một cách hiểu của câu ba. Có thể đúng, nhưng chưa phải điều thấy. {c}Câu bốn, là dự đoán. {d}Câu sáu, là đoán ý định của người khác, thứ khó kiểm chứng nhất. {:than_thien}Ba câu ấy không xấu. {:nghiem_tuc}{e}Chỉ là chúng đứng nhầm trang, và cần được chuyển sang bước sau.
+> bang cot=0.7fr,1.6fr,1.6fr dem=17 co=31 Câu | Là gì | Vì sao
+a | 1, 3, 5 | +Quan sát | Ai mở biểu đồ cũng đọc ra
+b | 2 | *Cách hiểu | Suy ra từ câu 3
+c | 4 | -Dự đoán | Nói về ngày mai
+d | 6 | -Đoán ý định | Khó kiểm chứng nhất
+> cau e co=36 | Ba câu ấy không xấu | Chỉ là đứng nhầm trang, chuyển sang bước sau | vang
+
+@canh 2 | Kẻ một đường, giữa trang giấy
+Một mẹo rất đơn giản. {a}Kẻ một đường dọc giữa trang giấy. {b}Bên trái, ghi: tôi thấy. {c}Bên phải, ghi: tôi nghĩ. {:nghiem_tuc}{d}Mỗi câu bên phải, phải có ít nhất một câu bên trái đỡ. {e}Câu nào không có ai đỡ, thì gạch đi. {:than_thien}Lần đầu làm, bạn sẽ giật mình, {f}vì bên phải thường dài gấp ba bên trái.
+> hang
+> ghi b | Tôi thấy | mat
+b | • | Khối lượng thấp nhất hai tháng
+b | • | Ba phiên giảm dưới 1%
+> ghi c | Tôi nghĩ | nao | den
+c | • | Người bán có vẻ đã thưa
+> /hang
+> hang
+> cau a | Một đường dọc | Giữa trang giấy | den
+> cau d | Mỗi câu bên phải | Phải có một câu bên trái đỡ | vang
+> cau e | Không có ai đỡ | Thì gạch đi | den
+> /hang
+> cau f | Lần đầu làm | Bên phải thường dài gấp ba bên trái | den
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Câu nào sau đây là quan sát? {a}A, người mua lớn đang vào hàng. {b}B, giá đóng cửa ở mức cao nhất trong 20 phiên. {c}C, cổ phiếu này sắp chạy. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Câu nào sau đây là quan sát? | B
+a | A | Người mua lớn đang vào hàng
+b | B | Giá đóng cửa cao nhất trong 20 phiên
+c | C | Cổ phiếu này sắp chạy
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Hai mươi phiên, mở ra đếm, ai cũng ra cùng một câu trả lời. {a}Đáp án A là suy đoán, vì khối lượng không ghi tên người mua. {c}Còn đáp án C, {:than_thien}thì nó nói về ngày mai, mà ngày mai thì chưa ai quan sát được cả.
+> dap Câu nào sau đây là quan sát? | B | r
+a | A | Người mua lớn đang vào hàng | Khối lượng không ghi tên người mua
+b | B | Giá đóng cửa cao nhất trong 20 phiên | Ai đếm cũng ra như nhau
+c | C | Cổ phiếu này sắp chạy | Ngày mai, chưa ai quan sát được
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về quan sát. {a}Hiểu nhầm thứ nhất: người giỏi, nhìn là biết ngay. {b}Người giỏi nhìn lâu hơn, và kết luận chậm hơn. {c}Hiểu nhầm thứ hai: quan sát là phải thu thập thật nhiều chỉ báo. {d}Giá, khối lượng, biên độ, là đã đủ để bắt đầu. {e}Hiểu nhầm thứ ba: ý kiến là xấu. {f}Ý kiến rất cần, chỉ là phải biết nó là ý kiến.
+> nham
+a | b | Người giỏi nhìn là biết ngay | Nhìn lâu hơn, kết luận chậm hơn
+c | d | Phải có thật nhiều chỉ báo | Giá, khối lượng, biên độ là đủ
+e | f | Ý kiến là xấu | Rất cần, miễn biết nó là ý kiến
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tập nhìn, mà chưa vội gọi tên. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã bạn chưa biết gì, {c}và tắt lớp Sự kiện đi. {d}Viết ba câu, bắt đầu bằng: tôi thấy. {e}Xong rồi, mới bật lớp Sự kiện lên lại, xem hệ thống gọi tên gì. {:nghiem_tuc}{f}Nhãn dán sẵn thì tiện, nhưng dễ làm mắt mình lười.
+> app
+a | Phương pháp Wyckoff
+b | Mã bạn chưa biết gì
+c | Tắt lớp Sự kiện
+> hang
+> ghi d | Theo thứ tự này | but | den
+d | 1 | Viết ba câu: tôi thấy
+e | 2 | Bật lại lớp Sự kiện, so
+> cau f | Nhãn dán sẵn thì tiện | Nhưng dễ làm mắt mình lười | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ người ngắm chim. {a}Thứ nhất, quan sát là thứ hai người lạ đọc ra giống nhau. {b}Thứ hai, chưa vội gọi tên, vì gọi tên rồi, mắt sẽ bỏ sót. {c}Thứ ba, kẻ một đường giữa trang giấy: tôi thấy, và tôi nghĩ.
+> cot
+a | mat | Hai người đọc giống nhau | Thì là quan sát
+b | gio | Chưa vội gọi tên | Gọi rồi, mắt sẽ bỏ sót
+c | but | Kẻ đôi trang giấy | Tôi thấy, và tôi nghĩ
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn viết một trang quan sát. {a}Chọn một mã, xem ba tháng gần nhất. {b}Viết năm câu, chỉ dùng con số. {c}Đưa cho một người khác đọc, hỏi họ có đồng ý hết không. {d}Câu nào bị cãi, thì chuyển sang cột tôi nghĩ. {e}Biểu đồ có trên app. Bài sau, cùng một con số 38 độ: {f}khi nào là đáng lo, khi nào là dễ chịu? {:vui}Hẹn gặp bạn ở bài 5.29.
+> viec Một trang quan sát
+a | Chọn một mã | Ba tháng gần nhất
+b | Viết năm câu | Chỉ dùng con số
+c | Đưa người khác đọc | Có đồng ý hết không?
+d | Câu nào bị cãi | Chuyển sang cột tôi nghĩ
+||
+> ghi e | Trên app Paper2Pro | mat | den
+e | → | Phương pháp Wyckoff, biểu đồ
+> ghi f | Bài sau · 5.29 | sach
+f | ? | 38 độ: đáng lo, hay dễ chịu?
+> luuy f

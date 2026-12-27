@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-34",
+ "title": "Spring thất bại",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Dìm quả bóng xuống nước",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Không quay về, thì không phải Spring",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Thất bại kiểu ồn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Thất bại kiểu lặng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Bốn lý do phía sau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Hai con đường sau cú thủng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Chiến dịch vẫn có thể bắt đầu lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Hai cú thủng, hai người",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Gần ba triệu, và gần mười bốn triệu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Quy tắc ba phiên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

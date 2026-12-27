@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-19",
+ "title": "Vì sao Retail không mua được Phase C?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Đợi tạnh mưa hẳn mới về",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Nhìn lại, ai cũng thấy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Đứng tại chỗ, ta thấy gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Đầu óc thích mình đúng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Có chắc không, và bao nhiêu phần trăm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Hóa đơn của sự chắc chắn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Chờ cũng là một lựa chọn tốt",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ai được nhiều hơn, sau mười lần",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đúng ít hơn, được nhiều hơn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Một cách làm cho người hay sợ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

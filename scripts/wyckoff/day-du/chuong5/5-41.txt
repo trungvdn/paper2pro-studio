@@ -1,0 +1,170 @@
+@bai 5.41 | Tổng kết chương
+
+@canh 0 | Trở lại phiên chợ
+Ta quay lại phiên chợ ở bài 5.1. {:than_thien}Vẫn một trăm ký gạo, vẫn người cần tám mươi ký. {a}Hồi ấy, bạn nhìn giá, và hỏi: sao gạo lên giá? {:hoai_nghi}Hôm nay, bạn sẽ nhìn gì? {b}Hôm nay còn bao nhiêu người muốn bán? {c}Người cần tám mươi ký ấy, đã gom được bao nhiêu? {d}Và nếu mình đoán sai, thì sao? {:nghiem_tuc}{e}Phiên chợ không đổi. {:vui}Con mắt của bạn đã đổi rồi.
+> hang
+> ghi a | Hồi bài 5.1 | xu | den
+a | ? | Sao gạo lên giá?
+> ghi b | Hôm nay | mat
+b | ? | Còn bao nhiêu người muốn bán?
+c | ? | Người cần 80 ký, gom được bao nhiêu?
+d | ? | Nếu mình đoán sai, thì sao?
+> /hang
+> cau e co=38 | Phiên chợ không đổi | Con mắt của bạn đã đổi | vang
+
+@canh 0 | Bài này học gì
+Đây là bài cuối của chương năm, chương dài nhất tới giờ. {a}Trước hết, ta gói tám phần lại, mỗi phần một câu. {b}Sau đó, ta xem lại cổ phiếu của cả chương, từ nến đầu tới nến cuối. {c}Rồi một bài tập nhỏ, và một cây cầu sang chương sáu. {:than_thien}Bốn mươi bài rồi đấy. {d}Bạn tự thưởng một ly nước đi nhé.
+> cot cao=310
+a | sach | Tám phần, tám câu | Gói lại cả chương
+b | nen | Một cổ phiếu | Từ nến đầu, tới nến cuối | den
+c | xe | Cây cầu sang chương 6 | Khi người mua lớn bán ra
+> dai d
+
+@canh 1 | Bốn phần đầu, bốn câu
+Bốn phần đầu. {a}Phần một: muốn mua nhiều, thì phải mua chậm. {b}Phần hai: một chiến dịch là một dự án, có kế hoạch, có thời gian, có chi phí. {c}Phần ba: Phase là tiến độ công việc, từ dừng giảm, tới rời vùng. {d}Phần bốn: bảy sự kiện là bảy mẩu bằng chứng, không phải bảy nút bấm. {:nghiem_tuc}{e}Cả bốn câu, đều nói về họ.
+> bang cot=0.8fr,2.4fr dem=17 co=31 Phần | Một câu
+a | Một | Muốn mua nhiều, thì phải mua chậm
+b | Hai | Một chiến dịch là một dự án
+c | Ba | Phase là tiến độ công việc
+d | Bốn | Sự kiện là bằng chứng, không phải nút bấm
+> cau e | Cả bốn câu | Đều nói về họ, người mua lớn | vang
+
+@canh 1 | Bốn phần sau, bốn câu
+Bốn phần sau. {a}Phần năm: soi từng sự kiện, để đo người bán, rồi đo người mua. {b}Phần sáu: quan sát, bằng chứng, giả thuyết, mức tin cậy, rồi mới tới tiền. {c}Phần bảy: khi sai thì bớt, và viết trước lúc nào là sai. {d}Phần tám: bảy dòng trên tờ giấy, năm câu qua năm ô cửa. {:than_thien}{e}Bốn câu này, thì nói về bạn.
+> bang cot=0.8fr,2.4fr dem=17 co=31 Phần | Một câu
+a | Năm | Đo người bán, rồi đo người mua
+b | Sáu | Bằng chứng trước, tiền sau
+c | Bảy | Sai thì bớt, viết trước lúc nào là sai
+d | Tám | Bảy dòng trên giấy, năm câu qua năm ô cửa
+> cau e | Bốn câu này | Nói về bạn | vang
+
+@canh 1 | Cả chương, trên một biểu đồ
+Và đây, cổ phiếu đã đi cùng ta suốt chương. {a}Rơi về 20, khối lượng gấp ba. Người bán xả hết ra. {b}Đi ngang hơn bốn tháng, khối lượng nhỏ dần. Hàng đổi chủ. {c}Thủng xuống 19,3, rồi quay về. Lần thử cuối. {d}Vượt 24, khối lượng lớn. Người mua ra mặt. {e}Và lên hơn 32. {:than_thien}Lần đầu bạn thấy nó, chỉ là một đường ngoằn ngoèo, {:vui}đúng không?
+> nen tichLuy hien=truoc-6 den=cuoi+3
+a | chay | sc | 0.5
+a | nhan | sc | 17.4 | về 20 | do | -20
+b | chay | hetB | 1.2
+b | nhan | hetB-30 | 27.4 | hàng đổi chủ | den
+c | chay | spring+1 | 0.4
+c | nhan | spring | 17.4 | 19,3 | do | -20
+d | chay | dinhD | 0.8
+d | nhan | sos | 28.6 | vượt 24 | xanh | -60
+e | chay | cuoi | 0.9
+||
+> ghi a | Câu chuyện, bốn câu | sach
+a | 1 | Người bán xả hết ra
+b | 2 | Hàng đổi chủ, khối lượng nhỏ dần
+c | 3 | Lần thử cuối
+d | 4 | Người mua ra mặt
+> cau e | Lần đầu bạn thấy nó | Chỉ là một đường ngoằn ngoèo | vang
+
+@canh 1 | Không phải một mẫu hình
+Nếu chỉ được nhớ một câu của cả chương, thì là câu này. {a}Tích lũy, không phải là một mẫu hình. {b}Nó là một chiến dịch đầu tư. {:nghiem_tuc}Người mua lớn làm năm việc cùng lúc: {c}xây kho hàng, {d}quản lý rủi ro, {e}thu thập bằng chứng, {f}cập nhật câu chuyện, {g}và điều chỉnh số tiền. {:than_thien}Hình vẽ trên biểu đồ, chỉ là dấu chân của năm việc đó.
+> buoc
+c | kho | Xây kho hàng | Từ từ, ở giá tốt
+d | khien | Quản lý rủi ro | Biết trước lúc nào dừng
+e | soi | Thu thập bằng chứng | Từng mẩu một
+f | but | Cập nhật câu chuyện | Khi có mẩu mới
+g | tien | Điều chỉnh số tiền | Theo mức tin cậy
+||
+> cau a co=30 | Tích lũy | Không phải là một mẫu hình | den
+> cau b co=34 | Nó là | Một chiến dịch đầu tư | vang
+
+@canh 1 | Bốn câu hỏi mới
+Từ hôm nay, bạn đổi bốn câu hỏi. {a}Thay vì, đây là Phase mấy, hãy hỏi: người mua lớn đang giải bài toán gì? {b}Thay vì, có nên mua không, hãy hỏi: bằng chứng đã đủ chưa? {c}Thay vì, giá sẽ lên đâu, hãy hỏi: mức tin cậy vừa đổi thế nào? {d}Thay vì, mình có đúng không, hãy hỏi: nếu sai, mình mất bao nhiêu?
+> bang cot=1fr,1.7fr dem=18 co=31 Trước đây | Từ hôm nay
+a | Đây là Phase mấy? | +Người mua lớn đang giải bài toán gì?
+b | Có nên mua không? | +Bằng chứng đã đủ chưa?
+c | Giá sẽ lên đâu? | +Mức tin cậy vừa đổi thế nào?
+d | Mình có đúng không? | +Nếu sai, mình mất bao nhiêu?
+
+@canh 2 | Bài tập cuối chương
+Bài tập cuối chương, ngắn thôi. {a}Một cổ phiếu giảm 40 phần trăm, rồi đi ngang bốn tháng. {b}Khối lượng nhỏ dần. {c}Tuần trước, thủng đáy, hôm sau quay về. {d}Hôm qua, tăng 3 phần trăm, khối lượng bình thường. {:hoai_nghi}Viết ba dòng: {e}câu chuyện hợp nhất, mức tin cậy, và bạn đang chờ điều gì. {:nghiem_tuc}Dừng video, và viết thật ra giấy nhé.
+> ghi a co=28 | Hồ sơ | dulieu | den
+a | • | Giảm 40%, rồi đi ngang bốn tháng
+b | • | Khối lượng nhỏ dần
+c | • | Tuần trước thủng đáy, hôm sau quay về
+d | • | Hôm qua tăng 3%, khối lượng bình thường
+||
+> ghi e | Viết ba dòng | viet
+e | 1 | Câu chuyện hợp nhất
+e | 2 | Mức tin cậy
+e | 3 | Đang chờ điều gì?
+> nghi e | Viết thật ra giấy
+
+@canh 2 | Một cách viết
+Một cách viết. {a}Dòng một: có vẻ là tích lũy, vừa qua lần thử cuối. {b}Dòng hai: khoảng 75 phần trăm. Người bán thưa rồi, nhưng người mua chưa ra mặt. {c}Dòng ba: chờ một phiên vượt vùng, khối lượng lớn. Nếu xuống dưới đáy cú thủng, thì dừng. {:than_thien}{d}Bạn để ý không, phiên tăng 3 phần trăm hôm qua, gần như không làm đổi điều gì. {:vui}Nếu bạn cũng nghĩ vậy, thì bạn đã học xong chương này rồi.
+> bang cot=0.9fr,2.4fr dem=18 co=30 Dòng | Một cách viết
+a | Câu chuyện | Có vẻ là tích lũy, vừa qua lần thử cuối
+b | Tin cậy | Khoảng 75: người bán thưa, người mua chưa ra mặt
+c | Đang chờ | Phiên vượt vùng, khối lượng lớn
+c | Dừng khi | Xuống dưới đáy của cú thủng
+> cau d co=34 | Phiên tăng 3% hôm qua | Gần như không làm đổi điều gì | vang
+
+@canh 2 | Cây cầu sang chương sáu
+{:hoai_nghi}Gom đủ hàng rồi, giá lên rồi, thì sao nữa? {:nghiem_tuc}{a}Người cần tám mươi ký gạo, một ngày kia, phải bán lại số gạo đó. {b}Bán cho ai? {c}Bán lúc nào, để giá không sập? {:than_thien}Bạn thấy quen không? {d}Vẫn bài toán của phiên chợ, chỉ lật ngược lại. {:nghiem_tuc}{e}Có lãi trên giấy là một chuyện, bán ra được, lại là chuyện khác. Đó là phân phối, chương sáu.
+> hang
+> ghi a | Chương năm | kho
+a | • | Mua 80 ký, mà giá đừng chạy lên
+> ghi b | Chương sáu | loc | do
+b | ? | Bán 80 ký cho ai?
+c | ? | Bán lúc nào, để giá không sập?
+> /hang
+> cau d | Vẫn bài toán của phiên chợ | Chỉ lật ngược lại | den
+> cau e co=36 | Có lãi trên giấy là một chuyện | Bán ra được, lại là chuyện khác | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh cuối cùng của chương. Tích lũy, đúng nhất là gì? {a}A, một hình vẽ gồm năm đoạn trên biểu đồ. {b}B, một tín hiệu mua. {c}C, một chiến dịch đầu tư, đọc được qua bằng chứng. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Tích lũy, đúng nhất là gì? | C
+a | A | Một hình vẽ gồm năm đoạn trên biểu đồ
+b | B | Một tín hiệu mua
+c | C | Một chiến dịch đầu tư, đọc được qua bằng chứng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Chiến dịch là việc họ làm, bằng chứng là thứ ta thấy. {a}Đáp án A là dấu chân, chứ không phải người đi. {b}Còn đáp án B, {:than_thien}nếu bạn vẫn hơi muốn chọn, thì không sao cả, mời bạn ghé lại bài 5.37.
+> dap Tích lũy, đúng nhất là gì? | C | r
+a | A | Một hình vẽ gồm năm đoạn trên biểu đồ | Dấu chân, không phải người đi
+b | B | Một tín hiệu mua | Ghé lại bài 5.37
+c | C | Một chiến dịch đầu tư, đọc được qua bằng chứng | Việc họ làm, và thứ ta thấy
+
+@canh 4 | Ba hiểu nhầm lúc học xong
+Ba hiểu nhầm, lúc vừa học xong chương này. {a}Hiểu nhầm thứ nhất: giờ mình tìm ra đáy được rồi. {b}Bạn đọc được bằng chứng, chứ không thấy trước tương lai. {c}Hiểu nhầm thứ hai: phải đợi học hết khóa, mới bắt đầu. {d}Tập bằng tiền giả, thì bắt đầu ngay chiều nay. {e}Hiểu nhầm thứ ba: học một lần là đủ. {f}Xem lại sau ba tháng, bạn sẽ thấy một bài khác hẳn.
+> nham
+a | b | Giờ mình tìm ra đáy được rồi | Đọc bằng chứng, không thấy trước tương lai
+c | d | Phải học hết khóa mới bắt đầu | Tập bằng tiền giả, ngay chiều nay
+e | f | Học một lần là đủ | Ba tháng sau xem lại, sẽ thấy khác
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi một vòng cuối. {a}Mở Toàn cảnh Wyckoff, tìm một mã đang ở vùng tích lũy. {b}Sang trang Phương pháp Wyckoff, đọc tab Tiến trình. {c}Tự viết ba dòng, như bài tập vừa rồi, {d}rồi mới mở tab Kịch bản, và so. {:than_thien}{e}Mỗi tuần một vòng như vậy, mất chừng mười lăm phút. {:nghiem_tuc}{f}Ba tháng, là mười hai lần luyện.
+> app
+a | Toàn cảnh Wyckoff
+b | Tab Tiến trình
+d | Tab Kịch bản
+> hang
+> ghi c | Trước khi so | viet | den
+c | 1 | Tự viết ba dòng
+d | 2 | Rồi mới mở tab Kịch bản
+> cau e | Mỗi tuần một vòng | Chừng mười lăm phút | den
+> cau f | Ba tháng | Là mười hai lần luyện | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều, cho cả chương năm. {a}Thứ nhất, tích lũy là một chiến dịch đầu tư, hình vẽ chỉ là dấu chân. {b}Thứ hai, đừng cố đoán. Cập nhật mức tin cậy, mỗi khi bằng chứng đổi. {c}Thứ ba, tiền đi sau bằng chứng, và luôn biết trước lúc nào mình sai.
+> cot
+a | kho | Một chiến dịch đầu tư | Hình vẽ chỉ là dấu chân
+b | lap | Đừng đoán, hãy cập nhật | Mỗi khi bằng chứng đổi
+c | khien | Tiền đi sau bằng chứng | Biết trước lúc nào mình sai
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành cuối chương. {a}Chọn một mã đang đi ngang. {b}Viết một trang: bảy dòng, và năm câu. {c}Ghi mức vô hiệu, ghi ngày, cất đi. {d}Một tháng sau mở ra, chấm quy trình, đừng chấm lãi lỗ. {e}Làm trước bằng tiền ảo trên app. Chương sáu bắt đầu bằng một câu hỏi: {f}lãi trên giấy, đã là lãi chưa? {:vui}Cảm ơn bạn đã đi hết chương năm, hẹn gặp bạn ở bài 6.1.
+> viec Một trang cho một mã
+a | Một mã | Đang đi ngang
+b | Một trang | Bảy dòng, và năm câu
+c | Mức vô hiệu | Ghi ngày, cất đi
+d | Một tháng sau | Chấm quy trình, đừng chấm lãi lỗ
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập, tập với tiền ảo
+> ghi f | Bài sau · 6.1 | sach
+f | ? | Lãi trên giấy, đã là lãi chưa?
+> luuy f

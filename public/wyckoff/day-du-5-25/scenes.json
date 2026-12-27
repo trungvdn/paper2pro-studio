@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-25",
+ "title": "Test",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Bốn lần gõ cửa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Vì sao một lần là chưa đủ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Bốn loại, một câu hỏi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bốn lần thử trên một biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Năm thứ cần nhìn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Đạt theo hai cách",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Test không ra lệnh cho bạn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Bốn lần thử, bạn chấm",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Lần thứ tư mới đáng lo",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Tự làm phép thử cho mình",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

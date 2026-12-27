@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-1",
+ "title": "Không ai mua được hàng triệu cổ phiếu trong một ngày",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Phiên chợ một trăm ký gạo",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Bạn mua, và một quỹ mua",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Nghịch lý của người mua lớn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Ba phần trăm là bao nhiêu tiền",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Chia nhỏ lệnh ra là xong?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Nhìn trên biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Năm mục tiêu cùng một lúc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ba thời hạn, một phép tính",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đổi thời gian lấy giá",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Đi ngược lại thì không được",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

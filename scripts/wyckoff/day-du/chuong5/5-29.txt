@@ -1,0 +1,173 @@
+@bai 5.29 | Evidence
+
+@canh 0 | Ba mươi tám độ
+Tôi đưa bạn một con số: 38 độ. {:hoai_nghi}Tốt, hay xấu? {:nghiem_tuc}{a}Nếu là thân nhiệt của một em bé, thì là đang sốt. {:than_thien}{b}Nếu là nước trong bồn tắm, thì vừa ấm. {:lo_lang}{c}Nếu là cốc cà phê vừa bưng ra, thì nguội ngắt. {:nghiem_tuc}Con số thì vẫn thế. {d}Thứ làm nó có nghĩa, là câu hỏi: 38 độ của cái gì, so với cái gì?
+> so
+a | 38° | Thân nhiệt em bé | đang sốt
+b | 38° | Nước bồn tắm | vừa ấm
+c | 38° | Cà phê mới bưng ra | nguội ngắt
+> cau d co=38 | Con số vẫn thế | Của cái gì, so với cái gì? | vang
+
+@canh 0 | Bài này học gì
+Đây là bước hai: từ quan sát, thành bằng chứng. {a}Bạn sẽ biến một con số trần trụi, thành một câu có nghĩa. {b}Bạn sẽ dùng ba điều kiện, để biết đâu là bằng chứng, đâu là tiếng ồn. {c}Và bạn thử ghép bốn mẩu, xem chúng có kể cùng một câu chuyện không. {:than_thien}Quan sát hỏi: chuyện gì xảy ra. {d}Bằng chứng hỏi: nó có nghĩa gì.
+> cot cao=310
+a | dich | Từ số, thành nghĩa | Đặt vào ngữ cảnh
+b | loc | Ba điều kiện | Lọc tiếng ồn | den
+c | noi | Cùng một câu chuyện? | Ghép bốn mẩu
+> dai d
+
+@canh 1 | Mười bốn triệu cổ phiếu
+Trở lại phiên bán tháo của ta. {a}Khối lượng gần 14 triệu cổ phiếu. {:hoai_nghi}Nhiều, hay ít? {:nghiem_tuc}Chưa biết được. {b}So với trung bình 20 phiên trước, chỉ hơn 4,6 triệu: gấp ba. {c}So với phiên lớn nhất trước đó, hơn 8 triệu: vẫn vượt xa. {d}Và nó nằm ở cuối một đợt giảm dài. {:than_thien}Giờ thì con số ấy, {e}mới bắt đầu biết nói.
+> thanh nhan=330 cao=52 Khối lượng phiên bán tháo, đặt vào ngữ cảnh | 15 | a | Triệu cổ phiếu
+a | Phiên bán tháo | 14 | gần 14
+b | Trung bình 20 phiên | 4.65 | hơn 4,6 | do
+c | Lớn nhất trước đó | 8.3 | hơn 8 | do
+> hang
+> cau d | Nằm ở đâu? | Cuối một đợt giảm dài | den
+> cau e | Con số ấy | Giờ mới bắt đầu biết nói | vang
+> /hang
+
+@canh 1 | Câu dịch, từ thấy sang nghĩa
+Bằng chứng, giống như bản dịch của quan sát. {a}Thấy: khối lượng gấp ba, giá giảm mạnh. Dịch ra: hàng đang được bán rất nhiều. {b}Thấy: giá hồi 14 phần trăm trong bảy phiên. Dịch ra: người bán không còn áp đảo. {c}Thấy: lần thử lại, khối lượng còn một phần tư. Dịch ra: người bán đã ít đi. {:nghiem_tuc}{d}Dịch thì có thể dịch sai, nên lúc nào cũng phải giữ lại câu gốc.
+> bang cot=1.3fr,1.3fr dem=19 co=31 Tôi thấy | Có vẻ nghĩa là
+a | Khối lượng gấp ba, giá giảm mạnh | Hàng đang được bán rất nhiều
+b | Hồi 14% trong bảy phiên | Người bán không còn áp đảo
+c | Thử lại, khối lượng còn một phần tư | Người bán đã ít đi
+> cau d co=36 | Dịch thì có thể dịch sai | Nên luôn giữ lại câu gốc | vang
+
+@canh 1 | Ba điều kiện của bằng chứng
+Khi nào thì một quan sát, được gọi là bằng chứng? Phải qua ba cửa. {a}Cửa một, ngữ cảnh: nó đang đứng ở đâu, so với trước đó? {b}Cửa hai, mẫu hình: nó có hợp với những gì thường xảy ra ở chỗ đó không? {c}Cửa ba, nhất quán: những mẩu khác, có nói giống nó không? {:nghiem_tuc}{d}Một phiên lẻ loi, dù ầm ĩ tới đâu, thường chỉ qua được một cửa.
+> cot cao=300
+a | bando | Ngữ cảnh | Đang đứng ở đâu?
+b | lap | Mẫu hình | Chỗ đó thường xảy ra gì?
+c | nhom | Nhất quán | Mẩu khác có nói giống nó?
+> cau d co=36 | Một phiên lẻ loi, dù ầm ĩ | Thường chỉ qua được một cửa | vang
+
+@canh 1 | Cùng quan sát, hai bằng chứng
+Cùng thấy khối lượng gấp ba, mà dịch ra hai nghĩa. {a}Ở cổ phiếu thứ nhất, giá đã giảm dài, rồi mới tới phiên này: người bán có thể sắp mệt. {b}Ở cổ phiếu thứ hai, bạn đã gặp ở bài 5.21, giá đang đi ngang, thì bỗng rơi: người bán có thể mới bắt đầu. {:nghiem_tuc}{c}Quan sát giống nhau, ngữ cảnh khác nhau, bằng chứng trái ngược. {:than_thien}Y như 38 độ của em bé, {d}và 38 độ của bồn tắm.
+> hang
+> ghi a | Đã giảm dài | giam
+a | • | Khối lượng gấp ba
+a | → | Người bán có thể sắp mệt
+> ghi b | Đang đi ngang | canh | do
+b | • | Khối lượng gấp hơn ba
+b | → | Người bán có thể mới bắt đầu
+> /hang
+> cau c co=36 | Quan sát giống, ngữ cảnh khác | Bằng chứng trái ngược | vang
+> cau d | Y như 38 độ | Của em bé, và của bồn tắm | den
+
+@canh 1 | Bốn mẩu, một câu chuyện
+Đặt bốn mẩu cạnh nhau, trên cổ phiếu của ta. {a}Mẩu một, phiên bán tháo: hàng ra rất nhiều. {b}Mẩu hai, lần thử lại: hàng ra ít hẳn. {c}Mẩu ba, phiên thủng đáy: quay về ngay trong ngày. {d}Mẩu bốn, lần lùi sau đó: gần như không ai bán. {:nghiem_tuc}Mỗi mẩu riêng lẻ, đều cãi được. {:than_thien}{e}Nhưng cả bốn, cùng kể một câu chuyện: người bán đang ít dần.
+> nen tichLuy tu=truoc-10 hien=truoc den=test+8
+a | chay | sc | 0.4
+a | nhan | sc | 18.6 | một | den | -10
+b | chay | st | 0.7
+b | nhan | st | 18.6 | hai | den | 10
+c | chay | spring | 1.4
+c | nhan | spring | 18.4 | ba | den | -10
+d | chay | test | 0.6
+d | nhan | test | 23 | bốn | den
+||
+> ghi a | Bốn mẩu | lop
+a | 1 | Hàng ra rất nhiều
+b | 2 | Hàng ra ít hẳn
+c | 3 | Thủng, về ngay trong ngày
+d | 4 | Gần như không ai bán
+> cau e | Cả bốn cùng kể | Người bán đang ít dần | vang
+
+@canh 1 | Khi các mẩu cãi nhau
+Còn khi các mẩu không nói giống nhau? {a}Giá đi ngang ở đáy, khối lượng nhỏ dần: ủng hộ tích lũy. {b}Nhưng lợi nhuận doanh nghiệp giảm hai quý liền: chống lại. {:hoai_nghi}Bỏ mẩu nào? {:nghiem_tuc}{c}Không bỏ mẩu nào cả. Ghi cả hai, và hạ mức tin cậy xuống. {:than_thien}Bằng chứng cãi nhau, cũng là một thông tin. {d}Nó nói rằng: chưa phải lúc để chắc chắn.
+> hang
+> ghi a | Ủng hộ tích lũy | dung
+a | ✓ | Đi ngang ở đáy, khối lượng nhỏ dần
+> ghi b | Chống lại | sai | do
+b | ✕ | Lợi nhuận giảm hai quý liền
+> /hang
+> cau c co=36 | Không bỏ mẩu nào cả | Ghi cả hai, và hạ mức tin cậy | vang
+> cau d | Bằng chứng cãi nhau, cũng là thông tin | Chưa phải lúc để chắc chắn | den
+
+@canh 2 | Dịch ba con số
+Tới lượt bạn dịch. Ba quan sát trần trụi. {a}Một, khối lượng hôm nay 2 triệu cổ phiếu. {b}Hai, giá tăng 6 phần trăm. {c}Ba, giá đóng cửa thấp nhất ngày. {:hoai_nghi}{d}Với mỗi câu, bạn cần hỏi thêm điều gì, thì nó mới thành bằng chứng? {:nghiem_tuc}Mỗi câu, viết ra ít nhất hai câu hỏi. Dừng video và viết nhé.
+> bang cot=0.4fr,2.2fr dem=17 co=33 Số | Quan sát trần trụi
+a | 1 | Khối lượng hôm nay 2 triệu cổ phiếu
+b | 2 | Giá tăng 6%
+c | 3 | Giá đóng cửa thấp nhất ngày
+||
+> ghi d | Cần hỏi thêm gì? | hoi
+d | ? | Mỗi câu, ít nhất hai câu hỏi
+> nghi d | So với cái gì, ở chỗ nào?
+
+@canh 2 | Hỏi thêm hai câu, nghĩa hiện ra
+{a}Câu một: so với trung bình là bao nhiêu, và giá hôm nay đi đâu? 2 triệu ở mã này là rất nhiều, ở mã kia là rất ít. {b}Câu hai: tăng 6 phần trăm sau đợt giảm sâu, hay sau khi đã tăng gấp đôi? Cả thị trường hôm nay tăng mấy phần trăm? {c}Câu ba: đang ở đáy vùng, hay đỉnh vùng? Khối lượng lớn không? {:than_thien}{d}Chưa hỏi mấy câu đó, thì con số nào, cũng chỉ là 38 độ.
+> bang cot=1.1fr,1.4fr,1.4fr dem=18 co=30 Quan sát | Hỏi thêm một | Hỏi thêm hai
+a | 2 triệu cổ phiếu | So với trung bình? | Giá hôm nay đi đâu?
+b | Tăng 6% | Sau giảm sâu, hay sau tăng gấp đôi? | Cả thị trường tăng mấy phần trăm?
+c | Đóng cửa thấp nhất ngày | Ở đáy vùng, hay đỉnh vùng? | Khối lượng lớn không?
+> cau d co=36 | Chưa hỏi mấy câu đó | Con số nào cũng chỉ là 38 độ | vang
+
+@canh 2 | Đếm mẩu, đừng đếm số lần nghe
+Có một cái bẫy rất tinh vi. {a}Bạn đọc năm bài báo, đều nói cổ phiếu này tốt. {:vui}Năm bằng chứng! {:hoai_nghi}Thật không? {:nghiem_tuc}{b}Nếu cả năm bài, đều chép từ một báo cáo, thì chỉ là một. {c}Bằng chứng tốt, phải tới từ những nguồn khác nhau: giá, khối lượng, lợi nhuận, ngành. {:than_thien}Nghe một người nói năm lần, {d}thì vẫn chỉ có một nhân chứng.
+> hang
+> ghi a | Năm bài báo khen | tin | do
+b | ✕ | Chép từ một báo cáo: chỉ là một
+> ghi c | Bốn nguồn khác nhau | nhom
+c | ✓ | Giá
+c | ✓ | Khối lượng
+c | ✓ | Lợi nhuận, ngành
+> /hang
+> cau d co=36 | Nghe một người nói năm lần | Vẫn chỉ có một nhân chứng | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Điều gì biến một quan sát, thành bằng chứng? {a}A, con số ấy thật lớn. {b}B, nhiều người cùng nhắc tới nó. {c}C, đặt nó vào ngữ cảnh, và khớp với những mẩu khác. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Điều gì biến một quan sát, thành bằng chứng? | C
+a | A | Con số ấy thật lớn
+b | B | Nhiều người cùng nhắc tới nó
+c | C | Đặt vào ngữ cảnh, và khớp với những mẩu khác
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Biết nó đứng ở đâu, và những mẩu khác nói gì, thì con số mới có nghĩa. {a}Đáp án A thì con số lớn, mà không biết so với gì, vẫn là câu đố. {b}Còn đáp án B, {:than_thien}nhiều người cùng nhắc, có khi chỉ vì họ cùng đọc một tờ báo.
+> dap Điều gì biến một quan sát, thành bằng chứng? | C | r
+a | A | Con số ấy thật lớn | Lớn so với cái gì?
+b | B | Nhiều người cùng nhắc tới nó | Có khi cùng đọc một tờ báo
+c | C | Đặt vào ngữ cảnh, và khớp với những mẩu khác | Con số mới có nghĩa
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về bằng chứng. {a}Hiểu nhầm thứ nhất: một phiên đặc biệt là đủ kết luận. {b}Một mẩu, dù to, vẫn chỉ là một mẩu. {c}Hiểu nhầm thứ hai: bằng chứng chống lại mình, là nhiễu. {d}Nó đáng giá hơn, vì bạn không hề mong thấy nó. {e}Hiểu nhầm thứ ba: đã là bằng chứng thì không đổi nghĩa. {f}Ngữ cảnh đổi, nghĩa cũng đổi theo.
+> nham
+a | b | Một phiên đặc biệt là đủ kết luận | Một mẩu, dù to, vẫn là một mẩu
+c | d | Bằng chứng chống mình là nhiễu | Đáng giá hơn, vì không mong thấy
+e | f | Bằng chứng thì không đổi nghĩa | Ngữ cảnh đổi, nghĩa đổi theo
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi tìm ngữ cảnh. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, tìm một phiên khối lượng rất lớn. {c}Bấm nút 1W, để lùi ra xa. {d}Phiên ấy, nằm ở đầu, giữa, hay cuối một đoạn đường? {e}Rồi mở tab Tổng quan, xem hệ thống đặt nó vào câu chuyện nào. {:nghiem_tuc}{f}Lùi ra xa, là cách rẻ nhất để có ngữ cảnh.
+> app
+a | Phương pháp Wyckoff
+b | Một phiên khối lượng rất lớn
+c | Nút 1W
+> hang
+> ghi d | Đặt vào chỗ của nó | bando | den
+d | ? | Đầu, giữa, hay cuối một đoạn đường?
+e | → | Đọc tab Tổng quan, rồi so
+> cau f | Lùi ra xa | Là cách rẻ nhất để có ngữ cảnh | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ con số 38 độ. {a}Thứ nhất, con số chỉ có nghĩa, khi biết so với cái gì. {b}Thứ hai, bằng chứng phải qua ba cửa: ngữ cảnh, mẫu hình, nhất quán. {c}Thứ ba, đếm số nguồn khác nhau, đừng đếm số lần được nghe.
+> cot
+a | nhiet | So với cái gì? | Con số mới có nghĩa
+b | loc | Ba cửa | Ngữ cảnh, mẫu hình, nhất quán
+c | nhom | Đếm nguồn | Đừng đếm số lần nghe
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn dịch một trang quan sát. {a}Lấy năm câu quan sát, của bài trước. {b}Mỗi câu, viết thêm: so với cái gì, ở chỗ nào? {c}Dịch mỗi câu, thành một ý nghĩa, bắt đầu bằng hai chữ: có vẻ. {d}Đếm: mấy câu cùng một hướng, mấy câu ngược lại? {e}Nút 1W có trên app. Bài sau, nhà hàng xóm tắt đèn ba đêm liền: {f}bạn nghĩ tới chuyện gì? {:vui}Hẹn gặp bạn ở bài 5.30.
+> viec Dịch một trang quan sát
+a | Lấy năm câu | Của bài trước
+b | Thêm vào | So với cái gì, ở chỗ nào?
+c | Dịch ra | Bắt đầu bằng: có vẻ
+d | Đếm | Mấy câu cùng hướng, mấy câu ngược?
+||
+> ghi e | Trên app Paper2Pro | nhiet | den
+e | → | Phương pháp Wyckoff, nút 1W
+> ghi f | Bài sau · 5.30 | sach
+f | ? | Hàng xóm tắt đèn ba đêm, vì sao?
+> luuy f

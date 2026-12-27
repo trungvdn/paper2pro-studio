@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-10",
+ "title": "Phase D: Markup Preparation",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Một tuần mở cửa thử",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Hết mua hàng, bắt đầu cần khách",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Ba việc của Phase D",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Khách bước vào: SOS",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Khách quay lại: LPS",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Lúc này, ta đang nghĩ gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Tin hơn, nhưng vẫn chừa một khe cửa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Một lần vượt vùng khác",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Quán mở cửa, mà vắng khách",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Năm dấu hiệu để dừng lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

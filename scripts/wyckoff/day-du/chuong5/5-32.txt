@@ -1,0 +1,190 @@
+@bai 5.32 | Allocation
+
+@canh 0 | Xuống một cái hồ lạ
+Trưa hè, bạn gặp một cái hồ lạ, nước rất trong. {:hoai_nghi}Nhảy ùm xuống luôn không? {:nghiem_tuc}{a}Người cẩn thận nhúng một bàn chân, xem nước lạnh hay ấm. {b}Lội tới đầu gối, xem đáy có trơn không. {c}Tới ngang hông, xem có dòng chảy ngầm không. {d}Rồi mới bơi. {:than_thien}Biết tới đâu, {e}xuống tới đó. Đó là phân bổ vốn.
+> buoc
+a | nuoc | Nhúng bàn chân | Lạnh, hay ấm?
+b | nuoc | Tới đầu gối | Đáy có trơn không?
+c | nuoc | Tới ngang hông | Có dòng chảy ngầm không?
+d | dung | Bơi | Khi đã biết đủ
+||
+> cau e co=34 | Biết tới đâu | Xuống tới đó | vang
+
+@canh 0 | Bài này học gì
+Đây là bước năm, bước cuối cùng, và là bước duy nhất chạm vào tiền. {a}Bạn sẽ đổi câu hỏi, từ có mua không, sang mua bao nhiêu. {b}Bạn sẽ thấy một phép so sánh, giữa người nhảy ùm, và người xuống từng bước. {c}Và ta khép vòng lặp năm bước lại. {:than_thien}Bốn bước trước, sai thì sửa trên giấy. {d}Bước này sai, là mất tiền thật.
+> cot cao=310
+a | hoi | Mua bao nhiêu? | Thay cho: có mua không?
+b | can | Hai cách xuống hồ | Nhảy ùm, hay từng bước | den
+c | lap | Khép vòng lặp | Năm bước
+> dai d
+
+@canh 1 | Đổi một câu hỏi
+Ta thường hỏi: mua, hay không mua? {a}Câu này chỉ có hai ô, nên lần nào cũng căng thẳng. {b}Người mua lớn hỏi: mua bao nhiêu, thì hợp với điều mình đang biết? {:nghiem_tuc}{c}Biết ít thì ít. Biết nhiều hơn thì nhiều hơn. {d}Không biết gì, thì bằng không. {:than_thien}Để ý nhé, {e}đứng ngoài cũng là một mức phân bổ, chỉ là mức bằng không.
+> hang
+> ghi a | Mua, hay không? | khoa | do
+a | • | Chỉ có hai ô
+a | • | Lần nào cũng căng thẳng
+> ghi b | Mua bao nhiêu? | can
+c | • | Biết ít thì ít
+c | • | Biết nhiều hơn thì nhiều hơn
+d | • | Không biết gì thì bằng không
+> /hang
+> cau e co=36 | Đứng ngoài cũng là một mức phân bổ | Chỉ là mức bằng không | vang
+
+@canh 1 | Tin bao nhiêu, đặt bấy nhiêu
+Một cách ghép, để bạn hình dung. {a}Tin cậy 35 phần trăm: dùng 5 phần trăm số tiền dự định. {b}Tin cậy 60: dùng 25. {c}Tin cậy 80: dùng 60. {d}Tin cậy 95: dùng hết phần dự định. {:nghiem_tuc}{e}Phần dự định, là số tiền bạn đã định cho mã này, không phải toàn bộ tiền bạn có. {:than_thien}Con số chỉ là ví dụ. {f}Quan trọng là lúc biết ít, thì đặt rất ít.
+> thanh nhan=330 cao=46 Vốn dùng tới, theo mức tin cậy, số minh họa | 112 | a | Phần trăm số tiền dự định
+a | Tin cậy 35% | 5 | 5%
+b | Tin cậy 60% | 25 | 25%
+c | Tin cậy 80% | 60 | 60%
+d | Tin cậy 95% | 100 | 100%
+> hang
+> cau e | Số tiền dự định | Là phần cho mã này, không phải mọi thứ bạn có | den
+> cau f | Quan trọng nhất | Biết ít, thì đặt rất ít | vang
+> /hang
+
+@canh 1 | Bốn lần đặt tiền, trên một biểu đồ
+Đặt bảng ấy lên cổ phiếu của ta, với 100 triệu dự định. {a}Sau phiên bán tháo: 5 triệu, giá 20,8. {b}Thử lại đạt: thêm 20 triệu, giá 20,4. {c}Sau Spring và lần thử: thêm 35 triệu, giá 20,9. {d}Vượt vùng, rồi lùi về giữ được: 40 triệu còn lại, giá 24,45. {:nghiem_tuc}{e}Phần lớn tiền, vào sau khi đã có bằng chứng. {:than_thien}Và phần đắt nhất, là phần chắc nhất.
+> nen tichLuy tu=sc-8 hien=sc den=cuoi+3
+a | nhan | sc | 18.2 | 5 triệu | den | -10
+b | chay | st | 0.5
+b | nhan | st | 18.2 | 20 triệu | den | 60
+c | chay | test | 1.4
+c | nhan | test | 18.2 | 35 triệu | xanh | 10
+d | chay | lps | 0.8
+d | nhan | lps | 22.4 | 40 triệu | xanh | 40
+e | chay | cuoi | 1
+||
+> ghi a | 100 triệu dự định | tien
+a | 1 | 5 triệu, giá 20,8
+b | 2 | 20 triệu, giá 20,4
+c | 3 | 35 triệu, giá 20,9
+d | 4 | 40 triệu, giá 24,45
+> cau e | Phần lớn tiền | Vào sau khi đã có bằng chứng | vang
+
+@canh 1 | Hưng phấn không phải mức tin cậy
+Có một thứ hay giả làm mức tin cậy. {a}Đó là cảm giác hưng phấn. {b}Cả hai đều khiến ta muốn mua nhiều hơn. {:hoai_nghi}Phân biệt sao đây? {:nghiem_tuc}{c}Hỏi: có mẩu bằng chứng nào mới không? {d}Có, thì là mức tin cậy. {e}Không có, chỉ có giá vừa tăng, và lòng mình nôn nao, thì là hưng phấn. {:than_thien}Hưng phấn thì đi dạo một vòng, đừng đặt lệnh.
+> hang
+> cau a | Thứ hay giả làm mức tin cậy | Cảm giác hưng phấn | den
+> cau b | Giống nhau ở chỗ | Đều khiến ta muốn mua nhiều hơn | den
+> /hang
+> cau c co=36 | Một câu để phân biệt | Có mẩu bằng chứng nào mới không? | vang
+> hang
+> ghi d | Có | dung
+d | → | Là mức tin cậy
+> ghi e | Không, chỉ có giá vừa tăng | tim | do
+e | → | Là hưng phấn, đi dạo một vòng
+> /hang
+
+@canh 1 | Đây chính là quản lý rủi ro
+Nhiều người nghĩ, quản lý rủi ro là đặt lệnh cắt lỗ. {a}Cắt lỗ, là việc khi đã sai rồi. {b}Phân bổ vốn, là việc trước khi biết đúng hay sai. {:nghiem_tuc}{c}Cùng một cú sai, lỗ 18 phần trăm. Đặt 100 triệu, mất 18 triệu. {d}Đặt 5 triệu, mất chưa tới 1 triệu. {:than_thien}Bạn không tránh được mọi cú sai. {e}Bạn chỉ chọn được, lúc sai mình đang đứng sâu tới đâu.
+> hang
+> cau a | Cắt lỗ | Là việc khi đã sai rồi | den
+> cau b | Phân bổ vốn | Là việc trước khi biết đúng sai | den
+> /hang
+> so
+c | 18 triệu | Đặt 100 triệu, sai 18% | số tiền mất
+d | 0,9 triệu | Đặt 5 triệu, sai 18% | số tiền mất
+> cau e co=36 | Không tránh được mọi cú sai | Chỉ chọn được, lúc sai mình đứng sâu tới đâu | vang
+
+@canh 1 | Vòng lặp khép lại
+Giờ ghép cả năm bước lại. {a}Quan sát, bằng chứng, giả thuyết, mức tin cậy, phân bổ vốn. {:hoai_nghi}Đặt tiền xong, là xong? {:nghiem_tuc}{b}Không. Đặt tiền xong, thì lại quan sát. {c}Hôm sau có mẩu mới, con số đổi, số tiền cũng đổi theo. {:than_thien}{d}Đây là một vòng tròn, không phải một đường thẳng. {:nghiem_tuc}Nhà khoa học, bác sĩ, người quản lý quỹ, {e}đều làm việc theo vòng tròn này.
+> chuoi
+a | Quan sát
+a | Bằng chứng
+a | Giả thuyết
+a | Mức tin cậy
+a | Phân bổ vốn
+> hang
+> cau b | Đặt tiền xong | Lại quan sát | den
+> cau c | Có mẩu mới | Con số đổi, số tiền đổi theo | den
+> /hang
+> cau d co=38 | Một vòng tròn | Không phải một đường thẳng | vang
+> cau e | Nhà khoa học, bác sĩ, người quản lý quỹ | Đều làm việc theo vòng tròn này | den
+
+@canh 2 | Nhảy ùm, hay từng bước
+Tới lượt bạn tính. Hai người, mỗi người 100 triệu dự định, gặp mười vùng giá trông giống nhau. {a}Người thứ nhất, luôn đặt hết ngay sau phiên bán tháo. Đúng thì lãi 57 triệu, sai thì lỗ 18 triệu. {b}Người thứ hai, đặt từng bước. Đúng thì lãi 48 triệu, sai thì lỗ 1 triệu. {c}Giả sử trong mười lần, bốn lần đúng, sáu lần sai. {:hoai_nghi}{d}Ai có nhiều tiền hơn? {:nghiem_tuc}Dừng video và tính nhé.
+> bang cot=1.3fr,1fr,1fr dem=18 co=31 Số giả định | Nhảy ùm | Từng bước
+a,b | Mỗi lần đúng | +Lãi 57 triệu | +Lãi 48 triệu
+a,b | Mỗi lần sai | -Lỗ 18 triệu | -Lỗ 1 triệu
+c | Mười lần | 4 đúng, 6 sai | 4 đúng, 6 sai
+||
+> ghi d | Nhân, rồi trừ | tinh
+d | ? | Sau mười lần, ai có nhiều hơn?
+> nghi d | Bốn đúng, sáu sai
+
+@canh 2 | Một trăm hai mươi, và một trăm tám mươi sáu
+{a}Người nhảy ùm: bốn lần 57 là 228, trừ sáu lần 18 là 108. Còn 120 triệu. {b}Người từng bước: bốn lần 48 là 192, trừ 6. Còn 186 triệu. {:nghiem_tuc}{c}Lúc đúng, người từng bước lãi ít hơn, và hay tiếc. {d}Nhưng lúc sai, thì gần như không đau. {:than_thien}Với những vùng giá mới có một, hai mẩu bằng chứng, {e}sai là chuyện thường hơn đúng.
+> thanh nhan=330 cao=54 Sau mười lần, số giả định | 220 | a | Triệu đồng
+a | Nhảy ùm: 228 trừ 108 | 120 | 120
+b | Từng bước: 192 trừ 6 | 186 | 186
+> hang
+> cau c | Lúc đúng | Từng bước lãi ít hơn, và hay tiếc | den
+> cau d | Lúc sai | Từng bước gần như không đau | den
+> /hang
+> cau e co=36 | Mới có một, hai mẩu bằng chứng | Sai là chuyện thường hơn đúng | vang
+
+@canh 2 | Bảng phân bổ của riêng bạn
+Giờ bạn viết bảng của mình. {a}Bước một, định số tiền tối đa cho một mã, ví dụ một phần mười số tiền đầu tư. {b}Bước hai, chia số ấy thành ba phần. {c}Bước ba, mỗi phần, ghi mẩu bằng chứng cần có. {d}Bước bốn, ghi mức vô hiệu, nơi bạn sẽ rút lại. {:nghiem_tuc}{e}Ba phần thôi là đủ. {:than_thien}Chia hai mươi phần, thì chỉ có nhân viên môi giới là vui.
+> buoc
+a | tien | Số tiền tối đa cho một mã | Ví dụ một phần mười
+b | banh | Chia thành ba phần | Không cần nhiều hơn
+c | soi | Mỗi phần, một mẩu bằng chứng | Ghi trước
+d | khien | Mức vô hiệu | Nơi bạn sẽ rút lại
+||
+> cau e co=34 | Ba phần thôi là đủ | Chia hai mươi phần, chỉ tốn phí | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Mức tin cậy vừa tăng từ 60 lên 80, nhờ một lần thử đạt. Hợp lý nhất là làm gì? {a}A, dồn hết tiền trong tài khoản. {b}B, không làm gì, vì chưa tới 100. {c}C, tăng thêm một phần, theo bảng đã viết. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Tin cậy tăng từ 60 lên 80, nhờ một lần thử đạt. Làm gì? | C
+a | A | Dồn hết tiền trong tài khoản
+b | B | Không làm gì, vì chưa tới 100
+c | C | Tăng thêm một phần, theo bảng đã viết
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Bằng chứng thêm một nấc, thì lội sâu thêm một bước. {a}Đáp án A là nhảy ùm, khi vẫn còn hai lần trong mười là sai. {b}Còn đáp án B, {:than_thien}chờ tới 100, thì đứng trên bờ tới hết mùa hè.
+> dap Tin cậy tăng từ 60 lên 80, nhờ một lần thử đạt. Làm gì? | C | r
+a | A | Dồn hết tiền trong tài khoản | Vẫn còn hai lần trong mười là sai
+b | B | Không làm gì, vì chưa tới 100 | Đứng trên bờ tới hết mùa hè
+c | C | Tăng thêm một phần, theo bảng đã viết | Thêm một nấc, lội sâu thêm một bước
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về phân bổ vốn. {a}Hiểu nhầm thứ nhất: mua ít thì chẳng bõ. {b}Phần nhỏ đầu tiên, là để mua thông tin. {c}Hiểu nhầm thứ hai: mua thêm khi giá giảm, cho rẻ. {d}Mua thêm khi bằng chứng tăng, chứ không phải khi giá giảm. {e}Hiểu nhầm thứ ba: phân bổ chỉ có đi lên. {f}Bằng chứng xấu đi, thì rút bớt lại.
+> nham
+a | b | Mua ít thì chẳng bõ | Phần nhỏ đầu tiên, mua thông tin
+c | d | Mua thêm khi giá giảm, cho rẻ | Mua thêm khi bằng chứng tăng
+e | f | Phân bổ chỉ có đi lên | Bằng chứng xấu đi, thì rút bớt
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn lội hồ bằng tiền giả. {a}Mở trang Phương pháp Wyckoff, chọn một mã, ghi Mức vô hiệu. {b}Rồi sang Đầu tư giả lập, {c}mua một phần nhỏ trước. {d}Ghi lại: phần thứ hai, bạn đang chờ mẩu bằng chứng nào? {e}Chưa có, thì chưa mua thêm. {:nghiem_tuc}{f}Tập chờ bằng tiền giả, sẽ rẻ hơn tập chờ bằng tiền thật.
+> app
+a | Phương pháp Wyckoff
+b | Đầu tư giả lập
+c | Mua một phần nhỏ
+> hang
+> ghi d | Ghi lại | but | den
+d | ? | Phần hai, đang chờ mẩu bằng chứng nào?
+e | • | Chưa có, thì chưa mua thêm
+> cau f | Tập chờ bằng tiền giả | Rẻ hơn tập chờ bằng tiền thật | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ cái hồ lạ. {a}Thứ nhất, hỏi mua bao nhiêu, thay cho mua hay không. {b}Thứ hai, tiền đi sau bằng chứng, biết tới đâu, xuống tới đó. {c}Thứ ba, năm bước là một vòng tròn, đặt tiền xong, lại quay về quan sát.
+> cot
+a | hoi | Mua bao nhiêu? | Thay cho mua hay không
+b | nuoc | Tiền đi sau bằng chứng | Biết tới đâu, xuống tới đó
+c | lap | Một vòng tròn | Đặt xong, lại quan sát
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn viết bảng phân bổ của mình. {a}Ghi số tiền tối đa cho một mã. {b}Chia ba phần, mỗi phần gắn với một mẩu bằng chứng. {c}Ghi mức vô hiệu. {d}Thử với một mã, bằng tiền giả. {e}Đầu tư giả lập có trên app. Bài sau mở phần bảy: {f}làm đúng hết, mà vẫn thất bại, thì sao? {:vui}Hẹn gặp bạn ở bài 5.33.
+> viec Bảng phân bổ của mình
+a | Số tiền tối đa | Cho một mã
+b | Ba phần | Mỗi phần, một mẩu bằng chứng
+c | Mức vô hiệu | Nơi sẽ rút lại
+d | Thử với một mã | Bằng tiền giả
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập
+> ghi f | Bài sau · 5.33 | sach
+f | ? | Làm đúng hết, mà vẫn thất bại?
+> luuy f

@@ -1,0 +1,184 @@
+@bai 5.3 | Inventory là tài sản quý giá nhất
+
+@canh 0 | Hai cửa hàng áo mưa
+Dự báo nói, mùa mưa năm nay sẽ kéo dài. {a}Cửa hàng thứ nhất tin dự báo, nhưng chưa kịp nhập hàng. {b}Cửa hàng thứ hai cũng tin dự báo, và từ tháng trước, đã lặng lẽ nhập đầy kho áo mưa. {c}Rồi mưa xuống thật. {:hoai_nghi}Hai cửa hàng cùng đoán đúng, {d}mà chỉ một cửa hàng có tiền. {:nghiem_tuc}{e}Đoán đúng thời tiết không làm ra lãi. Có hàng trong kho, lúc trời mưa, mới làm ra lãi.
+> hang
+> ghi a | Cửa hàng thứ nhất | nha | do
+a | ✓ | Đoán đúng mùa mưa
+a | ✕ | Chưa kịp nhập hàng
+> ghi b | Cửa hàng thứ hai | kho
+b | ✓ | Đoán đúng mùa mưa
+b | ✓ | Đã lặng lẽ nhập đầy kho
+> /hang
+> hang
+> cau c | Mưa xuống thật | Hai bên cùng đoán đúng | den
+> cau d | Nhưng | Chỉ một cửa hàng có tiền | vang
+> /hang
+> cau e co=36 | Cái làm ra lãi | Là có hàng trong kho, lúc trời mưa | den
+
+@canh 0 | Bài này học gì
+Hàng trong kho, ở đây là lượng cổ phiếu đang nắm, tên tiếng Anh là Inventory. {a}Bạn sẽ hiểu vì sao nó là tài sản quý nhất của Composite Man. {b}Bạn sẽ thấy cùng một tin, mà người có ít hàng và người có đủ hàng, vui buồn ngược nhau. {c}Và bạn học một câu hỏi mới, thay cho câu: giá có tăng không? {:than_thien}Đây là {d}bài ba của phần một.
+> cot cao=310
+a | kho | Vì sao hàng quý nhất | Hàng, tức là Inventory
+b | can | Cùng một tin, hai cảm giác | Tùy lượng hàng đang có | den
+c | hoi | Một câu hỏi mới | Thay cho: giá có tăng không?
+> dai d
+
+@canh 1 | Không có hàng thì không có gì
+Với Composite Man, mọi thứ bắt đầu từ kho hàng. {a}Không có hàng, thì giá tăng gấp đôi cũng chẳng liên quan tới ông. {b}Không có hàng, thì chẳng có gì để bán ở vùng giá cao. {c}Không có hàng, thì không có lợi nhuận. {:nghiem_tuc}Phân tích giỏi tới đâu, {d}mà trong tay không có cổ phiếu, thì đó chỉ là một lời dự báo hay. {:than_thien}Giống cửa hàng thứ nhất, {e}nhìn mưa rơi, mà không có gì để bán.
+> buoc co=32 cach=14
+a | tang | Giá tăng gấp đôi | Cũng chẳng liên quan | do
+b | nhom | Vùng giá cao | Chẳng có gì để bán | do
+c | xu | Lợi nhuận | Không có | do
+||
+> cau d co=36 | Phân tích giỏi, mà không có cổ phiếu | Chỉ là một lời dự báo hay | vang
+> cau e | Giống cửa hàng thứ nhất | Nhìn mưa rơi, mà không có gì để bán | den
+
+@canh 1 | Mười phần trăm, chín mươi lăm phần trăm
+Hôm nay, một cổ phiếu tăng năm phần trăm. Hai quỹ cùng nhìn bảng giá. {a}Quỹ thứ nhất mới có 10 phần trăm lượng hàng cần mua. {:lo_lang}{b}Họ thở dài, vì 90 phần trăm còn lại vừa đắt lên. {c}Quỹ thứ hai đã có 95 phần trăm. {:vui}{d}Họ mỉm cười, vì gần như cả kho hàng vừa có giá hơn. {:nghiem_tuc}Không phải do tính cách. {e}Cùng một tin, vui hay buồn, là do trong kho đang có bao nhiêu.
+> hang
+> ghi a | Quỹ mới có 10% hàng | kho | do
+b | ✕ | 90% còn lại vừa đắt lên
+b | • | Thở dài
+> ghi c | Quỹ đã có 95% hàng | kho
+d | ✓ | Gần như cả kho vừa có giá hơn
+d | • | Mỉm cười
+> /hang
+> cau e co=36 | Cùng một tin giá tăng 5% | Vui hay buồn, là do trong kho đang có bao nhiêu | vang
+
+@canh 1 | Bốn nấc hàng, bốn việc
+Vậy lượng hàng trong kho quyết định việc cần làm. {a}Mới có 20 phần trăm, việc cần làm là tiếp tục mua, và mong giá đừng chạy. {b}Khoảng 70 phần trăm, bắt đầu chuẩn bị cho nhịp tăng. {c}Gần 100 phần trăm, chuyển sang bảo vệ xu hướng. {d}Khi muốn thoát ra, thì bắt đầu phân phối, tức là bán dần. {:nghiem_tuc}Các con số này chỉ để dễ hình dung. {e}Điều cần nhớ là: việc cần làm đi theo kho hàng, không đi theo cây nến hôm nay.
+> bang cot=1fr,1.5fr dem=19 co=31 Đã có bao nhiêu hàng | Việc cần làm
+a | Khoảng 20% | *Tiếp tục mua, mong giá đừng chạy
+b | Khoảng 70% | *Chuẩn bị cho nhịp tăng
+c | Gần 100% | +Bảo vệ xu hướng
+d | Muốn thoát ra | -Phân phối, bán dần
+> cau e co=34 | Con số chỉ để dễ hình dung | Việc cần làm đi theo kho hàng, không đi theo cây nến hôm nay | vang
+
+@canh 1 | Hai lợi thế khi hàng đã đủ
+Khi hàng đã đủ, người mua lớn có hai lợi thế. {a}Lợi thế một, cổ phiếu bán ra ngoài thị trường ít đi. {b}Hàng đã nằm trong tay người không vội bán, nên chỉ cần ít người mua, giá cũng lên được. {c}Lợi thế hai, họ có lý do để bảo vệ xu hướng. {d}Giá lùi về gần giá vốn, họ có thể mua đỡ. {:nghiem_tuc}Có thể thôi nhé. {e}Có lý do để làm, khác với chắc chắn sẽ làm.
+> hang
+> ghi a | Lợi thế 1: nguồn cung ít đi | nuoc
+b | • | Hàng nằm trong tay người không vội bán
+b | • | Ít người mua, giá cũng lên được
+> ghi c | Lợi thế 2: có lý do bảo vệ | khien
+d | • | Giá lùi về gần giá vốn
+d | • | Họ có thể mua đỡ
+> /hang
+> cau e co=36 | Lưu ý | Có lý do để làm, khác với chắc chắn sẽ làm | vang
+
+@canh 1 | Giá là cái bóng
+Hãy hình dung một bàn tay, và cái bóng của nó trên tường. {:hoai_nghi}Bóng di chuyển vì cái gì? Vì bàn tay di chuyển. {:nghiem_tuc}Ở đây cũng vậy. {a}Hàng dần vào tay người nắm lâu dài. {b}Lượng cổ phiếu chờ bán ít đi. {c}Người mua thắng người bán. {d}Rồi giá mới tăng. {e}Kho hàng là bàn tay, giá là cái bóng. {:than_thien}Phần lớn chúng ta ngồi đoán cái bóng. {f}Chương này tập nhìn về phía bàn tay.
+> chuoi
+a | Hàng vào tay người nắm lâu
+b | Lượng chờ bán ít đi
+c | Bên mua thắng
+d | Giá tăng
+> hang
+> cau e | Kho hàng là bàn tay | Giá là cái bóng | den
+> cau f | Chương này | Tập nhìn về phía bàn tay | vang
+> /hang
+
+@canh 1 | Cùng giá 22, hai kho hàng khác nhau
+Nhìn lại cổ phiếu mô phỏng. {a}Ngày này, giá quanh 22 nghìn. {b}Hơn bốn tháng sau, giá lại quanh 22. {:hoai_nghi}Nếu chỉ nhìn giá, hai ngày giống hệt nhau. {:nghiem_tuc}{c}Theo kế hoạch giả định của ta, lần trước kho mới có khoảng 10 phần trăm. {d}Lần sau, gần 90 phần trăm. {e}Và chuyện xảy ra tiếp theo cũng khác: lần trước giá quay xuống đáy vùng, {f}lần sau giá đi thẳng lên. {:than_thien}Cùng một con số trên bảng giá, mà đứng trên hai cái nền khác nhau.
+> nen tichLuy tu=truoc-6 hien=sc+3 den=hetD+4
+a | chay | st-4 | 0.8
+a | muc | 22 | giá 22 | den | duoi
+a | nhan | st-4 | 24.9 | lần trước | den
+b | chay | test+4 | 2
+b | nhan | test+4 | 24.9 | lần sau | xanh | -30
+e | sang | st
+f | chay | hetD | 1.2
+||
+> ghi c | Lần trước | kho | den
+c | • | Kho mới có khoảng 10%
+e | → | Giá quay xuống đáy vùng
+> ghi d | Lần sau | kho
+d | • | Kho đã gần 90%
+f | → | Giá đi thẳng lên
+
+@canh 2 | Ba báo cáo sáng thứ hai
+Giờ bạn là giám đốc đầu tư. Sáng thứ hai, trên bàn có ba báo cáo. {a}Cổ phiếu P: đã có 20 phần trăm lượng hàng, tuần qua giá tăng 8 phần trăm. {b}Cổ phiếu Q: đã có 95 phần trăm, giá cũng tăng 8 phần trăm. {c}Cổ phiếu R: đã có 60 phần trăm, giá giảm 5 phần trăm. {:hoai_nghi}{d}Với mỗi cổ phiếu, cuộc họp nên bàn chuyện gì? {:nghiem_tuc}Dừng video, viết cho mỗi mã một câu.
+> bang cot=0.8fr,1fr,1.2fr dem=24 co=32 Cổ phiếu | Đã có | Giá tuần qua
+a | P | 20% | Tăng 8%
+b | Q | 95% | Tăng 8%
+c | R | 60% | Giảm 5%
+||
+> ghi d | Viết cho mỗi mã một câu | viet
+d | ? | Cuộc họp nên bàn chuyện gì?
+> nghi d | Nhìn cột giữa trước
+
+@canh 2 | Cùng tăng 8 phần trăm, hai cuộc họp
+{a}P: hàng còn thiếu 80 phần trăm mà giá đã chạy. Bàn chuyện mua chậm lại, chờ giá lùi, hoặc tính lại giá vốn mục tiêu. {b}Q: hàng gần đủ, giá tăng là tin vui. Thôi mua, chuyển sang theo dõi xu hướng. {c}R: việc đầu tiên là hỏi, lý do mua ban đầu còn đúng không? {:nghiem_tuc}{d}Còn đúng, thì giá thấp là cơ hội mua nốt 40 phần trăm. {e}Không còn đúng, thì dừng. {:than_thien}Bạn để ý xem, P và Q giá tăng y như nhau, mà hai cuộc họp khác hẳn.
+> bang cot=0.8fr,1.3fr,1.3fr dem=19 co=30 Cổ phiếu | Tình hình | Bàn chuyện gì
+a | P, có 20% | -Thiếu hàng mà giá đã chạy | Mua chậm lại, chờ, tính lại giá vốn
+b | Q, có 95% | +Hàng gần đủ, giá tăng là tin vui | Thôi mua, theo dõi xu hướng
+c | R, có 60% | Giá giảm khi chưa đủ hàng | Lý do mua ban đầu còn đúng không?
+> hang
+> cau d | R: lý do còn đúng | Giá thấp là cơ hội mua nốt 40% | vang
+> cau e | R: lý do không còn đúng | Thì dừng lại | den
+> /hang
+
+@canh 2 | Kho hàng của chính bạn
+Câu hỏi này dùng được cho cả tài khoản nhỏ. {a}Giả sử bạn định mua 1.000 cổ phiếu, chia làm ba lần, và mới có 300. {b}Kho của bạn là 30 phần trăm. {c}Hôm nay giá tăng 4 phần trăm. {:hoai_nghi}Bạn nên vui, hay nên bình tĩnh? {:nghiem_tuc}{d}Theo kế hoạch, bạn vẫn là người đang mua, nên đừng vội mua đuổi. {:than_thien}Còn nếu bạn đã đủ 1.000, {e}thì việc cần làm không phải là mua thêm, mà là giữ kế hoạch.
+> bang cot=1fr,1.4fr dem=22 co=31 Kho của bạn | Khi giá tăng 4%
+a,b | 300 trên 1.000, là 30% | Vẫn là người đang mua
+d | Nên làm | +Bình tĩnh, đừng mua đuổi
+e | Đã đủ 1.000 | +Không mua thêm, giữ kế hoạch
+||
+> cau c co=38 | Giá tăng 4% | Vui, hay bình tĩnh? Nhìn vào kho trước đã | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Hai quỹ cùng nắm một cổ phiếu, hôm nay giá tăng mạnh. Ai sẽ kém vui hơn? {a}A, quỹ đã mua đủ hàng. {b}B, quỹ mới mua được một phần mười. {c}C, hai quỹ vui như nhau. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Giá tăng mạnh, quỹ nào kém vui hơn? | B
+a | A | Quỹ đã mua đủ hàng
+b | B | Quỹ mới mua được một phần mười
+c | C | Hai quỹ vui như nhau
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Phần đã mua có lãi một chút, nhưng chín phần còn lại phải mua đắt hơn. {a}Quỹ ở đáp án A thì vui thật, vì cả kho hàng tăng giá. {c}Đáp án C là cách nghĩ thường gặp, {:than_thien}vì ta quen cho rằng, giá tăng thì ai có cổ phiếu cũng vui.
+> dap Giá tăng mạnh, quỹ nào kém vui hơn? | B | r
+a | A | Quỹ đã mua đủ hàng | Vui thật, cả kho hàng tăng giá
+b | B | Quỹ mới mua được một phần mười | Chín phần còn lại phải mua đắt hơn
+c | C | Hai quỹ vui như nhau | Còn tùy trong kho có bao nhiêu
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về kho hàng. {a}Hiểu nhầm thứ nhất: dự báo đúng là quan trọng nhất. {b}Dự báo đúng mà không có hàng, thì không có lãi. {c}Hiểu nhầm thứ hai: càng nhiều hàng càng tốt. {d}Nhiều quá thì sau này khó bán, và rủi ro dồn vào một chỗ. {e}Hiểu nhầm thứ ba: ta biết được kho của họ có bao nhiêu. {f}Ta chỉ ước lượng qua dấu vết, và có thể ước lượng sai.
+> nham
+a | b | Dự báo đúng là quan trọng nhất | Không có hàng, thì không có lãi
+c | d | Càng nhiều hàng càng tốt | Khó bán, và rủi ro dồn một chỗ
+e | f | Ta biết kho của họ có bao nhiêu | Chỉ ước lượng qua dấu vết, có thể sai
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn mở kho hàng của chính mình trước. {a}Mở trang Đầu tư giả lập, {b}chọn tab Danh mục. {c}Với mỗi mã, ghi lại số lượng đang có. {d}Bên cạnh, ghi số lượng bạn định có khi mua xong. {e}Lấy số trước chia cho số sau. {:nghiem_tuc}{f}Mã nào bạn không trả lời được là định có bao nhiêu, {:than_thien}thì mã đó đang thiếu một kế hoạch.
+> app
+a | Đầu tư giả lập
+b | Tab Danh mục
+> hang
+> ghi c | Với mỗi mã | viet | den
+c | 1 | Đang có bao nhiêu?
+d | 2 | Định có bao nhiêu khi mua xong?
+e | 3 | Chia ra, được bao nhiêu phần trăm?
+> cau f | Không trả lời được | Là mã đó đang thiếu một kế hoạch | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ hai cửa hàng áo mưa. {a}Thứ nhất, có hàng trong kho mới làm ra lãi, đoán đúng thôi thì chưa. {b}Thứ hai, việc cần làm đi theo lượng hàng đang có, không đi theo cây nến hôm nay. {c}Thứ ba, giá là cái bóng của kho hàng, nên hãy tập hỏi: đã có bao nhiêu phần trăm rồi?
+> cot
+a | kho | Hàng làm ra lãi | Đoán đúng thôi thì chưa
+b | viet | Việc theo lượng hàng | Không theo cây nến hôm nay
+c | mat | Giá là cái bóng | Hỏi: đã có bao nhiêu phần trăm?
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tập đổi câu hỏi. {a}Chọn một mã đang đi ngang lâu. {b}Thay vì hỏi giá có tăng không, {c}hãy hỏi: nếu có người đang gom, họ đã được bao nhiêu phần trăm? {d}Viết một dấu hiệu nghiêng về ít, và một dấu hiệu nghiêng về nhiều. {e}Biểu đồ có sẵn trên app. Bài sau, một câu hỏi nghe rất ngược: {f}vì sao người mua lại không muốn giá tăng? {:vui}Hẹn gặp bạn ở bài 5.4.
+> viec Đổi câu hỏi
+a | Chọn một mã | Đang đi ngang lâu
+b | Đừng hỏi | Giá có tăng không?
+c | Hãy hỏi | Nếu có người gom, đã được bao nhiêu %?
+d | Viết ra | Một dấu hiệu ít, một dấu hiệu nhiều
+||
+> ghi e | Trên app Paper2Pro | vol | den
+e | → | Phương pháp Wyckoff, nhập mã
+> ghi f | Bài sau · 5.4 | sach
+f | ? | Vì sao người mua lại không muốn giá tăng?
+> luuy f

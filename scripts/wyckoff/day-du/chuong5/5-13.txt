@@ -1,0 +1,180 @@
+@bai 5.13 | Tư duy trong Phase B
+
+@canh 0 | Bộ tem còn thiếu một nửa
+Có người đang gom một bộ tem cổ, một trăm con, mới có bốn mươi lăm. {a}Sáng nay, một tờ báo viết bài khen bộ tem ấy đẹp tuyệt vời. {:hoai_nghi}Theo bạn, người này vui, hay buồn? {:lo_lang}{b}Buồn chứ. Ngày mai cả phố sẽ đi tìm tem, và con nào cũng đắt lên. {:than_thien}{c}Người đã gom đủ bộ thì mừng, {d}người còn thiếu một nửa, thì chỉ mong chẳng ai để ý.
+> so
+a | 45 / 100 | Số tem đã có | còn thiếu hơn một nửa
+a | 1 bài báo | Khen bộ tem tuyệt vời | cả phố cùng đọc
+> cau b | Ngày mai | Cả phố đi tìm tem, con nào cũng đắt lên | den
+> hang
+> cau c | Đã gom đủ bộ | Thì mừng | den
+> cau d | Còn thiếu một nửa | Chỉ mong chẳng ai để ý | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Đó là tâm trạng của người mua lớn, suốt Phase B. {a}Bạn sẽ thấy câu hỏi trong phòng họp, đổi từ có nên làm, sang làm sao cho xong. {b}Bạn sẽ đọc cùng một bản tin, bằng hai tâm trạng trái ngược. {c}Và bạn biết họ sợ nhất điều gì, trong nhiều tháng im lặng ấy. {:than_thien}Đây là {d}cuộc họp thứ hai của phần ba.
+> cot cao=310
+a | lap | Câu hỏi đã đổi | Từ có nên làm, sang làm sao cho xong
+b | tin | Một tin, hai tâm trạng | Tùy bạn còn thiếu bao nhiêu | den
+c | rui | Nỗi sợ lớn nhất | Trong nhiều tháng im lặng
+> dai d
+
+@canh 1 | Cuộc họp thứ hai
+Bốn tuần sau cuộc họp đầu. {a}Doanh nghiệp đã nghiên cứu xong, lý do mua đã được duyệt. Nên không ai hỏi doanh nghiệp có tốt không nữa. {:nghiem_tuc}{c}Chủ trì hỏi: kho được bao nhiêu phần trăm rồi? {d}Rồi hỏi: tuần tới, có đủ người bán không? {e}Và hỏi: còn bao lâu nữa? {:than_thien}Bạn thấy không, {f}toàn câu hỏi của người đi làm việc, không có câu nào đoán giá.
+> hang
+> ghi a | Đã xong | dung | den
+a | ✓ | Nghiên cứu doanh nghiệp
+a | ✓ | Duyệt lý do mua
+> ghi c | Bây giờ hỏi | hoi
+c | 1 | Kho được bao nhiêu phần trăm?
+d | 2 | Tuần tới, có đủ người bán không?
+e | 3 | Còn bao lâu nữa?
+> /hang
+> cau f co=36 | Toàn câu hỏi của người đi làm việc | Không có câu nào đoán giá | vang
+
+@canh 1 | Một ngày, hai cảm xúc
+Vì còn thiếu hàng, họ cảm nhận mọi thứ ngược với ta. {a}Giá đi ngang thêm một tháng: ta thấy phí thời gian, họ thấy có thêm thời gian. {b}Hôm nay bán ra nhiều: ta sợ có tin xấu, họ thấy có hàng để mua. {c}Giá giảm nhẹ: ta lo, họ mở khối lượng ra xem, bán có ai nhận không. {:nghiem_tuc}{d}Không phải họ gan hơn. Họ đang cần một thứ khác.
+> bang cot=1.1fr,1fr,1.2fr dem=20 co=31 Chuyện xảy ra | Ta nghĩ | Người còn thiếu hàng nghĩ
+a | Đi ngang thêm một tháng | -Phí thời gian | +Có thêm thời gian
+b | Bán ra nhiều | -Chắc có tin xấu | +Có hàng để mua
+c | Giá giảm nhẹ | -Lo | +Xem bán có ai nhận không
+> cau d co=36 | Không phải họ gan hơn | Họ đang cần một thứ khác | vang
+
+@canh 1 | Im lặng là lợi thế
+Nên có những thứ, họ mong đừng xảy ra. {a}Báo viết bài khen. {b}Mạng xã hội bàn tán. {c}Dòng tiền đầu cơ nhảy vào. {:hoai_nghi}Toàn chuyện vui, sao lại sợ? {:nghiem_tuc}{d}Vì chú ý kéo người mua tới, {e}người mua tới, thì giá lên, {f}giá lên, thì phần hàng còn thiếu đắt hơn. {:than_thien}Với họ, một cổ phiếu bị bỏ quên, lại là chỗ làm việc dễ chịu nhất.
+> cot cao=250
+a | tin | Báo viết bài khen | Mong đừng xảy ra | do
+b | noi | Mạng xã hội bàn tán | Mong đừng xảy ra | do
+c | nhip | Dòng tiền đầu cơ | Mong đừng xảy ra | do
+> chuoi do
+d | Có người chú ý
+e | Người mua kéo tới
+f | Giá lên
+f | Phần còn thiếu đắt hơn
+
+@canh 1 | Nỗi sợ lớn nhất: lên quá sớm
+Vậy điều họ sợ nhất là gì? {:hoai_nghi}Giá giảm chăng? {:nghiem_tuc}Không. {a}Là giá tăng khi kho mới đầy một nửa. {b}Mua đuổi, thì hỏng giá vốn cả chiến dịch. {c}Không mua, thì đành chịu với nửa kho. {:lo_lang}Đường nào cũng tiếc. {:nghiem_tuc}{d}Nên trong phòng họp, luôn có một câu được hỏi đi hỏi lại: nếu sáng mai giá chạy, mình đã sẵn sàng chưa? {:than_thien}Chưa, thì cứ mua chậm, và mong một tuần nữa thật buồn tẻ.
+> cau a co=38 | Điều đáng sợ nhất | Giá tăng, khi kho mới đầy một nửa | vang
+> hang
+> ghi b | Mua đuổi | canh | do
+b | ✕ | Hỏng giá vốn cả chiến dịch
+> ghi c | Không mua | canh | do
+c | ✕ | Đành chịu với nửa kho
+> /hang
+> cau d | Câu hỏi đi hỏi lại | Nếu sáng mai giá chạy, mình đã sẵn sàng chưa? | den
+
+@canh 1 | Họ đang nhìn gì trên biểu đồ
+Trên cổ phiếu chính của ta, vùng 20 tới 24. {a}Mỗi lần giá về gần đáy vùng, họ mở khối lượng ra xem. {b}Tháng đầu, hàng về khá nhiều, trung bình khoảng 3,9 triệu một phiên. {c}Về cuối, chỉ còn hơn 2 triệu. {:hoai_nghi}Người bán ít đi, vui hay buồn? {:nghiem_tuc}{d}Vừa vui, vừa lo. Vui vì sắp hết người muốn bán. {e}Lo, vì nếu kho chưa đủ, thì phần còn lại rất khó mua.
+> nen tichLuy tu=truoc-8 hien=st den=hetB+4
+a | vung | 20 | 24
+a | chay | st+22 | 0.8
+b | nhan | st+8 | vol | 3,9 triệu | den | 0 | -18
+c | chay | hetB | 1.4
+c | nhan | hetB-6 | vol | hơn 2 triệu | xanh | -20 | -18
+||
+> ghi a | Người bán ít đi | nuoc
+d | ✓ | Vui: sắp hết người muốn bán
+e | ! | Lo: phần còn thiếu, khó mua
+> cau e | Vì vậy | Kho phải đầy trước khi người bán cạn | vang
+
+@canh 1 | Tin hơn, mà vẫn để dành
+Tới cuối Phase B, mức tin cậy lên khoảng 65 tới 70 phần trăm. {a}Phần vốn dùng tới, khoảng một phần ba kế hoạch. {:hoai_nghi}Đã tin vậy, sao không mua cho xong? {:nghiem_tuc}Vì còn một câu chưa trả lời được: {b}người bán đã thật sự hết chưa? {c}Câu đó phải đợi Phase C. {d}Nên họ luôn giữ lại một phần tiền, cho lúc bằng chứng mạnh hơn. {:than_thien}Người sưu tầm khôn ngoan, cũng không tiêu hết tiền vào năm mươi con tem đầu tiên.
+> thanh nhan=330 cao=54 Cuối Phase B, con số minh họa | 100 | a | Phần trăm
+a | Mức tin cậy | 70 | 70%
+a | Vốn dùng tới | 35 | 35% kế hoạch | den
+> hang
+> cau b | Câu chưa trả lời được | Người bán đã thật sự hết chưa? | den
+> cau c | Phải đợi | Phase C | den
+> /hang
+> cau d co=36 | Luôn giữ lại một phần tiền | Cho lúc bằng chứng mạnh hơn | vang
+
+@canh 2 | Năm tin buổi sáng
+Giờ bạn là người quản lý quỹ, kho mới được 45 phần trăm. Sáng nay có năm tin. {a}Một, báo lớn khen cổ phiếu bạn đang gom. {b}Hai, một cổ đông cần tiền, muốn bán ba triệu cổ phiếu. {c}Ba, giá tăng 6 phần trăm, khối lượng rất lớn. {d}Bốn, giá giảm 1 phần trăm, khối lượng nhỏ. {e}Năm, doanh nghiệp mất hợp đồng lớn nhất. {:hoai_nghi}{f}Tin nào vui, tin nào buồn? Có tin nào, buồn với cả hai bên không?
+> bang cot=0.4fr,2.2fr dem=14 co=30 Tin | Nội dung, khi kho mới được 45%
+a | 1 | Báo lớn khen cổ phiếu bạn đang gom
+b | 2 | Cổ đông cần tiền, muốn bán 3 triệu cổ phiếu
+c | 3 | Giá tăng 6%, khối lượng rất lớn
+d | 4 | Giá giảm 1%, khối lượng nhỏ
+e | 5 | Doanh nghiệp mất hợp đồng lớn nhất
+||
+> ghi f | Với mỗi tin | hoi
+f | ? | Vui, hay buồn?
+f | ? | Tin nào buồn với cả hai bên?
+> nghi f | Chấm từng tin
+
+@canh 2 | Chấm từng tin
+{a}Tin một, buồn: người mua sắp kéo tới. {b}Tin hai, vui nhất buổi sáng: ba triệu cổ phiếu, bằng cả một phiên, mua một lần mà không đẩy giá. {c}Tin ba, rất buồn: giá chạy, mà kho mới nửa đầy. {d}Tin bốn, dễ chịu: giá mềm, mà người bán không đông. {:nghiem_tuc}{e}Tin năm thì khác hẳn. Nó đụng vào lý do mua. {f}Lúc ấy phải dừng tay, chứ không phải mừng vì được mua rẻ.
+> bang cot=0.4fr,1fr,1.9fr dem=14 co=30 Tin | Tâm trạng | Vì sao
+a | 1 | -Buồn | Người mua sắp kéo tới
+b | 2 | +Rất vui | Bằng cả một phiên, mà không đẩy giá
+c | 3 | -Rất buồn | Giá chạy, kho mới nửa đầy
+d | 4 | +Dễ chịu | Giá mềm, người bán không đông
+e | 5 | *Dừng tay | Đụng vào lý do mua
+> cau f co=36 | Tin năm khác hẳn | Dừng tay, đừng mừng vì được mua rẻ | vang
+
+@canh 2 | Ghế của bạn khác ghế của họ
+Khoan, đừng chép nguyên tâm trạng ấy về nhà. {:nghiem_tuc}{a}Bạn không cần nhiều tháng để mua vài nghìn cổ phiếu. {b}Nên bạn không cần thích một vùng đi ngang dài. {:hoai_nghi}Vậy học cách nghĩ này để làm gì? {:than_thien}{c}Để khi bạn thấy chán, bạn biết mình đang chán, chứ không phải cổ phiếu hỏng. {d}Và để hỏi một câu rất có ích: hôm nay ai đang cần gì, và họ được cái đó từ ai?
+> hang
+> ghi a | Ghế của bạn | nguoi | den
+a | • | Mua vài nghìn cổ phiếu, vài phút là xong
+b | • | Không cần thích vùng đi ngang dài
+> ghi c | Học để làm gì? | sach
+c | ✓ | Biết mình đang chán
+c | ✓ | Chứ không phải cổ phiếu hỏng
+> /hang
+> cau d co=36 | Câu hỏi có ích | Hôm nay ai đang cần gì, và họ được cái đó từ ai? | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Kho mới đầy 45 phần trăm, người mua lớn mong điều gì nhất cho ngày mai? {a}A, giá đi ngang, có thêm người bán. {b}B, giá vượt đỉnh vùng, khối lượng lớn. {c}C, báo chí đưa tin tốt về doanh nghiệp. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Kho mới đầy 45%, người mua lớn mong gì cho ngày mai? | A
+a | A | Giá đi ngang, có thêm người bán
+b | B | Giá vượt đỉnh vùng, khối lượng lớn
+c | C | Báo chí đưa tin tốt về doanh nghiệp
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Còn thiếu hơn một nửa, thì cần nhất là thời gian và người bán. {b}Đáp án B là tin vui, {:than_thien}nhưng tới sớm mất vài tháng. {:nghiem_tuc}{c}Đáp án C cũng vậy, tốt cho người đã đủ hàng, không tốt cho người còn thiếu.
+> dap Kho mới đầy 45%, người mua lớn mong gì cho ngày mai? | A | r
+a | A | Giá đi ngang, có thêm người bán | Cần thời gian và người bán
+b | B | Giá vượt đỉnh vùng, khối lượng lớn | Tới sớm mất vài tháng
+c | C | Báo chí đưa tin tốt về doanh nghiệp | Chỉ tốt cho người đã đủ hàng
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về cách nghĩ ở Phase B. {a}Hiểu nhầm thứ nhất: họ ngồi chờ giá lên. {b}Đây là lúc họ làm việc nhiều nhất. {c}Hiểu nhầm thứ hai: họ dìm giá để mua rẻ. {d}Ta không chứng minh được điều đó, chỉ thấy họ cần người bán. {e}Hiểu nhầm thứ ba: giá giảm thì họ luôn mừng. {f}Chỉ khi lý do mua còn đúng, và lượng bán có người nhận.
+> nham
+a | b | Họ ngồi chờ giá lên | Là lúc họ làm việc nhiều nhất
+c | d | Họ dìm giá để mua rẻ | Không chứng minh được, chỉ biết họ cần người bán
+e | f | Giá giảm thì họ luôn mừng | Chỉ khi lý do mua còn đúng
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi tìm những cổ phiếu đang bị bỏ quên. {a}Mở trang Toàn cảnh Wyckoff, {b}xem Bản đồ chu kỳ, {c}chọn vùng Pha B. {d}Lấy một mã bạn chưa từng nghe tên. {e}Bật lớp Khối lượng, và so hai lần gần nhất giá về đáy vùng. {:than_thien}Rồi tự hỏi: {f}nếu mình đang thiếu hàng, tuần vừa rồi là vui hay buồn?
+> app
+a | Toàn cảnh Wyckoff
+b | Bản đồ chu kỳ
+c | Vùng Pha B
+> hang
+> ghi d | Với một mã lạ | soi | den
+e | 1 | Bật lớp Khối lượng
+e | 2 | So hai lần gần nhất về đáy vùng
+> cau f | Nếu mình đang thiếu hàng | Tuần vừa rồi là vui, hay buồn? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ người gom tem. {a}Thứ nhất, câu hỏi của Phase B là kho đầy bao nhiêu, không phải khi nào giá tăng. {b}Thứ hai, cùng một tin, người thiếu hàng và người đủ hàng vui buồn trái ngược. {c}Thứ ba, họ sợ giá lên sớm, và luôn để dành một phần tiền cho phép thử cuối.
+> cot
+a | kho | Kho đầy bao nhiêu? | Không hỏi khi nào giá tăng
+b | tin | Một tin, hai tâm trạng | Tùy còn thiếu bao nhiêu
+c | rui | Sợ lên sớm | Và để dành tiền cho phép thử
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đọc tin bằng hai tâm trạng. {a}Chọn một mã đang đi ngang. {b}Tìm ba tin gần nhất về mã đó. {c}Với mỗi tin, ghi: người thiếu hàng vui hay buồn, {d}người đủ hàng vui hay buồn. {e}Tin và biểu đồ có trên app. Bài sau, kho gần đầy, mà trong phòng họp lại căng nhất: {f}vì sao họ đi tìm bằng chứng mình sai? {:vui}Hẹn gặp bạn ở bài 5.14.
+> viec Đọc tin bằng hai tâm trạng
+a | Chọn một mã | Đang đi ngang
+b | Tìm | Ba tin gần nhất
+c | Người thiếu hàng | Vui, hay buồn?
+d | Người đủ hàng | Vui, hay buồn?
+||
+> ghi e | Trên app Paper2Pro | bando | den
+e | → | Toàn cảnh Wyckoff, vùng Pha B
+> ghi f | Bài sau · 5.14 | sach
+f | ? | Vì sao họ đi tìm bằng chứng mình sai?
+> luuy f

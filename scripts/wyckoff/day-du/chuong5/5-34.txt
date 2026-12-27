@@ -1,0 +1,200 @@
+@bai 5.34 | Spring thất bại
+
+@canh 0 | Dìm quả bóng xuống nước
+Ở hồ bơi, bạn dìm một quả bóng xuống nước, rồi thả tay. {a}Bóng còn căng, nó bật lên ngay. {b}Bóng đã xì hơi, thì nó lờ đờ, rồi chìm. {:nghiem_tuc}Lúc bạn đang dìm, hai quả bóng trông y như nhau. {:hoai_nghi}Khi nào mới biết? {:than_thien}{c}Khi thả tay ra. {d}Spring cũng vậy. Đừng nhìn lúc nó chìm, {e}hãy nhìn lúc thả tay.
+> hang
+> ghi a | Bóng còn căng | tang
+a | • | Thả tay, bật lên ngay
+> ghi b | Bóng đã xì hơi | giam | do
+b | • | Lờ đờ, rồi chìm
+> /hang
+> hang
+> cau c | Khi nào mới biết? | Khi thả tay ra | den
+> cau d | Spring cũng vậy | Đừng nhìn lúc nó chìm | den
+> /hang
+> cau e co=38 | Hãy nhìn | Lúc thả tay | vang
+
+@canh 0 | Bài này học gì
+Có lẽ đây là chỗ, khiến người học Wyckoff mất tiền nhiều nhất. {a}Bạn sẽ thấy, có hai kiểu Spring thất bại, một kiểu ồn, một kiểu lặng. {b}Bạn sẽ biết bốn lý do phía sau. {c}Và bạn thấy, một chiến dịch hỏng, vẫn có thể bắt đầu lại. {:than_thien}Thất bại thì không sao. {d}Không chịu nhận, mới là có sao.
+> cot cao=310
+a | vol | Hai kiểu thất bại | Một ồn, một lặng
+b | hoi | Bốn lý do | Phía sau | den
+c | lap | Bắt đầu lại | Vẫn được
+> dai d
+
+@canh 1 | Không quay về, thì không phải Spring
+Ta hay nói: Spring thất bại. {a}Nói cho đúng hơn, là nó chưa từng là Spring. {:nghiem_tuc}{b}Vì thứ làm nên Spring, không phải cú thủng đáy. {c}Mà là cú quay về. {d}Thủng, và quay về, là Spring. {e}Thủng, mà không quay về, thì chỉ là thủng đáy thôi. {:than_thien}Đặt tên trước khi thấy nó quay về, giống như khen bóng nổi, lúc tay mình còn đang dìm.
+> hang
+> ghi d | Thủng, và quay về | dung
+d | ✓ | Là Spring
+> ghi e | Thủng, không quay về | sai | do
+e | ✕ | Chỉ là thủng đáy
+> /hang
+> hang
+> cau b | Thứ làm nên Spring | Không phải cú thủng | den
+> cau c | Mà là | Cú quay về | vang
+> /hang
+> cau a | Spring thất bại, nói cho đúng | Là nó chưa từng là Spring | den
+
+@canh 1 | Thất bại kiểu ồn
+Kiểu thứ nhất, ồn ào. Cổ phiếu này bạn đã gặp ở bài 5.24. {a}Thủng đáy, khối lượng gấp hơn hai lần rưỡi. {b}Mấy phiên sau, giá nằm im dưới 50. {c}Rồi đi tiếp xuống 42. {:nghiem_tuc}Ở đây, người bán vẫn còn rất đông. {d}Người mua có, nhưng không đủ để đón hết. {:than_thien}Kiểu này dễ nhận, {e}vì khối lượng la rất to.
+> nen springHong tu=het-26 hien=het den=cuoi+2
+a | chay | thung | 0.4
+a | nhan | thung | vol | gấp hơn 2,5 | do | -30 | -4
+b | chay | sau | 0.6
+b | nhan | sau | 52.6 | nằm dưới 50 | den | 20
+c | chay | cuoi | 0.9
+c | nhan | cuoi | 44.8 | 42 | do | -10
+||
+> ghi a | Kiểu ồn | vol | do
+a | • | Khối lượng rất lớn
+d | • | Người bán đông, người mua đón không hết
+> cau e | Dễ nhận | Vì khối lượng la rất to | vang
+
+@canh 1 | Thất bại kiểu lặng
+Kiểu thứ hai thì nguy hiểm hơn, vì nó êm. {a}Vùng từ 40 tới 46, giá thủng xuống 39,6. {:than_thien}Khối lượng nhỏ, người bán ít. {:vui}Tốt quá. {:nghiem_tuc}{b}Rồi tám phiên liền, giá lình xình dưới 40, gần như không ai giao dịch. {c}Rồi trôi dần xuống 36. {:lo_lang}Người bán ít thật, nhưng người mua còn ít hơn. {:nghiem_tuc}{d}Bóng không bị ai dìm nữa, mà vẫn không nổi. {e}Vì nó hết hơi rồi.
+> nen cauYeu tu=het-26 hien=het den=cuoi+2
+a | chay | thung | 0.4
+a | nhan | thung | 38 | 39,6 | do | -30
+b | chay | treo | 0.8
+b | nhan | treo-3 | 41.8 | lình xình dưới 40 | den | 40
+c | chay | cuoi | 0.9
+c | nhan | cuoi | 38 | 36 | do | 0
+||
+> ghi a | Kiểu lặng | gio | do
+a | ✓ | Người bán ít
+b | ✕ | Người mua còn ít hơn
+c | ✕ | Trôi dần xuống 36
+> cau d | Không ai dìm nữa | Mà bóng vẫn không nổi | vang
+> cau e | Vì sao? | Nó hết hơi rồi | den
+
+@canh 1 | Bốn lý do phía sau
+Vì sao một cú thử, lại không quay về? {a}Lý do một, người bán còn quá nhiều, ta đếm sai. {b}Lý do hai, người mua chưa tới. {c}Lý do ba, có tin bất ngờ, ví dụ kết quả kinh doanh xấu. {d}Lý do bốn, nặng nhất: lý do mua ngay từ đầu đã sai. {:nghiem_tuc}Ba lý do đầu, có thể đợi một dịp khác. {:than_thien}{e}Lý do thứ tư, thì đừng đợi nữa.
+> bang cot=0.3fr,1.6fr,1.2fr dem=18 co=30 Số | Lý do | Làm gì
+a | 1 | Người bán còn quá nhiều | Đợi dịp khác
+b | 2 | Người mua chưa tới | Đợi dịp khác
+c | 3 | Tin bất ngờ | Đọc lại, rồi đợi
+d | 4 | Lý do mua sai từ đầu | -Bỏ hẳn
+> cau e co=36 | Ba lý do đầu, có thể đợi | Lý do thứ tư, đừng đợi nữa | vang
+
+@canh 1 | Hai con đường sau cú thủng
+Sau một cú thủng không quay về, có hai con đường. {a}Đường thứ nhất: chờ hồi, rồi hy vọng, rồi mua thêm cho giá vốn thấp xuống, rồi dồn hết. {:lo_lang}Đó là đường bảo vệ cái tôi. {:nghiem_tuc}{b}Đường thứ hai: ghi nhận, hạ tin cậy, bớt tiền, tạm dừng. {:than_thien}Đường thứ hai buồn hơn trong một ngày, {c}và nhẹ hơn trong một năm.
+> dong Bảo vệ cái tôi | do
+a | Chờ hồi
+a | Hy vọng
+a | Mua thêm, cho giá vốn thấp xuống
+a | Dồn hết
+||
+> dong Bảo vệ quy trình | xanh
+b | Ghi nhận
+b | Hạ mức tin cậy
+b | Bớt tiền
+b | Tạm dừng
+> cau c | Đường thứ hai | Buồn hơn một ngày, nhẹ hơn một năm | vang
+
+@canh 1 | Chiến dịch vẫn có thể bắt đầu lại
+Tạm dừng, không phải là không bao giờ nữa. {a}Cổ phiếu này hỏng ở vùng 50, {b}rơi về hơn 41. {c}Hai tháng sau, một vùng mới hình thành, từ 40 tới 45, khối lượng nhỏ dần. {d}Có cú thủng, và lần này, quay về thật. {e}Rồi vượt lên 52. {:nghiem_tuc}Ai còn giữ được tiền, thì chơi tiếp được ván này. {:than_thien}{f}Ai dồn hết ở vùng trên, thì lúc này, mới chỉ gần hòa vốn.
+> nen lamLai tu=vung hien=het den=cuoi+3
+a | chay | thung | 0.4
+a | nhan | thung | 53.4 | hỏng | do | 10
+b | chay | day | 0.7
+c | chay | het2 | 1
+c | nhan | het2-20 | 47 | vùng mới | den
+d | chay | truoc2 | 0.6
+d | nhan | rung | 38.2 | quay về thật | xanh | -20
+e | chay | cuoi | 0.8
+e | nhan | cuoi | 54 | 52 | xanh | -20
+||
+> ghi a | Hai chiến dịch, một cổ phiếu | lap
+a | ✕ | Vùng thứ nhất: hỏng
+c | • | Vùng thứ hai: làm lại từ đầu
+d | ✓ | Cú thử quay về thật
+> cau f | Ai còn giữ được tiền | Thì chơi tiếp được ván này | vang
+
+@canh 2 | Hai cú thủng, hai người
+Tới lượt bạn. {a}Bạn có 40 triệu trong một mã, mua ở 50. Giá thủng đáy, còn 48, khối lượng lớn. {b}Cách một: bớt 30 triệu ở 48, giữ lại một phần. {c}Cách hai: mua thêm 60 triệu ở 48, cho giá vốn thấp xuống. {d}Một tháng sau, giá còn 42. {:hoai_nghi}{e}Mỗi cách lỗ bao nhiêu? {:nghiem_tuc}Dừng video và tính nhé.
+> bang cot=1fr,1.4fr,1.4fr dem=17 co=31 Bước | Cách một | Cách hai
+a | Đang có | 40 triệu, giá 50 | 40 triệu, giá 50
+b,c | Ở giá 48 | +Bớt 30 triệu vốn | -Mua thêm 60 triệu
+d | Một tháng sau | Giá 42 | Giá 42
+||
+> ghi e | Tính số lỗ | tinh
+e | ? | Cách một mất bao nhiêu?
+e | ? | Cách hai mất bao nhiêu?
+> nghi e | Lỗ của phần bán, cộng phần còn giữ
+
+@canh 2 | Gần ba triệu, và gần mười bốn triệu
+{a}Cách một: 30 triệu vốn, bán ở 48, lỗ 4 phần trăm, là 1,2 triệu. {b}Còn 10 triệu, lỗ 16 phần trăm, là 1,6 triệu. Tổng cộng 2,8 triệu. {c}Cách hai: 40 triệu đầu, lỗ 6,4 triệu. {d}60 triệu sau, lỗ 12,5 phần trăm, là 7,5 triệu. Tổng cộng 13,9 triệu. {:nghiem_tuc}{e}Cùng một cú sai, mà nặng gấp gần năm lần. {:than_thien}Giá vốn có thấp xuống thật, chỉ là số tiền mất, thì cao lên.
+> thanh nhan=330 cao=54 Số lỗ khi giá còn 42 | 16 | b | Triệu đồng
+b | Cách một: bớt ra | 2.8 | 1,2 cộng 1,6 = 2,8
+d | Cách hai: mua thêm | 13.9 | 6,4 cộng 7,5 = 13,9 | do
+> hang
+> cau a | Phần bán ở 48 | Chỉ lỗ 4% | den
+> cau c | Phần giữ từ 50 | Lỗ 16% | den
+> /hang
+> cau e co=36 | Cùng một cú sai | Nặng gấp gần năm lần | vang
+
+@canh 2 | Quy tắc ba phiên
+Một quy tắc nhỏ, để khỏi phải cãi nhau với mình. {a}Giá thủng đáy vùng, bạn cho nó ba phiên. {b}Ba phiên mà về lại trong vùng, thì theo dõi tiếp. {c}Ba phiên mà chưa về, thì bớt ít nhất một nửa. {:nghiem_tuc}{d}Thủng sâu, khối lượng lớn, thì khỏi cần đợi ba phiên. {:than_thien}Con số ba chỉ là ví dụ, bạn chọn số của mình. {e}Quan trọng là chọn trước, lúc còn tỉnh táo.
+> buoc
+a | gio | Thủng đáy vùng | Cho nó ba phiên
+b | dung | Về lại trong vùng | Theo dõi tiếp
+c | giam | Chưa về | Bớt ít nhất một nửa
+d | canh | Thủng sâu, khối lượng lớn | Khỏi cần đợi
+||
+> cau e co=34 | Chọn con số của mình | Chọn trước, lúc còn tỉnh táo | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Giá thủng đáy vùng, khối lượng nhỏ, mà năm phiên rồi chưa về lại. Nên đọc thế nào? {a}A, người mua chưa xuất hiện, hạ mức tin cậy. {b}B, khối lượng nhỏ là tốt, mua thêm. {c}C, chắc chắn mai sẽ bật. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Thủng đáy, khối lượng nhỏ, năm phiên chưa về lại. Đọc thế nào? | A
+a | A | Người mua chưa xuất hiện, hạ mức tin cậy
+b | B | Khối lượng nhỏ là tốt, mua thêm
+c | C | Chắc chắn mai sẽ bật
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Người bán ít, mà giá không lên nổi, nghĩa là người mua còn ít hơn. {b}Đáp án B mới nhìn một nửa. Khối lượng nhỏ chỉ tốt, khi giá quay về được. {c}Còn đáp án C, {:than_thien}quả bóng nằm dưới đáy hồ năm ngày rồi, thì mai cũng khó mà tự nổi.
+> dap Thủng đáy, khối lượng nhỏ, năm phiên chưa về lại. Đọc thế nào? | A | r
+a | A | Người mua chưa xuất hiện, hạ mức tin cậy | Người bán ít, người mua còn ít hơn
+b | B | Khối lượng nhỏ là tốt, mua thêm | Chỉ tốt khi giá quay về được
+c | C | Chắc chắn mai sẽ bật | Không có bằng chứng nào nói vậy
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về Spring thất bại. {a}Hiểu nhầm thứ nhất: Spring là điểm mua đẹp nhất, luôn đúng. {b}Nhiều cú thủng, không bao giờ quay về. {c}Hiểu nhầm thứ hai: mua thêm để giá vốn thấp xuống, là khôn ngoan. {d}Bằng chứng xấu đi, mà tiền đặt thêm, là đi ngược quy trình. {e}Hiểu nhầm thứ ba: bán rồi thì bỏ hẳn mã đó. {f}Có bằng chứng mới, thì viết lại từ đầu.
+> nham
+a | b | Spring là điểm mua luôn đúng | Nhiều cú thủng không quay về
+c | d | Mua thêm cho giá vốn thấp là khôn | Đi ngược quy trình
+e | f | Bán rồi thì bỏ hẳn mã đó | Có bằng chứng mới, viết lại từ đầu
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi tìm bóng nổi, và bóng chìm. {a}Mở trang Phương pháp Wyckoff, {b}chọn bộ lọc Pha C, {c}mở vài mã, tìm phiên thủng đáy vùng. {d}Đếm số phiên, từ lúc thủng, tới lúc quay về. {e}Mã nào chưa về, thì đọc tab Mức giá, xem đã qua Mức vô hiệu chưa. {:nghiem_tuc}{f}Qua rồi, thì đừng thương lượng với nó.
+> app
+a | Phương pháp Wyckoff
+b | Bộ lọc Pha C
+c | Phiên thủng đáy vùng
+> hang
+> ghi d | Với mỗi mã | tim | den
+d | 1 | Mấy phiên thì quay về?
+e | 2 | Đã qua Mức vô hiệu chưa?
+> cau f | Đã qua Mức vô hiệu | Đừng thương lượng với nó | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ quả bóng dưới nước. {a}Thứ nhất, thứ làm nên Spring là cú quay về, không phải cú thủng. {b}Thứ hai, thất bại có kiểu ồn, và kiểu lặng, kiểu lặng khó nhận hơn. {c}Thứ ba, sai thì bớt, đừng thêm, rồi chờ một chiến dịch khác.
+> cot
+a | tang | Cú quay về | Mới làm nên Spring
+b | gio | Hai kiểu thất bại | Kiểu lặng khó nhận hơn
+c | lap | Sai thì bớt, đừng thêm | Rồi chờ chiến dịch khác
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn sưu tầm những cú thủng. {a}Tìm bốn lần, giá thủng đáy một vùng đi ngang. {b}Ghi: mấy phiên thì quay về, hay không về? {c}Ghi: khối lượng lúc thủng lớn hay nhỏ? {d}Viết quy tắc số phiên, của riêng bạn. {e}Bộ lọc Pha C có trên app. Bài sau, hai chị em sinh đôi, giống nhau như đúc: {f}một người là tích lũy, một người là phân phối? {:vui}Hẹn gặp bạn ở bài 5.35.
+> viec Sưu tầm những cú thủng
+a | Tìm bốn lần | Thủng đáy một vùng đi ngang
+b | Quay về | Sau mấy phiên, hay không về?
+c | Khối lượng lúc thủng | Lớn, hay nhỏ?
+d | Viết quy tắc | Số phiên của riêng bạn
+||
+> ghi e | Trên app Paper2Pro | nuoc | den
+e | → | Phương pháp Wyckoff, bộ lọc Pha C
+> ghi f | Bài sau · 5.35 | sach
+f | ? | Hai vùng giống hệt, vì sao khác nhau?
+> luuy f
