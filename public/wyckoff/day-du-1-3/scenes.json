@@ -1,0 +1,97 @@
+{
+ "course": "wyckoff",
+ "lesson": "1-3",
+ "title": "Giá, khối lượng và thời gian là bằng chứng",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Cùng một phiên, hai câu chuyện",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Đổi câu hỏi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Giá: kết quả của cung và cầu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Đọc vị trí đóng cửa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Khối lượng: mức độ tham gia",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Khối lượng không nói ai thắng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Thời gian: bằng chứng hay bị quên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Làm mẫu: ba lần kiểm tra đáy",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Ghép ba bằng chứng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene12",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "Mở tiếp hai biểu đồ đầu bài",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Bối cảnh quyết định cách đọc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}

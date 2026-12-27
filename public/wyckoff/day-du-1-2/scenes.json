@@ -1,0 +1,97 @@
+{
+ "course": "wyckoff",
+ "lesson": "1-2",
+ "title": "Vì sao nhận diện mô hình là chưa đủ",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Hai đáy rất đẹp, rồi thất bại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Những câu hỏi quen thuộc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Lối đi ba bước",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bốn cách một mô hình thất bại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Vì sao mô hình không đảm bảo",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Kết luận hay giả thuyết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Năm câu hỏi của nhà quản lý danh mục",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Làm mẫu: một cú vượt kháng cự",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Trả lời năm câu hỏi trên biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene12",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "Diễn biến tiếp theo",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Hai người, cùng một biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}

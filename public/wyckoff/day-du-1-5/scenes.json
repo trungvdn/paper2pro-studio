@@ -1,0 +1,102 @@
+{
+ "course": "wyckoff",
+ "lesson": "1-5",
+ "title": "Tư duy theo bằng chứng và xác suất",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Một phiên giảm, bốn lời giải thích",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Nhận định chỉ là giả thuyết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Ba câu hỏi theo thứ tự",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bước một: chỉ ghi dữ kiện",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Bước hai: vì sao có thể xảy ra",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Bước ba: chọn hành động",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Vì sao phải nghĩ bằng xác suất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ba kịch bản, ba xác suất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene10",
+   "title": "Làm mẫu: có dữ liệu mới",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene11",
+   "title": "Đáp án và ba hướng cập nhật",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Ba cấp độ đặt câu hỏi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "Tìm bằng chứng bác bỏ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene15",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene19",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}

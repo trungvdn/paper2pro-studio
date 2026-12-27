@@ -1,0 +1,102 @@
+{
+ "course": "wyckoff",
+ "lesson": "1-1",
+ "title": "Mục đích của khóa học",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Gọi đúng tên, rồi sao nữa?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Những cái tên bạn sẽ gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Ba việc cần, nhưng chưa đủ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Gọi tên khác với quyết định",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Mục tiêu của khóa học",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Năm bước đầu: để hiểu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Ba bước sau: để hành động",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Làm mẫu: tách điều nhìn thấy và điều suy ra",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đáp án và hai kịch bản",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Viết thành một quyết định",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Một quá khứ, hai tương lai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Hai người, hai cách phản ứng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Quy trình này trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene19",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}

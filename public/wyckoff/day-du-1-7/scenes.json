@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "1-7",
+ "title": "Phạm vi và lộ trình khóa học",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Lời hứa quá đẹp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Năm điều khóa học không làm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Vì sao không học thuộc máy móc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bốn thứ khóa học xây dựng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Quy trình tốt trông như thế nào",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Thử phân loại bốn câu",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene8",
+   "title": "Đáp án phân loại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Lộ trình chín chương",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene10",
+   "title": "Chương 2 đến 4: nền tảng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Chương 5 và 6: đọc cấu trúc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Chương 7 đến 9: ghép lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "Vì sao nên học theo thứ tự",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ôn lại chương 1",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Cách học để nhớ lâu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và chương sau",
+   "padAfter": 2.0
+  }
+ ]
+}
