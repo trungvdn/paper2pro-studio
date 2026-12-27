@@ -59,6 +59,19 @@ import { Bai41, Bai42, Bai43, Bai44 } from "./compositions/nhap-mon/Chuong4";
 import { Bai51, Bai52, Bai53 } from "./compositions/nhap-mon/Chuong5";
 import { Bai11 as CoBan11, Bai12 as CoBan12, Bai13 as CoBan13, Bai14 as CoBan14 } from "./compositions/co-ban/Chuong1";
 import { Bai11 as Wyckoff11, Bai12 as Wyckoff12, Bai13 as Wyckoff13, Bai14 as Wyckoff14, Bai15 as Wyckoff15, Bai16 as Wyckoff16, Bai17 as Wyckoff17 } from "./compositions/wyckoff/Chuong1";
+import { DayDu11 as WyckoffDayDu11 } from "./compositions/wyckoff/DayDu11";
+import { DayDu12 as WyckoffDayDu12 } from "./compositions/wyckoff/DayDu12";
+import { DayDu13 as WyckoffDayDu13 } from "./compositions/wyckoff/DayDu13";
+import { DayDu14 as WyckoffDayDu14 } from "./compositions/wyckoff/DayDu14";
+import { DayDu15 as WyckoffDayDu15 } from "./compositions/wyckoff/DayDu15";
+import { DayDu16 as WyckoffDayDu16 } from "./compositions/wyckoff/DayDu16";
+import { DayDu17 as WyckoffDayDu17 } from "./compositions/wyckoff/DayDu17";
+import { baiKichBan } from "./compositions/wyckoff/BaiKichBan";
+import { BAI_CHUONG_2 } from "./compositions/wyckoff/baiChuong2";
+import { BAI_CHUONG_3 } from "./compositions/wyckoff/baiChuong3";
+import { BAI_CHUONG_4 } from "./compositions/wyckoff/baiChuong4";
+import { BAI_CHUONG_5 } from "./compositions/wyckoff/baiChuong5";
+import { BAI_CHUONG_6 } from "./compositions/wyckoff/baiChuong6";
 import { LESSON_VIDEO, LessonProps, calculateLessonMetadata } from "./lib/lesson";
 import { MauBanPhanTich } from "./compositions/co-ban/MauBanPhanTich";
 import { Bai21 as CoBanDayDu21 } from "./compositions/co-ban/Chuong2";
@@ -106,6 +119,12 @@ const WYCKOFF: [string, React.FC<LessonProps>][] = [
 const NHAP_MON_DOC = NHAP_MON.filter(([lesson]) => ["4-1"].includes(lesson));
 
 // ID composition của Remotion chỉ nhận chữ, số và dấu "-", nên dùng Tap1-CoPhieuLaGi.
+const WYCKOFF_C2 = BAI_CHUONG_2.map((b) => ({ ma: b.ma.replace(".", "-"), C: baiKichBan(b) }));
+const WYCKOFF_C3 = BAI_CHUONG_3.map((b) => ({ ma: b.ma.replace(".", "-"), C: baiKichBan(b) }));
+const WYCKOFF_C4 = BAI_CHUONG_4.map((b) => ({ ma: b.ma.replace(".", "-"), C: baiKichBan(b) }));
+const WYCKOFF_C5 = BAI_CHUONG_5.map((b) => ({ ma: b.ma.replace(".", "-"), C: baiKichBan(b) }));
+const WYCKOFF_C6 = BAI_CHUONG_6.map((b) => ({ ma: b.ma.replace(".", "-"), C: baiKichBan(b) }));
+
 export const RemotionRoot: React.FC = () => (
   <>
   <Folder name="Thuong-hieu">
@@ -399,6 +418,146 @@ export const RemotionRoot: React.FC = () => (
         fps={LESSON_VIDEO.fps}
         durationInFrames={60 * LESSON_VIDEO.fps}
         defaultProps={{ lessonDir: `wyckoff/${lesson}`, spec: null, scenes: null }}
+        calculateMetadata={calculateLessonMetadata}
+      />
+    ))}
+  </Folder>
+  <Folder name="Khoa-hoc-Wyckoff-day-du">
+    {/* Bản giảng đầy đủ phong cách "Bàn phân tích" (docs/khoa-wyckoff.md); thư mục public/wyckoff/day-du-<mã> */}
+    <Composition
+      id="Wyckoff-day-du-1-1"
+      component={WyckoffDayDu11}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "wyckoff/day-du-1-1", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="Wyckoff-day-du-1-2"
+      component={WyckoffDayDu12}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "wyckoff/day-du-1-2", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="Wyckoff-day-du-1-3"
+      component={WyckoffDayDu13}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "wyckoff/day-du-1-3", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="Wyckoff-day-du-1-4"
+      component={WyckoffDayDu14}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "wyckoff/day-du-1-4", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="Wyckoff-day-du-1-5"
+      component={WyckoffDayDu15}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "wyckoff/day-du-1-5", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="Wyckoff-day-du-1-6"
+      component={WyckoffDayDu16}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "wyckoff/day-du-1-6", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    <Composition
+      id="Wyckoff-day-du-1-7"
+      component={WyckoffDayDu17}
+      width={LESSON_VIDEO.width}
+      height={LESSON_VIDEO.height}
+      fps={LESSON_VIDEO.fps}
+      durationInFrames={60 * LESSON_VIDEO.fps}
+      defaultProps={{ lessonDir: "wyckoff/day-du-1-7", spec: null, scenes: null }}
+      calculateMetadata={calculateLessonMetadata}
+    />
+    {/* Chương 2 dựng từ file kịch bản scripts/wyckoff/day-du/chuong2/ */}
+    {WYCKOFF_C2.map(({ ma, C }) => (
+      <Composition
+        key={ma}
+        id={`Wyckoff-day-du-${ma}`}
+        component={C}
+        width={LESSON_VIDEO.width}
+        height={LESSON_VIDEO.height}
+        fps={LESSON_VIDEO.fps}
+        durationInFrames={60 * LESSON_VIDEO.fps}
+        defaultProps={{ lessonDir: `wyckoff/day-du-${ma}`, spec: null, scenes: null }}
+        calculateMetadata={calculateLessonMetadata}
+      />
+    ))}
+    {/* Chương 3 dựng từ file kịch bản scripts/wyckoff/day-du/chuong3/ */}
+    {WYCKOFF_C3.map(({ ma, C }) => (
+      <Composition
+        key={ma}
+        id={`Wyckoff-day-du-${ma}`}
+        component={C}
+        width={LESSON_VIDEO.width}
+        height={LESSON_VIDEO.height}
+        fps={LESSON_VIDEO.fps}
+        durationInFrames={60 * LESSON_VIDEO.fps}
+        defaultProps={{ lessonDir: `wyckoff/day-du-${ma}`, spec: null, scenes: null }}
+        calculateMetadata={calculateLessonMetadata}
+      />
+    ))}
+    {WYCKOFF_C4.map(({ ma, C }) => (
+      <Composition
+        key={ma}
+        id={`Wyckoff-day-du-${ma}`}
+        component={C}
+        width={LESSON_VIDEO.width}
+        height={LESSON_VIDEO.height}
+        fps={LESSON_VIDEO.fps}
+        durationInFrames={60 * LESSON_VIDEO.fps}
+        defaultProps={{ lessonDir: `wyckoff/day-du-${ma}`, spec: null, scenes: null }}
+        calculateMetadata={calculateLessonMetadata}
+      />
+    ))}
+    {WYCKOFF_C5.map(({ ma, C }) => (
+      <Composition
+        key={ma}
+        id={`Wyckoff-day-du-${ma}`}
+        component={C}
+        width={LESSON_VIDEO.width}
+        height={LESSON_VIDEO.height}
+        fps={LESSON_VIDEO.fps}
+        durationInFrames={60 * LESSON_VIDEO.fps}
+        defaultProps={{ lessonDir: `wyckoff/day-du-${ma}`, spec: null, scenes: null }}
+        calculateMetadata={calculateLessonMetadata}
+      />
+    ))}
+    {WYCKOFF_C6.map(({ ma, C }) => (
+      <Composition
+        key={ma}
+        id={`Wyckoff-day-du-${ma}`}
+        component={C}
+        width={LESSON_VIDEO.width}
+        height={LESSON_VIDEO.height}
+        fps={LESSON_VIDEO.fps}
+        durationInFrames={60 * LESSON_VIDEO.fps}
+        defaultProps={{ lessonDir: `wyckoff/day-du-${ma}`, spec: null, scenes: null }}
         calculateMetadata={calculateLessonMetadata}
       />
     ))}

@@ -15,6 +15,7 @@ trong `docs/` và kịch bản trong `episodes/<series>/`; không có nhân vậ
 | Seri TikTok kiến thức (Sổ tay giấy) | `docs/tiktok-series.md` |
 | Gói marketing tuần | `docs/marketing.md` |
 | Video khóa Phân tích cơ bản doanh nghiệp (bản giảng đầy đủ) | `docs/khoa-co-ban.md` |
+| Video khóa Phương pháp Wyckoff (bản giảng đầy đủ) | `docs/khoa-wyckoff.md`, `episodes/wyckoff/` |
 
 ## Nguyên tắc
 
