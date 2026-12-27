@@ -1,0 +1,179 @@
+@bai 4.14 | Chu kỳ lồng nhau
+
+@canh 0 | Con búp bê trong con búp bê
+Bạn có biết loại búp bê gỗ của Nga không? {a}Mở con lớn ra, {:bat_ngo}bên trong có một con nhỏ hơn. {b}Mở tiếp, lại một con nhỏ nữa. {c}Con nào cũng có đủ mắt, mũi, váy hoa, giống hệt con lớn. {:hoai_nghi}Nếu tôi hỏi: con búp bê này cao bao nhiêu? {:nghiem_tuc}Bạn sẽ hỏi lại ngay: {d}con nào? {:than_thien}{e}Hôm nay ta học cách hỏi lại đúng câu đó, mỗi khi có người nói về chu kỳ.
+> cot cao=260 so=khong
+a | lop | Con lớn | Mở ra, bên trong có con nhỏ hơn
+b | lop | Con vừa | Mở tiếp, lại một con nhỏ nữa | den
+c | lop | Con nhỏ | Vẫn đủ mắt, mũi, váy hoa | vang
+> hang
+> cau d co=38 | Cao bao nhiêu? | Con nào?
+> cau e | Hôm nay | Ta học cách hỏi lại đúng câu đó, mỗi khi có người nói về chu kỳ | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Bài này giải một câu đố hay gặp: vì sao hai người giỏi nhìn cùng cổ phiếu, mà nói ngược nhau. {a}Bạn sẽ thấy một xu hướng tăng gần hai năm, bên trong có đủ bốn giai đoạn nhỏ. {b}Bạn sẽ hiểu vì sao quỹ dài hạn và quỹ ngắn hạn cùng đúng. {c}Và bạn có một câu hỏi để hết tranh cãi. {:than_thien}Đây là {d}bài thứ hai của phần bốn.
+> cot cao=310
+a | soi | Chu kỳ trong chu kỳ | Nhìn bằng mắt trên biểu đồ
+b | bank | Hai quỹ, cùng đúng | Dài hạn, và ngắn hạn | den
+c | hoi | Một câu hỏi | Để hết tranh cãi
+> dai d
+
+@canh 1 | Con búp bê lớn
+Đây là một cổ phiếu mô phỏng, mỗi nến một tuần. {a}Gần hai năm, giá đi từ khoảng 20 lên trên 60. {b}Nhìn từ xa, đó là một giai đoạn tăng giá dài và khỏe. {:nghiem_tuc}Nhưng nó không đi thẳng. {c}Có một lần lùi ở đây, {d}một lần nữa ở đây, {e}và lần thứ ba ở đây. {:hoai_nghi}Mỗi lần lùi ấy, người đang ngồi trong cuộc thấy gì? Ta mở con búp bê ra xem.
+> nen daiHan hien=1 den=d4
+a | chay | d4 | 3
+c | nhan | c1 | 20.5 | lùi lần một | den | 30
+d | nhan | c2 | 30 | lùi lần hai | do | 60
+e | nhan | c3 | 43.5 | lùi lần ba | den | 60
+||
+> ghi a | Mỗi nến là một tuần | lich | den
+a | • | Từ khoảng 20 lên trên 60
+b | • | Nhìn từ xa: tăng giá, dài và khỏe
+> cau c | Nhưng không đi thẳng | Có ba lần lùi | vang
+
+@canh 1 | Mở con búp bê ra
+Phóng to lần lùi thứ hai, giờ mỗi nến là một ngày. {a}Giá đi ngang ở vùng cao, 40 đến 43,5: phân phối nhỏ. {b}Rơi về 36: giảm giá nhỏ. {c}Đi ngang 35 đến 37,6, khối lượng nhỏ dần: tích lũy nhỏ. {d}Rồi lên 44: tăng giá nhỏ. {:bat_ngo}{e}Đủ cả bốn giai đoạn, chỉ trong khoảng bốn tháng rưỡi. {:nghiem_tuc}Mà trên biểu đồ tuần, nó chỉ là một chỗ lõm.
+> nen ngayNho hien=d2
+a | chay | pp | 1.2
+b | chay | c2 | 0.8
+c | chay | tl | 1.2
+d | chay | lai | 0.9
+a | nhan | d2+14 | 38.6 | phân phối nhỏ | do | 0
+b | nhan | pp+8 | 41.6 | giảm nhỏ | do | 60
+c | nhan | c2+16 | 39.2 | tích lũy nhỏ | xanh
+c | nhan | tl-7 | vol | nhỏ dần | den | 0 | -14
+d | nhan | lai-9 | 43.6 | tăng nhỏ | xanh | -40
+||
+> ghi a | Mỗi nến là một ngày | lich | den
+a | 1 | Ngang 40 đến 43,5
+b | 2 | Rơi về 36
+c | 3 | Ngang 35 đến 37,6
+d | 4 | Lên lại 44
+> cau e | Đủ bốn giai đoạn | Khoảng bốn tháng rưỡi, trên biểu đồ tuần chỉ là một chỗ lõm | vang
+
+@canh 1 | Sóng nhỏ trên con nước lớn
+Bạn nhớ con nước ở bến sông bài 4.1 chứ? {a}Thủy triều lên trong sáu tiếng. {b}Nhưng trong sáu tiếng ấy, vẫn có sóng, mỗi con sóng vẫn dâng lên rồi hạ xuống. {:hoai_nghi}Đứng ở mép nước, thấy sóng rút, {c}bạn có nói là thủy triều đang xuống không? {:nghiem_tuc}Không vội. {d}Chu kỳ nhỏ nằm trong chu kỳ lớn cũng vậy. {:than_thien}Con sóng rút là thật. Thủy triều đang lên, cũng là thật.
+> hang
+> ghi a | Thủy triều | nuoc
+a | • | Lên trong sáu tiếng
+> ghi b | Những con sóng | nhip | den
+b | • | Dâng lên rồi hạ xuống, vài giây một lần
+> /hang
+> cau c co=34 | Thấy sóng rút | Có vội nói là thủy triều đang xuống không? | den
+> cau d co=34 | Chu kỳ nhỏ nằm trong chu kỳ lớn | Con sóng rút là thật. Thủy triều đang lên, cũng là thật. | vang
+
+@canh 1 | Hai quỹ, hai nhịp thở
+Quay lại lần lùi thứ hai, và tưởng tượng có hai quỹ trong đó. {a}Quỹ dài hạn mua từ vùng 20, định giữ ba năm. Ở 42, họ vẫn đang ở giai đoạn tăng giá. {b}Quỹ ngắn hạn mua ở 28, định giữ vài tháng. Ở 42, họ bán ra. {:nghiem_tuc}{c}Một bên giữ, một bên phân phối, {:bat_ngo}cùng một ngày, cùng một giá. {:than_thien}{d}Và cả hai đều đang làm đúng kế hoạch của mình.
+> bang cot=300,1fr,1fr dem=22 co=30 Ở giá 42 | Quỹ dài hạn | Quỹ ngắn hạn
+a,b | Giá mua | Vùng 20 | Vùng 28
+a,b | Dự định | Giữ ba năm | Giữ vài tháng
+a,b | Đang ở bước | +Tăng giá, vẫn giữ | -Phân phối, bán ra
+> hang
+> cau c | Cùng một ngày, cùng một giá | Một bên giữ, một bên bán | den
+> cau d | Cả hai | Đều đang làm đúng kế hoạch của mình | vang
+> /hang
+
+@canh 1 | Không có gì mâu thuẫn
+Nhờ vậy, ta giải thích được một cảnh rất quen. {a}Xu hướng dài hạn vẫn khỏe. {b}Mà giá vẫn rơi mạnh trong vài tuần. {:nghiem_tuc}Đó không phải là mâu thuẫn, {c}đó là hai chu kỳ, ở hai cấp độ. {:lo_lang}Rắc rối chỉ bắt đầu khi ta trộn chúng vào nhau. {d}Mua với lý do ba năm, rồi bán vì một cú rơi ba tuần. {e}Hoặc mua để lướt ba tuần, rồi giữ ba năm, vì đang lỗ.
+> hang
+> cau a | Dài hạn | Xu hướng vẫn khỏe
+> cau b | Vài tuần | Giá rơi mạnh | do
+> /hang
+> cau c co=34 | Không mâu thuẫn | Đó là hai chu kỳ, ở hai cấp độ | vang
+> ghi d | Rắc rối bắt đầu khi trộn lẫn | canh | do
+d | ✕ | Mua với lý do ba năm, bán vì cú rơi ba tuần
+e | ✕ | Mua để lướt ba tuần, giữ ba năm vì đang lỗ
+
+@canh 1 | Câu hỏi phải có trước mọi câu trả lời
+Từ hôm nay, trước khi nói cổ phiếu đang ở giai đoạn nào, {:nghiem_tuc}hãy trả lời câu này trước: {a}chu kỳ mà mình đang nói tới, thuộc khung thời gian nào? {b}Thiếu câu đó, câu đang phân phối chưa có nghĩa. {c}Có câu đó, nó thành: trên khung ngày, đang có vẻ phân phối. {:than_thien}Dài hơn có mấy chữ. {d}Nhưng nhờ mấy chữ đó, bạn không cãi nhau với ai, và không cãi nhau với chính mình.
+> cau a co=38 | Câu hỏi phải có trước | Chu kỳ mình đang nói tới, thuộc khung thời gian nào? | vang
+> bang cot=1fr,1.3fr dem=26 co=32 Câu nói thiếu | Câu nói đủ
+b,c | -Đang phân phối | +Trên khung ngày, đang có vẻ phân phối
+> cau d | Dài hơn mấy chữ | Không cãi nhau với ai, và không cãi nhau với chính mình | den
+
+@canh 2 | Hai người cãi nhau
+Bạn vào một nhóm chat, thấy hai người tranh cãi về đúng cổ phiếu này, lúc giá đang ở khoảng 40. {a}Người thứ nhất: đang phân phối, bán đi. {b}Người thứ hai: đang tăng giá, giữ chặt. {:hoai_nghi}{c}Ai đúng? Bạn sẽ hỏi mỗi người câu gì, để biết họ có thật sự cãi nhau không? {:nghiem_tuc}Dừng lại, viết ra hai câu hỏi của bạn.
+> nen ngayNho hien=pp den=pp+4
+a | vung | 40 | 43.5
+a | nhan | pp-2 | 38.9 | giá đang ở khoảng 40 | vang | -70
+||
+> cau a | Người thứ nhất | Đang phân phối, bán đi | do
+> cau b | Người thứ hai | Đang tăng giá, giữ chặt
+> nghi c | Ai đúng? Hỏi mỗi người câu gì?
+
+@canh 2 | Có thể cả hai cùng đúng
+Hai câu nên hỏi. {a}Một: bạn đang nhìn khung nào? {b}Hai: bạn định giữ bao lâu? {:nghiem_tuc}Người thứ nhất trả lời: {c}khung ngày, giữ một tháng. Người thứ hai: {d}khung tuần, giữ hai năm. {:bat_ngo}Vậy là họ không hề cãi nhau. {:than_thien}{e}Họ đang tả hai con búp bê khác nhau. Và lời khuyên của người này, có thể rất hại cho người kia.
+> bang cot=190,1fr,1fr dem=24 co=30 Trả lời | Người thứ nhất | Người thứ hai
+c,d | Khung nhìn | Khung ngày | Khung tuần
+c,d | Định giữ | Một tháng | Hai năm
+c,d | Kết luận | -Phân phối, bán | +Tăng giá, giữ
+||
+> cau a | Câu hỏi một | Bạn đang nhìn khung nào? | den
+> cau b | Câu hỏi hai | Bạn định giữ bao lâu? | den
+> cau e | Hai con búp bê khác nhau | Lời khuyên của người này, có thể rất hại cho người kia | vang
+
+@canh 2 | Chỗ lõm ấy sâu bao nhiêu
+Ta đo thử chỗ lõm đó. {a}Từ khoảng 43 về khoảng 35, là giảm khoảng 19 phần trăm. {b}Với người giữ một tháng, đó là một cú rơi rất đau. {c}Với người mua ở 20, giá 35 vẫn lãi 75 phần trăm. {:nghiem_tuc}{d}Cùng một chỗ lõm, một bên đáng để thoát ra, một bên đáng để ngồi yên. {:than_thien}Vì vậy, mức vô hiệu cũng phải lấy từ khung thời gian của bạn, {e}không lấy từ khung của người khác.
+> thanh nhan=460 cao=52 Cùng một chỗ lõm, từ 43 về 35 | 80 | a | Phần trăm, làm tròn
+b | Người mua ở 43, giữ một tháng | 19 | lỗ 19% | do
+c | Người mua ở 20, giữ hai năm | 75 | vẫn lãi 75%
+> hang
+> cau d | Cùng một chỗ lõm | Một bên đáng để thoát ra, một bên đáng để ngồi yên | den
+> cau e | Mức vô hiệu | Lấy từ khung thời gian của bạn, không lấy từ khung của người khác | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Khung tuần đang tăng giá, khung ngày có vẻ phân phối. Điều này nghĩa là gì? {a}A, một trong hai khung chắc chắn sai. {b}B, hai chu kỳ ở hai cấp độ đang cùng tồn tại. {c}C, phương pháp Wyckoff không dùng được cho cổ phiếu này. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Khung tuần tăng giá, khung ngày có vẻ phân phối. Nghĩa là gì? | B
+a | A | Một trong hai khung chắc chắn sai
+b | B | Hai chu kỳ ở hai cấp độ cùng tồn tại
+c | C | Wyckoff không dùng được cho cổ phiếu này
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Con sóng đang rút, trong khi thủy triều đang lên. {a}Đáp án A bắt hai con búp bê phải cao bằng nhau. {c}Đáp án C thì oan cho phương pháp, vì chính nó giúp ta nhìn ra hai cấp độ. {:nghiem_tuc}Cũng nên nhớ, {:than_thien}đôi khi con sóng rút là khởi đầu của thủy triều xuống, nên ta vẫn phải theo dõi.
+> dap Khung tuần tăng giá, khung ngày có vẻ phân phối. Nghĩa là gì? | B | r
+a | A | Một trong hai khung chắc chắn sai | Bắt hai con búp bê phải cao bằng nhau
+b | B | Hai chu kỳ ở hai cấp độ cùng tồn tại | Sóng rút, trong khi thủy triều lên
+c | C | Wyckoff không dùng được cho cổ phiếu này | Chính nó giúp ta nhìn ra hai cấp độ
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về chu kỳ lồng nhau. {a}Hiểu nhầm thứ nhất: khung lớn luôn thắng, cứ yên tâm giữ. {b}Mọi thay đổi của khung lớn đều bắt đầu từ khung nhỏ. {c}Hiểu nhầm thứ hai: càng xem nhiều khung càng tốt. {d}Hai, ba khung là đủ, nhiều hơn dễ rối. {e}Hiểu nhầm thứ ba: đổi sang khung khác khi đang lỗ. {f}Khung thời gian chọn lúc mua, không chọn lại lúc lỗ.
+> nham
+a | b | Khung lớn luôn thắng, cứ yên tâm giữ | Thay đổi lớn đều bắt đầu từ khung nhỏ
+c | d | Càng xem nhiều khung càng tốt | Hai, ba khung là đủ
+e | f | Đang lỗ thì đổi sang khung dài hơn | Khung chọn lúc mua, không chọn lại lúc lỗ
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn mở con búp bê chỉ bằng một nút bấm. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã. {c}Bấm nút khung tuần, ghi giai đoạn ở tab Tiến trình. {d}Bấm nút khung ngày, ghi lại lần nữa. {:hoai_nghi}{e}Hai dòng giống nhau, hay khác nhau? {:nghiem_tuc}Nếu khác, đừng vội chọn bên nào đúng, {:than_thien}hãy viết: mình đang ở khung nào.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+> hang
+> ghi c | Bấm 1W | lich | den
+c | • | Khung tuần: đang ở giai đoạn nào?
+> ghi d | Bấm 1D | lich
+d | • | Khung ngày: đang ở giai đoạn nào?
+> /hang
+> cau e | Giống nhau, hay khác nhau? | Nếu khác, hãy viết: mình đang ở khung nào | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ con búp bê gỗ. {a}Thứ nhất, chu kỳ nhỏ nằm trong chu kỳ lớn, mỗi chu kỳ nhỏ vẫn có thể đủ bốn giai đoạn. {b}Thứ hai, hai người nói ngược nhau có thể cùng đúng, vì họ ở hai khung khác nhau. {c}Thứ ba, trước khi nói giai đoạn nào, hãy nói khung nào.
+> cot
+a | lop | Chu kỳ trong chu kỳ | Nhỏ vẫn có thể đủ bốn giai đoạn
+b | nhom | Có thể cùng đúng | Vì ở hai khung khác nhau
+c | gio | Nói khung trước | Rồi mới nói giai đoạn
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn mở búp bê của một cổ phiếu. {a}Chọn một mã đã tăng từ một năm trở lên. {b}Trên khung tuần, tìm một chỗ lõm. {c}Chuyển sang khung ngày, tìm bốn giai đoạn nhỏ trong đó. {d}Ghi thêm khung thời gian của chính bạn với mã này. {e}Trên app, dùng hai nút, khung tuần và khung ngày. Bài sau, {f}ta xem mỗi khung trả lời câu hỏi gì. {:vui}Hẹn gặp bạn ở bài 4.15.
+> viec Mở búp bê của một cổ phiếu
+a | Chọn một mã | Đã tăng từ một năm trở lên
+b | Khung tuần | Tìm một chỗ lõm
+c | Khung ngày | Tìm bốn giai đoạn nhỏ
+d | Khung của bạn | Định giữ bao lâu?
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, nút 1W và 1D
+> ghi f | Bài sau · 4.15 | sach
+f | ? | Mỗi khung trả lời câu hỏi gì?
+> luuy f

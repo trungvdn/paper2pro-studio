@@ -1,0 +1,322 @@
+[
+ {
+  "text": "Khép",
+  "startMs": 0,
+  "endMs": 256
+ },
+ {
+  "text": "lại",
+  "startMs": 256,
+  "endMs": 512
+ },
+ {
+  "text": "phần",
+  "startMs": 512,
+  "endMs": 767
+ },
+ {
+  "text": "ba",
+  "startMs": 767,
+  "endMs": 1023
+ },
+ {
+  "text": "bằng",
+  "startMs": 1023,
+  "endMs": 1279
+ },
+ {
+  "text": "ba",
+  "startMs": 1279,
+  "endMs": 1535
+ },
+ {
+  "text": "điều.",
+  "startMs": 1535,
+  "endMs": 1791
+ },
+ {
+  "text": "Thứ",
+  "startMs": 2644,
+  "endMs": 2781
+ },
+ {
+  "text": "nhất,",
+  "startMs": 2781,
+  "endMs": 2918
+ },
+ {
+  "text": "hai",
+  "startMs": 3392,
+  "endMs": 3640
+ },
+ {
+  "text": "bên",
+  "startMs": 3640,
+  "endMs": 3887
+ },
+ {
+  "text": "ngược",
+  "startMs": 3887,
+  "endMs": 4134
+ },
+ {
+  "text": "nhau",
+  "startMs": 4134,
+  "endMs": 4382
+ },
+ {
+  "text": "vì",
+  "startMs": 4382,
+  "endMs": 4629
+ },
+ {
+  "text": "khác",
+  "startMs": 4629,
+  "endMs": 4876
+ },
+ {
+  "text": "thời",
+  "startMs": 4876,
+  "endMs": 5123
+ },
+ {
+  "text": "gian,",
+  "startMs": 5123,
+  "endMs": 5371
+ },
+ {
+  "text": "mục",
+  "startMs": 5576,
+  "endMs": 5820
+ },
+ {
+  "text": "tiêu,",
+  "startMs": 5820,
+  "endMs": 6065
+ },
+ {
+  "text": "thông",
+  "startMs": 6349,
+  "endMs": 6557
+ },
+ {
+  "text": "tin",
+  "startMs": 6557,
+  "endMs": 6766
+ },
+ {
+  "text": "và",
+  "startMs": 6766,
+  "endMs": 6974
+ },
+ {
+  "text": "kỷ",
+  "startMs": 6974,
+  "endMs": 7182
+ },
+ {
+  "text": "luật,",
+  "startMs": 7182,
+  "endMs": 7390
+ },
+ {
+  "text": "không",
+  "startMs": 7814,
+  "endMs": 7980
+ },
+ {
+  "text": "cần",
+  "startMs": 7980,
+  "endMs": 8145
+ },
+ {
+  "text": "âm",
+  "startMs": 8145,
+  "endMs": 8311
+ },
+ {
+  "text": "mưu",
+  "startMs": 8311,
+  "endMs": 8477
+ },
+ {
+  "text": "nào.",
+  "startMs": 8477,
+  "endMs": 8643
+ },
+ {
+  "text": "Thứ",
+  "startMs": 9697,
+  "endMs": 9895
+ },
+ {
+  "text": "hai,",
+  "startMs": 9895,
+  "endMs": 10093
+ },
+ {
+  "text": "khác",
+  "startMs": 10600,
+  "endMs": 10759
+ },
+ {
+  "text": "biệt",
+  "startMs": 10759,
+  "endMs": 10918
+ },
+ {
+  "text": "lớn",
+  "startMs": 10918,
+  "endMs": 11077
+ },
+ {
+  "text": "nhất",
+  "startMs": 11077,
+  "endMs": 11236
+ },
+ {
+  "text": "là",
+  "startMs": 11576,
+  "endMs": 11769
+ },
+ {
+  "text": "quy",
+  "startMs": 11769,
+  "endMs": 11961
+ },
+ {
+  "text": "trình:",
+  "startMs": 11961,
+  "endMs": 12154
+ },
+ {
+  "text": "tiền",
+  "startMs": 12737,
+  "endMs": 12952
+ },
+ {
+  "text": "đi",
+  "startMs": 12952,
+  "endMs": 13167
+ },
+ {
+  "text": "ra",
+  "startMs": 13167,
+  "endMs": 13382
+ },
+ {
+  "text": "sau",
+  "startMs": 13382,
+  "endMs": 13597
+ },
+ {
+  "text": "bằng",
+  "startMs": 13597,
+  "endMs": 13812
+ },
+ {
+  "text": "chứng,",
+  "startMs": 13812,
+  "endMs": 14027
+ },
+ {
+  "text": "hay",
+  "startMs": 14254,
+  "endMs": 14430
+ },
+ {
+  "text": "sau",
+  "startMs": 14430,
+  "endMs": 14606
+ },
+ {
+  "text": "cảm",
+  "startMs": 14606,
+  "endMs": 14782
+ },
+ {
+  "text": "xúc.",
+  "startMs": 14782,
+  "endMs": 14958
+ },
+ {
+  "text": "Thứ",
+  "startMs": 15992,
+  "endMs": 16187
+ },
+ {
+  "text": "ba,",
+  "startMs": 16187,
+  "endMs": 16383
+ },
+ {
+  "text": "trừ",
+  "startMs": 16839,
+  "endMs": 17052
+ },
+ {
+  "text": "số",
+  "startMs": 17052,
+  "endMs": 17265
+ },
+ {
+  "text": "vốn,",
+  "startMs": 17265,
+  "endMs": 17478
+ },
+ {
+  "text": "thứ",
+  "startMs": 17781,
+  "endMs": 17959
+ },
+ {
+  "text": "nào",
+  "startMs": 17959,
+  "endMs": 18137
+ },
+ {
+  "text": "bạn",
+  "startMs": 18137,
+  "endMs": 18315
+ },
+ {
+  "text": "cũng",
+  "startMs": 18315,
+  "endMs": 18493
+ },
+ {
+  "text": "đổi",
+  "startMs": 18493,
+  "endMs": 18672
+ },
+ {
+  "text": "được,",
+  "startMs": 18672,
+  "endMs": 18850
+ },
+ {
+  "text": "bắt",
+  "startMs": 19203,
+  "endMs": 19370
+ },
+ {
+  "text": "đầu",
+  "startMs": 19370,
+  "endMs": 19538
+ },
+ {
+  "text": "từ",
+  "startMs": 19538,
+  "endMs": 19705
+ },
+ {
+  "text": "hôm",
+  "startMs": 19705,
+  "endMs": 19873
+ },
+ {
+  "text": "nay.",
+  "startMs": 19873,
+  "endMs": 20040
+ }
+]

@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "4-10",
+ "title": "Mục tiêu của Composite Man",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Người chèo thuyền và cơn gió",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Một câu nói rất hay nghe",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Lúc mua gom: mong giá đứng yên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Lúc tăng giá: gió thuận chiều",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Lúc phân phối: đi ngang cũng được",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Lúc giảm giá: thuyền đã neo",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Điều không bao giờ đổi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Cùng một phiên tăng 6 phần trăm",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một phiên, ba câu trả lời",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Hiệu quả vốn, tính cho rõ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

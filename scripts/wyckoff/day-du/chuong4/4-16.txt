@@ -1,0 +1,200 @@
+@bai 4.16 | Chu kỳ trong xu hướng lớn
+
+@canh 0 | Xe khách dừng giữa đường
+Hai giờ sáng, xe khách từ Sài Gòn ra Nha Trang bỗng dừng lại. Bạn tỉnh giấc. {:hoai_nghi}{a}Đã tới nơi, hay chỉ là trạm nghỉ? {:than_thien}Bạn nhìn quanh. {b}Tài xế xuống uống cà phê, máy vẫn nổ, hành lý vẫn nằm dưới gầm: chắc là nghỉ. {c}Mọi người lục tục lấy va li, tài xế đi về: chắc là hết chuyến. {:nghiem_tuc}{d}Xe đứng yên thì giống nhau. {e}Khác nhau ở những gì xảy ra xung quanh chiếc xe.
+> cau a co=38 | Xe khách bỗng dừng, lúc 2 giờ sáng | Đã tới nơi, hay chỉ là trạm nghỉ? | den
+> hang
+> ghi b | Có vẻ là nghỉ | gio
+b | • | Tài xế xuống uống cà phê, máy vẫn nổ
+b | • | Hành lý vẫn nằm dưới gầm
+> ghi c | Có vẻ hết chuyến | toi | do
+c | • | Mọi người lục tục lấy va li
+c | • | Tài xế đi về
+> /hang
+> hang
+> cau d | Xe đứng yên | Thì giống nhau | den
+> cau e | Khác nhau | Ở những gì xảy ra xung quanh chiếc xe | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Bài này bổ sung cho bốn giai đoạn hai cái tên mới. {a}Tích lũy lại, tiếng Anh là Re-Accumulation: nghỉ giữa đường lên. {b}Phân phối lại, Re-Distribution: nghỉ giữa đường xuống. {c}Và bạn học cách tìm bằng chứng, xem đang nghỉ, hay đã hết chuyến. {:than_thien}Đây là {d}bài cuối của phần bốn, và là lời hứa từ bài 4.4.
+> cot cao=310
+a | tang | Tích lũy lại | Nghỉ giữa đường lên
+b | giam | Phân phối lại | Nghỉ giữa đường xuống | do
+c | soi | Nghỉ, hay hết chuyến? | Tìm bằng chứng ở đâu
+> dai d
+
+@canh 1 | Vì sao đang tăng lại phải nghỉ
+Một xu hướng tăng dài, ít khi đi một mạch. {:hoai_nghi}Vì sao? {a}Người mua sớm đã có lãi, một số muốn chốt. {b}Người mới thì ngại giá cao, muốn chờ thêm. {:nghiem_tuc}Người bán nhiều lên, người mua ít đi, nên giá dừng lại. {c}Trong lúc dừng, cổ phiếu chuyển tay, từ người đã có lãi, sang người mới, với giá vốn cao hơn. {:than_thien}{d}Nghỉ xong, trên xe là một lớp hành khách mới, {e}và họ chưa vội xuống.
+> hang
+> ghi a | Người mua sớm | tien | den
+a | • | Đã có lãi, một số muốn chốt
+> ghi b | Người mới | mat | den
+b | • | Ngại giá cao, muốn chờ thêm
+> /hang
+> chuoi
+c | Giá dừng lại
+c | Cổ phiếu chuyển tay
+c | Giá vốn chung cao hơn
+> hang
+> cau d | Nghỉ xong | Trên xe là một lớp hành khách mới
+> cau e | Họ | Chưa vội xuống | vang
+> /hang
+
+@canh 1 | Tích lũy lại trên biểu đồ
+Biểu đồ mô phỏng. {a}Giá tăng từ 30 lên trên 40. {b}Rồi đi ngang từ 40 đến 44, gần ba tháng. {:nghiem_tuc}Nhìn khối lượng, {c}mỗi lần giá lùi, khối lượng lại nhỏ hơn lần trước. Ít người bán dần. {d}Cuối cùng, một phiên vượt lên 45, khối lượng hơn gấp đôi, và giá đi tiếp trên 51. {:than_thien}{e}Trạm nghỉ, không phải bến cuối. Tên gọi: tích lũy lại.
+> nen tichLuyLai hien=vung
+b | chay | nay | 1.8
+b | vung | 40 | 44
+d | chay | ra | 0.8
+d | chay | cuoi | 1.4
+c | nhan | nay-22 | vol | nhỏ dần | xanh | -20 | -14
+d | nhan | ra | vol | hơn gấp đôi | xanh | 10 | -30
+||
+> ghi a | Trước đó | tang | den
+a | • | Tăng từ 30 lên trên 40
+> ghi b | Lúc nghỉ | gio
+b | • | Ngang từ 40 đến 44, gần ba tháng
+c | • | Mỗi lần lùi, khối lượng nhỏ hơn
+> cau e | Tích lũy lại | Trạm nghỉ, không phải bến cuối | vang
+
+@canh 1 | Phân phối lại trên biểu đồ
+Chiều ngược lại cũng có. {a}Cổ phiếu này đã giảm từ 62. {b}Tới đây, giá dừng, đi ngang từ 44 đến 47,5, khoảng hai tháng. {:hoai_nghi}Nhiều người mừng: chắc là đáy rồi! {:nghiem_tuc}Nhưng nhìn khối lượng, {c}lúc giá lùi thì lớn, lúc giá hồi thì nhỏ. {:lo_lang}{d}Rồi giá thủng 44, và đi tiếp về khoảng 36. {e}Xe chỉ dừng cho khách lên thêm, trên đường đi xuống. Đó là phân phối lại.
+> nen phanPhoiLai hien=vung
+b | chay | het | 1.6
+b | vung | 44 | 47.5
+d | chay | thung | 0.8
+d | chay | cuoi | 1.2
+c | nhan | het-16 | vol | lùi lớn, hồi nhỏ | do | 0 | -14
+d | nhan | thung-1 | 41.2 | thủng 44 | do | -90
+||
+> ghi a | Trước đó | giam | do
+a | • | Đã giảm từ 62
+> ghi b | Lúc dừng | gio | den
+b | • | Ngang từ 44 đến 47,5, khoảng hai tháng
+c | • | Lùi: khối lượng lớn. Hồi: nhỏ.
+> cau e | Phân phối lại | Dừng giữa đường xuống, không phải đáy | do
+
+@canh 1 | Vì sao nhiều người nhầm
+Hai chỗ nhầm rất phổ biến. {a}Đang tăng mà đi ngang, nhiều người gọi ngay là phân phối, rồi bán mất vị thế tốt. {b}Đang giảm mà đi ngang, nhiều người gọi ngay là tích lũy, rồi mua vào giữa dốc. {:nghiem_tuc}Cả hai cùng một nguyên nhân. {c}Họ nhìn hình dạng đi ngang, mà quên hỏi: {d}trước đó giá đã đi tới đây từ đâu? {:than_thien}Bối cảnh trước, hình dạng sau.
+> hang
+> ghi a | Đang tăng, rồi đi ngang | tang | den
+a | ✕ | Gọi ngay là phân phối
+a | ✕ | Bán mất vị thế tốt
+> ghi b | Đang giảm, rồi đi ngang | giam | do
+b | ✕ | Gọi ngay là tích lũy
+b | ✕ | Mua vào giữa dốc
+> /hang
+> cau c co=36 | Nguyên nhân chung | Chỉ nhìn hình dạng đi ngang | den
+> cau d co=36 | Quên hỏi | Trước đó, giá đã đi tới đây từ đâu? | vang
+
+@canh 1 | Bốn chỗ để tìm bằng chứng
+{:hoai_nghi}Vậy đang nghỉ, hay hết chuyến, tìm bằng chứng ở đâu? {:nghiem_tuc}Bốn chỗ. {a}Khối lượng lúc giá lùi: nhỏ dần, hay lớn dần? {b}Phản ứng ở mép dưới: bật nhanh, hay nằm lì ở đó? {c}Khung lớn hơn: xu hướng còn khỏe, hay đã đi quá dài? {d}Doanh nghiệp: còn tăng trưởng, hay chậm lại rồi? {:than_thien}{e}Không chỗ nào đủ một mình. Càng nhiều chỗ cùng nói một ý, mức tin cậy càng cao.
+> bang cot=1.1fr,1fr,1fr dem=20 co=29 Tìm ở đâu | Có vẻ nghỉ | Có vẻ hết chuyến
+a | Khối lượng lúc giá lùi | +Nhỏ dần | -Lớn dần
+b | Phản ứng ở mép dưới | +Bật nhanh | -Nằm lì ở đó
+c | Khung lớn hơn | +Xu hướng còn khỏe | -Đã đi quá dài
+d | Doanh nghiệp | +Còn tăng trưởng | -Chậm lại
+> cau e co=34 | Không chỗ nào đủ một mình | Càng nhiều chỗ cùng nói một ý, mức tin cậy càng cao | vang
+
+@canh 1 | Phải chấp nhận chờ
+{:nghiem_tuc}Có một sự thật hơi khó chịu. {a}Trong lúc đang đi ngang, không ai biết chắc đó là nghỉ hay hết chuyến. {b}Tên gọi đầy đủ, chỉ có sau khi giá đã rời vùng. {:hoai_nghi}Vậy phân tích để làm gì? {c}Để có xác suất, thay vì đoán mò. {d}Để biết trước mức nào thì sai. {e}Và để không giật mình khi xe chuyển bánh, {:than_thien}dù nó đi theo hướng nào.
+> hang
+> cau a | Đang đi ngang | Không ai biết chắc là nghỉ, hay hết chuyến | do
+> cau b | Tên gọi đầy đủ | Chỉ có sau khi giá đã rời vùng | den
+> /hang
+> ghi c | Vậy phân tích để làm gì? | den
+c | ✓ | Có xác suất, thay vì đoán mò
+d | ✓ | Biết trước mức nào thì sai
+e | ✓ | Không giật mình, dù giá đi theo hướng nào
+
+@canh 2 | Hai cổ phiếu giống hệt nhau
+Bài tập khó nhất của phần này. Hai cổ phiếu mô phỏng, đường giá giống hệt nhau tới từng phiên. Cùng tăng từ 30, cùng đi ngang từ 40 đến 44. {b}Chỉ khác một thứ: khối lượng. {:hoai_nghi}{c}Bên nào có vẻ đang nghỉ, bên nào có vẻ sắp hết chuyến? {:nghiem_tuc}Gợi ý: nhìn những cột đỏ, khi giá lùi. Dừng video lại, so hai bên thật kỹ nhé.
+> hang
+> nen tichLuyLai nua=1 cao=325 hien=nay den=nay | Cổ phiếu một
+> nen vungPhanPhoi nua=1 cao=325 hien=nay den=nay | Cổ phiếu hai
+> /hang
+> hang
+> cau b co=30 | Đường giá giống hệt nhau, chỉ khác khối lượng | So những cột đỏ, khi giá lùi | vang
+> nghi c | Bên nào nghỉ, bên nào hết chuyến?
+> /hang
+
+@canh 2 | Khối lượng kể phần còn lại
+{a}Cổ phiếu một, khối lượng lúc lùi nhỏ dần: người bán vơi đi. {b}Cổ phiếu hai, khối lượng lúc lùi lớn dần: người bán ngày một đông. {:nghiem_tuc}Xem tiếp nhé. {c}Cổ phiếu một vượt lên, đi tới hơn 51. {d}Cổ phiếu hai thủng 40, về khoảng 34. {:than_thien}Trong ví dụ này, bằng chứng nói đúng. {e}Ngoài đời, nó chỉ nói đúng nhiều hơn sai, nên vẫn cần mức vô hiệu.
+> hang
+> nen tichLuyLai nua=1 cao=400 hien=nay | Cổ phiếu một
+a | nhan | nay-10 | vol | nhỏ dần | xanh | 0 | -14
+c | chay | cuoi | 1.5
+> nen vungPhanPhoi nua=1 cao=400 hien=nay | Cổ phiếu hai
+b | nhan | nay-10 | vol | lớn dần | do | 0 | -14
+d | chay | cuoi | 1.5
+> /hang
+> cau e | Ngoài đời | Bằng chứng chỉ đúng nhiều hơn sai, nên vẫn cần mức vô hiệu | vang
+
+@canh 2 | Kế hoạch cho cả hai hướng
+Giả sử bạn đang giữ cổ phiếu, và giá đang đi ngang như thế. {:nghiem_tuc}Kế hoạch viết trước cho cả hai hướng. {a}Nếu giá vượt 44 và giữ được, {b}thì giữ tiếp, dời mức thoát lên dưới vùng nghỉ. {c}Nếu giá thủng 40 với khối lượng lớn, {d}thì ra, không cần biết tên gọi là gì. {:than_thien}{e}Bạn thấy đấy, không cần đoán đúng tên, vẫn có thể hành động đúng.
+> hang
+> ghi a | Vượt 44, và giữ được | tang
+b | → | Giữ tiếp
+b | → | Dời mức thoát lên dưới vùng nghỉ
+> ghi c | Thủng 40, khối lượng lớn | giam | do
+d | → | Ra
+d | → | Không cần biết tên gọi là gì
+> /hang
+> cau e co=38 | Không cần đoán đúng tên | Vẫn có thể hành động đúng | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Giá đang tăng, rồi đi ngang hai tháng. Kết luận nào hợp lý nhất? {a}A, chắc là phân phối, bán ngay. {b}B, chắc là nghỉ, mua thêm. {c}C, chưa đủ thông tin, xem khối lượng, phản ứng giá và khung lớn. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Giá đang tăng, rồi đi ngang hai tháng. Kết luận nào hợp lý? | C
+a | A | Chắc là phân phối, bán ngay
+b | B | Chắc là nghỉ, mua thêm
+c | C | Chưa đủ thông tin, tìm thêm bằng chứng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Đi ngang chỉ là chiếc xe đứng yên, phải nhìn xem xung quanh có gì. {a}Đáp án A bỏ lỡ những trạm nghỉ. {b}Đáp án B thì mua vào đúng lúc có thể đã hết chuyến. {:nghiem_tuc}Cả hai đều có thể đúng, {:than_thien}nhưng đều kết luận trước, rồi mới tìm bằng chứng. Thứ tự đó bị ngược.
+> dap Giá đang tăng, rồi đi ngang hai tháng. Kết luận nào hợp lý? | C | r
+a | A | Chắc là phân phối, bán ngay | Bỏ lỡ những trạm nghỉ
+b | B | Chắc là nghỉ, mua thêm | Có thể mua đúng lúc đã hết chuyến
+c | C | Chưa đủ thông tin, tìm thêm bằng chứng | Xem khối lượng, phản ứng giá, khung lớn
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về trạm nghỉ. {a}Hiểu nhầm thứ nhất: nghỉ càng lâu thì chắc chắn tăng càng mạnh. {b}Nghỉ lâu cũng có thể là hết chuyến, thời gian không tự nói lên hướng đi. {c}Hiểu nhầm thứ hai: mỗi xu hướng chỉ nghỉ một lần. {d}Có thể nhiều lần, nghỉ lần sau thường rủi ro hơn lần đầu. {e}Hiểu nhầm thứ ba: giảm nhiều rồi, đi ngang là đáy. {f}Có thể chỉ là trạm nghỉ trên đường xuống.
+> nham
+a | b | Nghỉ càng lâu, tăng càng mạnh | Thời gian không tự nói lên hướng đi
+c | d | Mỗi xu hướng chỉ nghỉ một lần | Có thể nhiều lần, lần sau thường rủi ro hơn
+e | f | Giảm nhiều rồi, đi ngang là đáy | Có thể là trạm nghỉ trên đường xuống
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, hai kiểu nghỉ này có chỗ riêng. {a}Mở trang Toàn cảnh Wyckoff, {b}tìm phần Bản đồ chu kỳ. {c}Vùng Re-accumulation, ghi chú: nghỉ giữa đà tăng. {d}Vùng Re-distribution, nghỉ giữa đà giảm. {e}Bấm một mã trong mỗi vùng để mở hồ sơ, {:than_thien}và tự tìm bốn chỗ bằng chứng vừa học. {:nghiem_tuc}App gợi ý, còn kết luận là của bạn.
+> app
+a | Toàn cảnh Wyckoff
+b | Bản đồ chu kỳ
+e | Bấm một mã
+> hang
+> ghi c | Re-accumulation | tang
+c | • | Nghỉ giữa đà tăng
+> ghi d | Re-distribution | giam | do
+d | • | Nghỉ giữa đà giảm
+> /hang
+> cau e | Tự kiểm tra | Bốn chỗ bằng chứng: khối lượng, mép dưới, khung lớn, doanh nghiệp | vang
+
+@canh 5 | Ba điều cần nhớ
+Khép lại phần bốn, ba điều. {a}Thứ nhất, đi ngang giữa đường lên là tích lũy lại, giữa đường xuống là phân phối lại. {b}Thứ hai, hỏi trước: giá đã đi tới đây từ đâu, rồi mới nhìn hình dạng. {c}Thứ ba, tìm bằng chứng ở khối lượng, mép vùng, khung lớn và doanh nghiệp, và luôn có kế hoạch cho cả hai hướng.
+> cot
+a | xe | Hai trạm nghỉ | Tích lũy lại, và phân phối lại
+b | bando | Bối cảnh trước | Giá đã đi tới đây từ đâu?
+c | soi | Bốn chỗ bằng chứng | Và kế hoạch cho cả hai hướng
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi kiểm tra trạm nghỉ. {a}Tìm hai mã: một mã nghỉ sau khi tăng, một mã nghỉ sau khi giảm. {b}Chấm bốn chỗ bằng chứng cho từng mã. {c}Ghi tỷ lệ phần trăm: nghỉ, hay hết chuyến. {d}Viết kế hoạch cho cả hai hướng. {e}Bản đồ chu kỳ trên app giúp bạn tìm mã. Phần cuối: {f}gom tất cả thành một quy trình năm bước. {:vui}Hẹn gặp bạn ở bài 4.17.
+> viec Kiểm tra trạm nghỉ
+a | Hai mã | Nghỉ sau khi tăng, nghỉ sau khi giảm
+b | Bốn chỗ bằng chứng | Chấm cho từng mã
+c | Tỷ lệ phần trăm | Nghỉ, hay hết chuyến?
+d | Kế hoạch | Cho cả hai hướng
+||
+> ghi e | Trên app Paper2Pro | bando | den
+e | → | Toàn cảnh Wyckoff, Bản đồ chu kỳ
+> ghi f | Bài sau · 4.17 | sach
+f | ? | Nhận diện giai đoạn trong năm bước
+> luuy f

@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "4-9",
+ "title": "Composite Man đang nghĩ gì?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Huấn luyện viên và bốn câu hỏi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Bắt đầu từ danh mục",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Khi bắt đầu chiến dịch",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Khi đã mua gần đủ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Khi giá đang tăng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Khi bắt đầu bán ra",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Khi giá đang giảm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Nghe câu hỏi, đoán giai đoạn",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Lời giải",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Đặt câu hỏi lên biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

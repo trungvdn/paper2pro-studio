@@ -1,0 +1,167 @@
+@bai 4.10 | Mục tiêu của Composite Man
+
+@canh 0 | Người chèo thuyền và cơn gió
+Gió đang thổi mạnh từ hướng nam. {:hoai_nghi}Với người chèo thuyền, đó là tin tốt hay tin xấu? {:than_thien}Bạn thấy khó trả lời, đúng không? {a}Vì còn thiếu một thông tin: ông ấy muốn đi đâu. {b}Đi lên phía bắc, gió là bạn. {c}Đi xuống phía nam, gió là kẻ ngáng đường. {d}Còn nếu ông đang neo thuyền ngủ trưa, {:vui}thì gió chẳng liên quan gì cả. {:nghiem_tuc}{e}Giá tăng, cũng giống cơn gió ấy.
+> bang cot=1fr,1fr dem=22 co=32 Ông ấy muốn | Gió nam là
+b | Đi lên phía bắc | +Bạn
+c | Đi xuống phía nam | -Kẻ ngáng đường
+d | Neo thuyền ngủ trưa | ~Không liên quan
+||
+> cau a | Gió nam: tin tốt hay tin xấu? | Còn thiếu một thông tin: ông ấy muốn đi đâu | den
+> cau e | Giá tăng | Cũng giống cơn gió ấy | vang
+
+@canh 0 | Bài này học gì
+Bài hôm nay gỡ một câu rất nhiều người tin. {a}Bạn sẽ thấy, Composite Man không phải lúc nào cũng muốn giá tăng. {b}Ta đi qua bốn giai đoạn, mỗi giai đoạn ông mong giá làm một việc khác nhau. {c}Và ta tìm ra mục tiêu duy nhất không bao giờ đổi. {:than_thien}Đây là {d}bài thứ hai của phần ba. Hiểu bài này, bạn sẽ đọc một phiên tăng mạnh theo cách khác hẳn.
+> cot cao=310
+a | cam | Không phải lúc nào cũng muốn tăng | Gỡ một câu nhiều người tin
+b | vong | Bốn giai đoạn | Bốn điều mong muốn khác nhau | den
+c | dich | Một mục tiêu không đổi | Từ đầu tới cuối chiến dịch
+> dai d
+
+@canh 1 | Một câu nói rất hay nghe
+Bạn chắc đã nghe câu này: {a}lái đang giữ hàng, nên lái muốn giá tăng. {:nghiem_tuc}Nghe hợp lý, nhưng chưa chính xác. {b}Composite Man không quan tâm giá tăng hay giảm, theo cách ta quan tâm. {c}Ông chỉ hỏi một câu: giá lúc này có đang phục vụ mục tiêu của mình không? {:than_thien}Đổi một câu hỏi thôi. {d}Nhưng nhờ nó, bạn hiểu vì sao có lúc giá tăng mà người có hàng lại không vui.
+> hang
+> cau a | Câu hay nghe | Lái đang giữ hàng, nên lái muốn giá tăng | do
+> cau b | Chính xác hơn | Ông không quan tâm giá tăng hay giảm theo cách ta quan tâm
+> /hang
+> cau c co=40 | Ông chỉ hỏi | Giá lúc này có đang phục vụ mục tiêu của mình không? | vang
+> cau d | Nhờ câu hỏi đó | Ta hiểu vì sao có lúc giá tăng, mà người có hàng lại không vui | den
+
+@canh 1 | Lúc mua gom: mong giá đứng yên
+Giai đoạn mua gom, {a}mục tiêu là xây vị thế, giữ giá vốn thấp, hấp thụ người bán. {b}Giá tăng nhanh lúc này là bất lợi. {:nghiem_tuc}Thử tính. {c}Còn 10 triệu cổ phiếu chưa mua, giá tăng thêm 2 nghìn, {d}thì phải trả thêm 20 tỷ đồng. {:hoai_nghi}{e}Vậy khi bạn thấy giá cứ lên tới mép trên là quay lại, có khi nào đó lại đúng là điều người mua gom mong muốn?
+> ghi a | Mục tiêu lúc mua gom | kho
+a | • | Xây vị thế, giữ giá vốn thấp, hấp thụ người bán
+b | • | Giá tăng nhanh lúc này là bất lợi
+> bang cot=1fr,1fr dem=20 co=30 Còn phải mua | Nếu giá tăng thêm 2.000 đồng
+c,d | 10 triệu cổ phiếu | -Trả thêm 20 tỷ đồng
+> cau e co=34 | Thử nghĩ | Giá cứ lên mép trên là quay lại, có khi đúng là điều người mua gom mong muốn | vang
+
+@canh 1 | Lúc tăng giá: gió thuận chiều
+Giai đoạn tăng giá, {a}mục tiêu đổi sang: tăng giá trị danh mục, thu hút người mua mới, bảo vệ xu hướng. {b}Lúc này, giá tăng mới trở thành điều mong muốn. {:nghiem_tuc}Nhưng kể cả vậy, {c}tăng quá nhanh cũng không hay. Nhảy vọt vài phiên thì ít người kịp tham gia, và người có lãi lớn dễ bán ra ồ ạt. {:than_thien}{e}Một con dốc đều, có nghỉ, thì nhiều người leo theo được hơn.
+> ghi a | Mục tiêu lúc tăng giá | tang
+a | • | Tăng giá trị danh mục
+a | • | Thu hút người mua mới, bảo vệ xu hướng
+b | • | Giá tăng giờ mới là điều mong muốn
+> hang
+> cau c | Tăng quá nhanh cũng không hay | Ít người kịp tham gia, người lãi lớn dễ bán ồ ạt | do
+> cau e | Một con dốc đều, có nghỉ | Nhiều người leo theo được hơn | vang
+> /hang
+
+@canh 1 | Lúc phân phối: đi ngang cũng được
+Giai đoạn phân phối, {a}mục tiêu không còn là giá tăng. {b}Mục tiêu là bán được nhiều nhất, ở mức giá cao nhất có thể. {:hoai_nghi}Vậy ông mong giá làm gì? {c}Giữ ở vùng cao, là đủ. {:nghiem_tuc}{d}Nếu cần, ông sẵn sàng để giá đi ngang nhiều tháng, miễn là vẫn còn người mua. {:than_thien}Cho nên khi bạn thấy {e}giá đứng yên ở vùng cao giữa một rừng tin tốt, hãy nhớ: có người đang hài lòng với sự đứng yên đó.
+> ghi a | Mục tiêu lúc phân phối | tien | do
+a | ✕ | Không còn là giá tăng
+b | ✓ | Bán được nhiều nhất, ở mức giá cao nhất có thể
+> hang
+> cau c | Ông mong giá | Giữ ở vùng cao, là đủ | den
+> cau d | Nếu cần | Để giá đi ngang nhiều tháng, miễn là còn người mua | den
+> /hang
+> cau e | Giá đứng yên ở vùng cao, giữa rừng tin tốt | Có người đang hài lòng với sự đứng yên đó | vang
+
+@canh 1 | Lúc giảm giá: thuyền đã neo
+Giai đoạn giảm giá, {a}ông không còn mục tiêu nào với cổ phiếu này nữa. {b}Giá xuống 40, xuống 35, với ông cũng như gió thổi lúc thuyền đã neo. {:nghiem_tuc}Thị trường tự điều chỉnh, tự tìm mức cân bằng. {c}Ông dành phần lớn thời gian để tìm nơi tiếp theo. {:hoai_nghi}Bạn có nhận ra điều này không: {d}cùng một mức giảm, người còn giữ hàng mất ngủ, {e}người đã xong việc thì ngủ ngon. Khác nhau ở chỗ đang đứng, không phải ở lòng can đảm.
+> ghi a | Mục tiêu lúc giảm giá | cho | den
+a | • | Không còn mục tiêu nào với cổ phiếu này
+b | • | Giá xuống 40, xuống 35, như gió thổi lúc thuyền đã neo
+c | • | Dành thời gian tìm nơi tiếp theo
+> hang
+> cau d | Người còn giữ hàng | Mất ngủ | do
+> cau e | Người đã xong việc | Ngủ ngon
+> /hang
+
+@canh 1 | Điều không bao giờ đổi
+{:hoai_nghi}Bốn giai đoạn, {a}bốn mong muốn khác nhau, vậy có gì là không đổi? {:nghiem_tuc}Có, ba việc, theo thứ tự này. {b}Tối đa hóa lợi nhuận. {c}Kiểm soát rủi ro. {d}Và dùng đồng vốn cho hiệu quả. {:than_thien}{e}Bốn giai đoạn chỉ là bốn cách để phục vụ cùng một mục tiêu.
+> cau a | Bốn giai đoạn | Bốn mong muốn khác nhau: đứng yên, đi lên, giữ ở vùng cao, không liên quan | den
+> cot cao=270
+b | tang | Lợi nhuận | Tối đa hóa
+c | khien | Rủi ro | Kiểm soát được
+d | vong | Đồng vốn | Dùng cho hiệu quả
+> cau e co=34 | Không bao giờ đổi | Bốn giai đoạn là bốn cách phục vụ cùng một mục tiêu | vang
+
+@canh 2 | Cùng một phiên tăng 6 phần trăm
+Ta làm một bài tập hay. {a}Một phiên giá tăng 6 phần trăm, khối lượng gấp đôi. {:hoai_nghi}Composite Man vui hay buồn? {:nghiem_tuc}Hãy trả lời cho ba trường hợp. {b}Một, ông mới mua được 30 phần trăm số hàng. {c}Hai, ông vừa mua đủ, và người bán đã cạn. {d}Ba, ông đã bán gần hết, chỉ còn một phần mười. {:than_thien}Dừng lại, viết vui hoặc buồn, kèm lý do.
+> nen chienDich hien=vuot tu=vung+44 den=vuot+3
+a | sang | vuot
+a | nhan | vuot | 27.55 | tăng 6%, khối lượng gấp đôi | xanh | -190
+||
+> ghi b | Vui hay buồn? | hoi | den
+b | 1 | Mới mua được 30%
+c | 2 | Vừa mua đủ, người bán đã cạn
+d | 3 | Đã bán gần hết, còn một phần mười
+> nghi d | Vui hay buồn, vì sao?
+
+@canh 2 | Một phiên, ba câu trả lời
+Trường hợp một, {a}buồn, vì 70 phần trăm còn lại phải mua đắt hơn. {b}Trường hợp hai, vui, vì đó đúng là lúc cần gió. {c}Trường hợp ba, vui vừa phải, bán nốt phần còn lại ở giá tốt hơn. {:nghiem_tuc}{d}Cùng một cây nến, ba câu trả lời. {e}Vì vậy, đọc một cây nến mà không biết bối cảnh, thì giống như bàn về cơn gió mà không hỏi thuyền đi đâu.
+> bang cot=1.2fr,260,1.3fr dem=22 co=29 Ông đang ở đâu | Cảm giác | Vì sao
+a | Mới mua được 30% | -Buồn | 70% còn lại phải mua đắt hơn
+b | Vừa mua đủ, người bán đã cạn | +Vui | Đúng lúc cần gió
+c | Đã bán gần hết | *Vui vừa phải | Bán nốt phần còn lại ở giá tốt hơn
+> hang
+> cau d | Cùng một cây nến | Ba câu trả lời | den
+> cau e | Thiếu bối cảnh | Như bàn về cơn gió mà không hỏi thuyền đi đâu | vang
+> /hang
+
+@canh 2 | Hiệu quả vốn, tính cho rõ
+Còn mục tiêu thứ ba, hiệu quả vốn, ta tính thử. {a}Quỹ bỏ 520 tỷ, lãi 380 tỷ, là 73 phần trăm. {b}Nếu xong trong một năm, thì mỗi năm 73 phần trăm. {c}Nếu mất ba năm, thì tính lãi kép, {:bat_ngo}chỉ còn khoảng 20 phần trăm mỗi năm. {:nghiem_tuc}{d}Cùng một số lãi, mà hiệu quả khác hẳn. {:than_thien}Đó là lý do, chờ quá lâu ở một cổ phiếu không chạy {e}cũng là một loại chi phí, như ta đã học ở bài 2.10.
+> thanh nhan=330 cao=58 Cùng lãi 73%, tính theo mỗi năm | 80 | a | Phần trăm mỗi năm, lãi kép, làm tròn
+b | Xong trong một năm | 73 | 73%
+c | Mất ba năm | 20 | khoảng 20% | do
+> hang
+> cau d | Cùng một số lãi | Hiệu quả khác hẳn | den
+> cau e | Chờ quá lâu | Cũng là một loại chi phí, bài 2.10 | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Khi nào một phiên tăng mạnh lại là điều Composite Man không mong? {a}A, không bao giờ, ông luôn muốn giá tăng. {b}B, khi ông đang mua gom và còn thiếu nhiều hàng. {c}C, khi phiên đó rơi vào thứ sáu. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Khi nào Composite Man không mong một phiên tăng mạnh? | B
+a | A | Không bao giờ, ông luôn muốn giá tăng
+b | B | Khi đang mua gom và còn thiếu nhiều hàng
+c | C | Khi phiên đó rơi vào thứ sáu
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Mỗi đồng giá tăng là một đồng phải trả thêm cho phần hàng còn lại. {a}Đáp án A là câu nói mà bài này vừa gỡ. {c}Đáp án C thì {:vui}tôi thêm vào cho vui thôi. {:than_thien}Nếu bạn trả lời đúng, và giải thích được vì sao, thì bạn đã hiểu phần khó nhất của chương này.
+> dap Khi nào Composite Man không mong một phiên tăng mạnh? | B | r
+a | A | Không bao giờ, ông luôn muốn giá tăng | Còn tùy ông đang ở bước nào
+b | B | Khi đang mua gom và còn thiếu nhiều hàng | Phần hàng còn lại phải mua đắt hơn
+c | C | Khi phiên đó rơi vào thứ sáu | Thêm vào cho vui thôi
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về mục tiêu. {a}Hiểu nhầm thứ nhất: họ luôn kiểm soát được giá. {b}Họ có mong muốn, còn giá thì do cả thị trường quyết định. {c}Hiểu nhầm thứ hai: biết mục tiêu của họ là biết giá sẽ đi đâu. {d}Mục tiêu giúp ta lập giả thuyết, không cho ta kết quả. {e}Hiểu nhầm thứ ba: mục tiêu của tôi giống của họ. {f}Bạn có số vốn, thời gian và nhu cầu riêng, hãy viết mục tiêu của chính mình.
+> nham
+a | b | Họ luôn kiểm soát được giá | Giá do cả thị trường quyết định
+c | d | Biết mục tiêu là biết giá đi đâu | Chỉ giúp lập giả thuyết
+e | f | Mục tiêu của tôi giống của họ | Hãy viết mục tiêu của chính mình
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tập đọc một phiên tăng mạnh kèm bối cảnh. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã vừa có phiên tăng trên 5 phần trăm. {c}Xem tab Tiến trình, trước phiên đó cổ phiếu có vẻ đang ở giai đoạn nào? {:nghiem_tuc}{d}Rồi viết hai câu: nếu đang mua gom, phiên này nghĩa là gì; {e}nếu đang phân phối, phiên này nghĩa là gì.
+> app
+a | Phương pháp Wyckoff
+b | Mã vừa tăng trên 5%
+c | Tab Tiến trình
+> hang
+> ghi d | Nếu đang mua gom | kho
+d | ? | Phiên này nghĩa là gì?
+> ghi e | Nếu đang phân phối | tien | do
+e | ? | Phiên này nghĩa là gì?
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ cơn gió nam. {a}Thứ nhất, Composite Man không luôn muốn giá tăng, ông muốn giá phục vụ mục tiêu của mình. {b}Thứ hai, mỗi giai đoạn một mong muốn: đứng yên, đi lên đều, giữ ở vùng cao, và cuối cùng là không còn liên quan. {c}Thứ ba, mục tiêu cuối cùng không đổi: lợi nhuận, rủi ro, và hiệu quả vốn.
+> cot
+a | dich | Giá phục vụ mục tiêu | Không phải lúc nào cũng cần tăng
+b | vong | Bốn mong muốn | Đứng yên, lên đều, giữ cao, không liên quan
+c | khien | Một mục tiêu cuối | Lợi nhuận, rủi ro, hiệu quả vốn
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn hỏi thuyền đi đâu. {a}Chọn ba phiên tăng mạnh trong tháng, ở ba mã khác nhau. {b}Với mỗi phiên, ghi bối cảnh trước đó: đi ngang thấp, đang tăng, hay đi ngang cao. {c}Viết phiên ấy có ích cho ai. {d}Cuối cùng, viết mục tiêu của riêng bạn trong năm nay. {e}Tab Tiến trình trên app giúp bạn xem bối cảnh. Bài sau, ta đổi ghế: {f}nhà đầu tư cá nhân nhìn thị trường thế nào? {:vui}Hẹn gặp bạn ở bài 4.11.
+> viec Hỏi thuyền đi đâu
+a | Ba phiên tăng mạnh | Ở ba mã khác nhau
+b | Bối cảnh trước đó | Ngang thấp, đang tăng, hay ngang cao
+c | Có ích cho ai? | Mỗi phiên một câu
+d | Mục tiêu của bạn | Trong năm nay
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, tab Tiến trình
+> ghi f | Bài sau · 4.11 | sach
+f | ? | Nhà đầu tư cá nhân nhìn thị trường thế nào?
+> luuy f

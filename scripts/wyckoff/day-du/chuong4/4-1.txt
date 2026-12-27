@@ -1,0 +1,171 @@
+@bai 4.1 | Thị trường có thật sự đi theo chu kỳ?
+
+@canh 0 | Con nước ở bến sông
+Ở một bến sông gần biển, có người lái đò không bao giờ xem lịch thủy triều. {:hoai_nghi}Hỏi ông, sao biết khi nào nước lên? {:than_thien}Ông cười. {a}Nước lên mãi thì cũng có lúc đứng. {b}Đứng rồi thì rút. {c}Rút cạn rồi lại lên. {:nghiem_tuc}{d}Không lần nào giống hệt lần nào, có hôm cao, có hôm thấp. Nhưng chưa bao giờ ông thấy con nước chỉ đi một chiều. {:hoai_nghi}{e}Thị trường có như vậy không?
+> buoc co=32 cach=14
+a | tang | Nước lên | Lên mãi thì cũng có lúc đứng
+b | giam | Nước rút | Đứng rồi thì rút
+c | vong | Lại lên | Rút cạn rồi bắt đầu lại
+||
+> cau d | Người lái đò | Không lần nào giống hệt lần nào, nhưng chưa bao giờ chỉ đi một chiều | den
+> cau e | Câu hỏi của bài | Thị trường có như vậy không? | vang
+
+@canh 0 | Bài này học gì
+Chào bạn đến với chương bốn, chương về chu kỳ thị trường. {a}Bài đầu tiên này, ta nhìn giá một cổ phiếu trong gần ba năm, để thấy chu kỳ bằng mắt. {b}Sau đó ta trả lời vì sao nó cứ lặp lại, dù không có ai sắp đặt. {c}Và ta nói rõ, chu kỳ giúp được gì, và không giúp được gì. {:than_thien}Phần một của chương có {d}bốn bài, cùng trả lời một câu hỏi: tại sao thị trường có chu kỳ.
+> cot cao=310
+a | mat | Nhìn bằng mắt | Gần ba năm của một cổ phiếu
+b | hoi | Vì sao lặp lại | Dù không có ai sắp đặt | den
+c | can | Dùng được tới đâu | Giúp được gì, không giúp được gì
+> dai d
+
+@canh 1 | Giá không đi theo đường thẳng
+Đây là biểu đồ mô phỏng, mỗi cây nến là một tuần. {a}Giá đi ngang quanh 10 đến 12 nghìn. {b}Rồi tăng lên trên 24. {c}Đi ngang ở vùng cao. {d}Giảm về quanh 13. {:nghiem_tuc}Bạn để ý, nó không dừng ở đó. {f}Lại đi ngang, {g}lại tăng, lần này lên trên 27. {:than_thien}Gần ba năm, hai vòng, và không có đoạn nào kéo dài mãi.
+> nen nhieuNam hien=2
+a | chay | n1 | 1.6
+b | chay | d1 | 1.6
+c | chay | p1 | 1.2
+d | chay | g1 | 1.4
+f | chay | n2 | 1.2
+g | chay | d2 | 1.6
+a | nhan | 10 | 13.6 | đi ngang | den
+b | nhan | n1+11 | 21.6 | tăng | xanh | -30
+c | nhan | d1+8 | 26.6 | đi ngang vùng cao | den
+d | nhan | p1+13 | 19.8 | giảm | do
+f | nhan | g1+10 | 10.9 | lại đi ngang | den
+g | nhan | n2+10 | 24 | lại tăng | xanh | -34
+
+@canh 1 | Chu kỳ là trạng thái bình thường
+Điều này không chỉ có ở cổ phiếu. {a}Trái phiếu có chu kỳ. {b}Hàng hóa, như cà phê, thép, dầu, cũng có chu kỳ. {c}Tiền điện tử cũng vậy, chỉ là biên độ lớn hơn nhiều. {:nghiem_tuc}Nên ta nên đổi cách nghĩ. {d}Nhiều người coi một đợt giảm là chuyện bất thường, là có ai đó làm hỏng thị trường. {e}Thật ra, chu kỳ không phải ngoại lệ. Chu kỳ chính là trạng thái bình thường.
+> cot cao=250 so=khong
+a | tin | Trái phiếu | Có chu kỳ
+b | kho | Hàng hóa | Cà phê, thép, dầu
+c | xu | Tiền điện tử | Biên độ lớn hơn nhiều
+> hang
+> cau d | Hay nghĩ | Một đợt giảm là chuyện bất thường | do
+> cau e | Thật ra | Chu kỳ là trạng thái bình thường của thị trường | vang
+> /hang
+
+@canh 1 | Vì sao nhịp tăng tự yếu đi
+{:hoai_nghi}Vậy vì sao nhịp tăng không kéo dài mãi? Hãy đi theo một nhịp tăng từ bên trong. {a}Giá tăng, nhiều người có lãi. {b}Có lãi thì một số người muốn cầm tiền thật, nên bán bớt. {c}Càng lên cao, người muốn bán càng đông. {d}Còn người muốn mua mới thì ít dần, vì giá đã đắt. {:nghiem_tuc}{e}Nhịp tăng tự tạo ra người bán của chính nó. Không cần tin xấu nào cả, nó vẫn yếu đi.
+> chuoi
+a | Giá tăng, nhiều người có lãi
+b | Một số người bán bớt
+c | Càng cao, người bán càng đông
+d | Người mua mới ít dần
+> cau e co=36 | Điều dễ quên | Nhịp tăng tự tạo ra người bán của chính nó, không cần tin xấu nào | vang
+
+@canh 1 | Nhịp giảm cũng tự yếu đi
+Lật ngược lại, nhịp giảm cũng thế. {a}Giá rơi, người hoảng sợ bán ra. {b}Sau một thời gian, ai muốn bán thì phần lớn đã bán rồi. {c}Trong lúc đó, giá thấp hơn trước, nên có người bắt đầu thấy đáng mua. {d}Họ mua từng chút, áp lực bán bị hấp thụ dần. {:than_thien}{e}Nhịp giảm cũng tự tạo ra người mua của chính nó. {:nghiem_tuc}Hai chiếc lò xo này thay nhau làm việc, và ta gọi kết quả là chu kỳ.
+> chuoi do
+a | Giá rơi, người sợ bán ra
+b | Ai muốn bán, phần lớn đã bán
+c | Giá thấp, có người thấy đáng mua
+d | Áp lực bán được hấp thụ
+> cau e co=36 | Chiều ngược lại | Nhịp giảm cũng tự tạo ra người mua của chính nó
+
+@canh 1 | Không ai ngồi điều khiển
+Bạn có thấy trong câu chuyện vừa rồi, thiếu một nhân vật không? {:nghiem_tuc}{a}Không có ai ngồi điều khiển. Chu kỳ hình thành từ hàng triệu quyết định riêng lẻ. {b}Mỗi người một mục tiêu. {c}Mỗi người một khung thời gian. {d}Mỗi người chịu được một mức rủi ro khác nhau. {e}Và mỗi người cần tiền vào một lúc khác nhau. {:than_thien}Những quyết định ấy va vào nhau đủ lâu, thì tạo thành sóng.
+> cau a co=34 | Chu kỳ hình thành từ | Hàng triệu quyết định riêng lẻ, không có ai điều khiển
+> the cot=2 cao=150
+b | co | Mục tiêu khác nhau | Người cần thu nhập, người cần tăng trưởng
+c | gio | Khung thời gian khác nhau | Người tính theo ngày, người tính theo năm
+d | khien | Mức chịu rủi ro khác nhau | Người ngủ ngon, người mất ngủ
+e | tien | Nhu cầu tiền khác nhau | Người gom thêm, người cần tiền gấp
+
+@canh 1 | Giống nhau, nhưng không giống hệt
+Giờ đặt hai vòng của biểu đồ cạnh nhau. {a}Vòng thứ nhất, giá tăng từ khoảng 12 lên 24, tức là gấp đôi, trong 26 tuần. {b}Vòng thứ hai, từ khoảng 14 lên 27, gần gấp đôi, trong 24 tuần. {:nghiem_tuc}Thứ tự các đoạn thì giống. {c}Nhưng thời gian khác, biên độ khác, vùng giá cũng khác. {d}Cho nên chu kỳ cho bạn biết thứ tự hay gặp. {e}Nó không cho bạn biết ngày, cũng không cho bạn biết giá.
+> bang cot=360,1fr,1fr dem=20 co=30 So sánh | Vòng thứ nhất | Vòng thứ hai
+a,b | Nhịp tăng | Từ khoảng 12 lên 24 | Từ khoảng 14 lên 27
+a,b | Thời gian | 26 tuần | 24 tuần
+c,c | Vùng đi ngang trước đó | 10 đến 12 | 12,5 đến 14,5
+> hang
+> cau d | Chu kỳ cho biết | Thứ tự hay gặp của các đoạn
+> cau e | Chu kỳ không cho biết | Ngày nào, và giá bao nhiêu | do
+> /hang
+
+@canh 2 | Bạn đang đứng ở tuần này
+Ta thử một bài tập nhỏ. {a}Tôi che phần bên phải biểu đồ, chỉ để lại tới tuần này. {b}Giá vừa tăng gần gấp đôi, đang ở 27. {:hoai_nghi}Bạn đang ở đoạn nào của chu kỳ? Và điều gì sẽ tới tiếp theo? {:nghiem_tuc}{c}Dừng lại, ghi ra ít nhất hai khả năng, kèm một điều bạn cần nhìn thấy để tin vào mỗi khả năng.
+> nen nhieuNam hien=d2 tu=g1-6
+b | nhan | d2-6 | 29.4 | hôm nay: 27 | vang | -60
+||
+> ghi a | Tuần này | mat | den
+a | • | Phần bên phải đang bị che
+b | • | Vừa tăng gần gấp đôi, đang ở 27
+> nghi c | Ghi ra hai khả năng, và điều cần nhìn thấy
+
+@canh 2 | Hai khả năng, hai điều cần nhìn
+Đây là một cách trả lời. {a}Khả năng một: nhịp tăng còn tiếp. {b}Muốn tin, ta cần thấy những lần lùi còn nông, và khối lượng lúc lùi nhỏ. {c}Khả năng hai: đà tăng đang chuyển sang đi ngang ở vùng cao. {d}Muốn tin, ta cần thấy khối lượng vẫn lớn, mà giá không lên được nữa. {:nghiem_tuc}{e}Nếu bạn chỉ ghi một khả năng, bạn đang đoán. {:than_thien}Ghi hai, bạn đang quan sát.
+> bang cot=1fr,1.3fr dem=24 co=30 Khả năng | Cần nhìn thấy
+a,b | +Nhịp tăng còn tiếp | Lùi nông, khối lượng lúc lùi nhỏ
+c,d | -Chuyển sang đi ngang vùng cao | Khối lượng vẫn lớn, giá không lên được nữa
+> cau e co=34 | Khác nhau | Ghi một khả năng là đoán. Ghi hai khả năng là quan sát. | vang
+
+@canh 2 | Phần còn lại của biểu đồ
+Bây giờ ta mở phần bị che. {a}Giá đi ngang trong khoảng 25 đến 28,5, mười hai tuần. {b}Khối lượng lớn hơn hẳn lúc đi ngang ở vùng thấp. {c}Rồi giá yếu đi, về dưới 22. {:nghiem_tuc}Khả năng hai đã xảy ra. {:than_thien}Nhưng điều quan trọng không phải là đoán trúng. {d}Mười hai tuần đi ngang ấy là mười hai tuần để bạn nhìn, và đổi ý. {e}Chu kỳ không báo trước, nó cho bạn thời gian.
+> nen nhieuNam hien=d2 tu=g1-6
+a | vung | 25 | 28.5
+a | chay | p2 | 1.8
+b | nhan | d2+6 | vol | khối lượng lớn | den | -20
+c | chay | cuoi | 1
+c | nhan | cuoi-5 | 20.4 | dưới 22 | do | -40
+||
+> ghi a | Mười hai tuần | gio | den
+a | • | Đi ngang 25 đến 28,5
+b | • | Khối lượng lớn hơn hẳn lúc ở vùng thấp
+c | • | Rồi yếu đi, về dưới 22
+> cau d | Mười hai tuần ấy | Là thời gian để bạn nhìn, và đổi ý
+> cau e | Chu kỳ | Không báo trước, nhưng cho bạn thời gian | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh đầu tiên của chương bốn. Vì sao thị trường vận động theo chu kỳ? {a}A, vì có một tổ chức sắp đặt từng giai đoạn. {b}B, vì hành vi mua và bán của con người thay đổi khi giá thay đổi. {c}C, vì mỗi giai đoạn có thời gian cố định. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vì sao thị trường vận động theo chu kỳ? | B
+a | A | Có một tổ chức sắp đặt từng giai đoạn
+b | B | Hành vi mua và bán thay đổi khi giá thay đổi
+c | C | Mỗi giai đoạn có thời gian cố định
+
+@canh 3 | Đáp án câu hỏi nhanh
+Câu trả lời đúng {r}là B. {b}Giá lên thì người có lãi muốn bán, giá xuống thì có người thấy đáng mua. {a}Đáp án A không cần thiết, hàng triệu quyết định riêng lẻ là đủ. {c}Đáp án C sai với chính biểu đồ vừa xem, hai vòng có thời gian khác nhau. {:than_thien}Nếu bạn chọn A, cũng dễ hiểu thôi, vì nhìn từ xa trông rất giống có người sắp đặt.
+> dap Vì sao thị trường vận động theo chu kỳ? | B | r
+a | A | Có một tổ chức sắp đặt từng giai đoạn | Hàng triệu quyết định riêng lẻ là đủ
+b | B | Hành vi mua và bán thay đổi khi giá thay đổi | Có lãi thì muốn bán, giá thấp thì muốn mua
+c | C | Mỗi giai đoạn có thời gian cố định | Hai vòng vừa xem đã khác nhau
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về chu kỳ rất hay gặp. {a}Hiểu nhầm thứ nhất: giảm đủ sáu tháng thì phải tăng. {b}Chu kỳ không có lịch, chỉ có thứ tự hay gặp. {c}Hiểu nhầm thứ hai: chu kỳ này sẽ giống chu kỳ trước. {d}Thứ tự có thể giống, còn thời gian và biên độ thì khác. {e}Hiểu nhầm thứ ba: cổ phiếu nào giảm sâu rồi cũng có chu kỳ mới. {f}Có những doanh nghiệp không bao giờ trở lại, chu kỳ của chúng dừng ở đó.
+> nham
+a | b | Giảm đủ sáu tháng thì phải tăng | Không có lịch, chỉ có thứ tự hay gặp
+c | d | Chu kỳ này sẽ giống chu kỳ trước | Thời gian và biên độ thường khác
+e | f | Giảm sâu rồi cũng có chu kỳ mới | Có doanh nghiệp không bao giờ trở lại
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro có một trang vẽ sẵn chu kỳ. {a}Bạn mở trang Toàn cảnh Wyckoff, {b}xem phần Bản đồ chu kỳ. {c}Mỗi vùng trên đường cong là một giai đoạn, {d}con số bên dưới là số mã đang ở vùng đó. {:nghiem_tuc}{e}Hôm nay hãy chỉ nhìn, và trả lời một câu: vùng nào đang đông nhất? {:than_thien}Đường cong ấy chỉ để minh họa, không phải giá của mã nào.
+> app
+a | Toàn cảnh Wyckoff
+b | Bản đồ chu kỳ
+> hang
+> ghi c | Cách đọc bản đồ | bando | den
+c | • | Mỗi vùng là một giai đoạn
+d | • | Con số là số mã đang ở vùng đó
+> cau e | Tự hỏi | Hôm nay, vùng nào đang đông nhất? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều mang theo từ bến sông. {a}Thứ nhất, chu kỳ là trạng thái bình thường của thị trường, không phải ngoại lệ. {b}Thứ hai, nhịp tăng tự tạo ra người bán, nhịp giảm tự tạo ra người mua, nên không cần ai điều khiển. {c}Thứ ba, chu kỳ cho bạn thứ tự hay gặp, chứ không cho bạn ngày và giá.
+> cot
+a | vong | Là chuyện bình thường | Chu kỳ không phải ngoại lệ
+b | nhom | Tự lặp lại | Tăng tạo ra người bán, giảm tạo ra người mua
+c | lich | Có thứ tự, không có lịch | Không cho biết ngày và giá
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi tìm con nước. {a}Chọn một cổ phiếu bạn quen, xem biểu đồ ba năm. {b}Đánh dấu những đoạn đi ngang, đoạn tăng, đoạn giảm. {c}Đếm xem mỗi đoạn kéo dài bao lâu. {d}Ghi một câu: hai vòng khác nhau ở đâu? {e}Trên app, bạn chọn khung ba năm ở biểu đồ. Bài sau có một câu hỏi lạ: {f}chu kỳ này là của ai? {:vui}Hẹn gặp bạn ở bài 4.2.
+> viec Đi tìm con nước
+a | Chọn cổ phiếu quen | Xem biểu đồ ba năm
+b | Đánh dấu | Đi ngang, tăng, giảm
+c | Đếm thời gian | Mỗi đoạn kéo dài bao lâu
+d | Ghi một câu | Hai vòng khác nhau ở đâu
+||
+> ghi e | Trên app Paper2Pro | lich | den
+e | → | Phương pháp Wyckoff, biểu đồ 3N
+> ghi f | Bài sau · 4.2 | sach
+f | ? | Chu kỳ này là của ai?
+> luuy f

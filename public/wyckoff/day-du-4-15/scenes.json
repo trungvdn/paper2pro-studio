@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "4-15",
+ "title": "Chu kỳ của từng timeframe",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Buổi trưa nắng ấm giữa tháng Chạp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Mỗi khung trả lời một câu hỏi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Khung tuần: mùa nào?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Khung ngày: đợt gió nào?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Khung giờ: buổi trưa này ra sao?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Nhìn từ trên xuống",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Khi các khung nói khác nhau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Điền phiếu ba khung",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một phiếu đã điền",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Nếu chỉ nhìn khung giờ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

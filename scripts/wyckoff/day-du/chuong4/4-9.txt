@@ -1,0 +1,171 @@
+@bai 4.9 | Composite Man đang nghĩ gì?
+
+@canh 0 | Huấn luyện viên và bốn câu hỏi
+Một huấn luyện viên bóng đá, cùng một đội bóng. {a}Tuần trước trận, ông hỏi: ai đủ sức đá? {b}Giữa hiệp một, ông hỏi: đối thủ đang hở ở đâu? {c}Khi đã dẫn hai bàn, ông hỏi: làm sao giữ tỷ số? {d}Sau trận, ông hỏi: trận tới gặp ai? {:nghiem_tuc}Người thì vẫn là người đó. {e}Câu hỏi đổi, vì trận đấu đã sang giai đoạn khác. {:hoai_nghi}Composite Man có như vậy không?
+> buoc co=31 cach=13
+a | lich | Tuần trước trận | Ai đủ sức đá?
+b | soi | Giữa hiệp một | Đối thủ đang hở ở đâu?
+c | khien | Dẫn hai bàn | Làm sao giữ tỷ số?
+d | toi | Sau trận | Trận tới gặp ai?
+||
+> cau e | Vẫn là người đó | Câu hỏi đổi, vì trận đấu đã sang giai đoạn khác | vang
+
+@canh 0 | Bài này học gì
+Chào bạn tới phần ba, phần nói về con người trong từng giai đoạn. {a}Bạn sẽ nghe những câu hỏi mà Composite Man tự hỏi, từ lúc bắt đầu tới lúc kết thúc chiến dịch. {b}Bạn sẽ tập làm ngược lại: nghe câu hỏi, đoán giai đoạn. {c}Và bạn sẽ mượn những câu hỏi ấy cho tài khoản của mình. {:than_thien}Phần ba có {d}bốn bài, bài này mở đầu.
+> cot cao=310
+a | hoi | Câu hỏi của ông | Từ lúc bắt đầu tới lúc kết thúc
+b | vong | Làm ngược lại | Nghe câu hỏi, đoán giai đoạn | den
+c | vi | Mượn cho mình | Dùng cho tài khoản của bạn
+> dai d
+
+@canh 1 | Bắt đầu từ danh mục
+Trước hết, một khác biệt nền tảng. {a}Phần lớn chúng ta bắt đầu bằng giá: hôm nay tăng hay giảm? {b}Composite Man bắt đầu bằng danh mục: mình đang có gì, cần gì, thừa gì? {:nghiem_tuc}Hai điểm xuất phát này dẫn tới hai con đường khác nhau. {:hoai_nghi}Bạn thử nhớ lại xem, {c}lần gần nhất mở ứng dụng chứng khoán, bạn nhìn vào con số nào trước? {:than_thien}Không sao cả, hầu hết mọi người đều nhìn giá.
+> hang
+> ghi a | Ta bắt đầu bằng giá | nen | den
+a | ? | Hôm nay tăng hay giảm?
+> ghi b | Ông bắt đầu bằng danh mục | vi
+b | ? | Mình đang có gì?
+b | ? | Đang cần gì, đang thừa gì?
+> /hang
+> cau c co=36 | Thử nhớ lại | Lần gần nhất mở ứng dụng, bạn nhìn con số nào trước? | vang
+
+@canh 1 | Khi bắt đầu chiến dịch
+Ngày đầu tiên, ông không hỏi: cổ phiếu này mai có tăng không? {:nghiem_tuc}Ông hỏi bốn câu khác. {a}Doanh nghiệp này có đáng để đi cùng nhiều tháng, nhiều năm không? {b}Mình cần bao nhiêu cổ phiếu? {c}Mất bao lâu để có chừng ấy? {d}Thanh khoản hiện tại có đủ để mua không? {:than_thien}Bạn thấy không, {e}cả bốn câu chưa có câu nào nhắc tới giá ngày mai.
+> the cot=2 cao=150
+a | nha | Doanh nghiệp có đáng không? | Đi cùng nhiều tháng, nhiều năm
+b | kho | Cần bao nhiêu cổ phiếu? | Theo quy mô danh mục
+c | gio | Mất bao lâu? | Để có đủ chừng ấy
+d | nuoc | Thanh khoản có đủ không? | Mua được bao nhiêu mỗi phiên
+> cau e | Để ý | Cả bốn câu, chưa có câu nào nhắc tới giá ngày mai | vang
+
+@canh 1 | Khi đã mua gần đủ
+Vài tháng sau, hàng đã gần đủ. {:nghiem_tuc}Câu hỏi bắt đầu đổi. {a}Người muốn bán còn nhiều không? {b}Nếu giá bắt đầu đi lên, có đủ người mua để giữ nó không? {c}Có nên nhận thêm hàng nữa không? {:hoai_nghi}Đây là lúc khó nhất, vì {d}đi sớm thì đụng người bán, đi muộn thì tiền nằm chờ. {:than_thien}Quyết định lúc này không còn là mua gì, {e}mà là khi nào thì chuyển bước.
+> buoc so=1 co=32 cach=14
+a | nhom | Người muốn bán còn nhiều không?
+b | tang | Giá đi lên, có đủ người mua để giữ không?
+c | kho | Có nên nhận thêm hàng nữa không?
+> hang
+> cau d | Chỗ khó | Đi sớm thì đụng người bán, đi muộn thì tiền nằm chờ | do
+> cau e | Quyết định lúc này | Không còn là mua gì, mà là khi nào thì chuyển bước | vang
+> /hang
+
+@canh 1 | Khi giá đang tăng
+Giá đi lên. {:nghiem_tuc}Ông thôi nghĩ về số lượng, và bắt đầu nghĩ về giá trị. {a}Xu hướng có đang khỏe không? {b}Vùng hỗ trợ quan trọng có cần được bảo vệ không? {c}Người mua ngoài kia đã đủ mạnh để tự kéo giá chưa? {:than_thien}Nói gọn, {d}mục tiêu không còn là hàng, mục tiêu là giá trị. {:hoai_nghi}Còn ta, lúc này thường hỏi gì? {e}Mình có nên chốt lời không? Một câu hỏi về cảm giác, hơn là về kế hoạch.
+> hang
+> ghi a | Ông hỏi | nguoi
+a | 1 | Xu hướng có đang khỏe không?
+b | 2 | Vùng hỗ trợ có cần được bảo vệ?
+c | 3 | Người mua đã đủ mạnh chưa?
+> ghi e | Ta thường hỏi | noi | den
+e | ? | Mình có nên chốt lời không?
+e | • | Hỏi theo cảm giác, hơn là kế hoạch
+> /hang
+> cau d co=38 | Mục tiêu đã đổi | Từ hàng, sang giá trị | vang
+
+@canh 1 | Khi bắt đầu bán ra
+Tới lúc bán ra, câu hỏi lại đổi lần nữa. {:nghiem_tuc}Ông không hỏi: giá còn tăng được bao xa? {a}Ông hỏi: thị trường đã đủ người mua để mình bán chưa? {b}Người mua có nhận nổi một lượng hàng lớn không? {c}Có cần kéo dài thêm vài tuần không? {:than_thien}Động lực lúc này rất đơn giản, {d}biến lãi trên giấy thành tiền. {e}Còn đỉnh ở đâu, {:vui}ông để người khác tranh luận.
+> the cot=3 cao=210
+a | nuoc | Đủ người mua chưa? | Để mình bán ra
+b | kho | Có nhận nổi không? | Một lượng hàng lớn
+c | gio | Có cần kéo dài? | Thêm vài tuần nữa
+> hang
+> cau d | Động lực lúc này | Biến lãi trên giấy thành tiền | vang
+> cau e | Còn đỉnh ở đâu | Ông để người khác tranh luận | den
+> /hang
+
+@canh 1 | Khi giá đang giảm
+Cuối cùng, giá giảm. Phần lớn hàng đã bán, tiền mặt đã về. {:nghiem_tuc}Đây là lúc ông hoạt động ít nhất với cổ phiếu này, nhưng hỏi nhiều nhất về tương lai. {a}Chu kỳ mới đã có dấu hiệu gì chưa? {b}Doanh nghiệp nào sẽ là mục tiêu tiếp theo? {c}Bối cảnh chung có thay đổi không? {:hoai_nghi}Trong khi đó, nhiều người vẫn hỏi: {d}bao giờ về lại giá mình mua?
+> hang
+> ghi a | Ông hỏi | nguoi
+a | 1 | Chu kỳ mới đã có dấu hiệu gì chưa?
+b | 2 | Doanh nghiệp nào tiếp theo?
+c | 3 | Bối cảnh chung có thay đổi không?
+> ghi d | Nhiều người hỏi | noi | do
+d | ? | Bao giờ về lại giá mình mua?
+> /hang
+
+@canh 2 | Nghe câu hỏi, đoán giai đoạn
+Bây giờ làm ngược lại. {:than_thien}Tôi đọc bốn câu hỏi, bạn đoán giai đoạn. {a}Câu một: hôm nay người mua có nhận nổi thêm năm trăm nghìn cổ phiếu không? {b}Câu hai: giá vốn bình quân đang là bao nhiêu, còn thiếu mấy phần trăm? {c}Câu ba: ngành nào sẽ hưởng lợi khi lãi suất giảm? {d}Câu bốn: nhịp lùi này có làm xu hướng yếu đi không? {:hoai_nghi}Dừng lại và ghép nhé.
+> bang cot=1fr,270 dem=18 co=29 Câu hỏi | Giai đoạn nào?
+a | Người mua có nhận nổi thêm 500 nghìn cổ phiếu không? | ~?
+b | Giá vốn bình quân bao nhiêu, còn thiếu mấy phần trăm? | ~?
+c | Ngành nào hưởng lợi khi lãi suất giảm? | ~?
+d | Nhịp lùi này có làm xu hướng yếu đi không? | ~?
+||
+> nghi d | Ghép bốn câu với bốn giai đoạn
+
+@canh 2 | Lời giải
+{a}Câu một là phân phối, vì ông đang lo có đủ người mua hay không. {b}Câu hai là mua gom, vì ông đang đếm hàng và giá vốn. {c}Câu ba là lúc giảm giá, ông cầm tiền và nhìn xa hơn. {d}Câu bốn là lúc tăng giá, ông đang trông coi xu hướng. {:nghiem_tuc}Bạn có để ý, {e}không cần nhìn biểu đồ, chỉ nghe câu hỏi, đã biết người đó đang ở bước nào.
+> bang cot=1.6fr,1fr dem=19 co=29 Câu hỏi | Giai đoạn
+a | Người mua có nhận nổi thêm 500 nghìn cổ phiếu không? | -3. Phân phối
+b | Giá vốn bình quân bao nhiêu, còn thiếu mấy phần trăm? | +1. Mua gom
+c | Ngành nào hưởng lợi khi lãi suất giảm? | *4. Giảm giá, cầm tiền chờ
+d | Nhịp lùi này có làm xu hướng yếu đi không? | +2. Tăng giá
+> cau e co=34 | Không cần nhìn biểu đồ | Chỉ nghe câu hỏi, đã biết người đó đang ở bước nào | vang
+
+@canh 2 | Đặt câu hỏi lên biểu đồ
+Trở lại cổ phiếu mô phỏng, nến tuần. {a}Ở tuần này, trong vùng thấp, câu hỏi là: đã đủ hàng chưa? {b}Ở tuần này, giá vừa lùi sau nhịp tăng, câu hỏi là: xu hướng còn khỏe không? {c}Ở tuần này, vùng cao, câu hỏi là: đủ người mua chưa? {d}Còn ở đây: tiếp theo là gì? {:than_thien}Từ giờ, mỗi khi mở biểu đồ, {e}bạn thử hỏi: tuần này, ông ấy đang hỏi câu nào?
+> nen chienDichTuan hien=3
+a | chay | vung+8 | 1
+b | chay | h1 | 1
+c | chay | dinh+6 | 1.2
+d | chay | cuoi | 1.4
+a | nhan | vung+8 | 22.6 | đủ hàng chưa? | xanh
+b | nhan | h1 | 37.8 | còn khỏe không? | xanh | -90
+c | nhan | dinh+6 | 49.6 | đủ người mua chưa? | do
+d | nhan | cuoi-3 | 28 | tiếp theo là gì? | den | -40
+||
+> cau e | Mỗi khi mở biểu đồ | Tuần này, ông ấy đang hỏi câu nào? | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Vì sao câu hỏi của Composite Man thay đổi theo từng giai đoạn? {a}A, vì ông thay đổi tính cách theo thị trường. {b}B, vì mỗi giai đoạn có một công việc khác nhau phải làm. {c}C, vì ông biết trước giá sẽ đi đâu. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vì sao câu hỏi của Composite Man thay đổi theo giai đoạn? | B
+a | A | Ông thay đổi tính cách theo thị trường
+b | B | Mỗi giai đoạn có một công việc khác phải làm
+c | C | Ông biết trước giá sẽ đi đâu
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Đếm hàng, trông coi, tìm người mua, tìm mục tiêu mới, mỗi việc cần một câu hỏi. {a}Đáp án A sai, vì con người và mục tiêu cuối cùng vẫn vậy. {c}Đáp án C thì ta đã nói nhiều lần, ông không biết trước. {:than_thien}Chính vì không biết trước, nên ông mới phải hỏi nhiều đến thế.
+> dap Vì sao câu hỏi của Composite Man thay đổi theo giai đoạn? | B | r
+a | A | Ông thay đổi tính cách theo thị trường | Con người và mục tiêu cuối cùng vẫn vậy
+b | B | Mỗi giai đoạn có một công việc khác phải làm | Đếm hàng, trông coi, tìm người mua, tìm mục tiêu
+c | C | Ông biết trước giá sẽ đi đâu | Không biết trước, nên mới phải hỏi nhiều
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm khi nghe câu: ông ấy đang nghĩ gì. {a}Hiểu nhầm thứ nhất: đây là đọc ý nghĩ của ai đó. {b}Đây là tự đặt mình vào vị trí của người quản lý vốn lớn. {c}Hiểu nhầm thứ hai: phải tìm được câu trả lời chắc chắn. {d}Có vài giả thuyết hợp lý là đủ để đi tiếp. {e}Hiểu nhầm thứ ba: vốn nhỏ thì không cần hỏi. {f}Bạn vẫn cần biết mình đang ở bước nào của chiến dịch của chính mình.
+> nham
+a | b | Đây là đọc ý nghĩ của ai đó | Là tự đặt mình vào vị trí người quản lý vốn
+c | d | Phải có câu trả lời chắc chắn | Vài giả thuyết hợp lý là đủ
+e | f | Vốn nhỏ thì không cần hỏi | Vẫn cần biết mình đang ở bước nào
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn có thể hỏi thẳng. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, {c}chọn tab Hỏi Agent. {d}Thay vì hỏi: mã này có tăng không, bạn thử hỏi: {e}nếu một quỹ lớn đang ở trong cổ phiếu này, có vẻ họ đang ở bước nào, dựa vào bằng chứng gì? {:nghiem_tuc}Câu hỏi tốt cho câu trả lời tốt. {:than_thien}Và nhớ đối chiếu lại với biểu đồ.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Tab Hỏi Agent
+> hang
+> cau d | Thay vì hỏi | Mã này có tăng không? | do
+> cau e | Thử hỏi | Có vẻ một quỹ lớn đang ở bước nào, dựa vào bằng chứng gì? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ huấn luyện viên. {a}Thứ nhất, Composite Man bắt đầu từ danh mục, không bắt đầu từ giá. {b}Thứ hai, mỗi giai đoạn có câu hỏi riêng: đủ hàng chưa, còn khỏe không, đủ người mua chưa, tiếp theo là gì. {c}Thứ ba, nghe câu hỏi mình đang hỏi, bạn biết mình đang ở bước nào.
+> cot
+a | vi | Bắt đầu từ danh mục | Không bắt đầu từ giá
+b | hoi | Bốn câu hỏi | Đủ hàng? Khỏe không? Đủ người mua? Rồi sao?
+c | nguoi | Nghe chính mình | Mình đang hỏi câu nào?
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn nghe chính mình trong một tuần. {a}Mỗi lần mở biểu đồ, ghi lại câu hỏi đầu tiên hiện ra. {b}Cuối tuần, đếm xem bao nhiêu câu là về giá ngày mai. {c}Chọn ba câu, viết lại thành câu hỏi của Composite Man. {d}Tập trả lời một câu trong đó. {e}Trên app, tab Hỏi Agent giúp bạn đối chiếu. Bài sau: {f}ông ấy muốn giá tăng, có đúng không? {:vui}Hẹn gặp bạn ở bài 4.10.
+> viec Nghe chính mình một tuần
+a | Ghi câu hỏi đầu tiên | Mỗi lần mở biểu đồ
+b | Đếm cuối tuần | Bao nhiêu câu về giá ngày mai?
+c | Viết lại ba câu | Theo cách của Composite Man
+d | Trả lời một câu | Kèm bằng chứng
+||
+> ghi e | Trên app Paper2Pro | noi | den
+e | → | Phương pháp Wyckoff, tab Hỏi Agent
+> ghi f | Bài sau · 4.10 | sach
+f | ? | Ông ấy muốn giá tăng, đúng không?
+> luuy f

@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "4-14",
+ "title": "Chu kỳ lồng nhau",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Con búp bê trong con búp bê",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Con búp bê lớn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Mở con búp bê ra",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Sóng nhỏ trên con nước lớn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Hai quỹ, hai nhịp thở",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Không có gì mâu thuẫn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Câu hỏi phải có trước mọi câu trả lời",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Hai người cãi nhau",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Có thể cả hai cùng đúng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Chỗ lõm ấy sâu bao nhiêu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

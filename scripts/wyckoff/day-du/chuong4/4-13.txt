@@ -1,0 +1,195 @@
+@bai 4.13 | Chu kỳ bị phá vỡ
+
+@canh 0 | Tờ lịch trình và con đèo sạt lở
+Cả nhà đi Đà Lạt, lịch trình in sẵn: {a}mười giờ qua đèo, mười hai giờ ăn trưa. Tới chân đèo, {:bat_ngo}{b}đường sạt lở, xe phải quay đầu. {:hoai_nghi}Người lái xe nên làm gì? {c}Giơ tờ lịch trình lên và nói: theo giấy này thì đường phải thông chứ? {:vui}Nghe buồn cười, {d}nhưng ngoài thị trường, chuyện đó xảy ra mỗi ngày. {:nghiem_tuc}{e}Con đường không cần đi theo tờ giấy. Tờ giấy phải sửa theo con đường.
+> hang
+> ghi a | Tờ lịch trình | giay | den
+a | • | 10 giờ qua đèo
+a | • | 12 giờ ăn trưa
+> ghi b | Con đường | canh | do
+b | • | Sạt lở, xe phải quay đầu
+> /hang
+> hang
+> cau c | Người lái xe nói | Theo giấy này thì đường phải thông chứ? | do
+> cau d | Ngoài thị trường | Chuyện đó xảy ra mỗi ngày | den
+> /hang
+> cau e co=36 | Con đường không cần đi theo tờ giấy | Tờ giấy phải sửa theo con đường | vang
+
+@canh 0 | Bài này học gì
+Chào bạn tới phần bốn, phần thật nhất của chương: chu kỳ không bao giờ hoàn hảo. {a}Bạn sẽ thấy một chiến dịch dừng lại giữa đường, không có giai đoạn tăng giá. {b}Bạn sẽ biết những chuyện gì hay làm chu kỳ gãy. {c}Và bạn học một nguyên tắc: khi bằng chứng mâu thuẫn, thì đổi giả thuyết, không đổi bằng chứng. {:than_thien}Phần này có {d}bốn bài.
+> cot cao=310
+a | cho | Dừng giữa đường | Chiến dịch không có giai đoạn tăng
+b | canh | Điều gì làm chu kỳ gãy | Những nguyên nhân hay gặp | do
+c | sua | Đổi giả thuyết | Không đổi bằng chứng
+> dai d
+
+@canh 1 | Bốn bước là mô hình lý tưởng
+Sau tám bài, ta rất dễ tin rằng: {a}đã có mua gom, thì phải có tăng giá, rồi phân phối, rồi giảm giá. {:nghiem_tuc}Điều này không đúng. {b}Bốn bước theo thứ tự chỉ là mô hình lý tưởng. {c}Có chiến dịch dừng ở bước một. {d}Có chiến dịch tăng được nửa đường thì quay lại. {:than_thien}Mô hình giống tấm bản đồ, {e}giúp bạn hiểu địa hình, chứ không hứa đường nào cũng thông.
+> chuoi
+a | Mua gom
+a | Tăng giá
+a | Phân phối
+a | Giảm giá
+> hang
+> cau b | Bốn bước theo thứ tự | Chỉ là mô hình lý tưởng | den
+> ghi c | Thực tế | xe | do
+c | • | Có chiến dịch dừng ở bước một
+d | • | Có chiến dịch tăng nửa đường thì quay lại
+> /hang
+> cau e | Mô hình giống tấm bản đồ | Giúp hiểu địa hình, không hứa đường nào cũng thông | vang
+
+@canh 1 | Ông cũng không biết trước
+{:hoai_nghi}Composite Man giỏi thế, sao chiến dịch vẫn dừng? {:nghiem_tuc}Vì {a}ông cũng không biết trước tương lai. {b}Ông quyết định dựa trên thông tin đang có. {c}Thông tin đổi, thì chiến lược phải đổi. {:than_thien}Đây là điều rất nhiều người bỏ qua: {d}dòng vốn lớn cũng mua nhầm, cũng phải bán lỗ. {e}Điểm mạnh của họ không phải là không bao giờ sai, mà là chịu dừng lại khi thấy mình sai.
+> chuoi
+b | Quyết định dựa trên thông tin đang có
+c | Thông tin đổi
+c | Chiến lược phải đổi
+> hang
+> cau a | Composite Man | Cũng không biết trước tương lai | den
+> cau d | Dòng vốn lớn | Cũng mua nhầm, cũng phải bán lỗ | do
+> /hang
+> cau e co=34 | Điểm mạnh | Không phải là không bao giờ sai, mà là chịu dừng khi thấy mình sai | vang
+
+@canh 1 | Một chiến dịch dừng giữa đường
+Xem biểu đồ mô phỏng này. {a}Giá đi ngang từ 52 đến 56, hơn ba tháng, khối lượng nhỏ dần. {:than_thien}Nhìn rất giống mua gom. {b}Rồi một buổi sáng, công ty bị phát hiện gian lận kế toán. {:lo_lang}{c}Giá giảm hơn 6 phần trăm, khối lượng gấp hơn ba lần. {d}Hai tuần sau, giá về dưới 43. {:nghiem_tuc}Không có giai đoạn tăng giá nào cả. {e}Chu kỳ bị phá vỡ ngay ở bước một.
+> nen dutDoan hien=het
+a | vung | 52 | 56
+a | nhan | het-46 | vol | nhỏ dần | den | 0 | -14
+b | chay | tin | 0.8
+c | nhan | tin-1 | 49.6 | giảm hơn 6% | do | -110
+c | nhan | tin | vol | gấp hơn ba lần | do | -130
+d | chay | cuoi | 1.2
+||
+> ghi a | Trước đó | kho | den
+a | • | Đi ngang hơn ba tháng, giống mua gom
+> ghi b | Tin gian lận kế toán | canh | do
+c | • | Một phiên giảm hơn 6%
+d | • | Hai tuần sau, về dưới 43
+> cau e | Chu kỳ bị phá vỡ | Ngay ở bước một, không có giai đoạn tăng giá | vang
+
+@canh 1 | Điều gì hay làm chu kỳ gãy
+Có những chuyện hay làm chu kỳ rẽ hướng. {a}Khủng hoảng kinh tế. {b}Chiến tranh. {c}Chính sách tiền tệ thay đổi. {d}Doanh nghiệp mất lợi thế cạnh tranh. {e}Ban lãnh đạo thay đổi. {f}Kết quả kinh doanh xấu hơn kỳ vọng. {:nghiem_tuc}Ba chuyện đầu đến từ bên ngoài, ba chuyện sau nằm trong doanh nghiệp. {:than_thien}Nhóm bên ngoài thì khó đoán. {g}Nhóm bên trong, thì đọc báo cáo đều đặn sẽ thấy sớm hơn.
+> the cot=3 cao=150
+a | giam | Khủng hoảng kinh tế | Bên ngoài | den
+b | canh | Chiến tranh | Bên ngoài | den
+c | bank | Chính sách tiền tệ | Bên ngoài | den
+d | nha | Mất lợi thế cạnh tranh | Bên trong
+e | nguoi | Ban lãnh đạo thay đổi | Bên trong
+f | giay | Kết quả kém kỳ vọng | Bên trong
+> cau g co=34 | Nhóm bên trong | Đọc báo cáo đều đặn, sẽ thấy sớm hơn | vang
+
+@canh 1 | Đổi giả thuyết, không đổi bằng chứng
+Đây là nguyên tắc quan trọng nhất của bài. {:nghiem_tuc}Khi bằng chứng mới mâu thuẫn với giả thuyết cũ, {a}thứ phải thay đổi là giả thuyết. {b}Không phải bằng chứng. {:hoai_nghi}Nghe hiển nhiên nhỉ? Nhưng hãy nghe thử những câu này. {c}Tin này họ tung ra để gom rẻ thôi. {d}Phiên này không tính, vì có tin. {:lo_lang}{e}Mỗi câu như vậy, là một lần ta sửa bằng chứng, để cứu mô hình.
+> hang
+> cau a co=36 | Phải thay đổi | Giả thuyết
+> cau b co=36 | Không được thay đổi | Bằng chứng | do
+> /hang
+> hang
+> ghi c | Những câu hay nghe | noi | do
+c | ✕ | "Tin này họ tung ra để gom rẻ thôi"
+d | ✕ | "Phiên này không tính, vì có tin"
+> cau e | Mỗi câu như vậy | Là một lần ta sửa bằng chứng, để cứu mô hình | vang
+> /hang
+
+@canh 1 | Rung lắc, hay đã gãy?
+{:hoai_nghi}Vậy làm sao biết đây chỉ là rung lắc, hay chu kỳ đã gãy? Hỏi ba câu. {a}Câu một: lý do mua ban đầu có còn đúng không? {b}Câu hai: giá có mất vùng hỗ trợ, với khối lượng lớn không? {c}Câu ba: vài phiên sau, người mua có quay lại không? {:nghiem_tuc}Ba câu đều ổn, {d}thì đó có vẻ chỉ là rung lắc. {e}Câu một đã hỏng, thì hai câu sau không cứu được nữa. {:than_thien}Vì vậy, luôn hỏi theo đúng thứ tự.
+> buoc so=1 co=32 cach=14
+a | nha | Lý do mua ban đầu có còn đúng không?
+b | vol | Giá có mất vùng hỗ trợ, với khối lượng lớn không?
+c | nhom | Vài phiên sau, người mua có quay lại không?
+> hang
+> cau d | Ba câu đều ổn | Có vẻ chỉ là rung lắc
+> cau e | Câu một đã hỏng | Hai câu sau không cứu được nữa | do
+> /hang
+
+@canh 2 | Cập nhật ngay trong buổi sáng đó
+Bạn đang theo dõi cổ phiếu ấy. {a}Hôm trước, bạn ghi: tích lũy 65 phần trăm, đi ngang tiếp 25, giảm giá 10. {b}Và bạn đang giữ một phần nhỏ, mua ở 54. {c}Sáng nay có tin gian lận kế toán, giá xuống 51,1. {:hoai_nghi}{d}Ba con số mới của bạn là gì? Và phần đang giữ, bạn làm gì với nó? {:nghiem_tuc}Dừng lại và ghi ra nhé.
+> chia a
+65 | Tích lũy | xanh
+25 | Đi ngang tiếp | den
+10 | Giảm | do
+> bang cot=1fr,1fr dem=20 co=30 Đang có | Sáng nay
+b,c | Một phần nhỏ, mua ở 54 | -Tin gian lận kế toán, giá xuống 51,1
+||
+> cau a | Hôm trước bạn ghi | Tích lũy 65%, đi ngang tiếp 25%, giảm giá 10% | den
+> nghi d | Ba con số mới, và việc phải làm
+
+@canh 2 | Một cách cập nhật
+Một cách trả lời. {a}Tích lũy 10, đi ngang 20, giảm giá 70. {:hoai_nghi}Vì sao đổi mạnh thế? {:nghiem_tuc}{b}Vì lý do mua ban đầu là doanh nghiệp tốt, có số liệu đáng tin, mà điều đó không còn đúng nữa. {c}Số liệu cũ giờ cũng phải đặt dấu hỏi. {d}Phần đang giữ thì thoát ra, dù đang lỗ 5 phần trăm. {:than_thien}{e}Không cần chờ thủng mép vùng. Lý do mua đã mất, là đủ rồi.
+> chia a
+10 | Tích lũy | xanh
+20 | Đi ngang | den
+70 | Giảm giá | do
+> hang
+> ghi b | Vì sao đổi mạnh | hoi | den
+b | • | Lý do mua ban đầu không còn đúng
+c | • | Số liệu cũ cũng phải đặt dấu hỏi
+> ghi d | Phần đang giữ | canh | do
+d | → | Thoát ra, dù đang lỗ hơn 5%
+> /hang
+> cau e | Không cần chờ thủng mép vùng | Lý do mua đã mất, là đủ rồi | vang
+
+@canh 2 | Giá của việc cãi nhau với con đường
+Hai người cùng giữ một nghìn cổ phiếu, mua ở 54. {a}Người thứ nhất bán ở 51, lỗ 3 triệu đồng. Người thứ hai nói: họ đang rũ hàng thôi, và giữ lại. {c}Hai tuần sau, giá 42, lỗ 12 triệu. {:nghiem_tuc}Người thứ hai không kém hiểu biết. {d}Có khi còn học nhiều hơn, nên có nhiều lý lẽ hơn để bảo vệ mô hình. {:than_thien}{e}Học nhiều là để đổi ý nhanh hơn, không phải để cãi giỏi hơn.
+> thanh nhan=440 cao=56 Mỗi người giữ 1.000 cổ phiếu, mua ở 54 | 14 | a | Triệu đồng, chưa tính phí
+a | Sửa giả thuyết, bán ở 51 | 3 | lỗ 3 triệu | den
+c | Bảo vệ mô hình, giữ tới 42 | 12 | lỗ 12 triệu | do
+> hang
+> cau d | Người thứ hai | Có khi học nhiều hơn, nên có nhiều lý lẽ hơn | den
+> cau e | Học nhiều | Là để đổi ý nhanh hơn, không phải để cãi giỏi hơn | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Bạn tin một cổ phiếu đang được mua gom, rồi xuất hiện bằng chứng ngược lại. Bạn nên làm gì? {a}A, tìm cách giải thích để giữ nguyên mô hình. {b}B, bỏ qua bằng chứng đó, chờ thêm. {c}C, sửa giả thuyết, giảm mức tin cậy, và xem lại số tiền. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Bằng chứng mới ngược với giả thuyết. Nên làm gì? | C
+a | A | Tìm cách giải thích để giữ nguyên mô hình
+b | B | Bỏ qua bằng chứng đó, chờ thêm
+c | C | Sửa giả thuyết, giảm mức tin cậy, xem lại số tiền
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Bằng chứng đổi, giả thuyết đổi, mức tin cậy đổi, rồi tới số tiền. {a}Đáp án A là giơ tờ lịch trình lên trước con đèo sạt lở. {b}Đáp án B là đứng im ở chân đèo và hy vọng. {:nghiem_tuc}Chờ thêm cũng có lúc đúng, nhưng phải ghi rõ: {:than_thien}chờ điều gì, và chờ tới bao giờ.
+> dap Bằng chứng mới ngược với giả thuyết. Nên làm gì? | C | r
+a | A | Tìm cách giải thích để giữ nguyên mô hình | Giơ tờ lịch trình trước con đèo sạt lở
+b | B | Bỏ qua bằng chứng đó, chờ thêm | Phải ghi rõ chờ điều gì, tới bao giờ
+c | C | Sửa giả thuyết, giảm mức tin cậy, xem lại số tiền | Bằng chứng dẫn đường
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về chu kỳ bị phá vỡ. {a}Hiểu nhầm thứ nhất: chu kỳ gãy nghĩa là phương pháp sai. {b}Phương pháp có sẵn chỗ cho việc sai, đó là mức vô hiệu. {c}Hiểu nhầm thứ hai: tin xấu nào cũng phá vỡ chu kỳ. {d}Chỉ những tin làm mất lý do mua ban đầu. {e}Hiểu nhầm thứ ba: đổi ý nhiều là thiếu bản lĩnh. {f}Đổi ý vì bằng chứng là bản lĩnh, đổi ý vì giá nhấp nháy mới là đáng lo.
+> nham
+a | b | Chu kỳ gãy nghĩa là phương pháp sai | Đã có sẵn mức vô hiệu cho việc sai
+c | d | Tin xấu nào cũng phá vỡ chu kỳ | Chỉ tin làm mất lý do mua ban đầu
+e | f | Đổi ý nhiều là thiếu bản lĩnh | Đổi ý vì bằng chứng là bản lĩnh
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, mỗi mã đều có sẵn phần để bạn tự cãi lại mình. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã bạn đang tin. {c}Ở tab Tổng quan, đọc phần Phản biện trước tiên. {d}Ở tab Mức giá, xem mức vô hiệu đang nằm ở đâu. {:nghiem_tuc}{e}Rồi viết một câu: nếu điều này xảy ra, mình sẽ không cãi nữa. {:than_thien}Viết trước, thì lúc đó đỡ phải cãi.
+> app
+a | Phương pháp Wyckoff
+b | Mã bạn đang tin
+> hang
+> ghi c | Tab Tổng quan | can | den
+c | • | Đọc phần Phản biện trước tiên
+> ghi d | Tab Mức giá | khien
+d | • | Mức vô hiệu nằm ở đâu?
+> /hang
+> cau e | Viết trước một câu | Nếu điều này xảy ra, mình sẽ không cãi nữa | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ con đèo sạt lở. {a}Thứ nhất, bốn bước theo thứ tự là mô hình lý tưởng, chiến dịch có thể dừng ở bất kỳ bước nào. {b}Thứ hai, khi bằng chứng mâu thuẫn, thì đổi giả thuyết, không đổi bằng chứng. {c}Thứ ba, lý do mua đã mất thì đi ra, không cần chờ giá xác nhận thêm.
+> cot
+a | bando | Mô hình lý tưởng | Có thể dừng ở bất kỳ bước nào
+b | sua | Đổi giả thuyết | Không đổi bằng chứng
+c | toi | Lý do mất thì đi ra | Không cần chờ giá xác nhận thêm
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn viết trước những con đèo có thể sạt. {a}Chọn một mã đang giữ. {b}Viết lý do mua, gói trong hai câu. {c}Viết ba chuyện có thể làm mất lý do đó. {d}Với mỗi chuyện, ghi trước việc bạn sẽ làm. {e}Phần Phản biện trên app cho bạn gợi ý. Bài sau: {f}vì sao một cổ phiếu có thể vừa tăng, vừa giảm? {:vui}Hẹn gặp bạn ở bài 4.14.
+> viec Những con đèo có thể sạt
+a | Chọn một mã | Đang giữ
+b | Lý do mua | Gói trong hai câu
+c | Ba chuyện có thể xảy ra | Làm mất lý do đó
+d | Việc sẽ làm | Ghi trước cho từng chuyện
+||
+> ghi e | Trên app Paper2Pro | can | den
+e | → | Phương pháp Wyckoff, phần Phản biện
+> ghi f | Bài sau · 4.14 | sach
+f | ? | Vừa tăng, vừa giảm, sao lại được?
+> luuy f

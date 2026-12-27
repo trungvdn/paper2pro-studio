@@ -1,0 +1,277 @@
+[
+ {
+  "text": "Câu",
+  "startMs": 0,
+  "endMs": 182
+ },
+ {
+  "text": "hỏi",
+  "startMs": 182,
+  "endMs": 363
+ },
+ {
+  "text": "nhanh.",
+  "startMs": 363,
+  "endMs": 545
+ },
+ {
+  "text": "Với",
+  "startMs": 1034,
+  "endMs": 1249
+ },
+ {
+  "text": "Composite",
+  "startMs": 1249,
+  "endMs": 1463
+ },
+ {
+  "text": "Man,",
+  "startMs": 1463,
+  "endMs": 1678
+ },
+ {
+  "text": "chu",
+  "startMs": 1678,
+  "endMs": 1893
+ },
+ {
+  "text": "kỳ",
+  "startMs": 1893,
+  "endMs": 2107
+ },
+ {
+  "text": "thị",
+  "startMs": 2509,
+  "endMs": 2728
+ },
+ {
+  "text": "trường",
+  "startMs": 2728,
+  "endMs": 2946
+ },
+ {
+  "text": "là",
+  "startMs": 2946,
+  "endMs": 3165
+ },
+ {
+  "text": "gì?",
+  "startMs": 3165,
+  "endMs": 3384
+ },
+ {
+  "text": "A,",
+  "startMs": 3601,
+  "endMs": 3941
+ },
+ {
+  "text": "là",
+  "startMs": 5131,
+  "endMs": 5350
+ },
+ {
+  "text": "lịch",
+  "startMs": 5736,
+  "endMs": 5964
+ },
+ {
+  "text": "tăng",
+  "startMs": 6175,
+  "endMs": 6370
+ },
+ {
+  "text": "giảm",
+  "startMs": 6370,
+  "endMs": 6564
+ },
+ {
+  "text": "của",
+  "startMs": 6564,
+  "endMs": 6759
+ },
+ {
+  "text": "giá",
+  "startMs": 6759,
+  "endMs": 6953
+ },
+ {
+  "text": "mà",
+  "startMs": 6953,
+  "endMs": 7148
+ },
+ {
+  "text": "ông",
+  "startMs": 7148,
+  "endMs": 7342
+ },
+ {
+  "text": "thuộc",
+  "startMs": 7342,
+  "endMs": 7537
+ },
+ {
+  "text": "lòng.",
+  "startMs": 7537,
+  "endMs": 7731
+ },
+ {
+  "text": "B,",
+  "startMs": 8804,
+  "endMs": 9017
+ },
+ {
+  "text": "là",
+  "startMs": 9417,
+  "endMs": 9615
+ },
+ {
+  "text": "các",
+  "startMs": 9615,
+  "endMs": 9813
+ },
+ {
+  "text": "bước",
+  "startMs": 9813,
+  "endMs": 10011
+ },
+ {
+  "text": "của",
+  "startMs": 10011,
+  "endMs": 10209
+ },
+ {
+  "text": "một",
+  "startMs": 10209,
+  "endMs": 10407
+ },
+ {
+  "text": "chiến",
+  "startMs": 10407,
+  "endMs": 10604
+ },
+ {
+  "text": "dịch",
+  "startMs": 10604,
+  "endMs": 10802
+ },
+ {
+  "text": "đầu",
+  "startMs": 10802,
+  "endMs": 11000
+ },
+ {
+  "text": "tư,",
+  "startMs": 11000,
+  "endMs": 11198
+ },
+ {
+  "text": "còn",
+  "startMs": 11589,
+  "endMs": 11790
+ },
+ {
+  "text": "giá",
+  "startMs": 11790,
+  "endMs": 11991
+ },
+ {
+  "text": "phản",
+  "startMs": 11991,
+  "endMs": 12192
+ },
+ {
+  "text": "ánh",
+  "startMs": 12192,
+  "endMs": 12393
+ },
+ {
+  "text": "tiến",
+  "startMs": 12393,
+  "endMs": 12594
+ },
+ {
+  "text": "độ.",
+  "startMs": 12594,
+  "endMs": 12795
+ },
+ {
+  "text": "C,",
+  "startMs": 13928,
+  "endMs": 14189
+ },
+ {
+  "text": "là",
+  "startMs": 14662,
+  "endMs": 14846
+ },
+ {
+  "text": "tâm",
+  "startMs": 14846,
+  "endMs": 15030
+ },
+ {
+  "text": "trạng",
+  "startMs": 15030,
+  "endMs": 15214
+ },
+ {
+  "text": "của",
+  "startMs": 15214,
+  "endMs": 15398
+ },
+ {
+  "text": "thị",
+  "startMs": 15398,
+  "endMs": 15582
+ },
+ {
+  "text": "trường,",
+  "startMs": 15582,
+  "endMs": 15766
+ },
+ {
+  "text": "lúc",
+  "startMs": 16140,
+  "endMs": 16368
+ },
+ {
+  "text": "vui",
+  "startMs": 16368,
+  "endMs": 16597
+ },
+ {
+  "text": "lúc",
+  "startMs": 16780,
+  "endMs": 16961
+ },
+ {
+  "text": "buồn.",
+  "startMs": 16961,
+  "endMs": 17141
+ },
+ {
+  "text": "Bạn",
+  "startMs": 18143,
+  "endMs": 18288
+ },
+ {
+  "text": "chọn",
+  "startMs": 18288,
+  "endMs": 18434
+ },
+ {
+  "text": "đáp",
+  "startMs": 18434,
+  "endMs": 18579
+ },
+ {
+  "text": "án",
+  "startMs": 18579,
+  "endMs": 18724
+ },
+ {
+  "text": "nào?",
+  "startMs": 18724,
+  "endMs": 18869
+ }
+]

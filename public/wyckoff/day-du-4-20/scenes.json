@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "4-20",
+ "title": "Tổng kết chương",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Trở lại bến sông",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Phần một: vì sao có chu kỳ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Phần hai: bốn giai đoạn, bốn công việc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Phần ba: hai người, hai quy trình",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Phần bốn: thực tế không gọn gàng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Phần năm: từ quan sát tới tiền",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Năm câu hỏi để mang theo",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Bài tập lớn: đọc biểu đồ này",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Cùng chữa bài",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Quyết định, và chuyện xảy ra sau đó",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

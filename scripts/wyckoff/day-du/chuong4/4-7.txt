@@ -1,0 +1,169 @@
+@bai 4.7 | Giai đoạn 3: Inventory Liquidation (Distribution)
+
+@canh 0 | Người bán đào ngày Tết
+Hai mươi sáu Tết, một chủ vườn chở hai trăm gốc đào ra chợ hoa. {a}Chợ đang đông nhất trong năm, ai cũng muốn mang Tết về nhà. {:hoai_nghi}Chủ vườn có đổ hết hai trăm gốc ra một lúc không? {b}Không. Bày ra mười gốc, bán được rồi mới bày thêm. {c}Khách thấy hàng không nhiều, giá vẫn giữ. {:nghiem_tuc}{d}Cũng không ai đợi tới chiều ba mươi. {:than_thien}Lúc đó đào vẫn đẹp, {e}mà chợ thì đã vắng.
+> hang
+> ghi a | Hai mươi sáu Tết | nhom
+a | • | Chợ đông nhất trong năm
+b | • | Bày mười gốc, bán được mới bày thêm
+c | • | Hàng không nhiều, giá vẫn giữ
+> ghi d | Chiều ba mươi | gio | do
+e | • | Đào vẫn đẹp
+e | • | Mà chợ thì đã vắng
+> /hang
+> cau d co=36 | Người bán giỏi | Bán lúc chợ đông, và không đổ hết ra một lúc | vang
+
+@canh 0 | Bài này học gì
+Giai đoạn ba, tên tiếng Anh là Inventory Liquidation, cũng chính là Distribution, phân phối. {a}Bạn sẽ tính vì sao người giữ nhiều hàng không thể bán tháo. {b}Bạn sẽ biết bốn điều họ muốn khi bán ra. {c}Và bạn sẽ so hai vùng đi ngang, một ở thấp, một ở cao, để thấy chúng khác nhau chỗ nào. {:than_thien}Đây là {d}bài thứ ba của phần hai, cũng là bài nhiều người cần nhất.
+> cot cao=310
+a | tinh | Vì sao không bán tháo | Tính bằng tiền
+b | dich | Bốn điều họ muốn | Khi bán ra | den
+c | can | So hai vùng đi ngang | Ở thấp, và ở cao
+> dai d
+
+@canh 1 | Thành công tạo ra bài toán mới
+Quỹ của ta đang giữ {a}20 triệu cổ phiếu, giá 45, trị giá 900 tỷ. {b}Lãi 380 tỷ. {:nghiem_tuc}Nhưng {c}con số ấy nằm trên giấy, muốn thành tiền, phải có người mua lại. {:hoai_nghi}Hai mươi triệu cổ phiếu, bán cho ai? {d}Lúc mua gom, họ cần người bán. {e}Bây giờ, họ cần người mua, rất nhiều người mua. {:than_thien}Thành công của giai đoạn hai, chính là đề bài của giai đoạn ba.
+> so
+a | 900 tỷ | Trị giá danh mục | 20 triệu cổ phiếu, giá 45.000
+b | 380 tỷ | Lãi trên giấy | Chưa thành tiền | den
+> hang
+> cau d | Lúc mua gom | Họ cần người bán | den
+> cau e | Bây giờ | Họ cần người mua, rất nhiều người mua
+> /hang
+> cau c | Con số ấy nằm trên giấy | Muốn thành tiền, phải có người mua lại | vang
+
+@canh 1 | Phân phối không phải bán tháo
+Nhiều người tưởng, phân phối là xả hàng thật nhanh. Ta tính thử. {a}Nếu đổ ra trong vài phiên, giá rơi, giả sử giá bán bình quân chỉ còn 38. {b}Thu về 760 tỷ. Nếu bán dần trong ba tháng, bình quân 45, {d}thu về 900 tỷ. {:bat_ngo}{e}Vội vàng tốn 140 tỷ. {:nghiem_tuc}Vì thế, người giữ nhiều hàng nhất lại là người ít muốn giá sập nhất, {f}ít nhất là cho tới khi bán xong.
+> thanh nhan=350 cao=56 Cùng 20 triệu cổ phiếu, hai cách bán | 1000 | a | Tỷ đồng, ví dụ minh họa
+b | Bán dồn, bình quân 38.000 | 760 | 760 tỷ | do
+d | Bán dần, bình quân 45.000 | 900 | 900 tỷ
+> hang
+> cau e | Vội vàng | Tốn 140 tỷ đồng | do
+> cau f | Người giữ nhiều hàng nhất | Ít muốn giá sập nhất, cho tới khi bán xong | vang
+> /hang
+
+@canh 1 | Bốn điều họ muốn khi bán
+Người bán ra cũng có bốn mong muốn. {a}Một, bán được càng nhiều càng tốt. {b}Hai, giá bán bình quân càng cao càng tốt. {c}Ba, không làm thị trường hoảng sợ, vì hoảng sợ thì người mua biến mất. {d}Bốn, có thêm thật nhiều người mua mới. {:nghiem_tuc}So với giai đoạn một, {e}bạn thấy đó gần như là hình ảnh trong gương: khi ấy họ mong không ai chú ý, giờ thì mong cả chợ nhìn vào.
+> the cot=2 cao=150
+a | kho | Bán được nhiều | Cả 20 triệu cổ phiếu
+b | xu | Giá bình quân cao | Không cần bán đúng đỉnh
+c | khien | Không gây hoảng sợ | Hoảng sợ thì người mua biến mất
+d | nhom | Nhiều người mua mới | Càng đông, càng dễ bán
+> cau e | Hình ảnh trong gương | Lúc gom thì mong không ai chú ý, lúc bán thì mong cả chợ nhìn vào | vang
+
+@canh 1 | Vì sao hay gặp lúc tin tốt
+{:hoai_nghi}Vậy khi nào chợ đông nhất? {a}Khi tin tức rất tích cực. {b}Khi kết quả kinh doanh đẹp. {c}Khi báo chí liên tục nói về cơ hội. {d}Khi nhiều người bắt đầu sợ lỡ, mà ta hay gọi là FOMO. {:nghiem_tuc}Nói cho công bằng, {e}tin tốt ấy thường là thật, không phải tin giả. Doanh nghiệp tốt thật. {f}Chỉ là lúc mọi người đều biết nó tốt, thì cũng là lúc dễ tìm người mua nhất.
+> buoc co=31 cach=13
+a | tin | Tin tức rất tích cực
+b | giay | Kết quả kinh doanh đẹp
+c | noi | Báo chí liên tục nói về cơ hội
+d | xe | Nhiều người bắt đầu sợ lỡ, FOMO
+||
+> cau e | Nói cho công bằng | Tin tốt ấy thường là thật, không phải tin giả | den
+> cau f | Khi mọi người đều biết nó tốt | Cũng là lúc dễ tìm người mua nhất | vang
+
+@canh 1 | Cùng một buổi sáng, hai suy nghĩ
+Hãy đứng cạnh nhau, cùng nhìn một buổi sáng như vậy. {a}Ta thấy giá vẫn cao, và nghĩ: xu hướng còn rất mạnh. {b}Họ thấy giá vẫn cao, và nghĩ: người mua đã đủ đông để mình bán. {c}Ta thấy tin tốt, và nghĩ: phải mua kẻo lỡ. {d}Họ thấy tin tốt, và nghĩ: hôm nay bán thêm được một ít. {:nghiem_tuc}Không ai trong hai bên nhìn sai. {e}Chỉ là họ đang đứng ở hai bước khác nhau.
+> bang cot=280,1fr,1fr dem=21 co=30 Cùng thấy | Ta nghĩ | Họ nghĩ
+a,b | Giá vẫn cao | Xu hướng còn rất mạnh | Người mua đã đủ đông để mình bán
+c,d | Tin tốt | Phải mua kẻo lỡ | Hôm nay bán thêm được một ít
+> cau e co=36 | Không ai nhìn sai | Hai bên đang đứng ở hai bước khác nhau | vang
+
+@canh 1 | Nhìn trên biểu đồ
+Cổ phiếu mô phỏng của ta đi tới đoạn này. {a}Sáu mươi hai phiên, giá đi ngang từ 43 đến 47,5. {b}Khối lượng lớn, gấp khoảng 1,6 lần lúc mua gom. {:nghiem_tuc}Hàng triệu cổ phiếu được giao dịch mỗi ngày, mà {c}giá không đi thêm được. {:hoai_nghi}Lực mua lớn như thế, thì ai đang bán lại cho họ? {d}Ta không nhìn thấy mặt, {e}nhưng có thể nói: bên bán ở đây cũng lớn không kém.
+> nen chienDich hien=dinh tu=h2-18 den=het3+3
+a | vung | 43 | 47.5
+a | chay | het3 | 2.2
+b | nhan | dinh+34 | vol | gấp khoảng 1,6 lần lúc gom | den | 0 | -14
+c | nhan | dinh+36 | 41.4 | giá không đi thêm được | do
+||
+> cau c | Nhìn thấy | Giao dịch rất nhiều, giá không đi thêm được | den
+> cau d | Không nhìn thấy | Người bán là ai
+> cau e | Suy ra | Bên bán ở đây cũng lớn không kém bên mua | vang
+
+@canh 2 | So hai vùng đi ngang
+Bài tập quan trọng của phần này. {a}Vùng thứ nhất, từ 24,5 đến 27, sau một nhịp giảm dài. {b}Vùng thứ hai, từ 43 đến 47,5, sau khi giá đã tăng hơn 70 phần trăm. {:nghiem_tuc}Nhìn hình dạng thì đều là đi ngang. {:hoai_nghi}{c}Hãy ghi ra ba điểm khác nhau, về vị trí, về khối lượng, và về tin tức quanh nó. {:than_thien}Dừng lại, và thử làm trước khi nghe tôi nhé.
+> bang cot=270,1fr,1fr dem=24 co=30 So sánh | Vùng thứ nhất | Vùng thứ hai
+a,b | Khoảng giá | 24,5 đến 27 | 43 đến 47,5
+c,c | Vị trí | ~? | ~?
+c,c | Khối lượng | ~? | ~?
+c,c | Tin tức quanh nó | ~? | ~?
+||
+> nghi c | Ba điểm khác nhau giữa hai vùng
+
+@canh 2 | Ba điểm khác nhau
+Về vị trí, {a}vùng thứ nhất nằm sau nhịp giảm, vùng thứ hai nằm sau nhịp tăng. {b}Về khối lượng, vùng thứ nhất nhỏ dần, vùng thứ hai lớn từ đầu tới cuối. {c}Về tin tức, vùng thứ nhất im ắng, vùng thứ hai rất vui. {:nghiem_tuc}{d}Ba điểm này cùng chỉ một hướng, nên ta nghiêng về phân phối, có thể 60, 65 phần trăm. {e}Còn lại là khả năng nghỉ chân rồi đi tiếp, bài 4.16 sẽ nói kỹ.
+> bang cot=290,1fr,1fr dem=22 co=30 So sánh | Vùng thứ nhất | Vùng thứ hai
+a,a | Vị trí | Sau nhịp giảm dài | -Sau nhịp tăng hơn 70%
+b,b | Khối lượng | Nhỏ dần | -Lớn từ đầu tới cuối
+c,c | Tin tức quanh nó | Im ắng | -Rất vui
+> hang
+> cau d | Vùng thứ hai | Nghiêng về phân phối, khoảng 60 đến 65% | den
+> cau e | Phần còn lại | Có thể chỉ là nghỉ chân rồi đi tiếp | vang
+> /hang
+
+@canh 2 | Nếu bạn đang giữ cổ phiếu này
+Bạn mua ở 30, giờ là 45, và thấy những dấu hiệu ấy. {:hoai_nghi}Phải bán hết ngay không? {:nghiem_tuc}Không nhất thiết. Học theo chủ vườn đào. {a}Phần một: bán bớt khi giá đang ở nửa trên của vùng. {b}Phần hai: bán tiếp nếu có một lần vượt lên mà không giữ được. {c}Phần ba: giữ, và đặt mức vô hiệu dưới mép vùng, dưới 43. {:than_thien}{d}Bạn không cần bán đúng đỉnh. {e}Bạn chỉ cần không phải bán vào chiều ba mươi.
+> buoc co=31 cach=13
+a | mua | Phần một | Bán bớt khi giá ở nửa trên của vùng
+b | canh | Phần hai | Bán tiếp nếu vượt lên mà không giữ được
+c | khien | Phần ba | Giữ, vô hiệu dưới mép vùng, dưới 43
+||
+> cau d | Bạn không cần | Bán đúng đỉnh | den
+> cau e | Bạn chỉ cần | Không phải bán vào chiều ba mươi | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Vì sao phân phối thường diễn ra từ từ? {a}A, vì bán nhanh làm giá rơi, phần chưa bán cũng mất giá. {b}B, vì luật cấm bán nhiều trong một ngày. {c}C, vì họ chưa biết giá sẽ giảm. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vì sao phân phối thường diễn ra từ từ? | A
+a | A | Bán nhanh làm giá rơi, phần chưa bán cũng mất giá
+b | B | Luật cấm bán nhiều trong một ngày
+c | C | Họ chưa biết giá sẽ giảm
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Trong ví dụ của ta, vội vàng tốn 140 tỷ đồng. {b}Đáp án B không phải lý do chính, dù cổ đông lớn có nghĩa vụ công bố thông tin. {c}Đáp án C thì đúng một nửa: họ không biết chắc tương lai, {:than_thien}nhưng họ bán từ từ là vì bài toán giá, chứ không phải vì phân vân.
+> dap Vì sao phân phối thường diễn ra từ từ? | A | r
+a | A | Bán nhanh làm giá rơi, phần chưa bán cũng mất giá | Ví dụ của ta: vội vàng tốn 140 tỷ
+b | B | Luật cấm bán nhiều trong một ngày | Không phải lý do chính
+c | C | Họ chưa biết giá sẽ giảm | Vì bài toán giá, không phải vì phân vân
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về phân phối. {a}Hiểu nhầm thứ nhất: phân phối là có người muốn giá sập. {b}Ngược lại, người đang bán cần giá đứng vững. {c}Hiểu nhầm thứ hai: tin tốt là bẫy. {d}Tin thường là thật, điều cần xem là giá phản ứng thế nào với tin. {e}Hiểu nhầm thứ ba: thấy phân phối là giá giảm ngay. {f}Có thể đi ngang thêm nhiều tháng, và cũng có thể ta đọc sai.
+> nham
+a | b | Phân phối là muốn giá sập | Người đang bán cần giá đứng vững
+c | d | Tin tốt là bẫy | Tin thường thật, hãy xem giá phản ứng
+e | f | Thấy phân phối là giảm ngay | Có thể đi ngang lâu, hoặc ta đọc sai
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn kiểm tra một mã đang ở vùng cao. {a}Mở trang Toàn cảnh Wyckoff, {b}chọn vùng Distribution, {c}lấy một mã. {d}Ở tab Tổng quan, đọc cả phần ủng hộ lẫn phần phản biện. {e}Ở tab Kịch bản, xem mức nào kích hoạt hướng giảm. {:nghiem_tuc}Nếu đang giữ mã đó, {f}hãy ghi trước kế hoạch ba phần của bạn, lúc chợ còn đông.
+> app
+a | Toàn cảnh Wyckoff
+b | Vùng Distribution
+c | Mở một mã
+> hang
+> ghi d | Tab Tổng quan | can | den
+d | • | Đọc cả phần ủng hộ, cả phần phản biện
+> ghi e | Tab Kịch bản | giam | do
+e | • | Mức nào kích hoạt hướng giảm?
+> /hang
+> cau f | Nếu đang giữ | Ghi trước kế hoạch ba phần, lúc chợ còn đông | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ chợ hoa ngày Tết. {a}Thứ nhất, phân phối là biến lãi trên giấy thành tiền, bằng cách bán dần, không phải bán tháo. {b}Thứ hai, nó cần người mua, nên hay gặp lúc tin tốt và chợ đông. {c}Thứ ba, vùng đi ngang ở cao khác vùng đi ngang ở thấp: khác vị trí, khác khối lượng, khác không khí.
+> cot
+a | tien | Bán dần | Biến lãi trên giấy thành tiền
+b | nhom | Cần người mua | Nên hay gặp lúc tin tốt, chợ đông
+c | can | Khác vùng ở thấp | Vị trí, khối lượng, không khí
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi chợ hoa một vòng. {a}Chọn một mã đang đi ngang ở vùng cao. {b}So khối lượng trung bình ở đó, với vùng đi ngang trước nhịp tăng. {c}Ghi ba tin gần nhất, và giá phản ứng thế nào. {d}Chia phần trăm cho hai khả năng: phân phối, và nghỉ chân. {e}Trên app có sẵn vùng Distribution. Bài sau: {f}người đỡ đã đi, giá sẽ dừng ở đâu? {:vui}Hẹn gặp bạn ở bài 4.8.
+> viec Đi chợ hoa một vòng
+a | Chọn một mã | Đang đi ngang ở vùng cao
+b | So khối lượng | Với vùng đi ngang trước nhịp tăng
+c | Ba tin gần nhất | Giá phản ứng thế nào?
+d | Chia phần trăm | Phân phối, và nghỉ chân
+||
+> ghi e | Trên app Paper2Pro | bando | den
+e | → | Toàn cảnh Wyckoff, vùng Distribution
+> ghi f | Bài sau · 4.8 | sach
+f | ? | Người đỡ đã đi, giá dừng ở đâu?
+> luuy f

@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "4-12",
+ "title": "Tại sao hai bên luôn hành động ngược nhau?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Hai người ở cùng vạch xuất phát",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Khác biệt về thời gian",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Khác biệt về mục tiêu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Khác biệt về thông tin",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Khác biệt về kỷ luật",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Ghép lại trên một chu kỳ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Thứ nào đổi được ngay hôm nay",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Hai người, một cổ phiếu",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Cùng cổ phiếu, hai kết quả",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Nói cho công bằng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

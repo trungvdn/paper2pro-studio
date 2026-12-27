@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "4-6",
+ "title": "Giai đoạn 2: Value Expansion (Markup)",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Thả diều trên đê",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Mục tiêu đổi hẳn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Giá tăng là công cụ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Diều chắc, và chỗ thả thoáng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Gió là người mua mới",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Nhìn trên biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Từ người mua thành người trông coi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Chấm ba điều kiện",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Hai trên ba",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Tính giá trị danh mục",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

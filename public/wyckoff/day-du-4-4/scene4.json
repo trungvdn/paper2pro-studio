@@ -1,0 +1,302 @@
+[
+ {
+  "text": "Vẽ",
+  "startMs": 0,
+  "endMs": 251
+ },
+ {
+  "text": "thành",
+  "startMs": 251,
+  "endMs": 501
+ },
+ {
+  "text": "vòng",
+  "startMs": 501,
+  "endMs": 752
+ },
+ {
+  "text": "thì",
+  "startMs": 752,
+  "endMs": 1003
+ },
+ {
+  "text": "thế",
+  "startMs": 1003,
+  "endMs": 1253
+ },
+ {
+  "text": "này.",
+  "startMs": 2035,
+  "endMs": 2317
+ },
+ {
+  "text": "Tiền",
+  "startMs": 3179,
+  "endMs": 3384
+ },
+ {
+  "text": "mặt.",
+  "startMs": 3384,
+  "endMs": 3589
+ },
+ {
+  "text": "Tích",
+  "startMs": 3981,
+  "endMs": 4231
+ },
+ {
+  "text": "lũy,",
+  "startMs": 4231,
+  "endMs": 4481
+ },
+ {
+  "text": "Accumulation,",
+  "startMs": 4481,
+  "endMs": 4731
+ },
+ {
+  "text": "tiền",
+  "startMs": 5248,
+  "endMs": 5585
+ },
+ {
+  "text": "đổi",
+  "startMs": 5585,
+  "endMs": 5921
+ },
+ {
+  "text": "thành",
+  "startMs": 5921,
+  "endMs": 6258
+ },
+ {
+  "text": "danh",
+  "startMs": 7135,
+  "endMs": 7357
+ },
+ {
+  "text": "mục.",
+  "startMs": 7357,
+  "endMs": 7579
+ },
+ {
+  "text": "Tăng",
+  "startMs": 7896,
+  "endMs": 8082
+ },
+ {
+  "text": "giá,",
+  "startMs": 8082,
+  "endMs": 8268
+ },
+ {
+  "text": "Markup,",
+  "startMs": 8844,
+  "endMs": 9164
+ },
+ {
+  "text": "danh",
+  "startMs": 9354,
+  "endMs": 9568
+ },
+ {
+  "text": "mục",
+  "startMs": 9568,
+  "endMs": 9782
+ },
+ {
+  "text": "tăng",
+  "startMs": 9782,
+  "endMs": 9995
+ },
+ {
+  "text": "giá",
+  "startMs": 10807,
+  "endMs": 11047
+ },
+ {
+  "text": "trị.",
+  "startMs": 11047,
+  "endMs": 11287
+ },
+ {
+  "text": "Phân",
+  "startMs": 11586,
+  "endMs": 11938
+ },
+ {
+  "text": "phối,",
+  "startMs": 11938,
+  "endMs": 12290
+ },
+ {
+  "text": "Distribution,",
+  "startMs": 12759,
+  "endMs": 13079
+ },
+ {
+  "text": "danh",
+  "startMs": 13289,
+  "endMs": 13462
+ },
+ {
+  "text": "mục",
+  "startMs": 13462,
+  "endMs": 13635
+ },
+ {
+  "text": "đổi",
+  "startMs": 13635,
+  "endMs": 13808
+ },
+ {
+  "text": "lại",
+  "startMs": 13808,
+  "endMs": 13980
+ },
+ {
+  "text": "thành",
+  "startMs": 13980,
+  "endMs": 14153
+ },
+ {
+  "text": "tiền.",
+  "startMs": 14153,
+  "endMs": 14326
+ },
+ {
+  "text": "Khi",
+  "startMs": 15071,
+  "endMs": 15269
+ },
+ {
+  "text": "họ",
+  "startMs": 15269,
+  "endMs": 15467
+ },
+ {
+  "text": "đã",
+  "startMs": 15467,
+  "endMs": 15665
+ },
+ {
+  "text": "đứng",
+  "startMs": 15665,
+  "endMs": 15864
+ },
+ {
+  "text": "ngoài,",
+  "startMs": 15864,
+  "endMs": 16062
+ },
+ {
+  "text": "thị",
+  "startMs": 16478,
+  "endMs": 16684
+ },
+ {
+  "text": "trường",
+  "startMs": 16684,
+  "endMs": 16890
+ },
+ {
+  "text": "đi",
+  "startMs": 16890,
+  "endMs": 17097
+ },
+ {
+  "text": "tìm",
+  "startMs": 17097,
+  "endMs": 17303
+ },
+ {
+  "text": "mức",
+  "startMs": 17303,
+  "endMs": 17510
+ },
+ {
+  "text": "cân",
+  "startMs": 17510,
+  "endMs": 17716
+ },
+ {
+  "text": "bằng",
+  "startMs": 17716,
+  "endMs": 17923
+ },
+ {
+  "text": "mới,",
+  "startMs": 17923,
+  "endMs": 18129
+ },
+ {
+  "text": "đó",
+  "startMs": 18391,
+  "endMs": 18554
+ },
+ {
+  "text": "là",
+  "startMs": 18554,
+  "endMs": 18717
+ },
+ {
+  "text": "giảm",
+  "startMs": 18918,
+  "endMs": 19182
+ },
+ {
+  "text": "giá,",
+  "startMs": 19182,
+  "endMs": 19447
+ },
+ {
+  "text": "Markdown.",
+  "startMs": 19761,
+  "endMs": 20156
+ },
+ {
+  "text": "Rồi",
+  "startMs": 20784,
+  "endMs": 20981
+ },
+ {
+  "text": "tiền",
+  "startMs": 20981,
+  "endMs": 21179
+ },
+ {
+  "text": "mặt",
+  "startMs": 21179,
+  "endMs": 21376
+ },
+ {
+  "text": "lại",
+  "startMs": 21376,
+  "endMs": 21574
+ },
+ {
+  "text": "chờ",
+  "startMs": 21574,
+  "endMs": 21771
+ },
+ {
+  "text": "một",
+  "startMs": 21771,
+  "endMs": 21969
+ },
+ {
+  "text": "chiến",
+  "startMs": 21969,
+  "endMs": 22166
+ },
+ {
+  "text": "dịch",
+  "startMs": 22166,
+  "endMs": 22363
+ },
+ {
+  "text": "khác.",
+  "startMs": 22363,
+  "endMs": 22561
+ }
+]

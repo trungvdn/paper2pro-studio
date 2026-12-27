@@ -1,0 +1,175 @@
+@bai 4.17 | Framework nhận diện Market Cycle
+
+@canh 0 | Người giám định tranh
+Một bức tranh cũ được mang tới bàn giám định. Chủ tranh hồi hộp: {a}của danh họa nào vậy anh? {:nghiem_tuc}Người giám định không trả lời. {b}Ông xem mặt sau khung vải trước, {c}rồi chất liệu sơn, {d}rồi nét cọ, {e}rồi giấy tờ mua bán qua các đời. {:than_thien}{f}Cuối cùng ông mới nói: khả năng cao là thật, nhưng tôi cần thêm một xét nghiệm nữa. {:hoai_nghi}Tên họa sĩ, luôn là câu cuối cùng.
+> buoc so=1 co=31 cach=12
+b | soi | Mặt sau khung vải
+c | nuoc | Chất liệu sơn
+d | but | Nét cọ
+e | giay | Giấy tờ mua bán qua các đời
+||
+> cau a | Chủ tranh hỏi | Của danh họa nào vậy anh? | do
+> cau f | Câu cuối cùng mới là cái tên | Khả năng cao là thật, nhưng cần thêm một xét nghiệm | vang
+
+@canh 0 | Bài này học gì
+Chào bạn tới phần cuối cùng của chương bốn. {a}Hôm nay bạn gom mọi thứ đã học, thành một quy trình năm bước để nhận diện giai đoạn. {b}Ta làm trọn vẹn trên một cổ phiếu mô phỏng. {c}Và kết quả luôn là phần trăm, không bao giờ là một cái tên trơ trọi. {:than_thien}Đây là {d}bài đầu của phần năm, phần thực hành.
+> cot cao=310
+a | loc | Năm bước nhận diện | Gom mọi thứ đã học
+b | nen | Làm trọn vẹn | Trên một cổ phiếu mô phỏng | den
+c | can | Kết quả là phần trăm | Không phải một cái tên trơ trọi
+> dai d
+
+@canh 1 | Vì sao không bắt đầu bằng cái tên
+Lỗi hay gặp nhất, là {a}câu đầu tiên đã là: cổ phiếu này đang tích lũy. {:hoai_nghi}Có gì sai? {b}Nói tên trước, thì sau đó bạn chỉ còn đi tìm thứ ủng hộ cái tên đó. {c}Thứ nào trái ý, mắt tự động lướt qua. {:nghiem_tuc}Ta đã gặp chuyện này ở bài 2.13, thiên kiến xác nhận. {:than_thien}{d}Cách chữa đơn giản: đặt cái tên ở cuối, và trước nó, là năm bước quan sát.
+> cau a co=36 | Câu đầu tiên đã là | Cổ phiếu này đang tích lũy | do
+> ghi b | Chuyện gì xảy ra sau đó? | mat | den
+b | ✕ | Chỉ đi tìm thứ ủng hộ cái tên đó
+c | ✕ | Thứ nào trái ý, mắt tự động lướt qua
+> cau d co=36 | Cách chữa | Đặt cái tên ở cuối, trước nó là năm bước quan sát | vang
+
+@canh 1 | Bước một: bối cảnh
+Bước một, nhìn bối cảnh. {:nghiem_tuc}Ba câu hỏi. {a}Trước đoạn này, giá đã tăng mạnh hay giảm mạnh? {b}Trên khung lớn, giá đang ở vùng cao, hay vùng thấp? {c}Thị trường chung đang ra sao? {:than_thien}Bước này cho ta {d}điểm xuất phát. Giảm lâu rồi đi ngang, thì tích lũy đáng nghi hơn. Tăng lâu rồi đi ngang, thì phân phối đáng nghi hơn. {e}Mới là đáng nghi hơn thôi nhé.
+> ghi a | Ba câu hỏi về bối cảnh | bando
+a | 1 | Trước đoạn này, giá đã tăng mạnh hay giảm mạnh?
+b | 2 | Trên khung lớn, giá ở vùng cao, hay vùng thấp?
+c | 3 | Thị trường chung đang ra sao?
+> cau e | Lưu ý | Mới chỉ là đáng nghi hơn | den
+||
+> bang cot=1fr,1fr dem=20 co=30 Trước đó | Điểm xuất phát
+d | Giảm lâu, rồi đi ngang | +Tích lũy đáng nghi hơn
+d | Tăng lâu, rồi đi ngang | -Phân phối đáng nghi hơn
+
+@canh 1 | Bước hai: cung và cầu
+Bước hai, nhìn cung và cầu, tức là giá và khối lượng. {a}Khối lượng ở những nhịp giảm đang nhỏ dần, hay lớn dần? {b}Khối lượng ở những nhịp tăng thì sao? {c}Có phiên nào khối lượng rất lớn mà giá không đi được bao xa không? {:nghiem_tuc}Đó là ba quy luật của chương ba, {d}cung cầu, nguyên nhân và kết quả, nỗ lực và kết quả. {:than_thien}Bước này là nơi bạn dùng chúng nhiều nhất.
+> buoc so=1 co=32 cach=14
+a | giam | Nhịp giảm | Khối lượng nhỏ dần, hay lớn dần? | do
+b | tang | Nhịp tăng | Khối lượng thì sao?
+c | vol | Phiên khối lượng rất lớn | Giá có đi được bao xa không? | vang
+> cau d | Ba quy luật của chương ba | Cung cầu, nguyên nhân và kết quả, nỗ lực và kết quả | den
+
+@canh 1 | Bước ba: phản ứng của giá
+Bước ba, xem giá phản ứng ra sao ở những chỗ quan trọng. {a}Chạm mép dưới, bật nhanh hay nằm lì? {b}Chạm mép trên, bị đẩy xuống mạnh, hay chỉ lùi nhẹ? {c}Đáy sau, có cao hơn đáy trước không? {:hoai_nghi}Vì sao phản ứng lại quan trọng? {:nghiem_tuc}{d}Vì mép vùng là nơi hai bên gặp nhau thật sự. {:than_thien}Ở giữa vùng, chẳng ai cần phải lộ bài.
+> buoc so=1 co=32 cach=14
+a | xay | Chạm mép dưới | Bật nhanh, hay nằm lì?
+b | lop | Chạm mép trên | Bị đẩy xuống mạnh, hay chỉ lùi nhẹ?
+c | tang | Đáy sau | Có cao hơn đáy trước không?
+> cau d co=36 | Vì sao xem ở mép vùng? | Đó là nơi hai bên gặp nhau thật sự | vang
+
+@canh 1 | Bước bốn: Composite Man đang làm gì
+Bước bốn, đặt mình vào ghế người quản lý vốn lớn. {:nghiem_tuc}Với những gì đã thấy ở ba bước trước, {a}nếu là ông, mình đang mua, đang giữ, đang bán, hay đang chờ? {b}Giá thế này có phục vụ mục tiêu đó không? {:hoai_nghi}Rồi tự hỏi ngược lại: {c}còn cách giải thích nào khác không? {:than_thien}{d}Bước này biến một đống quan sát rời rạc, thành một câu chuyện có lý.
+> ghi a | Ngồi vào ghế của ông | nguoi
+a | 1 | Đang mua, đang giữ, đang bán, hay đang chờ?
+b | 2 | Giá thế này có phục vụ mục tiêu đó không?
+c | 3 | Còn cách giải thích nào khác không?
+> cau d co=38 | Bước này | Biến một đống quan sát rời rạc, thành một câu chuyện có lý | vang
+
+@canh 1 | Bước năm: đánh giá xác suất
+Bước năm, giờ mới tới cái tên. {a}Nhưng không phải một tên, mà là vài tên, kèm phần trăm. {:nghiem_tuc}Ba quy tắc. {b}Cộng lại bằng một trăm. {c}Luôn có ít nhất hai khả năng. {d}Và ghi kèm, bằng chứng nào sẽ làm con số thay đổi. {:than_thien}Nhìn lại năm bước nhé: {e}bối cảnh, cung cầu, phản ứng, Composite Man, xác suất. Chụp màn hình lại đi, bạn sẽ dùng nó rất nhiều.
+> cau a | Giờ mới tới cái tên | Vài tên, kèm phần trăm | den
+> ghi b | Ba quy tắc | can
+b | 1 | Cộng lại bằng 100
+c | 2 | Luôn có ít nhất hai khả năng
+d | 3 | Ghi kèm bằng chứng nào sẽ làm con số thay đổi
+> chuoi vang
+e | Bối cảnh
+e | Cung cầu
+e | Phản ứng
+e | Composite Man
+e | Xác suất
+
+@canh 2 | Cổ phiếu trên bàn giám định
+Giờ đặt một cổ phiếu mô phỏng lên bàn. {a}Giá giảm từ 96, rồi đi ngang từ 74 đến 82. {b}Phiên này, giá xuống 74, mà đóng cửa trên 77, khối lượng gấp hơn hai lần. {c}Hơn một tháng sau, giá về 76, khối lượng chỉ bằng một nửa trung bình. {d}Hôm nay, giá đang ở 80. {:hoai_nghi}{e}Bạn đi thử năm bước. {:nghiem_tuc}Dừng video ở đây, mỗi bước một dòng.
+> nen nhanDien hien=vung
+a | chay | ht-1 | 1.4
+a | vung | 74 | 82
+b | chay | ht | 0.7
+b | nhan | ht | 84 | xuống 74, đóng trên 77 | xanh | -20
+b | nhan | ht | vol | gấp hơn hai lần | xanh | -20 | -14
+c | chay | nhe | 1
+c | nhan | nhe | 84 | về 76 | xanh | 34
+c | nhan | nhe+1 | vol | một nửa | den | 30 | -40
+d | chay | nay | 0.8
+||
+> ghi e | Năm bước, năm dòng | loc | den
+e | 1 | Bối cảnh
+e | 2 | Cung cầu
+e | 3 | Phản ứng của giá
+e | 4 | Composite Man
+e | 5 | Xác suất
+> nghi e | Tự điền năm dòng
+
+@canh 2 | Biên bản giám định
+Cùng điền nhé. {a}Bối cảnh: giảm khoảng 20 phần trăm rồi đi ngang, vùng thấp. {b}Cung cầu: nhịp giảm sau, khối lượng nhỏ hơn hẳn nhịp trước. {c}Phản ứng: chạm 74 thì bật mạnh, đáy sau cao hơn đáy trước. {d}Composite Man: hành vi này hợp với người đang nhận hàng. {:nghiem_tuc}{e}Xác suất: tích lũy 60, đi ngang tiếp 30, giảm tiếp 10. {:than_thien}Bạn điền khác một chút, vẫn ổn.
+> bang cot=320,1fr dem=15 co=30 Bước | Ghi nhận
+a | 1. Bối cảnh | Giảm khoảng 20%, rồi đi ngang ở vùng thấp
+b | 2. Cung cầu | +Nhịp giảm sau, khối lượng nhỏ hơn hẳn nhịp trước
+c | 3. Phản ứng | +Chạm 74 bật mạnh, đáy sau cao hơn đáy trước
+d | 4. Composite Man | +Hợp với người đang nhận hàng
+> chia e
+60 | Tích lũy | xanh
+30 | Đi ngang tiếp | den
+10 | Giảm tiếp | do
+
+@canh 2 | Dòng hay bị bỏ quên
+Biên bản đã xong chưa? {:hoai_nghi}Còn thiếu một dòng, hay bị bỏ quên nhất: {a}điều gì sẽ làm con số thay đổi. {b}Vượt 82 với khối lượng lớn và giữ được, thì tích lũy tăng lên. {c}Quay về gần 74 mà khối lượng lớn dần, thì giảm xuống. {d}Đóng cửa dưới 74, thì coi như giả thuyết sai. {:than_thien}{e}Ba dòng này là cầu nối, từ phân tích sang hành động, đúng nội dung bài sau.
+> bang cot=1.5fr,1fr dem=22 co=31 Nếu thấy | Thì
+b | Vượt 82, khối lượng lớn, và giữ được | +Tích lũy tăng lên
+c | Quay về gần 74, khối lượng lớn dần | -Tích lũy giảm xuống
+d | Đóng cửa dưới 74 | -Coi như giả thuyết sai
+||
+> cau a | Dòng hay bị bỏ quên | Điều gì sẽ làm con số thay đổi? | vang
+> cau e | Ba dòng này | Là cầu nối, từ phân tích sang hành động | den
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Trong năm bước nhận diện, tên của giai đoạn xuất hiện ở đâu? {a}A, ngay bước đầu tiên, để định hướng. {b}B, ở bước cuối, kèm phần trăm cho từng khả năng. {c}C, không cần xuất hiện. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Tên của giai đoạn xuất hiện ở bước nào? | B
+a | A | Ngay bước đầu tiên, để định hướng
+b | B | Ở bước cuối, kèm phần trăm cho từng khả năng
+c | C | Không cần xuất hiện
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Quan sát trước, đặt tên sau, và luôn kèm phần trăm. {a}Đáp án A dễ biến bốn bước còn lại thành việc đi tìm bằng chứng cho vừa cái tên. {c}Đáp án C cũng không hay, {:than_thien}vì không có tên thì khó ghi nhật ký, và khó học lại từ chính mình.
+> dap Tên của giai đoạn xuất hiện ở bước nào? | B | r
+a | A | Ngay bước đầu tiên, để định hướng | Dễ thành đi tìm bằng chứng cho vừa cái tên
+b | B | Ở bước cuối, kèm phần trăm cho từng khả năng | Quan sát trước, đặt tên sau
+c | C | Không cần xuất hiện | Khó ghi nhật ký, khó học lại
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về quy trình năm bước. {a}Hiểu nhầm thứ nhất: đủ năm bước là chắc chắn đúng. {b}Đủ năm bước chỉ giúp bạn sai ít hơn, và biết vì sao sai. {c}Hiểu nhầm thứ hai: phần trăm phải tính thật chính xác. {d}60 hay 65 không quan trọng, quan trọng là nó đổi khi bằng chứng đổi. {e}Hiểu nhầm thứ ba: chỉ cần làm một lần. {f}Mỗi tuần làm lại một lần, chỉ mất vài phút.
+> nham
+a | b | Đủ năm bước là chắc chắn đúng | Chỉ giúp sai ít hơn, và biết vì sao sai
+c | d | Phần trăm phải thật chính xác | Quan trọng là nó đổi khi bằng chứng đổi
+e | f | Chỉ cần làm một lần | Mỗi tuần làm lại, chỉ mất vài phút
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, năm bước này có chỗ để đối chiếu. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã. {c}Bối cảnh, xem khung tuần. Cung cầu, xem lớp VSA và tab 3 Quy luật. {d}Phản ứng, xem tab Mức giá. Composite Man, xem tab Tiến trình. {e}Xác suất, xem tab Kịch bản. {:nghiem_tuc}Nhớ làm phần của mình trước, {:than_thien}rồi hãy mở app ra so.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+> bang cot=320,1fr dem=14 co=30 Bước | Đối chiếu trên app
+c | 1. Bối cảnh | Khung tuần, nút 1W
+c | 2. Cung cầu | Lớp VSA, tab 3 Quy luật
+d | 3. Phản ứng | Tab Mức giá
+d | 4. Composite Man | Tab Tiến trình
+e | 5. Xác suất | Tab Kịch bản
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ bàn giám định. {a}Thứ nhất, năm bước theo thứ tự: bối cảnh, cung cầu, phản ứng, Composite Man, xác suất. {b}Thứ hai, cái tên luôn đứng cuối cùng, và có ít nhất hai khả năng. {c}Thứ ba, ghi trước điều gì sẽ làm con số thay đổi.
+> cot
+a | loc | Năm bước | Bối cảnh, cung cầu, phản ứng, Composite Man, xác suất
+b | can | Cái tên đứng cuối | Có ít nhất hai khả năng
+c | sua | Điều làm con số đổi | Ghi trước
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn làm biên bản đầu tiên của mình. {a}Chọn một mã đang đi ngang. {b}Viết năm dòng, mỗi bước một dòng, chưa mở app. {c}Ghi ba phần trăm, cộng lại bằng một trăm. {d}Ghi ba điều làm con số thay đổi. {e}Rồi mở app để đối chiếu. Có phần trăm rồi, thì xuống tiền bao nhiêu? {f}Đó là bài sau. {:vui}Hẹn gặp bạn ở bài 4.18.
+> viec Biên bản đầu tiên của bạn
+a | Chọn một mã | Đang đi ngang
+b | Năm dòng | Mỗi bước một dòng, chưa mở app
+c | Ba phần trăm | Cộng lại bằng 100
+d | Ba điều | Làm con số thay đổi
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, đối chiếu từng bước
+> ghi f | Bài sau · 4.18 | sach
+f | ? | Có phần trăm rồi, xuống tiền bao nhiêu?
+> luuy f

@@ -1,0 +1,175 @@
+@bai 4.2 | Chu kỳ của ai?
+
+@canh 0 | Hai người nhìn một mùa vải
+Tháng sáu, vải thiều đầy chợ. {a}Người đi chợ nói: vải đang rẻ. Tháng sau, {b}họ nói: vải hết mùa rồi, đắt quá. {:nghiem_tuc}Còn người chủ vựa, cùng mùa vải đó, kể một câu chuyện khác. {c}Tháng ba, đi đặt vườn. {d}Tháng sáu, gom hàng vào kho lạnh. {e}Tháng tám, bán ra dần cho các mối. {:hoai_nghi}Một người thấy giá lên xuống. Một người thấy {f}một mùa làm ăn. Mùa vải này là của ai?
+> hang
+> ghi a | Người đi chợ thấy | xe | den
+a | • | Tháng sáu: vải đang rẻ
+b | • | Tháng sau: hết mùa, đắt quá
+> ghi c | Người chủ vựa thấy | kho
+c | • | Tháng ba: đi đặt vườn
+d | • | Tháng sáu: gom hàng vào kho lạnh
+e | • | Tháng tám: bán dần cho các mối
+> /hang
+> cau f co=36 | Cùng một mùa vải | Một người thấy giá lên xuống, một người thấy cả một mùa làm ăn | vang
+
+@canh 0 | Bài này học gì
+Bài này xoay quanh một câu hỏi rất ít tài liệu đặt ra. {a}Khi nói chu kỳ thị trường, ta đang nói về chu kỳ của ai? {b}Bạn sẽ đặt hai góc nhìn cạnh nhau: nhà đầu tư cá nhân, và Composite Man. {c}Và bạn sẽ tập đổi một câu hỏi về giá, thành một câu hỏi về người đang mua bán. {:than_thien}Đây là {d}bài thứ hai của phần một, ngắn thôi, nhưng cả chương dựa vào nó.
+> cot cao=310
+a | hoi | Chu kỳ của ai? | Câu hỏi ít tài liệu đặt ra
+b | mat | Hai góc nhìn | Nhà đầu tư cá nhân, và Composite Man | den
+c | but | Đổi câu hỏi | Từ giá, sang người đang mua bán
+> dai d
+
+@canh 1 | Thị trường không có ý chí
+Ta hay nói: thị trường muốn giảm, thị trường đang mệt. {:nghiem_tuc}Nói cho vui thì được, nhưng {a}thị trường không có ý chí. {b}Nó không tự quyết định hôm nào tăng, hôm nào giảm. {c}Người quyết định là những nhà đầu tư, từng người một. {d}Trong đó, có những người quyết định với số tiền rất lớn, nên dấu chân của họ cũng lớn. {:hoai_nghi}Vậy câu hỏi đúng hơn là: {e}chu kỳ ta nhìn thấy đang phản ánh hoạt động của nhóm nào?
+> hang
+> ghi a | Thị trường | nen | do
+a | ✕ | Không có ý chí
+b | ✕ | Không tự quyết định tăng hay giảm
+> ghi c | Nhà đầu tư | nhom
+c | ✓ | Mới là người quyết định
+d | ✓ | Tiền càng lớn, dấu chân càng lớn
+> /hang
+> cau e co=36 | Câu hỏi đúng hơn | Chu kỳ ta nhìn thấy đang phản ánh hoạt động của nhóm nào? | vang
+
+@canh 1 | Góc nhìn qua giá
+Phần lớn nhà đầu tư cá nhân nhìn chu kỳ qua giá. {a}Giá tăng, thị trường tốt. {b}Giá giảm, thị trường xấu. {c}Giá đi ngang, thị trường chán. {:nghiem_tuc}Cách nhìn này không sai, nó trực quan, và ai cũng hiểu. {d}Nhưng nó chỉ là phần nổi. {:hoai_nghi}Bạn thử nghĩ xem, {e}đúng lúc ta kêu chán, thì có ai đang bận rộn không?
+> bang cot=1fr,1fr dem=24 co=32 Trên biểu đồ | Ta thường nói
+a | Giá tăng | +Thị trường tốt
+b | Giá giảm | -Thị trường xấu
+c | Giá đi ngang | ~Thị trường chán
+> hang
+> cau d | Cách nhìn này | Trực quan, nhưng chỉ là phần nổi | den
+> cau e | Thử nghĩ xem | Lúc ta kêu chán, có ai đang bận rộn không? | vang
+> /hang
+
+@canh 1 | Góc nhìn của Composite Man
+Composite Man thì không bắt đầu từ giá. Ông bắt đầu từ công việc của mình. {a}Tôi đã mua đủ cổ phiếu chưa? {b}Người muốn bán còn nhiều không? {c}Đã tới lúc để giá đi lên chưa? {d}Thị trường có đủ người mua để tôi bán ra chưa? {:nghiem_tuc}Nhắc lại một chút, {e}ông là mô hình tư duy, đại diện cho dòng vốn lớn, không phải một người thật. {:than_thien}Bốn câu hỏi này, bạn sẽ gặp lại suốt cả chương.
+> the cot=2 cao=150
+a | kho | Mua đủ chưa? | Lượng hàng đang có so với mục tiêu
+b | nhom | Người bán còn nhiều không? | Nguồn cung còn lại
+c | tang | Tới lúc giá đi lên chưa? | Đủ hàng, và ít vật cản
+d | nuoc | Đủ người mua để bán ra chưa? | Thanh khoản cho lối ra
+> cau e | Nhắc lại | Composite Man là mô hình tư duy, đại diện cho dòng vốn lớn, không phải người thật | den
+
+@canh 1 | Chu kỳ của một chiến dịch
+Ghép bốn câu hỏi ấy theo thứ tự thời gian, {:bat_ngo}bạn sẽ thấy một điều. {a}Mua cho đủ. {b}Chờ người bán cạn. {c}Để giá đi lên. {d}Bán ra dần. {:nghiem_tuc}Đó không phải là chu kỳ của giá. {e}Đó là chu kỳ của một chiến dịch đầu tư, có bắt đầu, có kết thúc. {f}Còn giá, chỉ phản ánh chiến dịch đang đi tới đâu.
+> chuoi
+a | Mua cho đủ
+b | Chờ người bán cạn
+c | Để giá đi lên
+d | Bán ra dần
+> hang
+> cau e co=34 | Đây là chu kỳ của | Một chiến dịch đầu tư, có bắt đầu, có kết thúc
+> cau f co=34 | Còn giá | Chỉ phản ánh chiến dịch đang đi tới đâu | den
+> /hang
+
+@canh 1 | Cùng một biểu đồ, hai câu chuyện
+Đặt hai góc nhìn lên biểu đồ quen thuộc của chương hai. {a}Đoạn đi ngang: ta thấy chán, dòng vốn lớn có thể đang mua. {b}Đoạn tăng: ta thấy hấp dẫn, họ đang giữ hàng, và quan sát. {c}Đoạn ngang ở vùng cao: ta thấy tin tốt, họ có thể đang bán. {d}Đoạn giảm: ta thấy sợ, còn họ phần lớn đã đứng ngoài. {:nghiem_tuc}Tôi nói {e}có thể, vì ta suy ra từ dấu vết, không ai nhìn thấy tận mắt.
+> nen chuKy hien=4 cao=470
+a | chay | het1 | 1.6
+b | chay | dinh | 1.4
+c | chay | het2 | 1.4
+d | chay | cuoi | 1.2
+||
+> bang cot=140,1fr,1fr dem=13 co=24 Đoạn | Ta thấy | Họ có thể đang
+a | Ngang | Chán | Mua dần
+b | Tăng | Hấp dẫn | Giữ, và quan sát
+c | Ngang cao | Tin tốt | Bán dần
+d | Giảm | Sợ | Đứng ngoài
+> cau e | Vì sao nói có thể | Ta suy ra từ dấu vết, không ai nhìn thấy tận mắt | den
+
+@canh 1 | Nhiều nhóm, nhiều chu kỳ
+Thêm một lớp nữa cho thật. {:nghiem_tuc}{a}Trong một cổ phiếu, không chỉ có một nhóm. Có {b}quỹ hưu trí mua để giữ nhiều năm. Có {c}quỹ phòng hộ vào ra trong vài tháng. Có {d}người giao dịch vài ngày. {:hoai_nghi}Vậy họ có cùng một chu kỳ không? Không. {e}Chu kỳ bạn thấy trên biểu đồ là tổng của tất cả, và nhóm nào nhiều tiền nhất thì in dấu đậm nhất. {:than_thien}Phần bốn của chương sẽ gỡ kỹ chuyện này.
+> cau a | Một cổ phiếu | Luôn có nhiều nhóm cùng tham gia | den
+> cot cao=235 so=khong
+b | bank | Quỹ hưu trí | Mua để giữ nhiều năm
+c | cap | Quỹ phòng hộ | Vào ra trong vài tháng
+d | nguoi | Giao dịch ngắn | Vài ngày là xong
+> cau e | Chu kỳ trên biểu đồ | Là tổng của tất cả, nhóm nhiều tiền nhất in dấu đậm nhất | vang
+
+@canh 2 | Đổi ba câu hỏi
+Tới lượt bạn. Đây là ba câu hỏi về giá mà ta hay hỏi. {a}Câu một: giá đã giảm đủ chưa? {b}Câu hai: sao tăng mãi mà không nghỉ? {c}Câu ba: tin tốt thế, sao giá đứng im? {:nghiem_tuc}Hãy đổi mỗi câu, {d}thành một câu hỏi về người đang mua, hoặc người đang bán. {:than_thien}Dừng lại, viết ra ba câu mới rồi hãy nghe tiếp.
+> bang cot=1fr,1fr dem=30 co=32 Câu hỏi về giá | Câu hỏi về người mua bán
+a | Giá đã giảm đủ chưa? | ~?
+b | Sao tăng mãi mà không nghỉ? | ~?
+c | Tin tốt thế, sao giá đứng im? | ~?
+||
+> nghi d | Đổi ba câu, từ giá sang người mua bán
+
+@canh 2 | Một cách đổi
+Câu một, {a}đổi thành: người muốn bán còn nhiều không? {b}Câu hai: ai đang mua, và người đang giữ vì sao chưa muốn bán? {c}Câu ba: ai đang bán ra, khi mọi người đọc tin tốt? {:nghiem_tuc}Bạn thấy khác biệt chưa? {d}Câu hỏi về giá thì chỉ có thể đoán. {e}Câu hỏi về người mua bán thì có thể đi tìm bằng chứng, trong khối lượng, và trong cách giá phản ứng.
+> bang cot=1fr,1.2fr dem=22 co=30 Câu hỏi về giá | Câu hỏi về người mua bán
+a | Giá đã giảm đủ chưa? | *Người muốn bán còn nhiều không?
+b | Sao tăng mãi mà không nghỉ? | *Ai đang mua? Người giữ vì sao chưa bán?
+c | Tin tốt thế, sao giá đứng im? | *Ai đang bán ra, khi mọi người đọc tin tốt?
+> hang
+> cau d | Câu hỏi về giá | Chỉ có thể đoán | do
+> cau e | Câu hỏi về người mua bán | Đi tìm được bằng chứng: khối lượng, phản ứng của giá
+> /hang
+
+@canh 2 | Trả lời thử một câu
+Lấy câu một, thử trả lời bằng biểu đồ. {a}Trong vùng 18 đến 20, ta xem khối lượng. {b}Nửa đầu vùng, khối lượng còn khá lớn. {c}Nửa sau, khối lượng nhỏ đi. {:nghiem_tuc}Ta được phép nói: {d}người muốn bán ở vùng giá này có vẻ ít dần. {:hoai_nghi}Được phép nói chắc chắn sắp tăng không? {e}Không. Nhưng câu trả lời ấy đã có ích hơn nhiều, so với việc ngồi đoán giá đã đủ thấp chưa.
+> nen chuKy hien=het1 den=het1+4
+a | vung | 18 | 20
+b | nhan | ngang1+6 | vol | còn khá lớn | den | 20 | -14
+c | nhan | het1-7 | vol | nhỏ đi | den | 0 | -14
+||
+> cau d | Được phép nói | Người muốn bán ở vùng giá này có vẻ ít dần
+> cau e | Chưa được phép nói | Chắc chắn sắp tăng | do
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Với Composite Man, chu kỳ thị trường là gì? {a}A, là lịch tăng giảm của giá mà ông thuộc lòng. {b}B, là các bước của một chiến dịch đầu tư, còn giá phản ánh tiến độ. {c}C, là tâm trạng của thị trường, lúc vui lúc buồn. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Với Composite Man, chu kỳ thị trường là gì? | B
+a | A | Lịch tăng giảm của giá mà ông thuộc lòng
+b | B | Các bước của một chiến dịch, giá phản ánh tiến độ
+c | C | Tâm trạng của thị trường, lúc vui lúc buồn
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Mua cho đủ, chờ cạn hàng, để giá lên, rồi bán ra. Giá chỉ cho biết ông đang đi tới bước nào. {a}Đáp án A sai, vì ông cũng không biết trước tương lai. {c}Đáp án C là cách nói vui, thị trường không có tâm trạng, chỉ con người mới có. {:than_thien}Nhớ được câu này, bạn đã đi được nửa chương rồi.
+> dap Với Composite Man, chu kỳ thị trường là gì? | B | r
+a | A | Lịch tăng giảm của giá mà ông thuộc lòng | Ông cũng không biết trước tương lai
+b | B | Các bước của một chiến dịch, giá phản ánh tiến độ | Mua đủ, chờ cạn hàng, để giá lên, bán ra
+c | C | Tâm trạng của thị trường, lúc vui lúc buồn | Chỉ con người mới có tâm trạng
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba chỗ dễ hiểu sai. {a}Hiểu nhầm thứ nhất: dòng vốn lớn luôn thắng. {b}Họ cũng sai, và khi sai thì thoát ra khó hơn ta. {c}Hiểu nhầm thứ hai: mọi đoạn đi ngang đều có tổ chức đang mua. {d}Có những đoạn đi ngang đơn giản là không ai quan tâm. {e}Hiểu nhầm thứ ba: phải biết tên quỹ nào đang mua. {f}Không cần, bạn chỉ cần đọc dấu vết của họ trên giá và khối lượng.
+> nham
+a | b | Dòng vốn lớn luôn thắng | Họ cũng sai, và thoát ra khó hơn ta
+c | d | Đi ngang là có tổ chức đang mua | Có khi chỉ là không ai quan tâm
+e | f | Phải biết tên quỹ nào đang mua | Chỉ cần đọc dấu vết trên giá và khối lượng
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, câu hỏi của bài này có sẵn trên màn hình. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã bạn quen. {c}Ở cột Chẩn đoán, tab Tiến trình, có ô: Composite Man đang làm gì? {d}Trước khi đọc, bạn tự trả lời bằng một câu của mình. {e}Rồi so hai câu. {:nghiem_tuc}Ô đó là một giả thuyết dựa trên bằng chứng, {:than_thien}không phải tin nội bộ của ai cả.
+> app
+a | Phương pháp Wyckoff
+b | Mã bạn quen
+c | Tab Tiến trình
+> hang
+> ghi c | Composite Man đang làm gì? | nguoi | den
+d | 1 | Tự trả lời bằng một câu của mình
+e | 2 | Rồi mới đọc, và so hai câu
+> cau e | Lưu ý | Đó là giả thuyết dựa trên bằng chứng, không phải tin nội bộ | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ vựa vải. {a}Thứ nhất, thị trường không có ý chí, người quyết định là các nhà đầu tư. {b}Thứ hai, với dòng vốn lớn, chu kỳ là các bước của một chiến dịch, còn giá chỉ phản ánh tiến độ. {c}Thứ ba, hãy đổi câu hỏi về giá thành câu hỏi về người mua bán, vì câu hỏi ấy tìm được bằng chứng.
+> cot
+a | nhom | Con người quyết định | Thị trường không có ý chí
+b | co | Chu kỳ là chiến dịch | Giá chỉ phản ánh tiến độ
+c | hoi | Đổi câu hỏi | Từ giá, sang người mua bán
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tập làm chủ vựa. {a}Chọn một mã, viết ba câu bạn hay hỏi về giá. {b}Đổi từng câu thành câu hỏi về người mua, người bán. {c}Chọn một câu, tìm hai bằng chứng trên biểu đồ. {d}Ghi rõ: nhìn thấy, hay suy ra. {e}Trên app, bạn so với ô Composite Man đang làm gì. Bài sau, ta đào sâu hơn: {f}cái gì thật sự đang luân chuyển trong một chu kỳ? {:vui}Hẹn gặp bạn ở bài 4.3.
+> viec Tập làm chủ vựa
+a | Ba câu về giá | Những câu bạn hay hỏi
+b | Đổi câu | Hỏi về người mua, người bán
+c | Tìm bằng chứng | Hai bằng chứng trên biểu đồ
+d | Ghi rõ | Nhìn thấy, hay suy ra
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, tab Tiến trình
+> ghi f | Bài sau · 4.3 | sach
+f | ? | Chu kỳ giá, hay chu kỳ sở hữu?
+> luuy f
