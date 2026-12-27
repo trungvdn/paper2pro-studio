@@ -1,0 +1,186 @@
+@bai 6.20 | FOMO kết thúc như thế nào?
+
+@canh 0 | Cơn sốt cây cảnh
+Năm nọ, cả xã tôi mê một loại cây cảnh lá đốm. {a}Chú Tư bán một chậu năm triệu, hôm sau nghe nói có người trả tám. {b}Thế là cô Sáu mua, anh Bảy mua, ông giáo cũng mua. Có chậu lên tới ba mươi triệu. {:hoai_nghi}Rồi hết sốt vì sao, cây chết à? {:nghiem_tuc}{d}Không. Một buổi sáng, chợ có hai mươi người bán, và không ai hỏi mua. {:than_thien}{e}Cây vẫn xanh. Chỉ có người mua, là hết.
+> buoc co=31 cach=12
+a | xu | Một chậu 5 triệu, rồi 8 triệu | Chú Tư kể
+b | nhom | Cô Sáu, anh Bảy, ông giáo cùng mua | Tới 30 triệu một chậu | den
+d | dung | Hai mươi người bán, không ai hỏi mua | Một buổi sáng | do
+> cau e co=36 | Cây vẫn xanh | Chỉ có người mua, là hết | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Bài cuối của phần bốn, ta xem một cơn sốt từ đầu tới cuối. {a}Bạn sẽ thấy FOMO tự lớn lên thế nào. {b}Bạn sẽ thấy, nó không tắt ở đỉnh, mà tắt ở chỗ khác. {c}Và bạn có một cách đo nhiệt cho chính mình. {:than_thien}Đây là {d}bài khép lại phần bốn.
+> cot cao=310
+a | lap | Tự lớn lên | Thành một vòng xoáy
+b | dung | Tắt ở đâu? | Không phải ở đỉnh | den
+c | nhiet | Đo nhiệt | Cho chính mình
+> dai d
+
+@canh 1 | Vòng xoáy tự quay
+FOMO là sợ bị bỏ lại, ở bài 5.20 ta đã gặp. Hôm nay, xem nó tự quay. {a}Giá tăng, có người lãi. {b}Người lãi thì kể. {c}Người nghe thì mua. {d}Mua thì giá lại tăng. {:nghiem_tuc}{e}Không cần ai điều khiển, nó tự quay, mỗi vòng thêm một lớp người. {:than_thien}Anh Bảy đâu có quảng cáo gì. {f}Anh chỉ đứng tưới cây, và mỉm cười hơi nhiều.
+> vong Vòng xoáy FOMO
+a | Giá tăng, có người lãi
+b | Người lãi thì kể
+c | Người nghe thì mua
+d | Mua thì giá lại tăng
+||
+> cau e | Không cần ai điều khiển | Mỗi vòng thêm một lớp người | den
+> cau f co=34 | Anh Bảy không quảng cáo gì | Chỉ đứng tưới cây, và mỉm cười hơi nhiều | vang
+
+@canh 1 | Vòng xoáy cần người mới
+{:hoai_nghi}Vậy vì sao nó phải dừng? {:nghiem_tuc}{a}Vì mỗi vòng, cần nhiều người mới hơn vòng trước. {b}Vòng một cần 10 người, vòng hai cần 20, vòng ba 40, vòng bốn 80. {c}Mà cả xã, chỉ có 200 người có tiền, và thích cây. Cộng lại, tới vòng bốn là 150 người rồi. {:than_thien}{e}Vòng năm cần 160, mà chỉ còn 50. Không ai làm gì sai, chỉ là hết người.
+> thanh nhan=260 cao=48 Người mới cần thêm, con số minh họa | 170 | b | Số người
+b | Vòng một | 10 | 10 | den
+b | Vòng hai | 20 | 20 | den
+b | Vòng ba | 40 | 40 | den
+b | Vòng bốn | 80 | 80, cộng lại 150 | den
+e | Vòng năm | 160 | Cần 160, chỉ còn 50 | do
+> hang
+> cau a | Mỗi vòng | Cần nhiều người mới hơn | den
+> cau c | Cả xã | Chỉ có 200 người có tiền, và thích cây | den
+> /hang
+
+@canh 1 | Hai cách nhìn một đám đông
+Lúc chợ cây đông nhất, có hai người đứng nhìn. {a}Người thứ nhất nghĩ: đông thế này, chắc còn lên. {b}Người thứ hai, có một vườn ba trăm chậu, nghĩ: đông thế này, thì bán được. {:nghiem_tuc}{c}Cùng một đám đông. Một người thấy lý do để vào, một người thấy cửa để ra. {:than_thien}{d}Đám đông, với người có hàng, chính là thanh khoản, nghĩa là có sẵn người mua. {e}Không có cơn sốt, vườn ba trăm chậu ấy, bán tới bao giờ?
+> hang
+> ghi a | Người chưa có chậu nào | nguoi | den
+a | • | Đông thế này, chắc còn lên
+a | → | Thấy lý do để vào
+> ghi b | Người có 300 chậu | nha
+b | • | Đông thế này, thì bán được
+c | → | Thấy cửa để ra
+> /hang
+> hang
+> cau d | Với người có hàng | Đám đông là thanh khoản | den
+> cau e | Không có cơn sốt | 300 chậu ấy, bán tới bao giờ? | vang
+> /hang
+
+@canh 1 | Không tắt ở đỉnh
+Giờ xem cơn sốt ấy, trên một cổ phiếu. {a}Giá lên tới 50, đỉnh. {b}Tụt về 44. {:hoai_nghi}FOMO tắt chưa? {:nghiem_tuc}Chưa. Ai cũng nói: cơ hội mua rẻ. {c}Hồi lên 46, không tới đỉnh cũ. Có người bắt đầu im. {d}Rồi giá thủng 44, xuống tiếp 36. {:lo_lang}{e}Lúc này, nó mới tắt hẳn. {:than_thien}{f}FOMO không chết cùng với đỉnh. Nó chết cùng với niềm tin, muộn hơn vài tuần.
+> nen fomo hien=nghi den=cuoi+2
+a | chay | dinh | 1.2
+a | nhan | dinh | 52.6 | đỉnh 50 | den
+b | chay | hy | 0.6
+b | nhan | hy+1 | 40.4 | mua rẻ thôi | xanh
+c | chay | hoi | 0.5
+c | nhan | hoi+2 | 49 | có người im | vang
+d | chay | cuoi | 0.9
+e | nhan | cuoi-3 | 33.4 | tắt hẳn | do
+||
+> cau f co=34 | FOMO không chết cùng với đỉnh | Nó chết cùng với niềm tin, muộn hơn vài tuần | vang
+
+@canh 1 | Chín nấc của lòng người
+Người ta vẽ cảm xúc ấy, thành một cái thang. {a}Hy vọng, lạc quan, hào hứng, {b}rồi ngây ngất, và sợ bị bỏ lại. {c}Đây là chỗ cao nhất. {d}Xuống bên kia: bối rối, chối bỏ, {e}rồi sợ, và cuối cùng là hoảng loạn. {:nghiem_tuc}{f}Nấc nguy hiểm nhất, là chối bỏ. Vì đứng ở đó, ta vẫn nghĩ mình đang ở nấc hào hứng.
+> chuoi xanh
+a | Hy vọng
+a | Lạc quan
+a | Hào hứng
+> chuoi vang
+b | Ngây ngất
+b | Sợ bị bỏ lại
+> chuoi do
+d | Bối rối
+d | Chối bỏ
+e | Sợ
+e | Hoảng loạn
+> hang
+> cau c | Chỗ cao nhất | Là sợ bị bỏ lại | den
+> cau f | Nấc nguy hiểm nhất: chối bỏ | Đứng đó, vẫn nghĩ mình đang hào hứng | vang
+> /hang
+
+@canh 1 | Hết sốt trước khi có tin
+Chuyện lạ nhất, là chuyện này. {a}Hôm chợ cây vắng người mua, chưa có tờ báo nào viết gì. {b}Ba tuần sau, mới có bài: cơn sốt cây cảnh hạ nhiệt. {:nghiem_tuc}{c}Người đọc báo rồi mới bán, thì bán cho ai? {d}Thứ tắt đầu tiên, là số người hỏi mua. Rồi tới giá. Rồi mới tới báo. {:than_thien}{e}Nên muốn biết sớm, đừng đọc báo. Hãy đếm người hỏi mua, tức là nhìn khối lượng.
+> buoc so=1 co=33 cach=14
+d | nhom | Số người hỏi mua | Tắt đầu tiên | vang
+d | giam | Rồi tới giá | Vài hôm sau
+b | tin | Rồi mới tới báo | Ba tuần sau
+||
+> cau a | Hôm chợ vắng người mua | Chưa tờ báo nào viết gì | den
+> cau c | Đọc báo rồi mới bán | Thì bán cho ai? | den
+> cau e co=32 | Muốn biết sớm | Đếm người hỏi mua, tức là nhìn khối lượng | vang
+
+@canh 2 | Đang ở nấc nào?
+Bài tập, đo nhiệt cho ba người. {a}Một: chị Hoa vừa mua, vì cả phòng ai cũng có lãi. {b}Hai: anh Dũng lỗ 12 phần trăm, nói rằng, đây là đợt rung lắc cuối cùng, hôm nào cũng nói. {c}Ba: chú Tâm sáng nay bán sạch, bán xong không dám mở điện thoại. {:hoai_nghi}{d}Ai đang ở nấc nào? {e}Và ai còn kịp làm gì đó? {:nghiem_tuc}Dừng video, đoán thử nhé.
+> bang cot=0.6fr,2fr dem=19 co=30 Người | Chuyện
+a | Chị Hoa | Vừa mua, vì cả phòng ai cũng lãi
+b | Anh Dũng | Lỗ 12%, hôm nào cũng nói: rung lắc cuối cùng
+c | Chú Tâm | Bán sạch, không dám mở điện thoại
+||
+> ghi d | Cần trả lời | hoi
+d | 1 | Ai đang ở nấc nào?
+e | 2 | Ai còn kịp làm gì đó?
+> nghi e | Đoán thử
+
+@canh 2 | Ba nấc thang
+{a}Chị Hoa ở nấc sợ bị bỏ lại. {b}Anh Dũng ở nấc chối bỏ. Nói mỗi ngày, là vì mỗi ngày đều phải thuyết phục lại mình. {c}Chú Tâm ở nấc hoảng loạn, bán để thôi không phải nghĩ. {:nghiem_tuc}{d}Người còn kịp, là chị Hoa: viết ngay mức sai. {e}Và anh Dũng: đổi một câu, từ rung lắc cuối cùng, thành: thấy gì thì mình thôi tin? {:than_thien}Còn chú Tâm, cứ nghỉ vài hôm đã, rồi hãy mở máy.
+> bang cot=0.8fr,1.1fr,2fr dem=20 co=31 Người | Nấc | Việc nên làm
+a,d | Chị Hoa | Sợ bị bỏ lại | +Viết ngay mức sai
+b,e | Anh Dũng | *Chối bỏ | +Hỏi: thấy gì thì mình thôi tin?
+c | Chú Tâm | -Hoảng loạn | Nghỉ vài hôm, rồi hãy mở máy
+> cau b co=36 | Hôm nào cũng nói một câu | Là hôm nào cũng phải thuyết phục lại mình | vang
+
+@canh 2 | Cái nhiệt kế trong túi
+Cho bạn một cái nhiệt kế nhỏ, chỉ ba câu. {a}Mình mua, vì điều mình đọc, hay vì người mình quen? {b}Nếu không ai biết mình mua, mình có mua không? {c}Nếu mai sàn đóng cửa nửa năm, mình có yên tâm giữ không? {:nghiem_tuc}{d}Trả lời hơi ngập ngừng một câu, là đang ấm. Hai câu, là sốt nhẹ. {:than_thien}{e}Ba câu đều ngập ngừng, thì uống nước, đắp khăn, và đừng mua gì hôm nay.
+> ghi a co=30 | Nhiệt kế ba câu | nhiet
+a | 1 | Vì điều mình đọc, hay vì người mình quen?
+b | 2 | Không ai biết, mình có mua không?
+c | 3 | Sàn đóng cửa nửa năm, có yên tâm giữ không?
+||
+> cau d | Ngập ngừng một, hai câu | Đang ấm, hoặc sốt nhẹ | den
+> cau e co=32 | Ngập ngừng cả ba | Đắp khăn, và đừng mua gì hôm nay | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. FOMO thật sự kết thúc vào lúc nào? {a}A, khi niềm tin không còn được bằng chứng chống đỡ. {b}B, đúng ngày giá chạm đỉnh. {c}C, khi app hết pin. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi FOMO thật sự kết thúc vào lúc nào? | A
+a | A | Khi niềm tin không còn được bằng chứng chống đỡ
+b | B | Đúng ngày giá chạm đỉnh
+c | C | Khi app hết pin
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Đỉnh sau thấp hơn, đáy sau thấp hơn, rồi niềm tin mới buông tay. {b}Đáp án B, ngày chạm đỉnh là ngày vui nhất, có ai chịu về đâu. {c}Còn đáp án C, {:than_thien}app hết pin, thì người ta mượn sạc của bàn bên cạnh, rồi mua tiếp.
+> dap FOMO thật sự kết thúc vào lúc nào? | A | r
+a | A | Khi niềm tin không còn được bằng chứng chống đỡ | Đỉnh thấp dần, đáy thấp dần
+b | B | Đúng ngày giá chạm đỉnh | Ngày vui nhất, chưa ai chịu về
+c | C | Khi app hết pin | Mượn sạc bàn bên, mua tiếp
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về cơn sốt. {a}Hiểu nhầm thứ nhất: có FOMO là sắp sập. {b}Sốt có thể kéo dài, nên đợi thêm bằng chứng. {c}Hiểu nhầm thứ hai: mất tiền là vì có FOMO. {d}Mất nhiều, là vì không biết nó đã tắt. {e}Hiểu nhầm thứ ba: mình đủ tỉnh để không bị. {f}Ông giáo ở xã tôi, cũng nghĩ vậy.
+> nham
+a | b | Có FOMO là sắp sập | Sốt có thể kéo dài, đợi thêm bằng chứng
+c | d | Mất tiền là vì có FOMO | Mất nhiều vì không biết nó đã tắt
+e | f | Mình đủ tỉnh để không bị | Ông giáo ở xã tôi, cũng nghĩ vậy
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi đếm người hỏi mua. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã từng rất nóng, nay đã nguội. {c}Bật lớp Khối lượng. {d}Tìm đỉnh giá, rồi tìm phiên khối lượng lớn nhất. {:hoai_nghi}{e}Hai điểm ấy, có trùng nhau không? {:nghiem_tuc}{f}Thử ba mã, bạn sẽ thấy cơn sốt thường nguội dần, trước khi giá rơi hẳn.
+> app
+a | Phương pháp Wyckoff
+b | Mã từng rất nóng
+c | Lớp Khối lượng
+> hang
+> ghi d | So hai điểm | soi | den
+d | 1 | Đỉnh giá ở đâu?
+d | 2 | Phiên khối lượng lớn nhất ở đâu?
+e | ? | Có trùng nhau không?
+> cau f | Thử ba mã | Sốt thường nguội dần, trước khi giá rơi hẳn | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ chợ cây cảnh. {a}Thứ nhất, FOMO tự quay, và dừng khi hết người mới. {b}Thứ hai, nó tắt cùng với niềm tin, không tắt cùng với đỉnh. {c}Thứ ba, người mua tắt trước, giá sau, báo sau cùng.
+> cot
+a | lap | Tự quay, rồi hết người | Không ai làm gì sai
+b | dung | Tắt cùng niềm tin | Không tắt cùng đỉnh
+c | tin | Người mua, giá, rồi báo | Đúng thứ tự ấy
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành khép lại phần bốn. {a}Nhớ lại một cơn sốt bạn từng tham gia, cổ phiếu, đất, hay cây cảnh cũng được. {b}Vẽ đường giá, và ghi cảm xúc vào từng chỗ. {c}Khoanh chỗ bạn bắt đầu chối bỏ. {d}Viết ba câu nhiệt kế, dán cạnh màn hình. {e}Dò lại khối lượng bằng app. Phần năm, ta trở về với nến và khối lượng: {f}đợt pháo hoa to nhất, bắn lúc nào? {:vui}Hẹn gặp bạn ở bài 6.21.
+> viec Một cơn sốt của riêng bạn
+a | Nhớ lại | Cổ phiếu, đất, hay cây cảnh
+b | Vẽ | Đường giá, kèm cảm xúc
+c | Khoanh | Chỗ bạn bắt đầu chối bỏ
+d | Dán | Ba câu nhiệt kế, cạnh màn hình
+||
+> ghi e | Trên app Paper2Pro | vol | den
+e | → | Phương pháp Wyckoff, lớp Khối lượng
+> ghi f | Bài sau · 6.21 | sach
+f | ? | Đợt pháo hoa to nhất, bắn lúc nào?
+> luuy f

@@ -1,0 +1,184 @@
+@bai 5.12 | Tư duy trong Phase A
+
+@canh 0 | Ngọn lửa vừa tắt
+Một căn nhà vừa cháy, lửa đã tắt, khói vẫn còn. {a}Có người bỏ chạy thật xa, thề không quay lại. {b}Có người chạy ùa vào, đòi dọn đồ ngay. {c}Còn người lính cứu hỏa, thì đứng yên, nhìn. {:hoai_nghi}Người ấy còn chờ gì? {:nghiem_tuc}{d}Chờ xem chỗ nào còn khói, chỗ nào sờ vào vẫn nóng. {:than_thien}{e}Lửa tắt là một chuyện. Không cháy lại, là chuyện khác.
+> hang
+> ghi a | Người bỏ chạy | xua | do
+a | • | Thề không quay lại
+> ghi b | Người ùa vào | toi | do
+b | • | Đòi dọn đồ ngay
+> ghi c | Lính cứu hỏa | mat
+c | • | Đứng yên, nhìn
+d | ? | Còn khói, còn nóng ở đâu?
+> /hang
+> cau e co=38 | Lửa tắt là một chuyện | Không cháy lại, là chuyện khác | vang
+
+@canh 0 | Bài này học gì
+Phần ba, ta đổi chỗ ngồi. {a}Bạn sẽ vào cuộc họp đầu tiên của một chiến dịch, và nghe câu hỏi mở đầu. {b}Bạn sẽ thấy vì sao lúc này, mức tin cậy thấp lại là điều tốt. {c}Và bạn hiểu mua một chút xíu, thì được cái gì. {:than_thien}Phần ba có năm bài, {d}mỗi bài là một cuộc họp, cho một giai đoạn.
+> cot cao=310
+a | nhom | Cuộc họp đầu tiên | Câu hỏi mở đầu là gì?
+b | can | Tin cậy thấp là tốt | Khi bằng chứng còn ít | den
+c | xu | Mua một chút xíu | Thì được cái gì?
+> dai d
+
+@canh 1 | Kéo ghế ngồi vào phòng họp
+Ở phần hai, ta đứng bên ngoài nhìn biểu đồ. Từ bài này, bạn ngồi vào ghế người chủ trì. {a}Cổ phiếu vừa giảm rất mạnh. {b}Người đứng ngoài hỏi: đáy chưa? {c}Người trong phòng họp hỏi: chiến dịch này, đã đáng bắt đầu chưa? {:hoai_nghi}Nghe gần giống nhau, phải không? {:nghiem_tuc}{d}Câu đầu, là đoán giá. Câu sau, là ra quyết định. {:than_thien}Đoán sai thì chỉ hơi ngượng. {e}Còn quyết định sai, thì mất tiền thật.
+> cau a | Tình hình | Cổ phiếu vừa giảm rất mạnh | den
+> hang
+> cau b | Người đứng ngoài hỏi | Đáy chưa? | den
+> cau c | Trong phòng họp hỏi | Đã đáng bắt đầu chưa? | vang
+> /hang
+> hang
+> ghi d | Là đoán giá | mat | den
+e | • | Sai thì chỉ hơi ngượng
+> ghi d | Là ra quyết định | but
+e | • | Sai thì mất tiền thật
+> /hang
+
+@canh 1 | Biên bản cuộc họp thứ nhất
+Nghe thử nhé. {a}Người phân tích nói: hôm qua khối lượng kỷ lục, chắc bán hết rồi. {b}Chủ trì hỏi: bằng chứng đâu? {c}Người phân tích: hôm nay giá hồi 3 phần trăm. {d}Chủ trì: một phiên hồi, chưa chứng minh được gì. {e}Vậy ta làm gì? {f}Theo dõi tiếp, và ghi lại những gì cần thấy. {:nghiem_tuc}Cuộc họp mất mười phút, không ai đặt lệnh lớn nào. {:than_thien}Nghe hơi chán, mà đó là một cuộc họp tốt.
+> bang cot=0.7fr,2fr dem=14 co=30 Ai nói | Nói gì
+a | ~Phân tích | Khối lượng kỷ lục, chắc bán hết rồi
+b | Chủ trì | +Bằng chứng đâu?
+c | ~Phân tích | Hôm nay giá hồi 3%
+d | Chủ trì | +Một phiên hồi, chưa chứng minh được gì
+e | ~Phân tích | Vậy ta làm gì?
+f | Chủ trì | +Theo dõi tiếp, ghi lại những gì cần thấy
+
+@canh 1 | Có lẽ, nhưng chưa chắc
+Điều khó nhất lúc này, là đừng yêu ý nghĩ của mình. {a}Phiên bán tháo xuất hiện, trong đầu họ chỉ có hai chữ: có lẽ. {b}Và ngay sau đó là câu: có khi đây chưa phải đáy. {:nghiem_tuc}Khối lượng lớn ấy, có thể là người hoảng sợ bán ra, có thể là người mua lớn nhận vào, {c}cũng có thể chỉ là một ngày đông giao dịch. {d}Ba cách hiểu, cùng một cột khối lượng. {:than_thien}Nên họ giữ cả ba, và chờ thêm.
+> hang
+> cau a | Phiên bán tháo xuất hiện | Có lẽ là đáy | den
+> cau b | Ngay sau đó | Có khi chưa phải đáy | den
+> /hang
+> ghi c | Một cột khối lượng lớn, ba cách hiểu | vol
+c | 1 | Người hoảng sợ bán ra
+c | 2 | Người mua lớn nhận vào
+c | 3 | Chỉ là một ngày đông giao dịch
+> cau d co=36 | Vì vậy | Giữ cả ba cách hiểu, và chờ thêm | vang
+
+@canh 1 | Vì sao họ sợ đáy giả
+Còn nhớ cổ phiếu G ở bài 5.7 không? Đây là biểu đồ của nó. {a}Giảm từ 60, phiên bán tháo xuống 41, khối lượng gấp ba. {b}Hồi năm phiên, chỉ tới 43. {c}Rồi đóng cửa ở 40,5, khối lượng gấp hai lần rưỡi. {d}Và đi tiếp, xuống dưới 34. {:lo_lang}Ai dồn hết tiền ở 42, thì lỗ gần 20 phần trăm. {:nghiem_tuc}{e}Tiền lỗ mới là một nửa. Nửa kia, là vốn bị kẹt, không làm được việc khác.
+> nen dayGia hien=truoc-22 den=cuoi+2
+a | chay | ban | 1.2
+a | nhan | ban | vol | gấp 3 | do | -10 | -6
+b | chay | hoi | 0.5
+b | nhan | hoi | 47.5 | chỉ tới 43 | den
+c | chay | lai | 0.5
+c | nhan | lai | vol | gấp 2,5 | do | 10 | -6
+d | chay | cuoi | 1.2
+d | nhan | cuoi | 38.6 | dưới 34 | do | -30
+||
+> ghi a | Đáy giả | canh | do
+a | • | Phiên bán tháo trông y như đáy
+b | ✕ | Nhịp hồi yếu
+c | ✕ | Quay lại đáy, người bán vẫn đông
+> cau e | Mất hai lần | Lỗ tiền, và vốn bị kẹt lại | vang
+
+@canh 1 | Thấp là đúng, không phải là kém
+Nên ở Phase A, mức tin cậy chỉ khoảng 35 tới 40 phần trăm. {:hoai_nghi}Chuyên nghiệp mà chỉ dám nói 40 thôi sao? {:nghiem_tuc}{a}Đúng vậy, vì bằng chứng mới có vài mẩu. {b}Vốn dùng tới, khoảng 5 tới 10 phần trăm kế hoạch. {c}Phần nhỏ ấy, không phải để kiếm lời. {d}Nó mua về một thứ khác: thông tin. {:than_thien}Có chút tiền trong đó, bạn theo dõi kỹ hơn hẳn. {e}Và nếu sai, thì học phí rất rẻ.
+> thanh nhan=330 cao=56 Phase A, con số minh họa | 100 | a | Phần trăm
+a | Mức tin cậy | 40 | 40%
+b | Vốn dùng tới | 10 | 10% kế hoạch | den
+> hang
+> cau c | Phần nhỏ ấy | Không phải để kiếm lời | den
+> cau d | Nó mua về | Thông tin | vang
+> /hang
+> cau e | Nếu sai | Học phí rất rẻ | den
+
+@canh 1 | Hai người đã quyết, một người chưa
+Cùng một ngày bán tháo. {a}Người thứ nhất sợ quá, bán hết. {b}Người thứ hai nghĩ rẻ quá rồi, mua hết. {c}Người thứ ba, chưa làm gì nhiều. {:hoai_nghi}Hai người đầu ngược nhau, mà giống nhau ở đâu? {:nghiem_tuc}{d}Cả hai đều quyết định xong, trong khi bằng chứng mới có một mẩu. {:than_thien}Người thứ ba không giỏi đoán hơn. {e}Người ấy chỉ chịu được cảm giác chưa biết, lâu hơn một chút.
+> cot cao=290
+a | xua | Người thứ nhất | Sợ quá, bán hết | do
+b | toi | Người thứ hai | Rẻ quá rồi, mua hết | do
+c | mat | Người thứ ba | Chưa làm gì nhiều
+> hang
+> cau d | Hai người đầu giống nhau | Quyết xong, khi bằng chứng mới có một mẩu | den
+> cau e | Người thứ ba | Chịu được cảm giác chưa biết, lâu hơn | vang
+> /hang
+
+@canh 2 | Tới lượt bạn chủ trì
+Giờ bạn ngồi ghế chủ trì. Ba người trình ba cổ phiếu. {a}Cổ phiếu một: giảm 45 phần trăm, hôm qua bán tháo. {b}Cổ phiếu hai: bán tháo hai tuần trước, hồi 12 phần trăm, rồi quay lại đáy với khối lượng nhỏ. {c}Cổ phiếu ba: bán tháo một tháng trước, hồi 4 phần trăm, giờ đang ở đáy mới. {:hoai_nghi}{d}Bạn duyệt chi cho cổ phiếu nào, bao nhiêu phần trăm vốn kế hoạch? {:nghiem_tuc}Dừng video, viết biên bản nhé.
+> bang cot=0.5fr,2fr dem=19 co=30 Cổ phiếu | Chuyện đã xảy ra
+a | Một | Giảm 45%, hôm qua bán tháo
+b | Hai | Bán tháo, hồi 12%, quay lại đáy khối lượng nhỏ
+c | Ba | Bán tháo, hồi 4%, đang ở đáy mới
+||
+> ghi d | Biên bản của bạn | but
+d | 1 | Duyệt chi cổ phiếu nào?
+d | 2 | Bao nhiêu phần trăm vốn kế hoạch?
+> nghi d | Viết biên bản
+
+@canh 2 | Một biên bản mẫu
+{a}Cổ phiếu một: chưa duyệt. Mới có một phiên, chưa ai biết chuyện sau đó. Hẹn họp lại sau hai tuần. {b}Cổ phiếu hai: duyệt một phần nhỏ, khoảng 10 phần trăm. Ba mẩu bằng chứng cùng một hướng. {c}Cổ phiếu ba: không duyệt, gạch tên. Lửa vẫn đang cháy. {:than_thien}Bạn có nhận ra không, {d}cổ phiếu hai không phải cổ phiếu rẻ nhất. {e}Nó chỉ là cổ phiếu có nhiều bằng chứng nhất.
+> bang cot=0.5fr,1.1fr,1.6fr dem=20 co=30 Cổ phiếu | Quyết định | Vì sao
+a | Một | *Chưa duyệt, họp lại sau hai tuần | Mới có một phiên
+b | Hai | +Duyệt khoảng 10% | Ba mẩu bằng chứng cùng một hướng
+c | Ba | -Không duyệt, gạch tên | Lửa vẫn đang cháy
+> hang
+> cau d | Không phải | Cổ phiếu rẻ nhất | den
+> cau e | Mà là | Cổ phiếu có nhiều bằng chứng nhất | vang
+> /hang
+
+@canh 2 | Viết trước điều mình cần thấy
+Còn một thói quen nữa của phòng họp tốt. {a}Trước khi tan họp, họ viết ra: cần thấy gì, thì mới đi tiếp. {b}Ví dụ: lần quay lại đáy, khối lượng phải dưới một nửa phiên bán tháo. {c}Và giá không được đóng cửa dưới đáy cũ. {:hoai_nghi}Vì sao phải viết trước? {:nghiem_tuc}{d}Vì khi giá đã chạy, ta rất dễ sửa điều kiện, cho vừa với ý mình. {:than_thien}Chữ viết rồi, {e}thì khó cãi hơn trí nhớ nhiều.
+> ghi a | Cần thấy gì, thì mới đi tiếp | but
+b | 1 | Quay lại đáy, khối lượng dưới một nửa phiên bán tháo
+c | 2 | Không đóng cửa dưới đáy cũ
+> cau d co=36 | Vì sao viết trước? | Giá chạy rồi, ta dễ sửa điều kiện cho vừa ý mình | vang
+> cau e | Chữ viết rồi | Khó cãi hơn trí nhớ nhiều | den
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Ở Phase A, câu hỏi nào đúng với người ngồi ghế chủ trì? {a}A, đáy nằm ở mức giá nào. {b}B, đã đủ bằng chứng để bắt đầu một chiến dịch chưa. {c}C, ngày mai giá tăng hay giảm. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Ở Phase A, câu hỏi nào đúng với người chủ trì? | B
+a | A | Đáy nằm ở mức giá nào?
+b | B | Đã đủ bằng chứng để bắt đầu chiến dịch chưa?
+c | C | Ngày mai giá tăng hay giảm?
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Câu này trả lời được, bằng những gì đang có trên bàn. {a}Đáp án A chỉ trả lời được, khi mọi chuyện đã qua. {c}Còn đáp án C, {:than_thien}thì cả phòng họp cộng lại, cũng không ai biết. {:nghiem_tuc}Hỏi câu trả lời được, là đã tiết kiệm rất nhiều tiền.
+> dap Ở Phase A, câu hỏi nào đúng với người chủ trì? | B | r
+a | A | Đáy nằm ở mức giá nào? | Chỉ biết khi mọi chuyện đã qua
+b | B | Đã đủ bằng chứng để bắt đầu chiến dịch chưa? | Trả lời được, bằng thứ đang có
+c | C | Ngày mai giá tăng hay giảm? | Cả phòng họp cũng không ai biết
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về cách nghĩ ở Phase A. {a}Hiểu nhầm thứ nhất: người giỏi là người bắt đúng đáy. {b}Người giỏi có một quy trình, nên không cần bắt đúng đáy. {c}Hiểu nhầm thứ hai: chưa chắc thì đứng ngoài hẳn. {d}Có thể thử một phần rất nhỏ, để theo dõi cho kỹ. {e}Hiểu nhầm thứ ba: tin cậy 40 phần trăm là thiếu bản lĩnh. {f}Đó là nói thật, khi bằng chứng còn ít.
+> nham
+a | b | Người giỏi là người bắt đúng đáy | Có quy trình, nên không cần bắt đúng đáy
+c | d | Chưa chắc thì đứng ngoài hẳn | Có thể thử một phần rất nhỏ
+e | f | Tin cậy 40% là thiếu bản lĩnh | Là nói thật, khi bằng chứng còn ít
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn mở một cuộc họp nhỏ. {a}Vào trang Phương pháp Wyckoff, {b}nhập một mã vừa giảm mạnh, {c}xem tab Tiến trình, ở bước Dừng giảm. {d}Nếu bước này chưa xong, đọc xem hệ thống còn thiếu gì. {e}Rồi mở ô Hỏi Agent, hỏi đúng một câu: bằng chứng nào cho thấy lực bán đã yếu đi? {:than_thien}Đừng hỏi đáy ở đâu. {f}Câu ấy, máy cũng chịu.
+> app
+a | Phương pháp Wyckoff
+b | Mã vừa giảm mạnh
+c | Tab Tiến trình
+> hang
+> ghi d | Bước Dừng giảm | soi | den
+d | ? | Hệ thống còn thiếu gì?
+> cau e | Hỏi Agent | Bằng chứng nào cho thấy lực bán đã yếu đi? | vang
+> /hang
+> cau f | Đáy ở đâu? | Câu ấy, máy cũng chịu | den
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ người lính cứu hỏa. {a}Thứ nhất, Phase A là lúc quyết định có mở chiến dịch không, chưa phải lúc mua mạnh. {b}Thứ hai, tin cậy thấp và vốn nhỏ, là cách nói thật khi bằng chứng còn ít. {c}Thứ ba, viết trước điều cần thấy, rồi mới đi tiếp.
+> cot
+a | hoi | Mở chiến dịch chưa? | Chưa phải lúc mua mạnh
+b | can | Tin ít, vốn nhỏ | Vì bằng chứng còn ít
+c | but | Viết trước | Cần thấy gì, mới đi tiếp
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn viết một biên bản họp. {a}Chọn một mã vừa giảm mạnh. {b}Ghi những bằng chứng đang có. {c}Ghi hai điều cần thấy, thì mới đi tiếp. {d}Ghi quyết định: duyệt, chưa duyệt, hay gạch tên. {e}Bước Dừng giảm trên app sẽ giúp bạn. Bài sau, cuộc họp thứ hai: {f}đã muốn mua, mà vì sao lại sợ giá lên? {:vui}Hẹn gặp bạn ở bài 5.13.
+> viec Viết một biên bản họp
+a | Chọn một mã | Vừa giảm mạnh
+b | Đang có | Những bằng chứng nào?
+c | Cần thấy | Hai điều, thì mới đi tiếp
+d | Quyết định | Duyệt, chưa duyệt, hay gạch tên?
+||
+> ghi e | Trên app Paper2Pro | nhip | den
+e | → | Phương pháp Wyckoff, tab Tiến trình
+> ghi f | Bài sau · 5.13 | sach
+f | ? | Đã muốn mua, vì sao lại sợ giá lên?
+> luuy f

@@ -1,0 +1,188 @@
+@bai 6.12 | Tư duy trong Phase A
+
+@canh 0 | Đi khám lúc đang khỏe
+Bạn bốn mươi tuổi, ăn ngon, ngủ khỏe, chạy bộ mỗi sáng. {a}Vợ bạn đặt lịch, bảo đi khám tổng quát. {:hoai_nghi}Có đau ở đâu đâu, khám làm gì? {:nghiem_tuc}{b}Chờ tới lúc đau mới khám, thì thường đã hơi muộn. {c}Đi khám, không phải để nằm viện. {d}Chỉ để biết, có con số nào vừa lệch đi không. {:than_thien}{e}Phase A của phân phối, là buổi khám ấy, cho một danh mục đang rất khỏe.
+> hang
+> ghi a | Đang khỏe | tim
+a | ? | Có đau ở đâu đâu, khám làm gì?
+> ghi b | Chờ tới lúc đau | gio | do
+b | • | Thường đã hơi muộn
+> /hang
+> hang
+> cau c | Đi khám | Không phải để nằm viện | den
+> cau d | Chỉ để biết | Có con số nào vừa lệch đi không | den
+> /hang
+> cau e | Phase A của phân phối | Buổi khám, cho một danh mục đang rất khỏe | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Phần ba, ta lại đổi chỗ ngồi, vào phòng họp của người bán lớn. {a}Bạn sẽ nghe, họ hỏi nhau những câu gì, lúc mọi thứ đang đẹp nhất. {b}Bạn sẽ thấy, vì sao người giỏi lại đi tìm bằng chứng chống lại chính mình. {c}Và mức tin cậy 35 phần trăm, thì dùng để làm gì. {:than_thien}Phần ba có năm bài, {d}mỗi bài là một cuộc họp.
+> cot cao=310
+a | nhom | Câu hỏi trong phòng họp | Lúc mọi thứ đẹp nhất
+b | mat | Chống lại chính mình | Vì sao phải làm vậy? | den
+c | can | Tin cậy 35% | Dùng để làm gì?
+> dai d
+
+@canh 1 | Mọi thứ đều đẹp
+Hãy ngồi vào ghế người quản lý quỹ. {a}Hai năm trước, bạn gom hàng quanh 22. {b}Hôm nay, giá gần 50. {c}Lợi nhuận công ty kỷ lục, chuyên gia nâng giá mục tiêu, nhân viên ai cũng cười. {:hoai_nghi}Bạn thấy sao? {:nghiem_tuc}{d}Người quản lý giỏi, đúng lúc này, lại thấy hơi khó ngủ. {:than_thien}{e}Vì khi ai cũng nghĩ giống mình, thì ai là người sẽ mua tiếp theo?
+> nen vongDoi hien=pp0+1 den=cuoi
+a | vung | 20 | 24
+a | nhan | tl0+8 | 15.5 | gom quanh 22 | den
+b | nhan | pp0-8 | 52.6 | hôm nay gần 50 | xanh
+||
+> ghi c | Mọi thứ đều đẹp | tang
+c | ✓ | Lợi nhuận kỷ lục
+c | ✓ | Chuyên gia nâng giá mục tiêu
+c | ✓ | Nhân viên ai cũng cười
+> cau d | Người quản lý giỏi | Lại thấy hơi khó ngủ | den
+> cau e | Ai cũng nghĩ giống mình | Thì ai sẽ mua tiếp theo? | vang
+
+@canh 1 | Giai đoạn của câu hỏi
+Rất nhiều người hiểu lầm chỗ này. {a}Nghe tới Phase A của phân phối, là nghĩ ngay: họ đang bán. {:nghiem_tuc}{b}Chưa đâu. Phase A là giai đoạn đặt câu hỏi, không phải giai đoạn bán. {c}Bác sĩ cầm kết quả lên, đâu có mổ liền. {d}Bác sĩ khoanh một con số, rồi hẹn tháng sau quay lại. {:than_thien}{e}Khoanh lại, hẹn xem tiếp: đó là toàn bộ công việc của giai đoạn này.
+> hang
+> ghi a | Hay hiểu lầm | hoi | do
+a | ✕ | Phase A là họ đang bán
+> ghi b | Đúng hơn | noi
+b | ✓ | Phase A là họ bắt đầu hỏi
+> /hang
+> hang
+> cau c | Bác sĩ cầm kết quả lên | Đâu có mổ liền | den
+> cau d | Bác sĩ khoanh một con số | Rồi hẹn tháng sau quay lại | den
+> /hang
+> cau e | Việc của giai đoạn này | Khoanh lại, và hẹn xem tiếp | vang
+
+@canh 1 | Biên bản cuộc họp thứ nhất
+Nghe thử cuộc họp nhé. {a}Người phân tích nói: danh mục lãi hai lần rưỡi, xu hướng còn rất đẹp. {b}Chủ trì hỏi: từ đây, còn được thêm bao nhiêu? {c}Người phân tích: chừng 10 phần trăm. {d}Chủ trì: tin tốt, đã nằm trong giá hết chưa? {e}Người phân tích: hình như gần hết. {f}Chủ trì: có chỗ nào khác tốt hơn không? {:nghiem_tuc}Để ý xem, {g}không ai trong phòng hỏi, ngày mai chỉ số bao nhiêu điểm.
+> bang cot=0.7fr,2fr dem=13 co=28 Ai nói | Nói gì
+a | ~Phân tích | Lãi hai lần rưỡi, xu hướng còn rất đẹp
+b | Chủ trì | +Từ đây, còn được thêm bao nhiêu?
+c | ~Phân tích | Chừng 10 phần trăm
+d | Chủ trì | +Tin tốt đã nằm trong giá hết chưa?
+e | ~Phân tích | Hình như gần hết
+f | Chủ trì | +Có chỗ nào khác tốt hơn không?
+> cau g | Không ai trong phòng hỏi | Ngày mai chỉ số bao nhiêu điểm | vang
+
+@canh 1 | Đi tìm người cãi mình
+Điều khó nhất của buổi họp, là câu này. {a}Chủ trì nói: tuần sau, mỗi người mang tới cho tôi, một lý do vì sao mình đang sai. {:hoai_nghi}Lãi to thế, mà bắt đi tìm chỗ sai? {:nghiem_tuc}{b}Lúc đang thắng, bộ não chỉ nhặt những gì vừa ý nó. {c}Tin tốt thì đọc hai lần, tin xấu thì lướt. {d}Nên họ phân công hẳn hoi: có người, việc của họ là cãi. {:than_thien}{e}Không ai đi khám, mà dặn bác sĩ chỉ nói tin vui.
+> ghi b co=30 | Lúc đang thắng, bộ não | ngam | do
+b | • | Chỉ nhặt những gì vừa ý nó
+c | • | Tin tốt đọc hai lần, tin xấu lướt qua
+> cau d | Nên họ phân công hẳn hoi | Có người, việc của họ là cãi | den
+||
+> cau a | Đề bài tuần sau | Mang tới một lý do, vì sao mình đang sai | den
+> cau e co=32 | Không ai đi khám | Mà dặn bác sĩ chỉ nói tin vui | vang
+
+@canh 1 | Những con số vừa lệch
+Vậy họ khoanh những gì? {a}Nhịp tăng sau, đi được ngắn hơn nhịp trước. {b}Khối lượng thì lại lớn hơn. {c}Tin tốt ra, mà giá chỉ nhích một chút. {d}Người mua mới, đông lên rất nhanh. {:nghiem_tuc}{e}Từng con số một, chẳng nói được gì. {:than_thien}Huyết áp cao hơn một chút, ngủ ít hơn một chút, cân nặng thêm một chút. {f}Đứng cạnh nhau, chúng bắt đầu kể một câu chuyện.
+> nen suyDa hien=l2 den=cuoi+2
+a | chay | cuoi | 1.2
+a | nhan | d1-3 | 41 | đi 8 | xanh
+a | nhan | d3-2 | 48.4 | đi chưa tới 5 | do | -20
+||
+> ghi a | Bốn con số được khoanh | soi
+a | 1 | Nhịp tăng ngắn hơn
+b | 2 | Khối lượng lại lớn hơn
+c | 3 | Tin tốt ra, giá chỉ nhích nhẹ
+d | 4 | Người mua mới đông rất nhanh
+> cau e | Từng con số một | Chẳng nói được gì | den
+> cau f | Đứng cạnh nhau | Bắt đầu kể một câu chuyện | vang
+
+@canh 1 | 35 phần trăm thì làm được gì?
+Cuối buổi, họ ghi hai con số. {a}Khả năng còn tăng tiếp: 65 phần trăm. Khả năng phân phối đã bắt đầu: 35. {:hoai_nghi}Vẫn nghiêng về tăng, vậy sao phải động tay? {:nghiem_tuc}{c}Họ chỉ bớt một chút, từ 100 xuống còn 95, hoặc 90. {d}Không phải để chốt lời. Chỉ để nhẹ người, trong lúc chờ thêm bằng chứng. {:than_thien}{e}Giống như bác sĩ dặn: ăn nhạt đi một chút, tháng sau ta xem lại.
+> chia a
+65 | Còn tăng tiếp | xanh
+35 | Phân phối đã bắt đầu | do
+> hang
+> cau c | Hành động | Từ 100% xuống còn 95, hoặc 90% | den
+> cau d | Mục đích | Nhẹ người, trong lúc chờ thêm bằng chứng | den
+> /hang
+> cau e | Giống lời bác sĩ | Ăn nhạt đi một chút, tháng sau ta xem lại | vang
+
+@canh 2 | Tới lượt bạn chủ trì
+Bài tập, bạn ngồi ghế chủ trì. Quỹ đang lãi lớn ở cổ phiếu T. {a}Người thứ nhất nói: tăng mạnh lắm, mua thêm đi. {b}Người thứ hai: tuần trước lợi nhuận kỷ lục, mà giá chỉ lên 1 phần trăm. {c}Người thứ ba: em có linh cảm đây là đỉnh, bán hết đi anh. {:hoai_nghi}{d}Ai vừa đưa ra bằng chứng? {e}Và cuối buổi, bạn ký quyết định gì? {:nghiem_tuc}Dừng video, viết biên bản nhé.
+> bang cot=0.6fr,2fr dem=19 co=30 Ai | Nói gì trong cuộc họp
+a | Một | Tăng mạnh lắm, mua thêm đi
+b | Hai | Lợi nhuận kỷ lục, mà giá chỉ lên 1%
+c | Ba | Có linh cảm đây là đỉnh, bán hết đi
+||
+> ghi d | Biên bản của bạn | but
+d | 1 | Ai vừa đưa ra bằng chứng?
+e | 2 | Cuối buổi, ký quyết định gì?
+> nghi e | Viết biên bản
+
+@canh 2 | Một biên bản mẫu
+{a}Người thứ nhất, đưa ra cảm giác vui. {b}Người thứ ba, đưa ra cảm giác lo. {:than_thien}Hai người ngược ý nhau, mà mang tới cùng một thứ. {:nghiem_tuc}{c}Chỉ có người thứ hai, mang tới một bằng chứng: tin rất tốt, mà giá phản ứng yếu. {d}Quyết định của tôi: bớt 5 phần trăm, không mua thêm. {e}Hẹn hai tuần nữa họp lại, xem lần tăng tới có ngắn hơn không. {:than_thien}Bạn ký khác tôi một chút, cũng được. {f}Miễn là chữ ký ấy, dựa vào người thứ hai.
+> bang cot=0.5fr,1.5fr,1fr dem=18 co=30 Ai | Mang tới | Là bằng chứng?
+a | Một | Cảm giác vui | -Không
+b | Ba | Cảm giác lo | -Không
+c | Hai | Tin rất tốt, giá phản ứng yếu | +Có
+> hang
+> cau d | Quyết định mẫu | Bớt 5%, không mua thêm | den
+> cau e | Hẹn họp lại | Hai tuần nữa, xem nhịp tăng tới | den
+> /hang
+> cau f | Bạn ký khác một chút, cũng được | Miễn là dựa vào người thứ hai | vang
+
+@canh 2 | Câu không ai nói trong phòng
+Có một câu, bạn sẽ không nghe thấy trong căn phòng ấy. {a}Tôi chắc chắn, đây là đỉnh. {:nghiem_tuc}{b}Thay vào đó, họ nói: tới hôm nay, bằng chứng đang bắt đầu đổi. {:hoai_nghi}Nghe yếu hơn, đúng không? {:nghiem_tuc}{c}Nhưng câu đầu, nếu sai, thì phải cãi tới cùng để giữ thể diện. {d}Câu sau, nếu sai, chỉ cần nói: bằng chứng đổi lại rồi. {:than_thien}{e}Nói mềm đi một chút, để tay còn dám sửa.
+> hang
+> ghi a | Không ai nói | noi | do
+a | ✕ | Tôi chắc chắn, đây là đỉnh
+c | • | Sai thì phải cãi tới cùng
+> ghi b | Họ nói | viet
+b | ✓ | Tới hôm nay, bằng chứng đang đổi
+d | • | Sai thì nói: bằng chứng đổi lại rồi
+> /hang
+> cau e co=36 | Nói mềm đi một chút | Để tay còn dám sửa | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Trong Phase A của phân phối, việc chính của người quản lý quỹ là gì? {a}A, bán hết, vì đã lãi nhiều. {b}B, chờ báo đăng tin xấu. {c}C, đặt câu hỏi, và tìm bằng chứng chống lại mình. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trong Phase A của phân phối, việc chính của người quản lý quỹ là gì? | C
+a | A | Bán hết, vì đã lãi nhiều
+b | B | Chờ báo đăng tin xấu
+c | C | Đặt câu hỏi, tìm bằng chứng chống lại mình
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Hỏi trước, làm rất ít, và chờ con số tiếp theo. {a}Đáp án A, lãi nhiều là chuyện đã qua, nó không cho biết phần còn lại. {b}Còn đáp án B, {:than_thien}đợi báo đăng, thì giống đợi hàng xóm báo, là mình đang bị ốm.
+> dap Trong Phase A của phân phối, việc chính của người quản lý quỹ là gì? | C | r
+a | A | Bán hết, vì đã lãi nhiều | Lãi nhiều là chuyện đã qua
+b | B | Chờ báo đăng tin xấu | Như đợi hàng xóm báo mình đang ốm
+c | C | Đặt câu hỏi, tìm bằng chứng chống lại mình | Hỏi trước, làm rất ít
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm ở phòng khám. {a}Hiểu nhầm thứ nhất: đang lãi thì khỏi cần xem lại. {b}Đang lãi, mới là lúc dễ bỏ sót nhất. {c}Hiểu nhầm thứ hai: nghi ngờ là yếu bóng vía. {d}Nghi ngờ có phân công, có hẹn ngày, là kỷ luật. {e}Hiểu nhầm thứ ba: thấy một dấu hiệu lạ là phải làm gì đó lớn. {f}Một con số lệch, chỉ đáng một vòng khoanh tròn.
+> nham
+a | b | Đang lãi thì khỏi cần xem lại | Đang lãi mới dễ bỏ sót nhất
+c | d | Nghi ngờ là yếu bóng vía | Có phân công, có hẹn ngày, là kỷ luật
+e | f | Thấy lạ là phải làm gì đó lớn | Một con số lệch, một vòng khoanh tròn
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, có sẵn một người chuyên cãi. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã bạn đang lãi, và đang rất thích. {c}Kéo xuống phần Phản biện, đọc trước, trước cả phần khen. {d}Rồi mở ô Hỏi Agent, gõ: lý do nào khiến mình có thể sai ở mã này? {:nghiem_tuc}{e}Ghi lại đúng một lý do, mà bạn thấy khó cãi nhất.
+> app
+a | Phương pháp Wyckoff
+b | Mã bạn đang lãi
+c | Phần Phản biện
+> hang
+> ghi d | Hỏi Agent | noi | den
+d | ? | Lý do nào khiến mình có thể sai ở mã này?
+> cau e | Ghi lại một lý do | Mà bạn thấy khó cãi nhất | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ buổi khám. {a}Thứ nhất, Phase A là giai đoạn của câu hỏi, chưa phải của lệnh bán. {b}Thứ hai, đi tìm lý do mình sai, đúng lúc mình đang thắng. {c}Thứ ba, bằng chứng ít, thì hành động cũng ít.
+> cot
+a | hoi | Giai đoạn của câu hỏi | Chưa phải của lệnh bán
+b | mat | Tìm chỗ mình sai | Đúng lúc đang thắng
+c | can | Bằng chứng ít | Thì hành động cũng ít
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi khám cho một khoản đang lãi. {a}Chọn mã lãi nhất của bạn. {b}Viết ba lý do, vì sao nó có thể thôi tăng. {c}Đánh dấu lý do nào, đo được bằng con số. {d}Hẹn một ngày, để xem lại con số ấy. {e}Phần Phản biện trên app sẽ giúp bạn khởi động. Bài sau, đã quyết bán rồi: {f}hai tỷ đô la, thì bấm nút nào? {:vui}Hẹn gặp bạn ở bài 6.13.
+> viec Khám cho một khoản đang lãi
+a | Một mã | Đang lãi nhất
+b | Ba lý do | Vì sao nó có thể thôi tăng?
+c | Đánh dấu | Lý do nào đo được bằng con số
+d | Hẹn ngày | Xem lại con số ấy
+||
+> ghi e | Trên app Paper2Pro | noi | den
+e | → | Phương pháp Wyckoff, phần Phản biện
+> ghi f | Bài sau · 6.13 | sach
+f | ? | Hai tỷ đô la, thì bấm nút nào?
+> luuy f

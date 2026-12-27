@@ -1,0 +1,192 @@
+@bai 3.7 | Khi nào cung thắng cầu?
+@canh 0 | Quán đông mà ông chủ đang bán quán
+Có một quán ăn rất đông khách, hàng xếp dài ra tận vỉa hè. {a}Người đi đường nói: quán này làm ăn tốt quá, giá mà mua lại được. {b}Cùng lúc đó, ông chủ đang lặng lẽ tìm người sang nhượng. {:hoai_nghi}Ông biết điều gì mà khách không biết? {:nghiem_tuc}Có thể hợp đồng thuê sắp hết, có thể ông chỉ muốn nghỉ. {c}Ở vùng giá cao, thị trường cũng có lúc như vậy. {d}Mặt tiền vẫn đông vui, {e}còn người có nhiều hàng nhất thì đang bán.
+> hang
+> ghi a | Nhìn từ ngoài đường | mat
+a | • | Khách xếp hàng ra tận vỉa hè
+a | • | Quán này làm ăn tốt quá!
+> ghi b | Bên trong | hoi | do
+b | • | Ông chủ đang tìm người sang nhượng
+> /hang
+> cau c co=34 | Ở vùng giá cao cũng có lúc như vậy | Mặt tiền vẫn đông vui | den
+> hang
+> ghi d | Mặt tiền | tang
+d | • | Giá cao, tin tốt, nhiều người khen
+> ghi e | Phía sau | kho | do
+e | • | Người nhiều hàng nhất đang bán
+> /hang
+
+@canh 0 | Bài này học gì
+Bài trước ta tìm dấu hiệu cầu thắng, hôm nay ta sang phía ngược lại. {a}Bạn sẽ hiểu cung thắng khác với giá giảm ở chỗ nào. {b}Bạn sẽ có năm dấu hiệu, gần như là hình trong gương của bài trước. {c}Và bạn sẽ thấy vì sao ở vùng đỉnh, cung có thể thắng khi giá vẫn đứng rất cao. {:nghiem_tuc}Đây là {d}bài giúp bạn bớt mua phải hàng người khác đang bán.
+> cot cao=310
+a | can | Cung thắng là gì | Khác với giá giảm
+b | canh | Năm dấu hiệu | Hình trong gương của bài trước | do
+c | nui | Ở vùng đỉnh | Cung thắng khi giá vẫn cao | do
+> dai d
+
+@canh 1 | Giá giảm chưa chắc cung thắng
+Giá giảm hôm nay có phải là cung thắng? Chưa chắc. {a}Có khi chỉ là người mua tạm nghỉ, giống như đội đỏ buộc dây giày ở bài trước. {b}Cung thắng thật sự, là khi giá giảm, {c}và bên mua không còn đủ sức nuốt lượng bán ra. {:nghiem_tuc}Hai vế phải đi cùng nhau. {d}Giảm ít, khối lượng nhỏ, hôm sau hồi lại: chưa phải. {e}Giảm, có người mua vào đỡ, mà vẫn giảm tiếp: lúc đó mới đáng lo.
+> hang
+> cau a | Có khi chỉ là | Người mua tạm nghỉ | den
+> cau b | Cung thắng là | Giá giảm, và bên mua không nuốt nổi lượng bán | do
+> /hang
+> bang cot=1fr,300 dem=22 co=30 Tình huống | Cung thắng?
+d | Giảm ít, khối lượng nhỏ, hôm sau hồi | ~Chưa phải
+e | Có người mua vào đỡ mà vẫn giảm tiếp | -Đáng lo
+> cau c | Vế quan trọng | Bên mua không còn đủ sức | vang
+
+@canh 1 | Năm dấu hiệu trong gương
+Năm dấu hiệu của cung thắng, bạn sẽ thấy rất quen. {a}Một, giá hồi lên ngày càng yếu, đỉnh sau thấp hơn đỉnh trước. {b}Hai, lúc giảm thì khối lượng lớn. {c}Ba, vùng kháng cự chặn được nhiều lần. {d}Bốn, vừa tăng lên đã bị bán xuống. {e}Năm, giá phá các vùng hỗ trợ quan trọng. {:than_thien}Nếu quên, bạn chỉ cần lấy bài trước, rồi lật ngược lại.
+> the cot=3 cao=170
+a | giam | Hồi lên ngày càng yếu | Đỉnh sau thấp hơn đỉnh trước | do
+b | vol | Lúc giảm khối lượng lớn | Bên bán chủ động hơn | do
+c | khoa | Kháng cự chặn nhiều lần | Có người chờ bán ở đó | do
+d | vong | Vừa tăng đã bị bán xuống | Người mua không giữ được giá cao | do
+e | canh | Phá vùng hỗ trợ quan trọng | Chỗ dựa cuối cùng mất đi | do
+> cau a | Nếu quên | Lấy bài trước, rồi lật ngược lại | vang
+
+@canh 1 | Ba đỉnh thấp dần
+Ta xem một cổ phiếu mô phỏng, giá đã tăng từ 36 lên 45 nghìn. {a}Lần đầu, giá chạm 45 rồi lùi về hơn 41. {b}Lần hai, chỉ lên được 44. {c}Lần ba, chỉ còn 43. {:nghiem_tuc}Đáy thì gần như không đổi, vẫn quanh 41, nên nhiều người yên tâm: hỗ trợ vững lắm. {:hoai_nghi}Nhưng hãy hỏi ngược lại. {d}Cùng một chỗ đỡ, vì sao mỗi lần bật lên lại một yếu hơn?
+> nen cungThang hien=d1-6
+a | chay | l1 | 1.4
+a | nhan | d1 | 45.2 | 45 | den | 26
+b | chay | l2 | 1.4
+b | nhan | d2 | 45 | 44 | den
+c | chay | l3 | 1.4
+c | nhan | d3 | 44 | 43 | do
+||
+> ghi a | Ba lần hồi lên | tang | den
+a | 1 | Chạm 45, rồi lùi về hơn 41
+b | 2 | Chỉ lên được 44
+c | 3 | Chỉ còn 43
+> cau d | Câu hỏi ngược | Cùng một chỗ đỡ, vì sao mỗi lần bật lên lại yếu hơn? | vang
+
+@canh 1 | Khối lượng nói phía nào chủ động
+Nhìn xuống khối lượng, câu trả lời rõ hơn. {a}Những nhịp lùi có cột khối lượng cao. {b}Những nhịp hồi thì cột thấp. {:nghiem_tuc}Nghĩa là khi giá xuống, nhiều người muốn bán. {c}Khi giá lên, chẳng mấy ai chịu mua theo. {:hoai_nghi}Vậy ai đã giữ cho giá không thủng 41? {d}Vẫn có người mua ở đó. Nhưng mỗi lần đỡ, họ tốn thêm tiền, {e}và sức của họ có hạn. Bờ đê bị sóng vỗ mãi, thì cũng mỏng dần.
+> nen cungThang hien=l3
+a | nhan | l1-1 | vol | lùi: nhiều | do | 0 | -34
+b | nhan | d2-1 | vol | hồi: ít | xanh | 0 | 14
+- | muc | 41 | hỗ trợ 41 | den | duoi | 150
+||
+> ghi a | Nhịp lùi | giam | do
+a | • | Khối lượng cao, nhiều người bán
+> ghi b | Nhịp hồi | tang
+b | • | Khối lượng thấp
+c | • | Chẳng mấy ai chịu mua theo
+> ghi d | Người mua ở 41 | khien | den
+d | • | Mỗi lần đỡ, tốn thêm tiền
+e | • | Sức của họ có hạn
+
+@canh 1 | Chỗ dựa cuối cùng
+Cho biểu đồ chạy tiếp. {a}Lần này, giá không bật lên nữa. Nó đi xuyên qua 41, đóng cửa 39,6, {b}khối lượng gấp hơn hai lần trung bình. {c}Mấy phiên sau trôi về quanh 37. {:nghiem_tuc}Để ý thứ tự: {d}cung đã mạnh lên từ đỉnh thứ hai. {e}Còn cây nến đỏ to, thứ ai cũng nhìn thấy, tới sau cùng. {:than_thien}Giá phản ánh đúng, chỉ là phản ánh muộn hơn.
+> nen cungThang hien=l3
+- | muc | 41 | hỗ trợ 41 | den | duoi | 150
+a | chay | thung | 0.7
+a | sang | thung
+b | nhan | thung-6 | vol | gấp hơn 2 lần | den
+c | chay | cuoi | 1.2
+||
+> ghi a | Lần thử thứ tư | canh | do
+a | • | Xuyên qua 41, đóng cửa 39,6
+b | • | Khối lượng gấp hơn hai lần
+c | • | Rồi trôi về quanh 37
+> ghi d | Thứ tự thật sự | gio | den
+d | 1 | Cung mạnh lên từ đỉnh thứ hai
+e | 2 | Cây nến đỏ to tới sau cùng
+> cau e | Nhớ | Giá phản ánh đúng, chỉ là muộn hơn | vang
+
+@canh 1 | Phân phối: cung thắng trong im lặng
+Có một nơi mà cung hay thắng nhất, trong khi ít người nhận ra. {a}Đó là vùng phân phối, tiếng Anh là Distribution. {b}Giá vẫn ở gần đỉnh, nên trông vẫn khỏe. {:nghiem_tuc}Nhưng bên trong có bốn điều. {c}Khối lượng rất lớn. {d}Giá tăng rất ít. {e}Các nhịp hồi yếu dần. {f}Và sức bỏ ra ngày càng nhiều, mà kết quả ngày càng nhỏ. {:than_thien}Điều cuối là định luật thứ ba, phần bốn ta học kỹ.
+> hang
+> cau a | Phân phối, Distribution | Người nắm nhiều hàng bán dần ở vùng cao | do
+> cau b | Nhìn bên ngoài | Giá gần đỉnh, trông vẫn khỏe
+> /hang
+> the cot=2 cao=130
+c | vol | Khối lượng rất lớn | Hàng đổi chủ nhiều | do
+d | nhip | Giá tăng rất ít | Lên một chút lại bị chặn | do
+e | giam | Nhịp hồi yếu dần | Đỉnh sau thấp hơn đỉnh trước | do
+f | can | Tốn sức, được ít | Dấu hiệu của định luật thứ ba | do
+
+@canh 2 | Bài tập: khỏe hay yếu
+Một cổ phiếu đang ở sát đỉnh một năm. {a}Tin tức rất đẹp, lợi nhuận tăng. {b}Khối lượng ba tuần qua lớn nhất năm. {c}Giá trong ba tuần đó chỉ tăng thêm 1 phần trăm. {d}Hai lần vượt đỉnh, đều bị bán xuống ngay trong phiên. {:hoai_nghi}Bạn của bạn nói: khỏe lắm, sắp bay rồi. {e}Bạn đồng ý không? Hãy tìm trong bốn dòng, dòng nào nói về sự khỏe mạnh, dòng nào nói ngược lại.
+> bang cot=1fr,300 dem=21 co=30 Quan sát | Khỏe, hay yếu?
+a | Tin tức đẹp, lợi nhuận tăng | ~?
+b | Khối lượng ba tuần lớn nhất năm | ~?
+c | Giá ba tuần chỉ tăng thêm 1% | ~?
+d | Hai lần vượt đỉnh, đều bị bán xuống trong phiên | ~?
+> nghi e | Dòng nào khỏe, dòng nào yếu?
+
+@canh 2 | Một dòng khỏe, ba dòng phải hỏi
+Tin tức đẹp {a}là chuyện của doanh nghiệp, và nó ủng hộ bạn của bạn. {b}Khối lượng lớn nhất năm, riêng nó thì trung tính. {c}Nhưng ghép với giá chỉ tăng 1 phần trăm, thì thành câu hỏi: ai đang bán nhiều như vậy? {d}Hai lần vượt đỉnh bị bán xuống, đó là dấu hiệu thứ tư. {:nghiem_tuc}Chưa thể nói chắc là phân phối. {e}Nhưng câu sắp bay rồi thì thiếu cơ sở. Câu đúng hơn là: có người đang bán vào tin tốt.
+> bang cot=1fr,250,1fr dem=19 co=28 Quan sát | Đọc là | Vì sao
+a | Tin tức đẹp, lợi nhuận tăng | +Khỏe | Chuyện của doanh nghiệp
+b | Khối lượng lớn nhất năm | ~Trung tính | Chưa biết ai chủ động
+c | Giá chỉ tăng thêm 1% | -Phải hỏi | Ai đang bán nhiều như vậy?
+d | Vượt đỉnh bị bán xuống | -Yếu | Dấu hiệu thứ tư
+> cau e co=32 | Câu đúng hơn | Có vẻ có người đang bán vào tin tốt | vang
+
+@canh 2 | Nếu bạn đang giữ cổ phiếu đó
+Vậy nếu bạn đang giữ thì sao? {:nghiem_tuc}Bài này không bảo bạn bán hay giữ. {a}Nó giúp bạn viết ra hai kịch bản. {b}Kịch bản một: giá vượt đỉnh, đóng cửa giữ được trên đỉnh, nghĩa là lượng bán đã được hấp thụ hết. {c}Kịch bản hai: đỉnh sau thấp hơn đỉnh trước, khối lượng lúc giảm lớn dần, nghĩa là cung đang thắng. {d}Rồi quyết định trước, nếu gặp kịch bản hai thì mình giảm bao nhiêu. {:than_thien}Quyết định lúc giá còn cao, bao giờ cũng dễ hơn.
+> phac cao=380
+b | Kịch bản 1 | Lượng bán được hấp thụ hết | Giữ được trên đỉnh | xanh | vuot
+c | Kịch bản 2 | Cung đang thắng | Đỉnh thấp dần, lúc giảm khối lượng lớn | do | bay
+> hang
+> cau a | Bài này không bảo | Bạn bán hay giữ | den
+> cau d | Quyết định trước | Gặp kịch bản 2 thì giảm bao nhiêu? | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Mời bạn trả lời câu hỏi nhanh về phía cung. Giá vẫn gần đỉnh, nhưng đỉnh sau thấp hơn đỉnh trước, và lúc giảm thì khối lượng lớn. Cách đọc nào hợp lý nhất? {a}A, giá còn cao nghĩa là xu hướng tăng vẫn khỏe. {b}B, cung có thể đang mạnh dần lên, dù giá chưa giảm nhiều. {c}C, chắc chắn sắp sập, phải bán ngay. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Giá gần đỉnh, đỉnh thấp dần, lúc giảm khối lượng lớn. Đọc thế nào? | B
+a | A | Giá còn cao nghĩa là xu hướng tăng vẫn khỏe
+b | B | Cung có thể đang mạnh dần, dù giá chưa giảm nhiều
+c | C | Chắc chắn sắp sập, phải bán ngay
+
+@canh 3 | Đáp án câu hỏi nhanh
+Cách đọc hợp lý nhất {r}là B. {b}Nó dùng đúng bằng chứng, và chừa chỗ cho khả năng mình sai. {a}Đáp án A chỉ nhìn mặt tiền của quán ăn. {c}Đáp án C đi từ dấu hiệu tới chắc chắn, bỏ qua bước xác nhận. {:nghiem_tuc}Bạn sẽ gặp lối nói chắc chắn sắp sập rất nhiều trên mạng. Mỗi lần gặp, hãy hỏi lại: bằng chứng nào, và sai ở đâu thì đổi ý?
+> dap Giá gần đỉnh, đỉnh thấp dần, lúc giảm khối lượng lớn. Đọc thế nào? | B | r
+a | A | Giá còn cao nghĩa là xu hướng tăng vẫn khỏe | Chỉ nhìn mặt tiền của quán ăn
+b | B | Cung có thể đang mạnh dần, dù giá chưa giảm nhiều | Đúng bằng chứng, chừa chỗ cho sai
+c | C | Chắc chắn sắp sập, phải bán ngay | Bỏ qua bước xác nhận
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về phía bán. {a}Hiểu nhầm thứ nhất: hỗ trợ được thử nhiều lần thì càng vững. {b}Mỗi lần thử lại tốn sức người mua, thử nhiều quá có khi mỏng đi. {c}Hiểu nhầm thứ hai: tin tốt thì không thể có phân phối. {d}Tin tốt là lúc nhiều người muốn mua, nên cũng là lúc dễ bán ra nhất. {e}Hiểu nhầm thứ ba: người lớn bán thì giá phải rơi ngay. {f}Họ cũng cần giá cao để bán cho hết, nên thường bán từ từ.
+> nham
+a | b | Hỗ trợ thử nhiều lần thì càng vững | Mỗi lần thử tốn sức người mua, có khi mỏng đi
+c | d | Tin tốt thì không thể có phân phối | Tin tốt là lúc dễ bán ra nhất
+e | f | Người lớn bán thì giá rơi ngay | Họ cần giá cao, nên thường bán từ từ
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tìm dấu vết của phía bán như sau. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đang gần đỉnh, {c}bật lớp VSA. {d}Để ý chấm Áp lực bán: giá vượt lên, nhưng bị bán xuống, đóng cửa thấp, khối lượng lớn. {e}Và chấm Cạn cầu: phiên tăng mà khối lượng rất thấp. {:nghiem_tuc}Một chấm thì chưa nói lên gì. {f}Nhiều chấm cùng loại trong một tháng, thì đáng ghi lại.
+> app
+a | Phương pháp Wyckoff
+b | Mã đang gần đỉnh
+c | Bật lớp VSA
+> hang
+> ghi d | Chấm Áp lực bán | giam | do
+d | • | Vượt lên rồi bị bán xuống, khối lượng lớn
+> ghi e | Chấm Cạn cầu | nuoc | do
+e | • | Phiên tăng mà khối lượng rất thấp
+> /hang
+> cau f | Khi nào đáng ghi lại | Nhiều chấm cùng loại trong một tháng | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều đi cùng bạn khi giá ở vùng cao. {a}Thứ nhất, cung thắng là khi giá giảm, và bên mua không còn nuốt nổi. {b}Thứ hai, hãy nhìn các nhịp hồi: đỉnh thấp dần, khối lượng nhỏ dần, là bên mua đang mệt. {c}Thứ ba, ở vùng phân phối, cung thắng từ trong ra ngoài, và giá là thứ báo tin muộn nhất.
+> cot
+a | can | Cung thắng là | Giảm, và bên mua không nuốt nổi
+b | tang | Nhìn nhịp hồi | Đỉnh thấp dần là bên mua đang mệt
+c | gio | Giá báo tin muộn | Cung thắng từ trong ra ngoài
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn làm bài kiểm tra ba đỉnh. {a}Tìm một mã đi ngang ở vùng cao. {b}Đánh dấu ba đỉnh gần nhất, cao dần, hay thấp dần? {c}So khối lượng lúc hồi với lúc lùi. {d}Viết hai kịch bản, mỗi kịch bản một dòng. {e}Trên app đã có biểu đồ và lớp VSA. Bài sau khép lại phần cung cầu, bằng cách gỡ {f}bốn hiểu lầm khiến nhiều người mất tiền nhất. {:vui}Hẹn gặp bạn ở bài 3.8.
+> viec Kiểm tra ba đỉnh
+a | Chọn mã | Đi ngang ở vùng cao
+b | Ba đỉnh gần nhất | Cao dần, hay thấp dần?
+c | Khối lượng | Lúc hồi so với lúc lùi
+d | Hai kịch bản | Mỗi kịch bản một dòng
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, lớp VSA
+> ghi f | Bài sau · 3.8 | sach
+f | ? | Bốn hiểu lầm nào hay làm mất tiền?
+> luuy f

@@ -1,0 +1,174 @@
+@bai 3.2 | Vì sao Wyckoff xây dựng ba định luật?
+@canh 0 | Người thợ máy và mười hai chiếc đèn
+Một người thợ sửa xe nghe tiếng máy, là đoán được chỗ hỏng. {a}Trên bàn điều khiển có mười hai chiếc đèn báo, {b}nhưng ông ấy chỉ để ý ba thứ: xăng, gió và lửa. {:hoai_nghi}Vì sao ít vậy? {:nghiem_tuc}Bởi vì {c}máy nào rồi cũng chạy bằng ba thứ đó. Hiểu ba thứ, thì mười hai chiếc đèn tự có nghĩa. {:than_thien}Wyckoff cũng làm như vậy với thị trường. {d}Thay vì thêm một chiếc đèn, ông đi tìm xăng, gió và lửa.
+> so
+a | 12 | Đèn báo | trên bàn điều khiển | den
+b | 3 | Thứ ông để ý | xăng, gió, lửa
+> hang
+> cau c | Vì sao chỉ ba | Máy nào rồi cũng chạy bằng ba thứ đó
+> cau d | Wyckoff cũng vậy | Không thêm một chiếc đèn, mà tìm xăng, gió và lửa | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Hôm nay ta gặp mặt cả ba định luật cùng một lúc, trước khi học kỹ từng cái. {a}Bạn sẽ thấy Wyckoff đã quan sát điều gì, để tin rằng có quy luật. {b}Bạn sẽ biết tên và nội dung gọn nhất của ba định luật. {c}Và bạn sẽ hiểu một điều hay bị nhầm: chúng không phải tín hiệu mua bán. {:than_thien}Đây là {d}bài thứ hai của phần mở đầu, giống như xem bản đồ trước khi lên đường.
+> cot cao=310
+a | xua | Điều ông quan sát | Tên đổi, cách làm không đổi
+b | so | Ba định luật | Tên gọi và nội dung gọn nhất
+c | cam | Không phải tín hiệu | Không tự nói mua hay bán
+> dai d
+
+@canh 1 | Mọi thứ thay đổi, trừ một thứ
+Nhiều năm nghiên cứu thị trường Mỹ, Wyckoff thấy gần như cái gì cũng đổi. {a}Tên doanh nghiệp đổi. {b}Ngành nghề đổi. {c}Tin tức đổi, chu kỳ kinh tế cũng đổi. {:hoai_nghi}Vậy điều gì ở lại? {:nghiem_tuc}{d}Cách các tổ chức lớn mua vào và bán ra. Họ vẫn cần nhiều thời gian, vẫn cần người bán khi họ mua, và cần người mua khi họ bán. {:than_thien}Một quỹ đường sắt ngày xưa, và một quỹ công nghệ ngày nay, {e}vẫn vướng cùng một bài toán.
+> the cot=3 cao=160
+a | nha | Tên doanh nghiệp | Đổi | den
+b | bua | Ngành nghề | Đổi | den
+c | tin | Tin tức, kinh tế | Đổi | den
+> cau d co=36 | Điều ở lại | Cách các tổ chức lớn mua vào và bán ra
+> cau e | Vì sao | Thời nào thì vốn lớn cũng vướng cùng một bài toán | vang
+
+@canh 1 | Một chu kỳ quen thuộc
+Đặt các chiến dịch cạnh nhau, ông thấy chúng đi qua những chặng khá giống nhau. {a}Hàng bán ra dần có người mua hết. {b}Giá bắt đầu tăng. {c}Đám đông hưng phấn. {d}Tổ chức bán dần ra. {e}Rồi giá quay đầu giảm. {:nghiem_tuc}Bạn đã gặp hình này ở chương hai, và chương bốn sẽ học kỹ. {:than_thien}Lúc này, chỉ cần để ý: {f}giá chỉ là phần nhìn thấy, còn mỗi chặng có một lý do bên dưới.
+> nen chuKy hien=ngang1
+a | chay | het1 | 1
+b | chay | dinh | 1.4
+c | chay | dinh+12 | 0.8
+d | chay | het2 | 1
+e | chay | cuoi | 1.4
+||
+> ghi a | Năm bước lặp lại | vong
+a | 1 | Hàng bán ra có người mua hết
+b | 2 | Giá bắt đầu tăng
+c | 3 | Đám đông hưng phấn
+d | 4 | Tổ chức bán dần ra
+e | 5 | Giá quay đầu giảm
+> cau f | Để ý | Mỗi chặng có một lý do ở bên dưới | vang
+
+@canh 1 | Không thêm chỉ báo
+Tới đây, một người khác có thể sẽ phát minh thêm chỉ báo. {a}Một đường màu xanh, một đường màu đỏ, một con số từ 0 đến 100. {:nghiem_tuc}Wyckoff đi hướng khác. {b}Ông tìm những nguyên lý đơn giản nhất, đủ để giải thích phần lớn những gì giá làm. {:hoai_nghi}Khác nhau ở đâu? {c}Chỉ báo cho bạn biết giá vừa đi thế nào. {d}Nguyên lý cho bạn biết vì sao nó có thể đi như vậy. {:than_thien}Và bạn {e}dùng được nguyên lý cả ở nơi chưa ai làm chỉ báo.
+> bang cot=300,1fr,1fr dem=24 co=30 So sánh | Chỉ báo | Nguyên lý
+a,b | Hình dáng | Đường màu, con số 0 đến 100 | Một câu giải thích
+c,d | Trả lời | -Giá vừa đi thế nào | +Vì sao nó có thể đi như vậy
+e,e | Phạm vi | Nơi có công thức | +Cả nơi chưa ai làm chỉ báo
+> cau b | Lựa chọn của Wyckoff | Những nguyên lý đơn giản nhất, giải thích phần lớn hành vi của giá
+
+@canh 1 | Ba định luật, ba câu
+Và ông dừng lại ở con số ba. {a}Định luật cung và cầu: giá đi về phía bên mạnh hơn. {b}Định luật nguyên nhân và kết quả: muốn đi xa, thì phải chuẩn bị lâu. {c}Định luật nỗ lực và kết quả: bỏ sức nhiều, mà giá không nhúc nhích, thì có chuyện. {:nghiem_tuc}Đó là ba câu gọn nhất, hơi thô một chút. {:than_thien}{d}Bốn phần còn lại của chương sẽ mài từng câu cho thật sắc.
+> cot
+a | can | Cung và cầu | Giá đi về phía bên mạnh hơn. Tiếng Anh: Supply and Demand
+b | mam | Nguyên nhân và kết quả | Muốn đi xa thì phải chuẩn bị lâu. Tiếng Anh: Cause and Effect
+c | do | Nỗ lực và kết quả | Tốn sức mà giá không nhúc nhích thì có chuyện. Tiếng Anh: Effort versus Result
+> cau d | Phía trước | Bốn phần còn lại của chương mài từng câu cho sắc | vang
+
+@canh 1 | Đúng cả ngoài thị trường
+Ba câu này không chỉ dùng cho chứng khoán. {a}Phòng trọ gần trường, đầu năm học đông người hỏi thì giá lên: cung và cầu. {b}Ôn thi một năm, thì khác với ôn một tuần: nguyên nhân và kết quả. {c}Đạp ga hết cỡ mà xe vẫn ì, thì bạn dừng lại xem bánh có bị lún không: nỗ lực và kết quả. {:than_thien}Bạn đã dùng cả ba rồi, chỉ là {d}chưa gọi tên chúng khi nhìn biểu đồ.
+> buoc co=31 cach=16
+a | nha | Phòng trọ đầu năm học | Đông người hỏi thì giá lên: cung và cầu
+b | sach | Ôn thi một năm, hay một tuần | Nguyên nhân và kết quả
+c | xe | Đạp ga mà xe vẫn ì | Nỗ lực và kết quả
+||
+> cau d | Bạn đã dùng cả ba | Chỉ là chưa gọi tên chúng khi nhìn biểu đồ | vang
+
+@canh 1 | Không phải nút mua, nút bán
+Đây là chỗ nhiều người trượt chân. {:nghiem_tuc}Học xong ba định luật, họ biến ngay thành công thức. {a}Cầu thắng cung thì mua. {b}Nỗ lực lớn hơn kết quả thì bán. {:lo_lang}Nghe gọn, mà sai. {c}Ba định luật giúp bạn hiểu điều gì đang xảy ra. {d}Còn mua hay không, thì cần thêm bằng chứng khác, cần vài giả thuyết, mức tin cậy, và số vốn bỏ ra. {:than_thien}{e}Nhiệt kế báo 39 độ, nhưng nhiệt kế không kê đơn thuốc.
+> hang
+> ghi a | Công thức sai | sai | do
+a | ✕ | Cầu thắng cung thì mua
+b | ✕ | Nỗ lực lớn hơn kết quả thì bán
+> ghi c | Cách dùng đúng | dung
+c | ✓ | Để hiểu điều gì đang xảy ra
+> /hang
+> chuoi
+d | Bằng chứng
+d | Giả thuyết
+d | Mức tin cậy
+d | Phân bổ vốn
+> cau e | Giống như | Nhiệt kế báo 39 độ, nhưng nhiệt kế không kê đơn thuốc | vang
+
+@canh 2 | Ba câu hỏi cho một biểu đồ
+Ta thử dùng cả ba, dù mới chỉ biết tên. {a}Cổ phiếu mô phỏng này đi ngang từ 18 đến 20 nghìn, khoảng bốn tháng, khối lượng nhỏ dần. {:hoai_nghi}Bạn hãy ghép ba định luật với ba câu hỏi sau. {b}Câu một: bên bán còn mạnh không? {c}Câu hai: sự chuẩn bị này đã đủ lâu chưa? {d}Câu ba: khối lượng và giá có khớp nhau không? {e}Dừng lại, ghép thử trước khi nghe tiếp.
+> nen gom hien=ba
+a | vung | 18 | 20
+||
+> ghi b | Ba câu hỏi | hoi | den
+b | 1 | Bên bán còn mạnh không?
+c | 2 | Chuẩn bị đã đủ lâu chưa?
+d | 3 | Khối lượng và giá có khớp không?
+> nghi e | Câu nào của định luật nào?
+
+@canh 2 | Ghép câu hỏi với định luật
+Câu một là cung và cầu. {a}Khối lượng nhỏ dần, cho thấy ít người còn muốn bán ở vùng này. {b}Câu hai là nguyên nhân và kết quả. Bốn tháng, khá dài, nhưng còn phải xem trong bốn tháng đó hàng đã đổi chủ bao nhiêu. {c}Câu ba là nỗ lực và kết quả. Nỗ lực nhỏ, giá đi ít, vậy là khớp, chưa có gì lạ. {:nghiem_tuc}Ba câu trả lời, {d}không câu nào nói mua, cũng không câu nào nói bán.
+> bang cot=360,1fr dem=22 Định luật | Trả lời cho biểu đồ này
+a | Cung và cầu | Ít người còn muốn bán ở vùng này
+b | Nguyên nhân và kết quả | Bốn tháng, khá dài, còn phải xem hàng đổi chủ bao nhiêu
+c | Nỗ lực và kết quả | Khối lượng nhỏ, giá đi ít: khớp nhau, chưa có gì lạ
+> cau d co=34 | Bạn có để ý không | Không câu nào nói mua, cũng không câu nào nói bán | vang
+
+@canh 2 | Từ định luật tới quyết định
+Vậy từ đây tới quyết định còn bao xa? Còn vài bước. {a}Ba câu trả lời vừa rồi là bằng chứng. {b}Từ bằng chứng, ta dựng vài giả thuyết: đang tích lũy, hay chỉ là không ai quan tâm. {c}Ta ước lượng mức tin cậy cho từng cái. {d}Rồi mới tới chuyện bỏ bao nhiêu vốn, có thể là số 0. {:nghiem_tuc}Bốn bước này bạn học ở chương hai rồi. {:than_thien}Ba định luật chỉ làm một việc: {e}giúp bước đầu tiên bớt mù mờ.
+> chuoi
+a | Ba câu trả lời
+a | Bằng chứng
+b | Giả thuyết
+c | Mức tin cậy
+d | Phân bổ vốn
+> hang
+> ghi b | Hai giả thuyết | nao | den
+b | A | Đang tích lũy
+b | B | Chỉ là không ai quan tâm
+> cau d | Bỏ bao nhiêu vốn | Có thể là số 0
+> /hang
+> cau e | Việc của ba định luật | Giúp bước đầu tiên bớt mù mờ | vang
+
+@canh 3 | Câu hỏi nhanh
+Mời bạn làm câu hỏi nhanh về ba định luật. Một người nói: tôi thấy cầu đang mạnh hơn cung, vậy tôi mua ngay. Người đó thiếu điều gì? {a}A, không thiếu gì, đó đúng là cách dùng định luật. {b}B, thiếu thêm một chỉ báo để xác nhận. {c}C, thiếu các bước giả thuyết, mức tin cậy và phân bổ vốn. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Thấy cầu mạnh hơn cung là mua ngay. Người đó thiếu điều gì? | C
+a | A | Không thiếu gì, đó đúng là cách dùng
+b | B | Thiếu thêm một chỉ báo để xác nhận
+c | C | Thiếu giả thuyết, mức tin cậy và phân bổ vốn
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án của câu này {r}là C. {c}Người đó nhảy thẳng từ bằng chứng sang hành động, bỏ qua mọi bước ở giữa. {a}Đáp án A biến định luật thành nút bấm, đúng cái bẫy ta vừa nói. {b}Đáp án B thêm một chiếc đèn báo nữa, trong khi chỗ thiếu là quá trình suy nghĩ. {:than_thien}Nhìn thấy đúng là tốt. Nhưng nhìn thấy, và quyết định, là hai việc khác nhau.
+> dap Thấy cầu mạnh hơn cung là mua ngay. Người đó thiếu điều gì? | C | r
+a | A | Không thiếu gì, đó đúng là cách dùng | Biến định luật thành nút bấm
+b | B | Thiếu thêm một chỉ báo để xác nhận | Thêm đèn báo, không thêm suy nghĩ
+c | C | Thiếu giả thuyết, mức tin cậy và phân bổ vốn | Nhảy thẳng từ bằng chứng sang hành động
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm hay gặp ở bài này. {a}Hiểu nhầm thứ nhất: định luật nghĩa là đúng tuyệt đối, như định luật vật lý. {b}Ở đây là nguyên lý về hành vi, đúng trong phần lớn trường hợp. {c}Hiểu nhầm thứ hai: thị trường Việt Nam khác, nên không áp dụng được. {d}Quy định có khác, nhưng người mua, người bán thì ở đâu cũng có. {e}Hiểu nhầm thứ ba: chọn một định luật mình thích là đủ. {f}Cuối chương bạn sẽ thấy, chúng luôn đi cùng nhau.
+> nham
+a | b | Đúng tuyệt đối như định luật vật lý | Nguyên lý về hành vi, đúng phần lớn trường hợp
+c | d | Thị trường Việt Nam thì không áp dụng được | Quy định khác, người mua người bán thì vẫn vậy
+e | f | Chọn một định luật mình thích là đủ | Chúng luôn đi cùng nhau
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, ba định luật có một chỗ riêng. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, hoặc mã DEMO. {c}Ở cột Chẩn đoán cạnh biểu đồ, chọn tab 3 Quy luật. {d}Bạn sẽ thấy ba dòng, mỗi dòng một kết luận ngắn, kèm số liệu. {:nghiem_tuc}Hôm nay {e}chỉ cần đọc, chưa cần hiểu hết. {:than_thien}Học xong mỗi phần của chương, bạn quay lại đây một lần, sẽ thấy dòng chữ ấy rõ nghĩa hơn.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Tab 3 Quy luật
+> bang cot=420,1fr dem=18 Dòng trên app | Học ở phần
+d | Cung cầu | Phần hai, bài 3.4 đến 3.8
+d | Nguyên nhân, Kết quả | Phần ba, bài 3.9 đến 3.13
+d | Nỗ lực, Kết quả | Phần bốn, bài 3.14 đến 3.18
+> cau e | Hôm nay | Chỉ cần đọc, chưa cần hiểu hết | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều bạn giữ lại từ bài này. {a}Thứ nhất, tên và tin tức thay đổi, còn cách dòng vốn lớn vận động thì lặp lại, nên mới có quy luật. {b}Thứ hai, ba định luật là: cung và cầu, nguyên nhân và kết quả, nỗ lực và kết quả. {c}Thứ ba, chúng dùng để hiểu, không dùng để ra lệnh. Giữa hiểu và mua, còn cả một quy trình.
+> cot
+a | xua | Vì sao có quy luật | Cách dòng vốn lớn vận động hay lặp lại
+b | so | Ba định luật | Cung cầu, nhân quả, nỗ lực
+c | nao | Để hiểu | Không phải nút mua, nút bán
+
+@canh 5 | Thực hành và bài sau
+Phần thực hành, bạn tập gọi tên ba định luật trong đời sống. {a}Tìm một ví dụ cung cầu ở chợ hoặc nơi bạn ở. {b}Tìm một ví dụ nguyên nhân và kết quả trong công việc. {c}Tìm một lần bạn bỏ nhiều sức mà kết quả ít. {d}Mỗi ví dụ viết một câu. {e}Sau đó mở tab 3 Quy luật trên app, đọc một mã bất kỳ. Bài sau, ta trả lời: {f}cổ phiếu vừa giảm 7 phần trăm, thì biểu đồ đang nói gì? {:vui}Hẹn gặp bạn ở bài 3.3.
+> viec Ba định luật ngoài đời
+a | Cung và cầu | Một ví dụ ở chợ, hoặc nơi bạn ở
+b | Nguyên nhân, kết quả | Một ví dụ trong công việc
+c | Nỗ lực, kết quả | Một lần tốn sức mà được ít
+d | Cách viết | Mỗi ví dụ một câu
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, tab 3 Quy luật
+> ghi f | Bài sau · 3.3 | sach
+f | ? | Vừa giảm 7%, biểu đồ đang nói gì?
+> luuy f

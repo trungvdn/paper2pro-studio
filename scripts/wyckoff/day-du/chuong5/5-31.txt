@@ -1,0 +1,187 @@
+@bai 5.31 | Confidence
+
+@canh 0 | Đội nhà đang dẫn hai bàn
+Bạn xem đội nhà đá bóng. {a}Phút đầu tiên, khả năng thắng khoảng 50 phần trăm. {b}Phút 30, dẫn một bàn: 70. {c}Phút 60, dẫn hai bàn: 90. {:lo_lang}{d}Phút 75, bị gỡ một bàn, mất một người: còn 65. {:nghiem_tuc}Bạn vẫn thương đội nhà y như lúc đầu. {:than_thien}{e}Nhưng con số thì phải đổi, vì trận đấu đã đổi.
+> tin cao=330 Khả năng thắng của đội nhà, ví dụ
+a | 50 | Phút 1 | den
+b | 70 | Phút 30 | xanh
+c | 90 | Phút 60 | xanh
+d | 65 | Phút 75 | do
+> hang
+> cau a | Tình thương với đội nhà | Vẫn y như lúc đầu | den
+> cau e | Con số thì phải đổi | Vì trận đấu đã đổi | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Đây là bước bốn: mức tin cậy. {a}Bạn sẽ phân biệt nó, với sự tự tin vào bản thân. {b}Bạn sẽ thấy nó lên, xuống, theo từng mẩu bằng chứng. {c}Và bạn học cách tự chấm mình, xem con số mình nói có đáng tin không. {:than_thien}Đây là bài nhiều con số nhất phần sáu, {d}nhưng chỉ cần cộng trừ là đủ.
+> cot cao=310
+a | nao | Không phải tự tin | Mà là mức tin cậy
+b | nhip | Lên, xuống | Theo từng mẩu bằng chứng | den
+c | bua | Tự chấm mình | Con số mình nói có đúng không?
+> dai d
+
+@canh 1 | Mức tin cậy là của câu chuyện
+Mức tin cậy trả lời một câu thôi. {a}Bằng chứng đang có, ủng hộ câu chuyện này bao nhiêu? {:nghiem_tuc}{b}Nó không hỏi bạn có kinh nghiệm mấy năm. {c}Không hỏi bạn có bản lĩnh không. {d}Không hỏi hôm nay bạn vui hay buồn. {:than_thien}Nói tin cậy 40 phần trăm, không phải là bạn nhát. {e}Là bằng chứng mới có chừng ấy.
+> cau a co=36 | Một câu hỏi duy nhất | Bằng chứng ủng hộ câu chuyện này bao nhiêu? | vang
+> ghi b co=25 | Nó không hỏi | sai | do
+b | ✕ | Bạn có kinh nghiệm mấy năm
+c | ✕ | Bạn có bản lĩnh không
+d | ✕ | Hôm nay bạn vui hay buồn
+> cau e | Tin cậy 40% | Không phải bạn nhát, là bằng chứng mới có chừng ấy | den
+
+@canh 1 | Đường đi lên, theo bằng chứng
+Trên cổ phiếu của ta, con số đi thế nào? {a}Bán tháo xong: 35. {b}Nhịp hồi: 50. {c}Thử lại đạt: 65. {d}Spring quay về nhanh: 82. {e}Phiên mạnh vượt vùng: 92. {:nghiem_tuc}Ở vài bài trước, bạn thấy những số hơi khác. {f}Không sao, đây là số minh họa, hai người cẩn thận vẫn có thể chấm lệch nhau. {:than_thien}Cái cần giống, là chiều lên, và lý do.
+> thanh nhan=250 cao=44 Mức tin cậy theo từng mẩu bằng chứng, số minh họa | 100 | a | Phần trăm
+a | Bán tháo | 35 | 35%
+b | Nhịp hồi | 50 | 50%
+c | Thử lại | 65 | 65%
+d | Spring | 82 | 82%
+e | Vượt vùng | 92 | 92%
+> cau f co=36 | Hai người cẩn thận vẫn chấm lệch nhau | Cần giống ở chiều lên, và lý do | vang
+
+@canh 1 | Không phải vì đã chờ lâu
+Để ý một chi tiết nhỏ. {a}Giữa lần thử lại, và Spring, là hơn ba tháng. {:hoai_nghi}Trong ba tháng đó, con số có tự tăng lên không? {:nghiem_tuc}{b}Không. Chờ lâu, không làm một câu chuyện đúng hơn. {c}Chỉ những lần thử trong ba tháng ấy, mới làm nó tăng. {:than_thien}Nhiều người nói: tôi giữ mã này hai năm rồi, tôi tin nó. {d}Hai năm ấy là thời gian, chưa phải bằng chứng.
+> hang
+> ghi a | Từ thử lại tới Spring | gio | den
+a | • | Hơn ba tháng
+b | ✕ | Chờ lâu, không làm câu chuyện đúng hơn
+> ghi c | Thứ làm con số tăng | soi
+c | ✓ | Những lần thử trong ba tháng ấy
+> /hang
+> cau d co=36 | Tôi giữ mã này hai năm rồi, tôi tin nó | Hai năm là thời gian, chưa phải bằng chứng | vang
+
+@canh 1 | Tin tưởng, và tin cậy
+Có hai thứ, nghe rất giống nhau. {a}Niềm tin sắt đá: tôi biết nó sẽ lên. {b}Mức tin cậy: bằng chứng cho tôi 70 phần trăm. {:nghiem_tuc}{c}Niềm tin sắt đá, gặp tin xấu, thì càng cứng hơn. {d}Mức tin cậy, gặp tin xấu, thì tụt xuống. {:hoai_nghi}Cái nào trông mạnh mẽ hơn? {:than_thien}Cái thứ nhất. {:nghiem_tuc}{e}Cái nào giữ được tiền lâu hơn? Thường là cái thứ hai.
+> hang
+> ghi a | Niềm tin sắt đá | khoa | do
+a | • | Tôi biết nó sẽ lên
+c | ✕ | Gặp tin xấu, càng cứng hơn
+> ghi b | Mức tin cậy | nhiet
+b | • | Bằng chứng cho tôi 70%
+d | ✓ | Gặp tin xấu, tụt xuống
+> /hang
+> cau e co=36 | Cái nào trông mạnh mẽ hơn? Cái thứ nhất | Giữ được tiền lâu hơn, thường là cái thứ hai | vang
+
+@canh 1 | Lên từng nấc, xuống cả tầng
+Giờ là một cổ phiếu khác, vùng từ 50 tới 58. {a}Sau ba tháng đi ngang, tin cậy tới 65. {b}Rồi giá thủng đáy, khối lượng gấp hơn hai lần rưỡi: rơi còn 40. {c}Bốn phiên sau, vẫn không về lại vùng: còn 20. {:nghiem_tuc}Mất ba tháng để lên, mất một tuần để xuống. {:hoai_nghi}Có bất công không? {:than_thien}{d}Không. Xây nhà lâu, còn phát hiện móng nứt, {e}thì chỉ cần một ngày.
+> nen springHong tu=het-34 hien=het den=sau+8
+a | nhan | het-12 | 57.4 | tin cậy 65 | xanh | 70
+b | chay | thung | 0.4
+b | nhan | thung | 47 | còn 40 | do | -30
+c | chay | sau | 0.6
+c | nhan | sau | 52.8 | còn 20 | do | 10
+||
+> ghi a | Lên, rồi xuống | nhiet
+a | ↑ | Ba tháng: lên 65
+b | ↓ | Một phiên: còn 40
+c | ↓ | Bốn phiên nữa: còn 20
+> cau d | Xây nhà mất nhiều tháng | Phát hiện móng nứt, chỉ cần một ngày | vang
+> cau e | Xuống nhanh hơn lên | Là chuyện bình thường | den
+
+@canh 1 | Vì sao không có số một trăm
+Con số cao nhất nên là bao nhiêu? {a}Bao nhiêu cũng được, trừ 100. {:nghiem_tuc}{b}Ghi 100, là nói rằng không còn tin nào trên đời, khiến mình đổi ý được nữa. {c}Ngày mai có thể có chiến tranh, có gian lận sổ sách, có một luật mới. {d}Biểu đồ hôm nay, không cho biết những chuyện đó. {:than_thien}Nên 95, là cách lịch sự để nói: {e}tôi rất tin, và tôi vẫn để cửa.
+> hang
+> cau a | Con số cao nhất | Bao nhiêu cũng được, trừ 100 | vang
+> cau d | Vậy nên | Luôn chừa lại vài phần trăm | den
+> /hang
+> ghi c co=26 | Biểu đồ hôm nay không cho biết | mat | den
+c | • | Chiến tranh
+c | • | Gian lận sổ sách
+c | • | Một luật mới
+> hang
+> cau b | Ghi 100 | Không còn tin nào khiến mình đổi ý | den
+> cau e | Ghi 95 | Tôi rất tin, và tôi vẫn để cửa | den
+> /hang
+
+@canh 2 | Chấm mức tin cậy qua năm tuần
+Tới lượt bạn. Một cổ phiếu, năm tuần liền. {a}Tuần một, bạn bắt đầu ở 50. {b}Tuần hai, giá về đáy, khối lượng rất nhỏ. {c}Tuần ba, không có gì xảy ra. {d}Tuần bốn, một bài báo khen cổ phiếu này. {e}Tuần năm, giá vượt vùng, khối lượng gấp đôi, đóng cửa gần cao nhất ngày. {:hoai_nghi}{f}Mỗi tuần, con số của bạn là bao nhiêu? {:nghiem_tuc}Dừng video và viết nhé.
+> bang cot=0.5fr,2fr,0.7fr dem=16 co=30 Tuần | Chuyện xảy ra | Tin cậy
+a | 1 | Bắt đầu theo dõi | 50
+b | 2 | Về đáy, khối lượng rất nhỏ | ?
+c | 3 | Không có gì xảy ra | ?
+d | 4 | Một bài báo khen | ?
+e | 5 | Vượt vùng, khối lượng gấp đôi | ?
+||
+> ghi f | Viết năm con số | but
+f | ? | Tuần nào số tăng, tuần nào đứng yên?
+> nghi f | Năm tuần, năm con số
+
+@canh 2 | Hai tuần đứng yên
+{a}Tuần hai, tăng, ví dụ lên 62, vì người bán ít hẳn. {b}Tuần ba, đứng yên ở 62. Không có gì xảy ra, thì không có gì để cộng. {c}Tuần bốn, cũng đứng yên. {:than_thien}Bài báo khen, là ý kiến của người khác, giá và khối lượng chưa đổi. {:nghiem_tuc}{d}Tuần năm, tăng lên khoảng 78. {e}Nếu bạn cộng điểm cho bài báo, thì đừng buồn, {:than_thien}đó là lỗi phổ biến nhất.
+> tin cao=330 Một cách chấm
+a | 50 | Tuần 1 | den
+a | 62 | Tuần 2 | xanh
+b | 62 | Tuần 3 | den
+c | 62 | Tuần 4 | den
+d | 78 | Tuần 5 | xanh
+> hang
+> cau b | Không có gì xảy ra | Không có gì để cộng | den
+> cau c | Bài báo khen | Là ý kiến của người khác | den
+> cau e | Lỡ cộng điểm cho bài báo? | Đó là lỗi phổ biến nhất | vang
+> /hang
+
+@canh 2 | Tự chấm mình
+{:hoai_nghi}Làm sao biết con số mình nói, có đáng tin không? {:nghiem_tuc}{a}Ghi lại mỗi lần. Sau 20 lần nói 70 phần trăm, đếm xem đúng mấy lần. {b}Đúng khoảng 14 lần, là bạn chấm chuẩn. {c}Đúng có 8 lần, là bạn hay tự tin quá. {d}Đúng tới 18 lần, là bạn hơi rụt rè. {:than_thien}Người dự báo thời tiết, {e}ngày nào cũng được chấm kiểu này, nên họ khá dần lên.
+> bang cot=1.3fr,1fr,1.4fr dem=18 co=31 20 lần nói 70% | Đúng | Nghĩa là
+b | Bạn chấm chuẩn | +Khoảng 14 | Cứ thế mà làm
+c | Bạn tự tin quá | -8 | Lần sau hạ số xuống
+d | Bạn hơi rụt rè | *18 | Lần sau nâng số lên
+> hang
+> cau a | Muốn tự chấm | Phải ghi lại mỗi lần | den
+> cau e | Người dự báo thời tiết | Ngày nào cũng được chấm kiểu này | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Mức tin cậy 70 phần trăm, nên hiểu thế nào? {a}A, bằng chứng đang nghiêng khá rõ về một phía, và vẫn có thể sai. {b}B, mình là người khá bản lĩnh. {c}C, giá sẽ tăng 70 phần trăm. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Mức tin cậy 70%, nên hiểu thế nào? | A
+a | A | Bằng chứng nghiêng khá rõ về một phía, và vẫn có thể sai
+b | B | Mình là người khá bản lĩnh
+c | C | Giá sẽ tăng 70%
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Mười lần giống vậy, có khoảng ba lần không như mình nghĩ. {b}Đáp án B là nói về bạn, còn con số thì nói về câu chuyện. {c}Còn đáp án C, {:than_thien}thì khả năng thắng 70 phần trăm, đâu có nghĩa là thắng bảy bàn.
+> dap Mức tin cậy 70%, nên hiểu thế nào? | A | r
+a | A | Bằng chứng nghiêng khá rõ về một phía, và vẫn có thể sai | Mười lần, khoảng ba lần không như ý
+b | B | Mình là người khá bản lĩnh | Con số nói về câu chuyện, không về bạn
+c | C | Giá sẽ tăng 70% | 70% khả năng thắng, không phải thắng bảy bàn
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về mức tin cậy. {a}Hiểu nhầm thứ nhất: phải có công thức chính xác, mới dùng được. {b}Chấm bằng bậc: thấp, vừa, cao, cũng đã rất tốt. {c}Hiểu nhầm thứ hai: đã lên cao, thì không xuống nữa. {d}Một mẩu bằng chứng xấu, có thể kéo nó xuống ngay. {e}Hiểu nhầm thứ ba: tin cậy thấp thì vô ích. {f}Nó đang bảo bạn: để dành tiền.
+> nham
+a | b | Phải có công thức chính xác | Thấp, vừa, cao, cũng đã tốt
+c | d | Đã lên cao thì không xuống nữa | Một mẩu xấu có thể kéo xuống ngay
+e | f | Tin cậy thấp thì vô ích | Nó đang bảo bạn: để dành tiền
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn so con số của mình. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đang theo dõi. {c}Trước khi đọc gì cả, viết con số của bạn. {d}Rồi đọc tab Tổng quan, {e}và đọc cả phần Phản biện. {:hoai_nghi}{f}Đọc xong, con số của bạn có đổi không? {:nghiem_tuc}Nếu đọc bao nhiêu cũng không đổi, thì có lẽ, nó chưa từng dựa trên bằng chứng.
+> app
+a | Phương pháp Wyckoff
+b | Mã đang theo dõi
+c | Viết con số của bạn
+> hang
+> ghi d | Rồi mới đọc | sach | den
+d | 1 | Tab Tổng quan
+e | 2 | Phần Phản biện
+> cau f | Con số có đổi không? | Không bao giờ đổi, thì chưa dựa trên bằng chứng | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ trận bóng. {a}Thứ nhất, mức tin cậy nói về bằng chứng, không nói về bạn. {b}Thứ hai, có bằng chứng mới thì đổi, không có thì đứng yên, dù đã chờ rất lâu. {c}Thứ ba, không bao giờ ghi 100, và nhớ tự chấm lại mình.
+> cot
+a | nhiet | Nói về bằng chứng | Không nói về bạn
+b | nhip | Có gì mới, mới đổi | Chờ lâu không tính
+c | bua | Không ghi 100 | Và nhớ tự chấm lại
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn mở một cuốn sổ chấm điểm. {a}Chọn ba mã, viết mức tin cậy hôm nay. {b}Bên cạnh, viết một lý do. {c}Mỗi cuối tuần, viết lại con số mới. {d}Số đổi mà không có lý do, thì gạch đi. {e}Phần Phản biện có trên app. Bài sau, con số ấy biến thành tiền: {f}tin 35 phần trăm, thì đặt bao nhiêu? {:vui}Hẹn gặp bạn ở bài 5.32.
+> viec Cuốn sổ chấm điểm
+a | Chọn ba mã | Viết mức tin cậy hôm nay
+b | Bên cạnh | Viết một lý do
+c | Mỗi cuối tuần | Viết lại con số mới
+d | Đổi mà không có lý do | Gạch đi
+||
+> ghi e | Trên app Paper2Pro | nhiet | den
+e | → | Phương pháp Wyckoff, Phản biện
+> ghi f | Bài sau · 5.32 | sach
+f | ? | Tin 35%, thì đặt bao nhiêu tiền?
+> luuy f

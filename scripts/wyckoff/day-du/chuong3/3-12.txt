@@ -1,0 +1,183 @@
+@bai 3.12 | Vì sao phân phối càng lâu thì giảm càng mạnh?
+@canh 0 | Bữa tiệc và những người ra về
+Một bữa tiệc lớn, nhạc đang rất hay. {a}Mười giờ, vài người lặng lẽ lấy áo khoác ra về, nhưng ngoài cửa vẫn có khách mới tới, nên phòng vẫn đông. {b}Mười một giờ, thêm vài người nữa về. {c}Tới mười hai giờ, không còn ai mới bước vào, {:bat_ngo}và chỉ trong mười phút, căn phòng trống trơn. {:hoai_nghi}Bữa tiệc tàn lúc mười hai giờ, {d}hay đã tàn từ mười giờ? {:nghiem_tuc}Phân phối là {e}hai tiếng đồng hồ ở giữa đó.
+> buoc co=31 cach=13
+a | vong | 10 giờ | Vài người về, vẫn có khách mới, phòng vẫn đông
+b | vong | 11 giờ | Thêm vài người nữa về
+c | canh | 12 giờ | Không còn khách mới, mười phút sau phòng trống | do
+||
+> cau d | Câu hỏi | Tiệc tàn lúc 12 giờ, hay đã tàn từ 10 giờ? | den
+> cau e | Phân phối | Là hai tiếng đồng hồ ở giữa đó | vang
+
+@canh 0 | Bài này học gì
+Định luật nhân quả đối xứng như hai mặt của một tờ giấy. {a}Bạn sẽ thấy phân phối là quá trình chuyển hàng, từ người ít thành người đông. {b}Bạn sẽ trả lời câu hỏi: sau phân phối, còn ai đỡ giá? {c}Và bạn sẽ hiểu một điều bất ngờ: giá giảm mạnh, có khi không cần nhiều người bán. {:than_thien}Đây là {d}bài thứ tư của phần nhân quả, nối thẳng với bài trước.
+> cot cao=310
+a | kho | Chuyển hàng | Từ tay ít người, sang tay nhiều người
+b | khien | Ai đỡ giá? | Sau khi phân phối xong
+c | nuoc | Điều bất ngờ | Giảm mạnh không cần nhiều người bán | do
+> dai d
+
+@canh 1 | Lật ngược bài trước
+Ta lấy bài trước, rồi lật ngược từng dòng. {a}Tích lũy thì mua dần, phân phối thì bán dần. {b}Trong tích lũy, lượng hàng của dòng vốn lớn tăng lên. Trong phân phối, nó giảm xuống. {c}Tích lũy làm người chờ bán ít đi. Phân phối làm người đang giữ hàng, và có thể bán, đông lên. {d}Và kết quả: một bên là nhịp tăng dài, một bên là nhịp giảm dài. {:nghiem_tuc}{e}Cùng một định luật, hai chiều ngược nhau.
+> bang cot=330,1fr,1fr dem=20 co=30 So sánh | Tích lũy | Phân phối
+a,a | Dòng vốn lớn | +Mua dần | -Bán dần
+b,b | Lượng hàng của họ | +Tăng lên | -Giảm xuống
+c,c | Người có thể bán | +Ít đi | -Đông lên
+d,d | Kết quả | +Nhịp tăng dài, Markup | -Nhịp giảm dài, Markdown
+> cau e | Định luật nhân quả | Cùng một định luật, hai chiều ngược nhau | vang
+
+@canh 1 | Vì sao phải bán từ từ
+{:hoai_nghi}Đã muốn bán, sao không bán hết trong một ngày cho xong? Thử tính xem. {a}Một quỹ đang giữ tám mươi triệu cổ phiếu, mỗi ngày thị trường giao dịch khoảng mười triệu. {b}Đổ ra một lúc, giá sẽ rơi, {c}và phần chưa bán cũng mất giá theo. {:nghiem_tuc}Vậy nên họ cần thời gian, và cần người mua. {d}Bán một phần khi giá lên, dừng lại khi giá yếu, rồi bán tiếp. {:than_thien}Trên biểu đồ, việc đó {e}trông giống như giá đi ngang ở vùng cao.
+> so
+a | 80 triệu | Quỹ đang giữ | cổ phiếu
+a | 10 triệu | Thị trường giao dịch | mỗi ngày | den
+> hang
+> ghi b | Đổ ra một lúc | giam | do
+b | ✕ | Giá rơi
+c | ✕ | Phần chưa bán cũng mất giá theo
+> ghi d | Bán từ từ | gio
+d | ✓ | Bán khi giá lên, dừng khi giá yếu
+> /hang
+> cau e | Trên biểu đồ | Trông giống như giá đi ngang ở vùng cao | vang
+
+@canh 1 | Hàng sang tay ai
+Vậy tám mươi triệu cổ phiếu ấy đi về đâu? {a}Đi vào tay rất nhiều người, mỗi người một ít. {b}Lúc đó tin tốt, giá gần đỉnh, nên họ mua khá thoải mái. {:nghiem_tuc}Nhưng cấu trúc sở hữu đã khác hẳn. {c}Trước đây, một người giữ nhiều, và có lý do để bảo vệ giá. {d}Bây giờ, hàng chục nghìn người giữ ít, mỗi người chỉ lo cho mình. {:hoai_nghi}Khi có chuyện, {e}ai trong số họ sẽ đứng ra đỡ?
+> hang
+> ghi c | Trước phân phối | cap
+c | • | Một người giữ rất nhiều
+c | • | Có lý do để bảo vệ giá
+> ghi d | Sau phân phối | nhom | do
+a | • | Rất nhiều người, mỗi người một ít
+b | • | Mua lúc tin tốt, giá gần đỉnh
+d | • | Mỗi người chỉ lo cho mình
+> /hang
+> cau e co=36 | Khi có chuyện | Ai trong số họ sẽ đứng ra đỡ? | vang
+
+@canh 1 | Người đỡ đã rời đi
+Nhớ lại lúc tích lũy: mỗi lần giá xuống vùng thấp, có một người mua lớn đứng nhận hàng. {a}Sau phân phối, người đó không còn ở đấy nữa. {b}Họ đã bán xong, và không có lý do gì để mua lại ở giá này. {:lo_lang}Vậy nên, {c}chỉ một lượng bán tương đối nhỏ, giá cũng có thể rơi nhanh. {:nghiem_tuc}Không phải vì có ai đánh sập. {d}Chỉ vì dưới chân không còn lưới.
+> hang
+> ghi a | Lúc tích lũy | khien
+a | • | Giá xuống thấp thì có người nhận hàng
+> ghi b | Sau phân phối | sai | do
+b | • | Họ đã bán xong
+b | • | Không có lý do mua lại ở giá này
+> /hang
+> chuoi do
+c | Một lượng bán nhỏ
+c | Không ai đỡ
+c | Giá rơi nhanh
+> cau d co=34 | Không phải vì có ai đánh sập | Chỉ vì dưới chân không còn lưới | vang
+
+@canh 1 | Khoảng trống của cầu
+Xem trên biểu đồ mô phỏng. {a}Giá đi ngang 58 đến 64 nghìn, khoảng ba tháng, khối lượng rất lớn. {b}Rồi giá rời vùng, {c}chỉ năm phiên đã về 54. {:bat_ngo}Bạn nhìn khối lượng của năm phiên ấy đi. {d}Nó nhỏ hơn hẳn lúc đi ngang. {:nghiem_tuc}Ít người bán hơn, mà giá lại rơi nhanh hơn. {e}Đây không phải là cung quá lớn. Đây là cầu biến mất.
+> nen phanPhoi hien=vung+3 tu=vung-12
+a | vung | 58 | 64
+a | chay | het | 1.8
+b | chay | g1 | 1
+c | nhan | g1-7 | 52.8 | năm phiên: về 54 | do
+d | nhan | g1-3 | vol | nhỏ hơn hẳn | den | -20
+||
+> ghi a | Trong vùng cao | vol | den
+a | • | Ba tháng, khối lượng rất lớn
+> ghi b | Khi rời vùng | giam | do
+c | • | Năm phiên đã về 54
+d | • | Khối lượng nhỏ hơn hẳn
+> cau e | Đọc là | Không phải cung quá lớn, mà là cầu biến mất | vang
+
+@canh 1 | Giá phải đi tìm người mua mới
+{:hoai_nghi}Vậy khi nào thì giá ngừng rơi? Khi tìm được người mua mới. {a}Ở 60, người ta thấy đắt. {b}Ở 55, vẫn đắt. {c}Xuống tới 48, có người bắt đầu thấy đáng mua. {:nghiem_tuc}Tài liệu gốc gọi đây là {d}cơ chế tự cân bằng của thị trường: giá phải giảm, cho tới khi đủ hấp dẫn. {:than_thien}Vì vậy, {e}phân phối ở vùng càng cao so với giá trị, thì đoạn đường đi tìm người mua có thể càng dài.
+> thanh nhan=170 cao=56 Giá đi xuống để tìm người mua | 68 | a | Nghìn đồng
+a | Ở 60 | 60 | vẫn thấy đắt | do
+b | Ở 55 | 55 | vẫn thấy đắt | do
+c | Ở 48 | 48 | có người thấy đáng mua
+> hang
+> cau d | Cơ chế tự cân bằng | Giá phải giảm, cho tới khi đủ hấp dẫn | den
+> cau e | Hệ quả | Vùng phân phối càng cao, đường đi tìm người mua có thể càng dài | vang
+> /hang
+
+@canh 2 | Phân biệt hai vùng đi ngang
+Tới bài tập khó nhất của phần ba. {a}Một cổ phiếu tăng gấp đôi trong một năm, rồi đi ngang hai tháng. {:hoai_nghi}Đây là phân phối, hay chỉ là nghỉ chân trước khi tăng tiếp? {:nghiem_tuc}Bạn có ba dữ kiện. {b}Khối lượng lớn hơn hẳn lúc đang tăng. {c}Phiên giảm có khối lượng lớn hơn phiên tăng. {d}Ba lần vượt mép trên, đều không giữ được. {e}Bạn nghiêng về phía nào, và nghiêng bao nhiêu?
+> cau a | Tình huống | Tăng gấp đôi trong một năm, rồi đi ngang hai tháng | den
+> bang cot=1fr,1fr dem=20 co=30 Dữ kiện | Nghiêng về đâu?
+b | Khối lượng lớn hơn hẳn lúc đang tăng | ~?
+c | Phiên giảm có khối lượng lớn hơn phiên tăng | ~?
+d | Ba lần vượt mép trên, đều không giữ được | ~?
+> nghi e | Nghiêng về phía nào, bao nhiêu phần trăm?
+
+@canh 2 | Nghiêng về phân phối, và còn chừa chỗ
+Khối lượng lớn hơn lúc tăng, {a}cho biết hàng đang đổi chủ rất nhiều. {b}Phiên giảm khối lượng lớn hơn, cho biết bên bán chủ động hơn. {c}Vượt mép trên mà không giữ được, là có người chờ bán ở đó. {:nghiem_tuc}Ba dữ kiện cùng nghiêng về phân phối. {d}Có thể ghi 65 phần trăm phân phối, 25 phần trăm nghỉ chân, 10 phần trăm khả năng khác. {e}Điều kiện đổi ý: vượt mép trên, giữ được năm phiên, và khối lượng lúc lùi nhỏ đi.
+> bang cot=1fr,1fr dem=17 co=28 Dữ kiện | Cho biết
+a | Khối lượng lớn hơn lúc tăng | Hàng đang đổi chủ rất nhiều
+b | Phiên giảm khối lượng lớn hơn | -Bên bán chủ động hơn
+c | Vượt mép trên không giữ được | -Có người chờ bán ở đó
+> chia d
+65 | Phân phối | do
+25 | Nghỉ chân | xanh
+10 | Khả năng khác | den
+> cau e | Điều kiện đổi ý | Vượt mép trên, giữ được năm phiên, khối lượng lúc lùi nhỏ đi | vang
+
+@canh 2 | Nếu bạn là khách của bữa tiệc
+Quay lại bữa tiệc. {:nghiem_tuc}Bạn không cần là người về đầu tiên. {a}Bạn chỉ cần để ý cánh cửa: còn khách mới vào không? {b}Trên biểu đồ, khách mới là lực mua, mỗi khi giá lên. {c}Lên mà khối lượng nhỏ dần, là khách mới ít đi. {d}Vậy thì quyết định trước: tới dấu hiệu nào, mình bắt đầu lấy áo khoác. {:than_thien}Về sớm một chút, {e}bạn lỡ mất vài bài hát. Về muộn, thì cả phòng cùng chen một cửa.
+> buoc co=31 cach=14
+a | mat | Để ý cánh cửa | Còn khách mới vào không?
+b | tang | Khách mới là lực mua | Mỗi khi giá lên
+c | vol | Lên mà khối lượng nhỏ dần | Khách mới ít đi | do
+d | viet | Quyết định trước | Tới dấu hiệu nào thì lấy áo khoác
+||
+> cau e | Về sớm, hay về muộn | Sớm thì lỡ vài bài hát. Muộn thì cả phòng cùng chen một cửa. | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh của bài phân phối đây. Vì sao sau phân phối, giá có thể rơi nhanh với khối lượng không lớn? {a}A, vì có một nhóm bí mật đánh sập giá. {b}B, vì người từng đỡ giá đã bán xong, cầu trở nên rất mỏng. {c}C, vì khối lượng nhỏ luôn làm giá giảm. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vì sao sau phân phối, giá rơi nhanh mà khối lượng không lớn? | B
+a | A | Có một nhóm bí mật đánh sập giá
+b | B | Người từng đỡ giá đã bán xong, cầu rất mỏng
+c | C | Khối lượng nhỏ luôn làm giá giảm
+
+@canh 3 | Đáp án câu hỏi nhanh
+Lời giải thích hợp lý {r}là B. {b}Không còn lưới dưới chân, thì bước hụt nhẹ cũng rơi. {a}Đáp án A không kiểm tra được, và cũng không cần thiết để giải thích. {c}Đáp án C sai ngay từ bài trước: khối lượng nhỏ, có khi giá lại tăng. {:nghiem_tuc}Điều quyết định không nằm ở khối lượng, mà nằm ở phía nào đang vắng người.
+> dap Vì sao sau phân phối, giá rơi nhanh mà khối lượng không lớn? | B | r
+a | A | Có một nhóm bí mật đánh sập giá | Không kiểm tra được, cũng không cần
+b | B | Người từng đỡ giá đã bán xong, cầu rất mỏng | Không còn lưới dưới chân
+c | C | Khối lượng nhỏ luôn làm giá giảm | Có khi khối lượng nhỏ mà giá tăng
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về phân phối. {a}Hiểu nhầm thứ nhất: đi ngang vùng cao luôn là phân phối. {b}Có khi chỉ là nghỉ chân, phải xem khối lượng và lần thử mép trên. {c}Hiểu nhầm thứ hai: khối lượng giảm khi giá rơi là dấu hiệu tốt. {d}Có thể chỉ là không ai muốn mua, chưa phải người bán đã hết. {e}Hiểu nhầm thứ ba: giá rơi nhiều rồi thì phải hồi. {f}Giá chỉ hồi khi có người mua mới, mà không ai hẹn trước ngày nào.
+> nham
+a | b | Đi ngang vùng cao luôn là phân phối | Có khi chỉ là nghỉ chân
+c | d | Rơi với khối lượng giảm là dấu hiệu tốt | Có thể chỉ là không ai muốn mua
+e | f | Rơi nhiều rồi thì phải hồi | Chỉ hồi khi có người mua mới
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn xem một mã đã tăng nhiều theo cách này. {a}Mở trang Phương pháp Wyckoff, {b}nhập mã, {c}xem tab Tiến trình, hệ thống đang nghiêng về giai đoạn nào. {d}Đọc phần phản biện ở tab Tổng quan. {e}Rồi mở tab Kịch bản, xem cột Giá giảm: mức nào sẽ kích hoạt hướng này? {:nghiem_tuc}Nếu đang giữ mã đó, {f}bạn đã có sẵn dấu hiệu để lấy áo khoác.
+> app
+a | Phương pháp Wyckoff
+b | Mã đã tăng nhiều
+c | Tab Tiến trình
+> hang
+> ghi d | Tab Tổng quan | can | den
+d | • | Đọc phần phản biện
+> ghi e | Tab Kịch bản | giam | do
+e | • | Cột Giá giảm: mức nào kích hoạt?
+> /hang
+> cau f | Nếu đang giữ mã đó | Bạn đã có sẵn dấu hiệu để lấy áo khoác | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ bữa tiệc lúc nửa đêm. {a}Thứ nhất, phân phối là quá trình chuyển hàng, từ một người giữ nhiều, sang nhiều người giữ ít. {b}Thứ hai, sau đó giá mất người đỡ, nên một lượng bán nhỏ cũng đủ làm giá rơi nhanh. {c}Thứ ba, nhịp giảm có khi không phải vì cung quá lớn, mà vì cầu đã biến mất.
+> cot
+a | kho | Hàng đổi chủ | Từ một người giữ nhiều, sang nhiều người giữ ít
+b | khien | Mất người đỡ | Lượng bán nhỏ cũng làm giá rơi nhanh
+c | nuoc | Cầu biến mất | Không nhất thiết là cung quá lớn
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn quan sát cánh cửa của một bữa tiệc. {a}Chọn một mã đang đi ngang ở vùng cao. {b}Lấy ba lần giá lên gần nhất, ghi khối lượng từng lần. {c}Khách mới đang đông lên, hay ít đi? {d}Viết một dấu hiệu, để bạn bắt đầu giảm bớt. {e}Tab Kịch bản trên app giúp bạn chọn mức. Bài sau, ta học khi nào định luật này không đúng: {f}những ngoại lệ. {:vui}Hẹn gặp bạn ở bài 3.13.
+> viec Quan sát cánh cửa
+a | Chọn mã | Đi ngang ở vùng cao
+b | Ba lần giá lên | Ghi khối lượng từng lần
+c | Khách mới | Đông lên, hay ít đi?
+d | Dấu hiệu lấy áo khoác | Một dòng viết sẵn
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, tab Kịch bản
+> ghi f | Bài sau · 3.13 | sach
+f | ? | Khi nào luật nhân quả không đúng?
+> luuy f

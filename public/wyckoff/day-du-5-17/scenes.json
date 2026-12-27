@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-17",
+ "title": "Retail nghĩ gì trong từng Phase?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Năm tin nhắn trong nhóm chat",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Hai người, hai khoảng cách",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Phase A: sợ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Phase B: chán",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Phase C: hoảng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Phase D và E: nghi, rồi hứng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Năm giai đoạn, hai cột",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Đoán giai đoạn, từ một câu nói",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Bốn chữ cái",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Dùng cảm xúc làm nhiệt kế",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

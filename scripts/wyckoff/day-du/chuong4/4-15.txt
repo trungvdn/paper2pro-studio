@@ -1,0 +1,174 @@
+@bai 4.15 | Chu kỳ của từng timeframe
+
+@canh 0 | Buổi trưa nắng ấm giữa tháng Chạp
+Tháng Chạp ở Hà Nội, gió mùa về, ai cũng áo khoác dày. {a}Bỗng một buổi trưa, trời hửng nắng, ấm hẳn lên. {:hoai_nghi}Bạn có mang hết áo rét đi cất không? {:vui}Chắc là không. {b}Vì bạn biết, đây là mùa đông, {c}đang giữa một đợt gió mùa, {d}và chỉ là một buổi trưa. {:nghiem_tuc}Ba câu trả lời, cho ba câu hỏi khác nhau. {e}Thế mà nhìn một phiên xanh, nhiều người lại vội cất áo rét.
+> buoc co=33 cach=14
+b | lich | Mùa | Đang là mùa đông
+c | nuoc | Đợt | Giữa một đợt gió mùa
+d | den | Buổi | Chỉ là một buổi trưa ấm | vang
+||
+> cau a | Trưa tháng Chạp, trời hửng nắng | Có mang hết áo rét đi cất không? | den
+> cau e | Nhìn một phiên xanh | Nhiều người lại vội cất áo rét | do
+
+@canh 0 | Bài này học gì
+Bài trước ta mở búp bê, bài này ta xếp chúng theo cỡ. {a}Bạn sẽ biết mỗi khung thời gian, tháng, tuần, ngày, giờ, trả lời câu hỏi nào. {b}Bạn sẽ học thứ tự nhìn: từ khung lớn xuống khung nhỏ. {c}Và bạn biết phải làm gì khi các khung nói khác nhau. {:than_thien}Đây là {d}bài thứ ba của phần bốn.
+> cot cao=310
+a | gio | Mỗi khung một câu hỏi | Tháng, tuần, ngày, giờ
+b | loc | Thứ tự nhìn | Từ khung lớn xuống khung nhỏ | den
+c | can | Khi các khung nói khác nhau | Phải làm gì?
+> dai d
+
+@canh 1 | Mỗi khung trả lời một câu hỏi
+Ta bắt đầu bằng một bảng, nên chép lại. {a}Khung tháng, cho biết chu kỳ dài hạn. {b}Khung tuần, chu kỳ trung hạn. {c}Khung ngày, chu kỳ giao dịch. {d}Khung giờ, chu kỳ ngắn hạn. {e}Khung phút, dao động trong phiên. {:nghiem_tuc}Bạn để ý, {f}không có khung nào đúng hơn khung nào. {:than_thien}Hỏi khung giờ về ba năm tới, thì giống như hỏi buổi trưa nay về cả mùa đông.
+> bang cot=300,1fr,1fr dem=17 co=31 Khung | Cho biết | Giống như
+a | Tháng | Chu kỳ dài hạn | ~Khí hậu một vùng
+b | Tuần | *Chu kỳ trung hạn | ~Mùa trong năm
+c | Ngày | *Chu kỳ giao dịch | ~Một đợt gió mùa
+d | Giờ | Chu kỳ ngắn hạn | ~Sáng, trưa, chiều
+e | Phút | Dao động trong phiên | ~Một cơn gió thoảng
+> cau f co=34 | Không có khung nào đúng hơn khung nào | Mỗi khung trả lời câu hỏi của riêng nó | vang
+
+@canh 1 | Khung tuần: mùa nào?
+Ta đi cùng một cổ phiếu, qua ba khung. {a}Khung tuần trước. Gần hai năm tăng, từ khoảng 20 lên hơn 60. {b}Gần ba tháng nay, giá đi ngang ở vùng cao, 60 đến 65. {:lo_lang}{c}Rồi tuần này, giá rơi về khoảng 56. {:nghiem_tuc}Câu trả lời của khung tuần: {d}xu hướng dài đang có dấu hiệu chững lại, {:than_thien}cần thêm bằng chứng mới gọi là đổi mùa.
+> nen daiHan hien=1 den=cuoi
+a | chay | d4 | 2.2
+b | chay | het | 1
+c | chay | cuoi | 0.8
+b | nhan | d4-20 | 63 | đi ngang ở vùng cao | vang
+c | nhan | cuoi-6 | 46.5 | rơi về khoảng 56 | do | -40
+||
+> ghi a | Khung tuần | lich | den
+a | • | Gần hai năm tăng, từ khoảng 20 lên hơn 60
+b | • | Gần ba tháng đi ngang, 60 đến 65
+> cau d | Mùa nào? | Xu hướng dài có dấu hiệu chững lại, cần thêm bằng chứng | vang
+
+@canh 1 | Khung ngày: đợt gió nào?
+Cùng cổ phiếu, chuyển sang khung ngày. {a}Vùng đi ngang trên cao hiện ra rất rõ, 60 đến 65. {b}Giá thủng mép dưới, khối lượng lớn. {c}Rồi mười mấy phiên quanh 56 đến 58, chưa lấy lại được 60. {:nghiem_tuc}Câu trả lời của khung ngày: {d}có vẻ phân phối đã xong một đợt, bên bán đang mạnh hơn. {:than_thien}Khung ngày cho ta mép vùng, mức vô hiệu, {e}những con số để ra quyết định.
+> nen ngayCuoi hien=d4
+a | chay | het | 1.6
+a | vung | 60 | 65
+b | chay | thung | 0.9
+c | chay | cuoi | 1.1
+b | nhan | thung | vol | lớn | do | -20 | -14
+c | nhan | cuoi-5 | 63.8 | chưa lấy lại 60 | do | -20
+||
+> ghi a | Khung ngày | nen | den
+a | • | Vùng cao 60 đến 65, hiện rất rõ
+b | • | Thủng mép dưới, khối lượng lớn
+> cau d | Đợt gió nào? | Có vẻ bên bán đang mạnh hơn | do
+> cau e | Khung ngày cho ta | Những con số để ra quyết định | vang
+
+@canh 1 | Khung giờ: buổi trưa này ra sao?
+Giờ thì phóng to nữa, khung giờ, mười hai phiên gần nhất. {a}Giá đi ngang từ khoảng 56 đến 58, khối lượng nhỏ dần. {:hoai_nghi}Nhìn riêng khung này, {b}nhiều người sẽ nói: tích lũy rồi, mua thôi! {:nghiem_tuc}Có thể đúng, ở cấp độ vài ngày. {c}Nhưng đặt vào khung ngày, thì đây chỉ là một chỗ nghỉ, ngay dưới vùng vừa thủng. {:than_thien}{d}Buổi trưa ấm là thật. Nó chưa nói gì về mùa đông.
+> nen gioCuoi hien=1
+a | chay | gcuoi | 2.4
+a | nhan | gcuoi-16 | vol | nhỏ dần | den | 0 | -14
+||
+> ghi a | Khung giờ | gio | den
+a | • | 12 phiên, ngang từ khoảng 56 đến 58
+b | ? | "Tích lũy rồi, mua thôi!"
+> cau c | Đặt vào khung ngày | Chỉ là một chỗ nghỉ, ngay dưới vùng vừa thủng | do
+> cau d | Buổi trưa ấm là thật | Nó chưa nói gì về mùa đông | vang
+
+@canh 1 | Nhìn từ trên xuống
+Vì vậy, thứ tự nhìn rất quan trọng. {a}Khung lớn trước, để biết bối cảnh: đang là mùa nào. {b}Khung giữa, để biết giai đoạn hiện tại, và các mức giá quan trọng. {c}Khung nhỏ sau cùng, chỉ để chọn điểm vào. {:nghiem_tuc}Người ta gọi cách này là nhìn từ trên xuống. {:lo_lang}{d}Đi ngược từ dưới lên, bạn sẽ thấy cơ hội ở khắp nơi, {e}vì khung nhỏ lúc nào cũng có một đợt sóng mới.
+> buoc so=1 co=33 cach=16
+a | bando | Khung lớn | Bối cảnh: đang là mùa nào?
+b | nen | Khung giữa | Giai đoạn hiện tại, các mức giá quan trọng
+c | dich | Khung nhỏ | Chỉ để chọn điểm vào
+||
+> cau d | Đi ngược từ dưới lên | Thấy cơ hội ở khắp nơi | do
+> cau e | Vì | Khung nhỏ lúc nào cũng có một đợt sóng mới | den
+
+@canh 1 | Khi các khung nói khác nhau
+{:hoai_nghi}Ba khung nói ba ý, nghe ai? {:nghiem_tuc}Ba quy tắc đơn giản. {a}Một, khung bạn định giữ là khung quyết định. Giữ vài tháng thì nghe khung ngày và khung tuần. {b}Hai, khung lớn ngược chiều thì giảm phần vốn, hoặc đứng ngoài. {c}Ba, khung nhỏ không bao giờ được phủ quyết khung lớn. {:than_thien}{d}Khi ba khung cùng chiều, đó là lúc dễ chịu nhất. {e}Còn khi lệch nhau, đứng ngoài cũng là một vị thế.
+> buoc so=1 co=31 cach=14
+a | gio | Khung bạn định giữ là khung quyết định | Giữ vài tháng: khung ngày và khung tuần
+b | can | Khung lớn ngược chiều | Giảm phần vốn, hoặc đứng ngoài
+c | cam | Khung nhỏ | Không được phủ quyết khung lớn | do
+> hang
+> cau d | Ba khung cùng chiều | Lúc dễ chịu nhất
+> cau e | Lệch nhau | Đứng ngoài cũng là một vị thế | vang
+> /hang
+
+@canh 2 | Điền phiếu ba khung
+Bây giờ bạn tự điền. Với cổ phiếu vừa xem, {a}khung tuần đang ở bối cảnh nào? {b}Khung ngày, có vẻ giai đoạn nào, và mức quan trọng là bao nhiêu? {c}Khung giờ, đang làm gì? {:hoai_nghi}{d}Cuối cùng, nếu bạn định giữ vài tháng, thì hôm nay bạn mua, bán, hay đứng ngoài? {:nghiem_tuc}Dừng lại, điền đủ bốn dòng.
+> bang cot=280,1fr dem=26 co=33 Khung | Bạn điền
+a | Khung tuần | ~Bối cảnh: ?
+b | Khung ngày | ~Giai đoạn: ? Mức quan trọng: ?
+c | Khung giờ | ~Đang làm gì: ?
+d | Quyết định | ~Mua, bán, hay đứng ngoài?
+||
+> nghi d | Bạn định giữ vài tháng
+
+@canh 2 | Một phiếu đã điền
+Một phiếu mẫu. {a}Khung tuần: xu hướng dài có dấu hiệu chững lại. {b}Khung ngày: có vẻ vừa phân phối, mức quan trọng là 60. {c}Khung giờ: đi ngang, bên bán tạm nghỉ. {:nghiem_tuc}{d}Quyết định: đứng ngoài. {:hoai_nghi}Điều gì sẽ làm mình đổi ý? {e}Giá lấy lại 60, và giữ được nhiều phiên. {:than_thien}Phiếu tốt là phiếu có cả dòng cuối cùng này.
+> bang cot=280,1fr dem=19 co=31 Khung | Phiếu mẫu
+a | Khung tuần | Xu hướng dài có dấu hiệu chững lại
+b | Khung ngày | -Có vẻ vừa phân phối, mức quan trọng: 60
+c | Khung giờ | ~Đi ngang, bên bán tạm nghỉ
+d | Quyết định | *Đứng ngoài
+> cau e co=36 | Điều gì làm mình đổi ý? | Giá lấy lại 60, và giữ được nhiều phiên | vang
+
+@canh 2 | Nếu chỉ nhìn khung giờ
+Thử xem người chỉ nhìn khung giờ sẽ làm gì. {a}Mua ở 57, vì thấy tích lũy. Mức thoát ra dưới 55,5. {b}Mục tiêu là mép trên, 58. {:nghiem_tuc}Ta tính nhanh: {c}được nhiều nhất 1 nghìn, mất 1 nghìn rưỡi. {:hoai_nghi}Còn nếu mơ tới 65? {d}Thì phải đi qua cả vùng 60 đến 65, nơi rất nhiều người đang chờ hòa vốn để bán. {:than_thien}{e}Khung lớn cho bạn biết, phía trên đầu có những ai.
+> bang cot=1fr,1fr dem=22 co=31 Chỉ nhìn khung giờ | Con số
+a | Mua ở 57, thoát dưới 55,5 | -Mất 1.500 đồng mỗi cổ phiếu
+b,c | Mục tiêu mép trên 58 | +Được 1.000 đồng mỗi cổ phiếu
+d | Mơ tới 65 | -Qua vùng 60 đến 65, đông người chờ hòa vốn
+> cau e co=36 | Khung lớn cho bạn biết | Phía trên đầu có những ai | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Bạn định giữ cổ phiếu vài tháng. Khung giờ có vẻ tích lũy, nhưng khung ngày vừa thủng vùng cao. Bạn nên làm gì? {a}A, mua ngay, vì khung giờ đẹp. {b}B, coi khung ngày là khung quyết định, và đứng ngoài chờ thêm. {c}C, lấy trung bình ý kiến của hai khung. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Định giữ vài tháng. Khung giờ đẹp, khung ngày vừa thủng. Làm gì? | B
+a | A | Mua ngay, vì khung giờ đẹp
+b | B | Coi khung ngày là khung quyết định, đứng ngoài
+c | C | Lấy trung bình ý kiến của hai khung
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Bạn giữ vài tháng, nên khung ngày mới là khung của bạn. {a}Đáp án A là cất áo rét vì một buổi trưa ấm. {c}Đáp án C nghe công bằng, {:vui}nhưng trung bình của mùa đông và buổi trưa thì không phải là mùa nào cả. {:than_thien}Khung thời gian không bỏ phiếu, chúng có thứ bậc.
+> dap Định giữ vài tháng. Khung giờ đẹp, khung ngày vừa thủng. Làm gì? | B | r
+a | A | Mua ngay, vì khung giờ đẹp | Cất áo rét vì một buổi trưa ấm
+b | B | Coi khung ngày là khung quyết định, đứng ngoài | Giữ vài tháng thì khung ngày là khung của bạn
+c | C | Lấy trung bình ý kiến của hai khung | Khung không bỏ phiếu, chúng có thứ bậc
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về khung thời gian. {a}Hiểu nhầm thứ nhất: khung càng nhỏ càng chính xác. {b}Khung nhỏ nhiều nhiễu hơn, tín hiệu giả cũng nhiều hơn. {c}Hiểu nhầm thứ hai: phải xem đủ năm khung. {d}Chọn hai, ba khung hợp với thời gian bạn định giữ. {e}Hiểu nhầm thứ ba: khung lớn chậm nên vô dụng. {f}Nó chậm, nhưng nó giữ cho bạn khỏi đi ngược mùa.
+> nham
+a | b | Khung càng nhỏ càng chính xác | Nhiều nhiễu hơn, tín hiệu giả nhiều hơn
+c | d | Phải xem đủ năm khung | Hai, ba khung, hợp với thời gian định giữ
+e | f | Khung lớn chậm nên vô dụng | Giữ cho bạn khỏi đi ngược mùa
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn điền phiếu bằng hai khung. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã. {c}Bấm khung tuần trước, ghi bối cảnh. {d}Rồi bấm khung ngày, ghi giai đoạn, và xem tab Mức giá. {:nghiem_tuc}Khung mười lăm phút và khung một giờ chưa hỗ trợ, {:than_thien}và như bạn thấy hôm nay, {e}hai khung tuần và ngày đã đủ cho phần lớn quyết định.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+> hang
+> ghi c | 1W, xem trước | lich | den
+c | • | Ghi bối cảnh: đang là mùa nào?
+> ghi d | 1D, xem sau | nen
+d | • | Ghi giai đoạn, xem tab Mức giá
+> /hang
+> cau e | Tuần và ngày | Đủ cho phần lớn quyết định giữ từ vài tuần trở lên | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ buổi trưa tháng Chạp. {a}Thứ nhất, mỗi khung trả lời một câu hỏi, không khung nào đúng hơn khung nào. {b}Thứ hai, nhìn từ trên xuống: bối cảnh, giai đoạn, rồi mới tới điểm vào. {c}Thứ ba, khung bạn định giữ là khung quyết định, khung nhỏ không được phủ quyết khung lớn.
+> cot
+a | gio | Mỗi khung một câu hỏi | Không khung nào đúng hơn khung nào
+b | loc | Từ trên xuống | Bối cảnh, giai đoạn, rồi điểm vào
+c | dich | Khung bạn định giữ | Là khung quyết định
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn điền ba phiếu hai khung. {a}Chọn ba mã, một mã đang giữ, hai mã đang theo dõi. {b}Với mỗi mã, ghi khung tuần trước, khung ngày sau. {c}Đánh dấu mã nào hai khung cùng chiều, mã nào ngược chiều. {d}Viết điều gì sẽ làm bạn đổi ý. {e}Trên app, bấm khung tuần, rồi khung ngày. Bài sau: {f}đang tăng mà dừng lại, là nghỉ hay là hết? {:vui}Hẹn gặp bạn ở bài 4.16.
+> viec Ba phiếu hai khung
+a | Ba mã | Một đang giữ, hai đang theo dõi
+b | Tuần trước, ngày sau | Ghi bối cảnh, rồi giai đoạn
+c | Cùng chiều, hay ngược chiều? | Đánh dấu từng mã
+d | Điều làm bạn đổi ý | Mỗi mã một câu
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, nút 1W và 1D
+> ghi f | Bài sau · 4.16 | sach
+f | ? | Đang tăng mà dừng, là nghỉ hay là hết?
+> luuy f

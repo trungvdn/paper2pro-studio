@@ -1,0 +1,186 @@
+@bai 6.25 | UTAD, cú vượt sau phân phối
+
+@canh 0 | Bài hát thêm
+Buổi diễn vừa hạ màn, khán giả vỗ tay, đòi hát thêm. {a}Ca sĩ trở ra, hát một bài cũ, thật hay. {:hoai_nghi}Có người vừa tới cửa, nghe thấy, mừng quá: may, vẫn chưa hết. {:nghiem_tuc}{b}Nhưng dàn nhạc đã cất một nửa, {c}xe chở loa đã nổ máy ngoài sân. {:than_thien}{d}Bài hát thêm, hay thật, mà không phải là buổi diễn mới. {e}UTAD, là bài hát thêm ấy của phân phối.
+> hang
+> ghi a | Trên sân khấu | noi
+a | • | Ca sĩ trở ra, hát một bài cũ
+a | • | Người vừa tới: may, vẫn chưa hết
+> ghi b | Sau sân khấu | xe | den
+b | • | Dàn nhạc đã cất một nửa
+c | • | Xe chở loa đã nổ máy
+> /hang
+> hang
+> cau d | Bài hát thêm, hay thật | Mà không phải buổi diễn mới | den
+> cau e | UTAD | Bài hát thêm của phân phối | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+UTAD, là viết tắt của Upthrust After Distribution. {a}Bạn sẽ phân biệt nó với cú UT ở bài trước, bằng một câu hỏi duy nhất. {b}Bạn sẽ thấy, khối lượng lớn hay nhỏ, đều có thể kể cùng một chuyện. {c}Và bạn sẽ gặp một vùng phân phối, không hề có bài hát thêm. {:than_thien}Đây là {d}bài năm của phần năm.
+> cot cao=310
+a | hoi | UT, hay UTAD? | Một câu hỏi duy nhất
+b | vol | Lớn hay nhỏ | Vẫn kể cùng một chuyện | den
+c | dung | Không có bài hát thêm | Vẫn là phân phối
+> dai d
+
+@canh 1 | Hai cú vượt, hai thời điểm
+Trên cổ phiếu của chương, có cả hai. {a}Cú thứ nhất, đầu tháng Chín, lên 50,8. {b}Cú thứ hai, gần hai tháng sau, lên 52. {:hoai_nghi}Trông khác gì nhau đâu? {:nghiem_tuc}{c}Khác ở cái kho phía sau. {d}Lúc cú đầu, kho còn khoảng 70 phần trăm. Lúc cú sau, chỉ còn chừng 15. {:than_thien}{e}Cùng một bài hát, hát giữa chương trình, khác với hát sau khi hạ màn.
+> nen phanPhoi tu=st hien=b1 den=test+4
+a | muc | 50 | mép trên 50 | den
+a | chay | ut | 0.5
+a | nhan | ut+4 | 52.6 | UT, 50,8 | den
+b | chay | utad | 1.2
+b | nhan | utad | 54 | UTAD, 52 | do
+||
+> ghi c | Cái kho phía sau | kho
+d | 1 | Lúc UT: còn khoảng 70%
+d | 2 | Lúc UTAD: chừng 15%
+> cau e co=34 | Hát giữa chương trình | Khác với hát sau khi hạ màn | vang
+
+@canh 1 | Một câu hỏi để phân biệt
+{:hoai_nghi}Nhưng ta đâu có thấy cái kho? {:nghiem_tuc}{a}Đúng, nên ta hỏi thứ nhìn thấy được. {b}Vùng này, đã đi ngang bao lâu, và khối lượng đã qua tay bao nhiêu? {c}Mới ba tuần, thì cú vượt ấy là UT, giữa chương trình. {d}Đã mấy tháng, gần 350 triệu cổ phiếu qua tay, thì có thể là UTAD. {:than_thien}{e}Có thể thôi nhé. Tên chính xác, phải đợi vài tuần sau mới gọi được.
+> cau b co=36 | Câu hỏi duy nhất | Vùng này đã đi ngang bao lâu, bao nhiêu hàng đã qua tay? | den
+> hang
+> ghi c | Mới ba tuần | gio | den
+c | → | UT, giữa chương trình
+> ghi d | Mấy tháng, 350 triệu cổ phiếu | kho
+d | → | Có thể là UTAD
+> /hang
+> hang
+> cau a | Cái kho thì không thấy | Nên hỏi thứ nhìn thấy được | den
+> cau e | Có thể thôi | Tên chính xác, đợi vài tuần sau | vang
+> /hang
+
+@canh 1 | Khối lượng lớn, khối lượng nhỏ
+Bài hát thêm, có hai kiểu khán phòng. {a}Kiểu một, đông nghịt. Người bên ngoài chạy ào vào, khối lượng rất lớn. {b}Đó là lúc phần hàng cuối đi nhanh nhất. {c}Kiểu hai, vắng. Giá vượt lên, mà chẳng mấy ai theo. {d}Đó là vì người muốn mua, đã mua hết rồi. {:nghiem_tuc}Cổ phiếu của ta thuộc kiểu một, 11 triệu một phiên. {:than_thien}{e}Đông hay vắng, bài hát hết, thì đèn vẫn tắt.
+> bang cot=0.8fr,1.3fr,1.4fr dem=20 co=32 Khán phòng | Nhìn thấy | Có thể là
+a,b | Đông nghịt | Khối lượng rất lớn | Hàng cuối đi rất nhanh
+c,d | Vắng | Vượt lên, ít người theo | Ai muốn mua, đã mua rồi
+> cau e co=36 | Đông hay vắng | Bài hát hết, thì đèn vẫn tắt | vang
+
+@canh 1 | Đo lúc hát xong
+Vậy lại phải nhìn, lúc bài hát kết thúc. {a}Cổ phiếu của ta: lên 52, đóng cửa 49,6. {b}Năm phiên sau, 47. {c}Rồi thử lên lần nữa, chỉ tới 48,9, khối lượng chưa bằng một phần ba thường ngày. {:nghiem_tuc}{d}Lần thử ấy, nói nhiều hơn cả cú vượt: không ai vỗ tay nữa. {:than_thien}{e}Khi ca sĩ cúi chào mà khán phòng im lặng, thì chắc là nên lấy áo khoác.
+> nen phanPhoi tu=b1+10 hien=hetB den=hetC+2
+a | muc | 50 | mép trên 50 | den
+a | chay | utad | 0.5
+a | nhan | utad-4 | 53.4 | 52, đóng 49,6 | do
+b | chay | lui | 0.7
+b | nhan | lui | 45.8 | về 47 | do
+c | chay | test | 0.7
+c | nhan | test+3 | 51 | chỉ tới 48,9 | den
+||
+> cau d | Lần thử ấy nói nhiều hơn cú vượt | Không ai vỗ tay nữa | den
+> cau e co=32 | Cúi chào mà khán phòng im lặng | Chắc là nên lấy áo khoác | vang
+
+@canh 1 | Có khi không ai hát thêm
+{:hoai_nghi}Buổi diễn nào cũng có bài hát thêm sao? {:nghiem_tuc}{a}Không. Xem cổ phiếu này, đi ngang từ 60 tới 68. {b}Lên 68 ba lần, lần nào cũng đông, cũng quay xuống. {c}Rồi nó thủng luôn, về 61. {d}Chưa một lần nào vượt hẳn qua mép trên. {:than_thien}Ai ngồi chờ UTAD mới chịu tin, {e}thì chờ tới lúc quét dọn khán phòng.
+> nen banTren hien=vung den=cuoi+2
+a | vung | 60 | 68
+b | chay | b3 | 1.6
+b | nhan | b1 | 62 | lần 1 | do
+b | nhan | b2 | 62 | lần 2 | do
+b | nhan | b3 | 62 | lần 3 | do
+c | chay | cuoi | 0.8
+c | nhan | cuoi-4 | 58.4 | về 61 | do
+||
+> cau d | Vùng này | Chưa lần nào vượt hẳn mép trên | den
+> cau e co=34 | Ngồi chờ UTAD mới chịu tin | Thì chờ tới lúc quét dọn khán phòng | vang
+
+@canh 1 | Lên 90, mà vẫn chừa chỗ
+Sau bài hát thêm, mức tin cậy ở đâu? {a}Trước đó, khoảng 75. {b}Sau UTAD và lần thử im lặng ấy, lên 90. {c}Phần hàng còn lại, từ 15 xuống dưới 10. {:nghiem_tuc}{d}Mười phần trăm kia, vẫn để đó, {e}vì cũng có ca sĩ hát thêm xong, thì hát lại cả chương trình. {:than_thien}Hiếm, nhưng có. Và người từng gặp, thì nhớ cả đời.
+> binh cao=310
+a | 75 | Trước UTAD | Tin cậy 75% | den
+b | 90 | Sau lần thử | Tin cậy 90% | do
+c | 10 | Hàng còn lại | Dưới 10% | vang
+> hang
+> cau d | Mười phần trăm kia | Vẫn để đó | den
+> cau e | Vì cũng có ca sĩ | Hát thêm xong, hát lại cả chương trình | vang
+> /hang
+
+@canh 2 | UT, UTAD, hay chưa biết?
+Bài tập. Ba cú vượt đỉnh, đều quay về trong vùng. {a}Một: vùng đi ngang mới ba tuần, sau cao trào mua. {b}Hai: vùng đi ngang sáu tháng, sau cú vượt, giá hồi rất yếu. {c}Ba: vùng đi ngang sáu tháng, cú vượt mới xảy ra hôm qua. {:hoai_nghi}{d}Gọi tên từng cú, {e}cú nào chưa nên gọi tên? {:nghiem_tuc}Dừng video nhé.
+> bang cot=0.5fr,1.2fr,1.5fr dem=19 co=30 Cú | Vùng đi ngang | Sau cú vượt
+a | Một | Ba tuần | Quay về trong vùng
+b | Hai | Sáu tháng | Quay về, rồi hồi rất yếu
+c | Ba | Sáu tháng | Mới hôm qua
+||
+> ghi d | Cần trả lời | hoi
+d | 1 | Gọi tên từng cú
+e | 2 | Cú nào chưa nên gọi tên?
+> nghi e | UT, UTAD, hay chưa biết?
+
+@canh 2 | Hai cái tên, một dấu hỏi
+{a}Cú một, UT. Chương trình mới bắt đầu. {b}Cú hai, có thể gọi UTAD: vùng dài, và lần hồi sau đó rất yếu. {c}Cú ba, chưa gọi được. Vùng thì dài đấy, mà khán phòng chưa kịp trả lời. {:nghiem_tuc}{d}Bạn thấy không, muốn gọi tên, phải có hai thứ: quãng đường trước, {e}và phản ứng sau. {:than_thien}Thiếu một trong hai, thì viết dấu hỏi. Dấu hỏi cũng là chữ viết đẹp mà.
+> bang cot=0.5fr,1fr,1.7fr dem=20 co=31 Cú | Tên | Vì
+a | Một | UT | Chương trình mới bắt đầu
+b | Hai | *Có thể là UTAD | Vùng dài, hồi sau đó rất yếu
+c | Ba | ~Dấu hỏi | Khán phòng chưa kịp trả lời
+> hang
+> cau d | Cần thứ nhất | Quãng đường trước | den
+> cau e | Cần thứ hai | Phản ứng sau | vang
+> /hang
+
+@canh 2 | Vì sao hay vội gọi tên?
+{:hoai_nghi}Vì sao ta cứ thích gọi tên ngay? {:nghiem_tuc}{a}Vì gọi được tên, thì thấy yên tâm. {b}Thấy cú vượt trên cao, la lên: UTAD đấy. {c}Lỡ giá vượt luôn, thì ngượng, và cãi: để rồi xem. {d}Tên gọi biến thành sĩ diện. {:than_thien}{e}Người viết dấu hỏi, thì chẳng phải cãi ai. Ba ngày sau, họ chỉ việc xóa dấu hỏi, điền tên vào.
+> buoc so=1 co=32 cach=13
+a | noi | Gọi được tên | Thì thấy yên tâm
+b | bat | La lên: UTAD đấy | Ngay trong ngày
+c | xua | Lỡ giá vượt luôn | Ngượng, và cãi: để rồi xem | do
+||
+> cau d | Tên gọi | Biến thành sĩ diện | den
+> cau e co=32 | Người viết dấu hỏi | Ba ngày sau, chỉ việc điền tên vào | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Khác biệt chính giữa UT và UTAD là gì? {a}A, UTAD luôn cao hơn UT. {b}B, UTAD viết dài hơn hai chữ. {c}C, UTAD tới muộn, khi phần lớn hàng đã giao xong. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Khác biệt chính giữa UT và UTAD là gì? | C
+a | A | UTAD luôn cao hơn UT
+b | B | UTAD viết dài hơn hai chữ
+c | C | UTAD tới muộn, khi phần lớn hàng đã giao
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Khác nhau ở thời điểm, chứ không ở hình dáng. {a}Đáp án A, có khi cao hơn, có khi thấp hơn, đừng dựa vào đó. {b}Còn đáp án B, {:than_thien}về mặt chính tả thì đúng hoàn toàn. Tôi cho nửa điểm, vì chịu khó đếm.
+> dap Khác biệt chính giữa UT và UTAD là gì? | C | r
+a | A | UTAD luôn cao hơn UT | Có khi cao hơn, có khi thấp hơn
+b | B | UTAD viết dài hơn hai chữ | Đúng chính tả, cho nửa điểm
+c | C | UTAD tới muộn, khi phần lớn hàng đã giao | Khác ở thời điểm, không ở hình dáng
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về bài hát thêm. {a}Hiểu nhầm thứ nhất: phân phối nào cũng phải có UTAD. {b}Nhiều vùng thủng thẳng, không có cú vượt nào. {c}Hiểu nhầm thứ hai: thấy UTAD là phải làm gì đó ngay trong phiên. {d}Đợi khán phòng trả lời đã. {e}Hiểu nhầm thứ ba: vượt đỉnh sau vùng dài, đều là UTAD. {f}Có cú vượt là thật, và giá đi rất xa.
+> nham
+a | b | Phân phối nào cũng phải có UTAD | Nhiều vùng thủng thẳng
+c | d | Phải làm gì đó ngay trong phiên | Đợi khán phòng trả lời đã
+e | f | Vượt đỉnh sau vùng dài đều là UTAD | Có cú vượt là thật, và đi rất xa
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn ngồi lại tới cuối buổi. {a}Mở trang Phương pháp Wyckoff, {b}chọn bộ lọc Phân phối, lấy một mã. {c}Bật lớp Sự kiện, tìm nhãn UTAD, nếu có. {d}Đếm xem, vùng đã đi ngang bao nhiêu phiên trước đó. {e}Rồi nhìn lần hồi sau cú vượt, mạnh hay yếu. {:nghiem_tuc}{f}Không thấy nhãn nào, thì ghi: vùng này không có bài hát thêm.
+> app
+a | Phương pháp Wyckoff
+b | Bộ lọc Phân phối
+c | Lớp Sự kiện
+> hang
+> ghi d | Hai thứ cần có | soi | den
+d | 1 | Vùng đã đi ngang bao nhiêu phiên?
+e | 2 | Lần hồi sau cú vượt, mạnh hay yếu?
+> cau f | Không thấy nhãn nào | Ghi: không có bài hát thêm | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ khán phòng. {a}Thứ nhất, UTAD giống UT về hình, khác về thời điểm. {b}Thứ hai, muốn gọi tên, cần quãng đường trước, và phản ứng sau. {c}Thứ ba, nhiều vùng phân phối, không hề có UTAD.
+> cot
+a | gio | Khác về thời điểm | Không khác về hình
+b | soi | Trước, và sau | Đủ cả hai mới gọi tên
+c | dung | Có khi không có | Vẫn là phân phối
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tập viết dấu hỏi. {a}Tìm ba cú vượt đỉnh, trong những vùng khác nhau. {b}Ghi độ dài của vùng, trước mỗi cú vượt. {c}Ghi phản ứng, năm phiên sau. {d}Điền tên, hoặc điền dấu hỏi. {e}Bộ lọc Phân phối trên app, giúp bạn có sẵn danh sách. Bài sau, có tiếng dây đứt: {f}cả chiếc võng, còn nằm được không? {:vui}Hẹn gặp bạn ở bài 6.26.
+> viec Tập viết dấu hỏi
+a | Ba cú vượt | Trong những vùng khác nhau
+b | Trước đó | Vùng dài bao nhiêu phiên?
+c | Sau đó | Năm phiên phản ứng ra sao?
+d | Điền | Tên, hoặc dấu hỏi
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, bộ lọc Phân phối
+> ghi f | Bài sau · 6.26 | sach
+f | ? | Đứt một sợi, võng còn nằm được không?
+> luuy f

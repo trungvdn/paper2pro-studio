@@ -1,0 +1,186 @@
+@bai 3.21 | Khung phân tích thị trường
+@canh 0 | Danh sách của phi công
+Trước mỗi chuyến bay, phi công cầm một tờ giấy, và đọc từng dòng. {a}Nhiên liệu, đủ. {b}Cánh tà, đã kiểm tra. {c}Cửa, đã khóa. {:hoai_nghi}Người ấy đã bay mười nghìn giờ, chẳng lẽ lại quên? {:nghiem_tuc}{d}Chính vì đã quen, nên mới cần tờ giấy. {e}Quen tay thì dễ bỏ qua một bước, mà không hề nhận ra. {:than_thien}Hôm nay, ta viết tờ giấy đó cho việc đọc thị trường.
+> hang
+> ghi a | Trước mỗi chuyến bay | viet
+a | ✓ | Nhiên liệu: đủ
+b | ✓ | Cánh tà: đã kiểm tra
+c | ✓ | Cửa: đã khóa
+> cau d | Mười nghìn giờ bay | Chính vì đã quen, nên mới cần tờ giấy | den
+> /hang
+> cau e co=36 | Vì sao | Quen tay thì dễ bỏ qua một bước, mà không hề nhận ra | vang
+
+@canh 0 | Bài này học gì
+Đây là bài thực dụng nhất của cả chương. {a}Bạn sẽ có một khung bảy bước, đi từ biểu đồ tới tỷ lệ vốn. {b}Bạn sẽ thấy vì sao thứ tự các bước quan trọng hơn từng bước. {c}Và bạn sẽ điền trọn khung ấy cho một cổ phiếu, từ đầu tới cuối. {:than_thien}Đây là {d}bài thứ ba của phần năm, bạn nên chuẩn bị giấy bút.
+> cot cao=310
+a | lap | Khung bảy bước | Từ biểu đồ tới tỷ lệ vốn
+b | can | Thứ tự quan trọng | Hơn cả từng bước | den
+c | viet | Điền trọn một khung | Cho một cổ phiếu
+> dai d
+
+@canh 1 | Bảy bước trên một trang
+Cả khung nằm gọn trên một trang giấy. {a}Bước một, quan sát. {b}Bước hai, cung và cầu. {c}Bước ba, nguyên nhân. {d}Bước bốn, nỗ lực và kết quả. {e}Bước năm, giả thuyết. {f}Bước sáu, mức tin cậy. {g}Bước bảy, tỷ lệ vốn. {:nghiem_tuc}Ba định luật nằm ở giữa, {h}phía trước là quan sát, phía sau là quyết định.
+> the cot=4 cao=150
+a | mat | 1. Quan sát | | den
+b | can | 2. Cung và cầu
+c | mam | 3. Nguyên nhân
+d | canh | 4. Nỗ lực và kết quả
+e | viet | 5. Giả thuyết | | den
+f | phantram | 6. Mức tin cậy | | den
+g | tien | 7. Tỷ lệ vốn | | do
+> cau h | Ba định luật nằm ở giữa | Phía trước là quan sát, phía sau là quyết định | vang
+
+@canh 1 | Bước một, chỉ quan sát
+Bước một nghe dễ, mà hay làm sai nhất. {a}Giá tăng hay giảm. {b}Khối lượng lớn hay nhỏ. {c}Phá hỗ trợ, hay vượt kháng cự. {:nghiem_tuc}Ở bước này, không đưa ra bất kỳ kết luận nào. {:hoai_nghi}Bạn thử nghe hai câu. {d}Câu một: giá đóng cửa 26, khối lượng bằng 0,8 trung bình. {e}Câu hai: lực mua yếu dần. {f}Câu hai nghe hay hơn, nhưng đã là kết luận rồi. {:than_thien}Để dành nó cho bước sau.
+> cot cao=230 so=khong
+a | tang | Giá tăng hay giảm | | den
+b | vol | Khối lượng lớn hay nhỏ | | den
+c | khien | Phá hỗ trợ, vượt kháng cự | | den
+> hang
+> cau d | Quan sát | Giá đóng cửa 26, khối lượng bằng 0,8 trung bình
+> cau e | Đã là kết luận | Lực mua yếu dần | do
+> /hang
+> cau f | Nghe hay hơn | Nhưng hãy để dành cho bước sau | vang
+
+@canh 1 | Bước hai tới bốn, ba định luật
+Ba bước tiếp theo, chính là ba định luật. {a}Bước hai hỏi: bên mua mạnh lên hay yếu đi, cung còn hay đã cạn, ai đang hấp thụ? {b}Bước này biến dữ liệu thành bằng chứng. {c}Bước ba hỏi: nguyên nhân đã đủ lớn chưa? {d}Bước này ước lượng tiềm năng. {e}Bước bốn hỏi: nỗ lực có tương xứng với kết quả không, có gì lạ không? {f}Bước này kiểm tra xem cả bài phân tích có khớp với nhau không.
+> bang cot=330,1fr,330 dem=24 co=29 Bước | Câu hỏi | Để làm gì
+a,b | 2 · Cung và cầu | Ai mạnh lên, cung còn hay cạn, ai hấp thụ? | *Dữ liệu thành bằng chứng
+c,d | 3 · Nguyên nhân | Nguyên nhân đã đủ lớn chưa? | *Ước lượng tiềm năng
+e,f | 4 · Nỗ lực, Kết quả | Có tương xứng không, có gì lạ không? | *Kiểm tra sự nhất quán
+
+@canh 1 | Bước năm, nhiều giả thuyết
+Bước năm, xây dựng giả thuyết. {a}Giả thuyết A: bên mua đang thắng, nhịp tăng tiếp tục. {b}Giả thuyết B: phân phối đang diễn ra. {c}Giả thuyết C: chỉ là một nhịp hồi kỹ thuật. {:nghiem_tuc}Quy tắc ở đây rất đơn giản. {d}Không bao giờ chỉ giữ một giả thuyết duy nhất. {:hoai_nghi}Vì sao? {:than_thien}Vì {e}khi chỉ có một, bạn sẽ đi tìm bằng chứng cho nó. Khi có ba, bạn sẽ đi so sánh.
+> phac cao=375
+a | A | Nhịp tăng tiếp tục | Bên mua đang thắng | xanh | tang
+b | B | Phân phối | Đang diễn ra | do | thung
+c | C | Nhịp hồi kỹ thuật | Rồi yếu trở lại | den | bay
+> hang
+> cau d | Quy tắc | Không bao giờ chỉ giữ một giả thuyết duy nhất | do
+> cau e | Vì sao | Có một thì đi tìm bằng chứng cho nó, có ba thì đi so sánh | vang
+> /hang
+
+@canh 1 | Bước sáu, mức tin cậy
+Bước sáu, gán cho mỗi giả thuyết một con số. {a}Ví dụ: nhịp tăng tiếp tục, 65 phần trăm. {b}Điều chỉnh ngắn hạn, 25 phần trăm. {c}Đảo chiều giảm, 10 phần trăm. {:hoai_nghi}Con số này lấy ở đâu ra? {:nghiem_tuc}Nó là ước lượng của bạn, dựa trên bằng chứng, không phải kết quả của một phép đo chính xác. {d}Giá trị của nó, là buộc bạn nói rõ mình tin tới đâu, {e}và cho phép bạn thay đổi từng chút, khi có tin mới.
+> tin cao=400 Mức tin cậy của ba giả thuyết
+a | 65 | Nhịp tăng tiếp tục | xanh
+b | 25 | Điều chỉnh ngắn hạn | den
+c | 10 | Đảo chiều giảm | do
+||
+> cau d | Giá trị của con số | Buộc bạn nói rõ mình tin tới đâu
+> cau e | Và | Cho phép bạn thay đổi từng chút khi có tin mới | vang
+
+@canh 1 | Bước bảy, tỷ lệ vốn
+Bước cuối cùng, tỷ lệ vốn, tiếng Anh là Allocation. {a}Nó dựa trên năm thứ: bằng chứng, giả thuyết, mức tin cậy, mức rủi ro, và quy mô danh mục. {:nghiem_tuc}Không có cảm xúc trong danh sách đó. {b}Tin cậy 65 phần trăm, không có nghĩa là dùng 65 phần trăm số tiền. {c}Hãy hỏi: nếu sai, tôi mất bao nhiêu? {:hoai_nghi}Rồi sau đó thì sao? {d}Theo dõi, và rút kinh nghiệm. {:than_thien}Khung này {e}là một vòng tròn, không phải đường thẳng.
+> hang
+> ghi a | Dựa trên năm thứ | tien
+a | • | Bằng chứng
+a | • | Giả thuyết
+a | • | Mức tin cậy
+a | • | Mức rủi ro
+a | • | Quy mô danh mục
+> cau b | Đừng nhầm | Tin cậy 65% không có nghĩa là dùng 65% số tiền | do
+> /hang
+> hang
+> cau c | Câu cần hỏi | Nếu sai, tôi mất bao nhiêu?
+> cau d | Sau đó | Theo dõi, và rút kinh nghiệm | den
+> cau e | Khung này | Là một vòng tròn, không phải đường thẳng | vang
+> /hang
+
+@canh 2 | Điền khung cho một cổ phiếu
+Lấy giấy bút ra nào. {a}Cổ phiếu mô phỏng này đi ngang 20 đến 22 gần bốn tháng, {b}rồi vượt lên với khối lượng gấp hơn hai, tới gần 27. {c}Gần ba tuần qua, giá nghỉ ở khoảng 26 đến 27, khối lượng nhỏ dần. {:nghiem_tuc}{d}Bạn hãy điền từ bước một tới bước sáu. {:hoai_nghi}Câu khó nhất là: nhịp nghỉ này là gì? Mời bạn dừng video, và viết thật ngắn.
+> nen khung hien=het
+a | vung | 20 | 22
+b | chay | vuot | 0.5
+b | nhan | vuot-12 | vol | hơn 2 lần | den
+b | chay | dinh | 1
+c | chay | nay | 1
+c | nhan | nay-6 | 24.7 | nghỉ ở 26 đến 27 | den
+||
+> ghi a | Dữ liệu | dulieu | den
+a | • | Nền 20 đến 22, gần bốn tháng
+b | • | Vượt lên, tới gần 27
+c | • | Nghỉ gần ba tuần, khối lượng nhỏ dần
+> nghi d | Điền bước một tới bước sáu
+
+@canh 2 | Khung đã điền
+Đây là bản của tôi. {a}Quan sát: giá nghỉ ở 26 đến 27, khối lượng nhỏ dần. {b}Cung cầu: người bán ít đi trong nhịp nghỉ. {c}Nguyên nhân: nền gần bốn tháng, giá mới đi khoảng hai mươi phần trăm. {d}Nỗ lực và kết quả: khối lượng nhỏ, giá giảm ít, tương xứng. {e}Ba giả thuyết: 65, 25, và 10. {:nghiem_tuc}Bản của bạn khác, cũng không sao. {f}Miễn là mỗi dòng đều có bằng chứng, và mỗi giả thuyết đều có điều kiện vô hiệu.
+> bang cot=330,1fr dem=14 co=28 Bước | Ghi ngắn gọn
+a | 1 · Quan sát | Nghỉ ở 26 đến 27, khối lượng nhỏ dần
+b | 2 · Cung và cầu | Người bán ít đi trong nhịp nghỉ
+c | 3 · Nguyên nhân | Nền gần bốn tháng, giá mới đi khoảng 20%
+d | 4 · Nỗ lực, Kết quả | Khối lượng nhỏ, giá giảm ít: tương xứng
+> chia e
+65 | Tăng tiếp tục | xanh
+25 | Điều chỉnh thêm | den
+10 | Đảo chiều | do
+> cau f | Điều kiện của một bản tốt | Mỗi dòng có bằng chứng, mỗi giả thuyết có điều kiện vô hiệu | vang
+
+@canh 2 | Có thêm bằng chứng mới
+Thị trường trả lời thế nào? {a}Giá lùi về 25,9, khối lượng nhỏ. {b}Tôi nâng giả thuyết một lên 70. {:nghiem_tuc}Mức vô hiệu là đóng cửa dưới 25,5, vẫn chưa bị chạm. {c}Vài phiên sau, giá vượt 27, khối lượng gần gấp đôi. {d}Nâng lên 75, {e}và chuyển mức vô hiệu lên cao hơn. {:than_thien}Bạn thấy không, không có khoảnh khắc nào ta phải đoán. {f}Chỉ có những lần sửa con số.
+> nen khung hien=nay tu=60
+a | muc | 25.5 | vô hiệu dưới 25,5 | do | duoi | 90
+a | chay | moi | 0.6
+c | chay | vuot2 | 0.6
+c | sang | vuot2
+c | nhan | vuot2-8 | 28.3 | vượt 27 | xanh
+d | chay | cuoi | 0.8
+||
+> ghi a | Giả thuyết một: tăng tiếp tục | phantram
+a | • | Trước đó: 65%
+b | • | Lùi, khối lượng nhỏ: 70%
+d | • | Vượt 27, gần gấp đôi: 75%
+> cau e | Việc làm kèm | Chuyển mức vô hiệu lên cao hơn | den
+> cau f | Không có khoảnh khắc nào phải đoán | Chỉ có những lần sửa con số | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh về tờ giấy của phi công. Bạn mở biểu đồ, và viết ngay dòng đầu tiên: dòng tiền lớn đang phân phối. Bạn đã bỏ qua bước nào? {a}A, bước bảy, tỷ lệ vốn. {b}B, bước một, chỉ quan sát, chưa kết luận. {c}C, không bỏ bước nào, đó là một quan sát tốt. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Dòng đầu tiên bạn viết: dòng tiền lớn đang phân phối. Đã bỏ qua bước nào? | B
+a | A | Bước bảy, tỷ lệ vốn
+b | B | Bước một, chỉ quan sát, chưa kết luận
+c | C | Không bỏ bước nào, đó là một quan sát tốt
+
+@canh 3 | Đáp án câu hỏi nhanh
+Bước bị bỏ qua {r}là B. {b}Phân phối là một giả thuyết, thuộc bước năm, mà bạn viết nó ở dòng đầu tiên. {a}Đáp án A thì chưa tới lượt. {c}Đáp án C nhầm suy ra với nhìn thấy, chuyện ta đã gặp từ chương một. {:nghiem_tuc}Nhảy tới bước năm, thì bốn bước ở giữa chỉ còn việc đi tìm lý do để bảo vệ nó.
+> dap Dòng đầu tiên bạn viết: dòng tiền lớn đang phân phối. Đã bỏ qua bước nào? | B | r
+a | A | Bước bảy, tỷ lệ vốn | Chưa tới lượt
+b | B | Bước một, chỉ quan sát, chưa kết luận | Phân phối là giả thuyết, thuộc bước năm
+c | C | Không bỏ bước nào, đó là một quan sát tốt | Nhầm suy ra với nhìn thấy
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm khi dùng khung. {a}Hiểu nhầm thứ nhất: phải làm đủ bảy bước mỗi ngày, cho mọi mã. {b}Làm đủ khi mở vị thế, và khi chuông reo. Ngày thường, xem bước bốn là đủ. {c}Hiểu nhầm thứ hai: khung càng nhiều bước, kết quả càng đúng. {d}Khung giúp ta sai ít hơn, và biết mình sai ở bước nào. {e}Hiểu nhầm thứ ba: điền xong thì cất đi. {f}Giá trị nằm ở lúc mở lại, và so với điều đã xảy ra.
+> nham
+a | b | Đủ bảy bước mỗi ngày, cho mọi mã | Khi mở vị thế và khi chuông reo, ngày thường xem bước bốn
+c | d | Càng nhiều bước, kết quả càng đúng | Sai ít hơn, và biết sai ở bước nào
+e | f | Điền xong thì cất đi | Giá trị nằm ở lúc mở lại để so
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, mỗi bước đều có một chỗ để kiểm tra. {a}Biểu đồ và lớp Khối lượng, cho bước một. {b}Tab 3 Quy luật, cho bước hai, ba, và bốn. {c}Tab Kịch bản, với ba hướng tăng, đi ngang, giảm, cho bước năm và sáu. {d}Trang Đầu tư giả lập, cho bước bảy. {:nghiem_tuc}{e}Hãy điền khung của bạn trước, rồi mới mở app. {:than_thien}Như vậy, app là người chấm bài, không phải người làm hộ.
+> buoc co=31 cach=13
+a | mat | Biểu đồ, lớp Khối lượng | Bước 1
+b | can | Tab 3 Quy luật | Bước 2, 3, 4
+c | viet | Tab Kịch bản | Bước 5, 6
+d | tien | Trang Đầu tư giả lập | Bước 7
+||
+> cau e | Điền khung của bạn trước, rồi mới mở app | App là người chấm bài, không phải người làm hộ | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều gắn vào đầu tờ giấy của bạn. {a}Thứ nhất, bảy bước, có thứ tự: quan sát trước, quyết định sau cùng. {b}Thứ hai, luôn có ít nhất hai, ba giả thuyết, mỗi cái một con số, và một điều kiện vô hiệu. {c}Thứ ba, khung là một vòng tròn, có bằng chứng mới thì quay lại sửa.
+> cot
+a | lap | Bảy bước, có thứ tự | Quan sát trước, quyết định sau cùng
+b | viet | Nhiều giả thuyết | Mỗi cái một con số, một điều kiện vô hiệu
+c | gio | Một vòng tròn | Có bằng chứng mới thì quay lại sửa
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành hôm nay là bài lớn nhất chương. {a}Chọn một mã, điền đủ bảy bước lên một trang giấy. {b}Mỗi bước không quá hai dòng. {c}Ghi điều kiện vô hiệu cho từng giả thuyết. {d}Hẹn năm phiên sau, mở lại và sửa con số. {e}Làm xong, bạn so với tab Kịch bản trên app. Còn một bài nữa là hết chương ba. {f}Bạn sẽ mang theo điều gì? {:vui}Hẹn gặp bạn ở bài 3.22.
+> viec Khung bảy bước đầu tiên
+a | Chọn một mã | Điền đủ bảy bước, một trang giấy
+b | Viết ngắn | Mỗi bước không quá hai dòng
+c | Điều kiện vô hiệu | Cho từng giả thuyết
+d | Hẹn năm phiên | Mở lại, sửa con số
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, tab Kịch bản
+> ghi f | Bài sau · 3.22 | sach
+f | ? | Hết chương ba, bạn mang theo điều gì?
+> luuy f

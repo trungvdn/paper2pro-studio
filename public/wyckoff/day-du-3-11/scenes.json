@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-11",
+ "title": "Vì sao tích lũy càng lâu thì tăng càng mạnh?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Câu nói nổi tiếng nhất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Không phải thời gian tạo ra sóng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Quỹ A và quỹ B",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Phía trước ít vật cản hơn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Nền ngắn, nhịp ngắn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Nền dài, có hấp thụ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Bốn thứ phá vỡ nền",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Một nền rất đẹp",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Nền đẹp cũng có thể vỡ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Năm câu hỏi cho một cái nền",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

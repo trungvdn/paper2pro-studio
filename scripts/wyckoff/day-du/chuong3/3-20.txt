@@ -1,0 +1,186 @@
+@bai 3.20 | Composite Man dùng cả ba định luật
+@canh 0 | Người đầu bếp nếm canh
+Một đầu bếp giỏi nấu một nồi canh lớn. {a}Trước khi nấu, ông xem trong bếp có những gì. {b}Ông ước lượng, nồi này đủ cho bao nhiêu khách. {c}Rồi trong lúc nấu, cứ mươi phút, ông lại nếm một thìa. {:hoai_nghi}Đã nấu hai mươi năm rồi, sao vẫn phải nếm? {:nghiem_tuc}{d}Vì mỗi nồi canh một khác. {e}Ông không đoán vị. Ông kiểm tra vị, rồi thêm một chút muối.
+> buoc co=31 cach=14
+a | xay | Xem trong bếp có gì | Trước khi nấu
+b | nhom | Ước lượng | Nồi này đủ cho bao nhiêu khách
+c | lap | Cứ mươi phút nếm một thìa | Trong lúc nấu
+||
+> cau d | Hai mươi năm kinh nghiệm | Vẫn phải nếm, vì mỗi nồi canh một khác | den
+> cau e | Ông không đoán vị | Ông kiểm tra vị, rồi thêm một chút muối | vang
+
+@canh 0 | Bài này học gì
+Bài trước, ta đứng ngoài nhìn ba định luật. Bài này, ta ngồi vào ghế của Composite Man. {a}Bạn sẽ thấy ba bước ông ấy làm, theo đúng thứ tự. {b}Bạn sẽ đi theo một chiến dịch từ đầu tới cuối, và ghi lại từng lần nếm canh. {c}Và bạn sẽ hiểu vì sao người mạnh nhất, lại là người ít dự đoán nhất. {:than_thien}Đây là {d}bài thứ hai của phần năm.
+> cot cao=310
+a | lap | Ba bước, có thứ tự | Của Composite Man
+b | bando | Theo một chiến dịch | Từ đầu tới cuối | den
+c | laban | Ít dự đoán nhất | Lại là người mạnh nhất
+> dai d
+
+@canh 1 | Đổi câu hỏi trước đã
+Giá trị lớn nhất của mô hình Composite Man, là làm ta đổi câu hỏi. {a}Phần lớn chúng ta mở biểu đồ lên và hỏi: tôi nên mua, hay nên bán? {:nghiem_tuc}Composite Man không bắt đầu như vậy. {b}Ông hỏi: thị trường đang ở trạng thái nào? {c}Chiến dịch của tôi còn thiếu gì? {d}Và điều tôi đang tin, có còn đúng không? {:than_thien}Bạn thấy không, {e}mua hay bán là câu cuối cùng, không phải câu đầu tiên.
+> hang
+> ghi a | Phần lớn chúng ta | nguoi | do
+a | ? | Tôi nên mua, hay nên bán?
+> ghi b | Composite Man | cap
+b | 1 | Thị trường đang ở trạng thái nào?
+c | 2 | Chiến dịch của tôi còn thiếu gì?
+d | 3 | Điều tôi đang tin có còn đúng không?
+> /hang
+> cau e co=36 | Mua hay bán | Là câu cuối cùng, không phải câu đầu tiên | vang
+
+@canh 1 | Bước một, xem trong bếp có gì
+Bước một, ông quan sát cung và cầu. {a}Ai đang bán? {b}Ai đang mua? {c}Lượng cung còn nhiều, hay đã cạn? {:nghiem_tuc}Đây là bước xác định trạng thái hiện tại, {d}giống như người đầu bếp mở tủ, xem còn những gì. {:hoai_nghi}Vì sao phải làm bước này đầu tiên? {e}Vì nếu người bán còn rất đông, thì mọi tính toán phía sau đều chưa có ý nghĩa.
+> cau d | Bước một: cung và cầu | Trạng thái hiện tại, như mở tủ xem còn những gì
+> cot cao=250 so=khong
+a | nguoi | Ai đang bán? | | do
+b | nhom | Ai đang mua?
+c | kho | Cung còn nhiều, hay đã cạn? | | den
+> cau e co=34 | Vì sao làm đầu tiên | Người bán còn rất đông, thì mọi tính toán phía sau đều chưa có ý nghĩa | vang
+
+@canh 1 | Bước hai, đủ cho bao nhiêu khách
+Bước hai, ông đánh giá nguyên nhân. {a}Chiến dịch tích lũy đã kéo dài bao lâu? {b}Lượng hàng đã đủ lớn chưa? {c}Nếu giá bắt đầu tăng, động lực có đủ mạnh không? {:nghiem_tuc}Đây là bước đánh giá tiềm năng. {:hoai_nghi}Bạn không phải Composite Man, bạn không biết lượng hàng của ông ấy. {:than_thien}Đúng vậy. Nhưng {d}bạn ước lượng được, qua thời gian, qua số lần hấp thụ, và {e}qua việc khối lượng cứ nhỏ dần.
+> cau a | Bước hai: nguyên nhân | Chiến dịch tích lũy đã kéo dài bao lâu?
+> hang
+> ghi b | Ông ấy hỏi | cap | den
+b | • | Lượng hàng đã đủ lớn chưa?
+c | • | Nếu giá tăng, động lực có đủ mạnh?
+> ghi d | Bạn ước lượng qua | soi
+d | • | Thời gian của vùng đi ngang
+d | • | Số lần hấp thụ
+e | • | Khối lượng cứ nhỏ dần
+> /hang
+> luuy e
+
+@canh 1 | Bước ba, nếm canh
+Bước ba, ông kiểm tra nỗ lực và kết quả. {a}Giá có phản ứng đúng với khối lượng không? {b}Có dấu hiệu hấp thụ không? {c}Có dấu hiệu phân phối không? {:nghiem_tuc}Đây là bước kiểm tra xem, {d}điều mình đang tin có còn phù hợp không. {:than_thien}Khác với hai bước đầu, bước này không làm một lần. {e}Nó lặp lại, mỗi khi có một phiên đáng chú ý, như người đầu bếp cứ mươi phút lại nếm một thìa.
+> cau d | Bước ba: nỗ lực và kết quả | Điều mình đang tin có còn phù hợp không?
+> cot cao=250 so=khong
+a | can | Giá có phản ứng đúng với khối lượng?
+b | nuoc | Có dấu hiệu hấp thụ?
+c | kho | Có dấu hiệu phân phối? | | do
+> cau e co=34 | Không làm một lần | Lặp lại mỗi khi có một phiên đáng chú ý, như cứ mươi phút nếm một thìa | vang
+
+@canh 1 | Một chiến dịch, ba lần nếm
+Đi theo một chiến dịch mô phỏng nhé. Vùng 33 đến 36 nghìn, gần bốn tháng. {a}Lần nếm thứ nhất: giá xuống tới 33, khối lượng gấp hai, nhưng đóng cửa ở 34,4. Có người nhận hàng. {b}Lần thứ hai, sáu tuần sau: giá xuống 34, khối lượng chỉ còn một nửa. Người bán đã ít đi. {c}Lần thứ ba: giá ở gần mép trên, người mua chỉ còn chờ rời vùng. {:nghiem_tuc}Mỗi lần nếm, {d}mức tin cậy nhích lên một chút.
+> nen caBa hien=vung+3
+a | vung | 33 | 36
+a | chay | t1 | 1
+a | sang | t1
+a | nhan | t1-7 | 32.4 | xuống 33, đóng 34,4 | xanh
+b | chay | t2 | 1.2
+b | sang | t2
+b | nhan | t2-3 | vol | một nửa | den
+c | chay | nay | 0.6
+||
+> ghi a | Ba lần nếm canh | lap
+a | 1 | Bán mạnh, có người nhận hàng: 45%
+b | 2 | Bán lại, khối lượng còn một nửa: 60%
+c | 3 | Gần mép trên, chờ rời vùng: 65%
+> cau d | Mức tin cậy vào tích lũy | Mỗi lần nếm, nhích lên một chút | vang
+
+@canh 1 | Người mạnh nhất không dự đoán
+Bây giờ là điều quan trọng nhất. {a}Composite Man không cố đoán tương lai. {:hoai_nghi}Tiền nhiều, thông tin tốt, mà cũng không đoán? {:nghiem_tuc}Đúng. {b}Ông liên tục cập nhật hiểu biết của mình, khi có bằng chứng mới. {c}Thấy người bán còn đông, ông chờ. {d}Thấy hàng chưa đủ, ông gom tiếp. {e}Thấy chuông reo, ông xem lại. {:than_thien}Bạn có thể ít tiền hơn ông ấy, nhưng {f}thói quen này thì học được, và không tốn đồng nào.
+> cau a | Điều quan trọng nhất | Composite Man không cố đoán tương lai
+> cot cao=270 so=khong
+c | cho | Người bán còn đông | Ông chờ | den
+d | kho | Hàng chưa đủ | Ông gom tiếp
+e | canh | Chuông reo | Ông xem lại | do
+> hang
+> cau b | Việc ông làm | Cập nhật hiểu biết khi có bằng chứng mới | den
+> cau f | Bạn học được | Thói quen này không tốn đồng nào | vang
+> /hang
+
+@canh 2 | Ngồi vào ghế của ông
+Mời bạn ngồi vào ghế của Composite Man. {a}Ông đã gom được sáu mươi phần trăm lượng hàng dự định. {b}Hôm nay, một tin tốt bất ngờ làm giá tăng năm phần trăm, sát mép trên của vùng. {:hoai_nghi}Đám đông bắt đầu mua theo. {c}Nếu là ông, bạn sẽ làm gì? {d}Đẩy giá lên luôn cho xong, hay làm điều gì khác? Hãy dùng đủ ba bước để trả lời.
+> hang
+> ghi a | Chiến dịch của bạn | kho | den
+a | • | Đã gom 60% lượng hàng dự định
+> ghi b | Hôm nay | tin | do
+b | • | Tin tốt bất ngờ, giá +5%
+b | • | Sát mép trên của vùng
+> /hang
+> cau d | Hai lựa chọn | Đẩy giá lên luôn, hay làm điều gì khác? | den
+> nghi c | Nếu là ông, bạn sẽ làm gì?
+
+@canh 2 | Chưa tới lúc
+Dùng ba bước. {a}Bước một: người bán vẫn còn, vì giá lên là có nhiều người chốt lời. {b}Bước hai: mới có 60 phần trăm, nguyên nhân chưa đủ. {c}Bước ba: đám đông mua nhiều, giá tăng, tương xứng, chưa có gì lạ. {:nghiem_tuc}Vậy ông có lý do để chưa đẩy giá. {d}Có thể ông dừng mua, để giá tự nguội lại, rồi gom tiếp ở dưới. {:than_thien}Và đó là một lời giải thích, vì sao {e}nhiều lần giá chạm mép trên, rồi lại quay xuống.
+> buoc co=31 cach=13
+a | can | Cung và cầu | Người bán vẫn còn: giá lên, nhiều người chốt lời
+b | mam | Nguyên nhân | Mới 60%, chưa đủ | do
+c | canh | Nỗ lực, Kết quả | Tương xứng, chưa có gì lạ
+||
+> cau d | Ông có thể | Dừng mua, để giá tự nguội, rồi gom tiếp ở dưới | den
+> cau e | Một lời giải thích cho việc | Nhiều lần giá chạm mép trên, rồi lại quay xuống | vang
+
+@canh 2 | Phiên rời vùng
+Trở lại chiến dịch của ta. {a}Một thời gian sau, giá vượt 36, đóng cửa 37, khối lượng gấp hơn hai lần. {b}Bước một: bên mua chủ động. {c}Bước hai: nền gần bốn tháng, có hai lần hấp thụ. {d}Bước ba: nỗ lực lớn, kết quả tương xứng. {:nghiem_tuc}Mức tin cậy lên 70 phần trăm. {e}Những phiên sau, giá lên trên 40. {:than_thien}Bạn để ý, ông ấy vẫn nếm canh, cả sau khi rời vùng.
+> nen caBa hien=nay tu=30
+- | vung | 33 | 36
+a | chay | vuot | 0.6
+a | sang | vuot
+a | nhan | vuot-9 | vol | hơn 2 lần | den
+a | nhan | vuot-8 | 37.6 | đóng cửa 37 | xanh
+e | chay | cuoi | 1.6
+||
+> ghi b | Ba bước, làm lại một lượt | lap
+b | 1 | Bên mua chủ động
+c | 2 | Nền gần bốn tháng, hai lần hấp thụ
+d | 3 | Nỗ lực lớn, kết quả tương xứng
+> cau e | Sau khi rời vùng | Giá lên trên 40, và ông vẫn tiếp tục nếm canh | vang
+
+@canh 3 | Câu hỏi nhanh
+Mời bạn làm câu hỏi nhanh về người đầu bếp. Vì sao bước ba, nỗ lực và kết quả, phải làm nhiều lần? {a}A, vì hai bước đầu hay bị tính sai. {b}B, vì thị trường tiếp tục thay đổi, điều hôm qua đúng, hôm nay có thể không còn đúng. {c}C, vì làm nhiều lần thì sẽ đoán trúng hơn. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vì sao bước ba phải làm nhiều lần? | B
+a | A | Vì hai bước đầu hay bị tính sai
+b | B | Vì thị trường tiếp tục thay đổi, điều hôm qua đúng, nay có thể không
+c | C | Vì làm nhiều lần thì sẽ đoán trúng hơn
+
+@canh 3 | Đáp án câu hỏi nhanh
+Lý do chính {r}là B. {b}Nồi canh vẫn đang sôi, nên vị vẫn đang đổi. {a}Đáp án A không hẳn sai, nhưng dù hai bước đầu đúng hết, ta vẫn phải nếm. {c}Đáp án C thì hiểu nhầm mục đích. Ta kiểm tra để cập nhật, không phải để đoán. {:than_thien}Bước ba là một vòng lặp, không phải một dấu tích.
+> dap Vì sao bước ba phải làm nhiều lần? | B | r
+a | A | Vì hai bước đầu hay bị tính sai | Dù đúng hết, ta vẫn phải nếm
+b | B | Vì thị trường tiếp tục thay đổi, điều hôm qua đúng, nay có thể không | Nồi canh vẫn đang sôi
+c | C | Vì làm nhiều lần thì sẽ đoán trúng hơn | Kiểm tra để cập nhật, không phải để đoán
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm khi ngồi vào chiếc ghế ấy. {a}Hiểu nhầm thứ nhất: Composite Man điều khiển được giá theo ý mình. {b}Ông vẫn phải chờ người bán, và chờ người mua. {c}Hiểu nhầm thứ hai: mình phải đoán xem ông ấy đang nghĩ gì. {d}Ta chỉ đọc dấu vết. Composite Man là một mô hình để suy luận, không phải một người có thật. {e}Hiểu nhầm thứ ba: đủ ba bước là được mua. {f}Đủ ba bước, là đủ để viết ra một giả thuyết.
+> nham
+a | b | Ông điều khiển được giá theo ý mình | Vẫn phải chờ người bán, chờ người mua
+c | d | Phải đoán xem ông đang nghĩ gì | Chỉ đọc dấu vết, đây là một mô hình
+e | f | Đủ ba bước là được mua | Đủ ba bước là đủ để viết một giả thuyết
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn làm đủ ba bước chỉ với hai tab. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đang đi ngang, {c}chọn tab 3 Quy luật. {d}Đọc lần lượt ba dòng, đúng thứ tự ba bước. {e}Rồi bật lớp Sự kiện, xem những lần nếm canh trước đó, nằm ở đâu trên biểu đồ. {:nghiem_tuc}Cuối tuần mở lại, {f}xem có dòng nào đã đổi ý không.
+> app
+a | Phương pháp Wyckoff
+b | Mã đang đi ngang
+c | Tab 3 Quy luật
+> hang
+> ghi d | Ba dòng, ba bước | sach
+d | • | Đọc đúng thứ tự từ trên xuống
+> ghi e | Lớp Sự kiện | bando | den
+e | • | Những lần nếm canh trước đó ở đâu?
+> /hang
+> cau f | Cuối tuần mở lại | Có dòng nào đã đổi ý không? | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ chiếc ghế của Composite Man. {a}Thứ nhất, làm theo thứ tự: trạng thái, tiềm năng, rồi kiểm tra. {b}Thứ hai, bước kiểm tra lặp lại suốt chiến dịch, cả sau khi giá đã rời vùng. {c}Thứ ba, người mạnh nhất không đoán. Họ cập nhật khi có bằng chứng mới.
+> cot
+a | lap | Đúng thứ tự | Trạng thái, tiềm năng, kiểm tra
+b | gio | Kiểm tra lặp lại | Cả sau khi giá đã rời vùng
+c | laban | Không đoán, mà cập nhật | Khi có bằng chứng mới
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn lập nhật ký nếm canh. {a}Chọn một mã đang đi ngang. {b}Tìm ba phiên đáng chú ý nhất trong vùng. {c}Với mỗi phiên, viết: cung, cầu ra sao, có gì lạ. {d}Ghi mức tin cậy sau từng phiên, và xem nó thay đổi thế nào. {e}Lớp Sự kiện trên app sẽ gợi ý cho bạn. Bài sau, ta gom tất cả thành {f}một khung phân tích bảy bước, bạn chuẩn bị chưa? {:vui}Hẹn gặp bạn ở bài 3.21.
+> viec Nhật ký nếm canh
+a | Chọn một mã | Đang đi ngang
+b | Tìm ba phiên | Đáng chú ý nhất trong vùng
+c | Mỗi phiên | Cung cầu ra sao, có gì lạ
+d | Mức tin cậy | Ghi sau từng phiên
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, lớp Sự kiện
+> ghi f | Bài sau · 3.21 | sach
+f | ? | Khung phân tích bảy bước gồm những gì?
+> luuy f

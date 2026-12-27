@@ -1,0 +1,189 @@
+@bai 5.30 | Hypothesis
+
+@canh 0 | Nhà hàng xóm tắt đèn
+Nhà hàng xóm tắt đèn, ba đêm liền. {:hoai_nghi}Chuyện gì vậy? {:than_thien}{a}Chắc là họ đi du lịch. {b}Cũng có thể, họ bị hỏng điện. {c}Hoặc dạo này, họ đi ngủ sớm. {:nghiem_tuc}Bạn không biết câu nào đúng. Nhưng bạn biết, {d}nhìn thêm điều gì, thì sẽ rõ hơn. {:than_thien}Ví dụ, trước cổng, {e}báo đã chất thành đống.
+> hang
+> ghi a | Đi du lịch? | xe
+a | • | Có lẽ hợp nhất
+> ghi b | Hỏng điện? | sua | den
+b | • | Cũng có thể
+> ghi c | Ngủ sớm? | gio | den
+c | • | Ít khả năng hơn
+> /hang
+> cau d | Chưa biết câu nào đúng | Nhưng biết nhìn thêm điều gì | den
+> cau e co=38 | Trước cổng | Báo đã chất thành đống | vang
+
+@canh 0 | Bài này học gì
+Đây là bước ba: giả thuyết. {a}Bạn sẽ thấy, giả thuyết là lời giải thích tốt nhất, của lúc này. {b}Bạn sẽ học cách giữ ba câu chuyện cùng một lúc. {c}Và bạn viết được, điều gì sẽ khiến mình đổi ý. {:nghiem_tuc}Một giả thuyết tốt, không phải là giả thuyết đúng. {:than_thien}{d}Mà là giả thuyết, có thể bị chứng minh là sai.
+> cot cao=310
+a | hoi | Lời giải thích tốt nhất | Của lúc này
+b | lop | Ba câu chuyện | Cùng một lúc | den
+c | but | Điều khiến mình đổi ý | Viết ra trước
+> dai d
+
+@canh 1 | Hai chữ có khả năng
+Nghe hai câu này nhé. {a}Câu một: đây chắc chắn là tích lũy. {b}Câu hai: có khả năng, đây là tích lũy. {:hoai_nghi}Khác nhau mấy chữ thôi mà? {:nghiem_tuc}{c}Khác rất nhiều. Câu một đóng cửa lại, từ nay bạn chỉ đi bảo vệ nó. {d}Câu hai để cửa mở, từ nay bạn đi kiểm tra nó. {:than_thien}{e}Thị trường không đưa cho ta sự thật, chỉ đưa vài manh mối, để ta dựng một câu chuyện.
+> hang
+> ghi a | Chắc chắn là tích lũy | khoa | do
+c | • | Đóng cửa lại
+c | • | Từ nay chỉ đi bảo vệ nó
+> ghi b | Có khả năng là tích lũy | tim
+d | • | Để cửa mở
+d | • | Từ nay đi kiểm tra nó
+> /hang
+> cau e co=36 | Thị trường chỉ đưa vài manh mối | Ta dựng một câu chuyện từ đó | vang
+
+@canh 1 | Đúng sai, và nhiều ít
+Phần đông chúng ta, nghĩ bằng hai ô: đúng, hoặc sai. {a}Nói tích lũy, mà giá giảm, là sai, là quê. {:nghiem_tuc}{b}Người mua lớn nghĩ bằng một thanh trượt: khả năng nhiều hơn, hay ít đi. {c}Giá giảm một phiên, thanh trượt nhích xuống một chút. {d}Thử lại thành công, nhích lên một chút. {:than_thien}Không có gì phải quê cả. {e}Chỉ là, hôm nay biết nhiều hơn hôm qua.
+> hang
+> ghi a | Hai ô | khoa | do
+a | • | Đúng, hoặc sai
+a | ✕ | Giá giảm là sai, là quê
+> ghi b | Một thanh trượt | can
+c | • | Giá giảm một phiên: nhích xuống
+d | • | Thử lại thành công: nhích lên
+> /hang
+> cau e co=36 | Không có gì phải quê | Hôm nay biết nhiều hơn hôm qua | vang
+
+@canh 1 | Một biểu đồ, ba câu chuyện
+Xem cổ phiếu này. {a}Giá tăng từ 40 lên 56, {b}rồi đi ngang giữa 50 và 58, hai tháng liền. {c}Khối lượng đều đều, không lớn dần, cũng không nhỏ dần. {:hoai_nghi}Đây là gì? {:nghiem_tuc}{d}Câu chuyện A: nghỉ giữa đường, tích lũy lại. {e}Câu chuyện B: đang có người bán ra, phân phối. {f}Câu chuyện C: chưa có gì cả, giá chỉ đi ngang thôi. {:than_thien}Cả ba, lúc này đều đứng được.
+> nen moHo hien=2 den=cuoi+4
+a | chay | vung | 0.7
+b | chay | het | 1.6
+b | vung | 50 | 58
+c | nhan | vung+24 | vol | đều đều | den | 0 | -14
+||
+> ghi d | Ba câu chuyện | sach
+d | A | Nghỉ giữa đường: tích lũy lại
+e | B | Có người bán ra: phân phối
+f | C | Chưa có gì cả: đi ngang thôi
+> cau f | Lúc này | Cả ba đều đứng được | vang
+
+@canh 1 | Chia một trăm điểm
+Người mua lớn không chọn một, bỏ hai. {a}Họ chia 100 điểm cho cả ba. Ví dụ, A được 45, {b}B được 35, {c}C được 20. {:hoai_nghi}Chia vậy để làm gì? {:nghiem_tuc}{d}Để tự nhắc mình, câu chuyện mình thích nhất, vẫn có hơn một nửa khả năng là sai. {:than_thien}Và để khi có manh mối mới, {e}bạn chỉ cần dời điểm, chứ không phải đập đi xây lại.
+> thanh nhan=330 cao=52 Chia 100 điểm, ví dụ | 60 | a | Điểm
+a | A: tích lũy lại | 45 | 45
+b | B: phân phối | 35 | 35 | do
+c | C: chỉ đi ngang | 20 | 20
+> hang
+> cau d | Câu chuyện mình thích nhất | Vẫn có hơn một nửa khả năng sai | den
+> cau e | Có manh mối mới | Chỉ cần dời điểm | vang
+> /hang
+
+@canh 1 | Manh mối mới, dời điểm
+Rồi manh mối tới. {a}Một phiên giảm về 51,2, khối lượng gấp 2,4 lần. {b}Năm phiên sau, giá hồi lên 53, mà khối lượng rất nhỏ. {c}Rồi lại lùi về 51. {:nghiem_tuc}Bán ra thì đông, mua lên thì vắng. {d}Điểm của B tăng từ 35 lên 60. {e}A còn 25, C còn 15. {:than_thien}Không ai bị quê, không ai phải xin lỗi. {f}Điểm chỉ chạy theo bằng chứng.
+> nen moHo tu=het-24 hien=het den=cuoi+3
+a | chay | tin | 0.4
+a | nhan | tin | vol | gấp 2,4 | do | -30 | -4
+b | chay | hoi | 0.6
+b | nhan | hoi | 55.6 | hồi yếu | den | -10
+c | chay | cuoi | 0.5
+||
+> ghi d | Dời điểm | can
+d | ↑ | B, phân phối: 35 lên 60
+e | ↓ | A, tích lũy lại: 45 còn 25
+e | ↓ | C, đi ngang: 20 còn 15
+> cau f | Không ai bị quê | Điểm chỉ chạy theo bằng chứng | vang
+
+@canh 1 | Một giả thuyết tốt phải có cửa thua
+{:hoai_nghi}Thế nào là một giả thuyết tốt? {:nghiem_tuc}{a}Là giả thuyết có thể bị bác bỏ. {b}Câu này thì không tốt: cổ phiếu sẽ tăng, sớm hay muộn. {:than_thien}Vì chờ mười năm, vẫn chưa thể nói là sai. {:nghiem_tuc}{c}Câu này thì tốt: đây là tích lũy, và nếu đóng cửa dưới 19 trong ba phiên, thì tôi sai. {d}Có cửa thua rõ ràng, {:than_thien}thì mới có ngày biết mình sai, và dừng lại kịp.
+> hang
+> ghi b | Không thể sai được | mat | do
+b | ✕ | Cổ phiếu sẽ tăng, sớm hay muộn
+b | • | Chờ mười năm, vẫn chưa nói là sai
+> ghi c | Có cửa thua | dung
+c | ✓ | Đây là tích lũy
+c | ✓ | Đóng cửa dưới 19 trong ba phiên, là tôi sai
+> /hang
+> cau a | Giả thuyết tốt | Là giả thuyết có thể bị bác bỏ | den
+> cau d co=36 | Có cửa thua rõ ràng | Mới biết mình sai, và dừng lại kịp | vang
+
+@canh 2 | Chia điểm cho cổ phiếu này
+Tới lượt bạn. {a}Một cổ phiếu giảm 50 phần trăm, rồi đi ngang bốn tháng. {b}Khối lượng nhỏ dần. {c}Lần gần nhất về đáy, gần như không ai bán. {d}Nhưng doanh nghiệp vừa báo lỗ quý thứ hai. {:hoai_nghi}{e}Viết ba câu chuyện, chia 100 điểm. {f}Rồi viết một điều, khiến câu chuyện cao điểm nhất phải nhường chỗ. {:nghiem_tuc}Dừng video và viết nhé.
+> ghi a co=26 | Những gì đã biết | soi | den
+a | • | Giảm 50%, rồi đi ngang bốn tháng
+b | • | Khối lượng nhỏ dần
+c | • | Về đáy lần gần nhất, gần như không ai bán
+d | • | Doanh nghiệp vừa báo lỗ quý thứ hai
+||
+> ghi e | Viết ra giấy | but
+e | 1 | Ba câu chuyện, chia 100 điểm
+f | 2 | Một điều khiến bạn đổi ý
+> nghi f | 100 điểm, chia thế nào?
+
+@canh 2 | Một cách chia, không phải đáp án
+Đây là một cách chia, không phải đáp án duy nhất. {a}Tích lũy: 50 điểm, nhờ người bán ít dần. {b}Chỉ là nghỉ giữa đà giảm: 35 điểm, vì doanh nghiệp đang lỗ. {c}Không có gì đặc biệt: 15 điểm. {:nghiem_tuc}{d}Điều khiến đổi ý: lỗ thêm quý thứ ba, và giá thủng đáy với khối lượng lớn. {:than_thien}Bạn chia 60 hay 40 cũng được, {e}miễn là nói được vì sao.
+> bang cot=1.4fr,0.6fr,1.6fr dem=18 co=30 Câu chuyện | Điểm | Vì sao
+a | Tích lũy | +50 | Người bán ít dần
+b | Nghỉ giữa đà giảm | -35 | Doanh nghiệp đang lỗ
+c | Không có gì đặc biệt | 15 | Luôn chừa một chỗ
+> hang
+> cau d | Điều khiến đổi ý | Lỗ quý thứ ba, và thủng đáy khối lượng lớn | den
+> cau e | Chia 60 hay 40 cũng được | Miễn là nói được vì sao | vang
+> /hang
+
+@canh 2 | Ai cũng yêu câu chuyện của mình
+Có một điều rất người. {a}Câu chuyện mình nghĩ ra, thì mình thương. {b}Có tin xấu, mình bảo: tạm thời thôi. {c}Có tin tốt, mình bảo: thấy chưa. {:nghiem_tuc}{d}Thử đổi vai: giả sử câu chuyện này, là của một người bạn không ưa. {:hoai_nghi}Bạn sẽ hỏi họ câu gì? {:than_thien}{e}Hỏi chính mình, đúng câu đó.
+> hang
+> ghi a | Câu chuyện của mình | tim | do
+b | • | Tin xấu: tạm thời thôi
+c | • | Tin tốt: thấy chưa
+> ghi d | Của người bạn không ưa | nguoi | den
+d | ? | Bạn sẽ hỏi họ câu gì?
+> /hang
+> cau e co=36 | Đổi vai xong | Hỏi chính mình, đúng câu đó | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Giả thuyết nào sau đây là tốt nhất? {a}A, cổ phiếu tốt thì trước sau gì cũng lên. {b}B, có khả năng đây là tích lũy, và nếu thủng 30 với khối lượng lớn, thì tôi sai. {c}C, chắc chắn đây là đáy. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Giả thuyết nào sau đây là tốt nhất? | B
+a | A | Cổ phiếu tốt thì trước sau gì cũng lên
+b | B | Có khả năng là tích lũy. Thủng 30, khối lượng lớn, thì tôi sai
+c | C | Chắc chắn đây là đáy
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Có hai chữ khả năng, và có cửa thua viết sẵn. {a}Đáp án A thì không bao giờ sai được, nên cũng chẳng giúp gì. {c}Còn đáp án C, {:than_thien}mở miệng ra là đã khóa cửa, vứt luôn chìa khóa.
+> dap Giả thuyết nào sau đây là tốt nhất? | B | r
+a | A | Cổ phiếu tốt thì trước sau gì cũng lên | Không bao giờ sai được, nên vô ích
+b | B | Có khả năng là tích lũy. Thủng 30, khối lượng lớn, thì tôi sai | Có cửa thua viết sẵn
+c | C | Chắc chắn đây là đáy | Khóa cửa, vứt chìa khóa
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về giả thuyết. {a}Hiểu nhầm thứ nhất: đổi ý là thiếu lập trường. {b}Đổi ý vì có bằng chứng mới, là làm đúng việc. {c}Hiểu nhầm thứ hai: chỉ nên có một câu chuyện cho rõ ràng. {d}Có ba câu chuyện, bạn mới thấy mình đang bỏ sót gì. {e}Hiểu nhầm thứ ba: giả thuyết là đoán mò. {f}Đoán mò thì không cần bằng chứng, giả thuyết thì cần.
+> nham
+a | b | Đổi ý là thiếu lập trường | Có bằng chứng mới, thì phải đổi
+c | d | Chỉ nên có một câu chuyện | Có ba, mới thấy mình bỏ sót gì
+e | f | Giả thuyết là đoán mò | Giả thuyết phải có bằng chứng đỡ
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, có sẵn chỗ để bạn tập. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, {c}vào tab Kịch bản. {d}Hệ thống đưa ra vài kịch bản khác nhau, không chỉ một. {e}Với mỗi kịch bản, tìm điều kiện khiến nó không còn đúng nữa. {:nghiem_tuc}{f}Rồi tự chia 100 điểm, theo ý bạn. {:than_thien}Bạn chia khác máy, cũng không sao cả.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Tab Kịch bản
+> hang
+> ghi d | Đọc từng kịch bản | sach | den
+d | 1 | Có mấy câu chuyện?
+e | 2 | Điều kiện nào khiến nó hết đúng?
+> cau f | Tự chia 100 điểm | Khác máy, cũng không sao | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ ngôi nhà tắt đèn. {a}Thứ nhất, giả thuyết là lời giải thích tốt nhất của lúc này, chưa phải sự thật. {b}Thứ hai, giữ ba câu chuyện, và chia 100 điểm. {c}Thứ ba, luôn viết sẵn cửa thua, trước khi thương câu chuyện của mình.
+> cot
+a | hoi | Tốt nhất của lúc này | Chưa phải sự thật
+b | lop | Ba câu chuyện | Chia 100 điểm
+c | khoa | Viết sẵn cửa thua | Trước khi thương nó
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn chia điểm cho một cổ phiếu. {a}Chọn một mã đang đi ngang. {b}Viết ba câu chuyện, chia 100 điểm. {c}Mỗi câu chuyện, viết một cửa thua. {d}Một tuần sau, dời điểm, và ghi vì sao. {e}Tab Kịch bản có trên app. Bài sau, đội nhà đang dẫn hai bàn: {f}bạn tin bao nhiêu phần trăm là thắng? {:vui}Hẹn gặp bạn ở bài 5.31.
+> viec Chia điểm cho một cổ phiếu
+a | Chọn một mã | Đang đi ngang
+b | Ba câu chuyện | Chia 100 điểm
+c | Mỗi câu chuyện | Viết một cửa thua
+d | Một tuần sau | Dời điểm, ghi vì sao
+||
+> ghi e | Trên app Paper2Pro | nha | den
+e | → | Phương pháp Wyckoff, tab Kịch bản
+> ghi f | Bài sau · 5.31 | sach
+f | ? | Dẫn hai bàn, tin bao nhiêu phần trăm?
+> luuy f

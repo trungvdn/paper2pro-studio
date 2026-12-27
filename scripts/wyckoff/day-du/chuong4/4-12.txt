@@ -1,0 +1,197 @@
+@bai 4.12 | Tại sao hai bên luôn hành động ngược nhau?
+
+@canh 0 | Hai người ở cùng vạch xuất phát
+Sáu giờ sáng, hai người đứng cạnh nhau ở vạch xuất phát. {a}Một người chạy một trăm mét. {b}Một người chạy marathon, bốn mươi hai cây số. {:bat_ngo}Súng nổ, người thứ nhất lao vụt đi. {:hoai_nghi}Người thứ hai thong thả bước. {c}Người xem hỏi nhau: sao anh kia chạy chậm thế, anh ta không muốn thắng à? {:nghiem_tuc}{d}Cả hai đều muốn thắng. {e}Chỉ là họ đang chạy hai cuộc đua khác nhau, trên cùng một con đường.
+> hang
+> ghi a | Người thứ nhất | nhip | den
+a | • | Chạy 100 mét
+a | • | Lao vụt đi
+> ghi b | Người thứ hai | gio
+b | • | Chạy marathon, 42 cây số
+c | • | Thong thả bước
+> /hang
+> cau d co=36 | Thật ra | Cả hai đều muốn thắng
+> cau e co=36 | Chỉ là | Hai cuộc đua khác nhau, trên cùng một con đường | vang
+
+@canh 0 | Bài này học gì
+Đây là câu hỏi quan trọng nhất của chương bốn. {a}Composite Man và nhà đầu tư cá nhân đều muốn có lợi nhuận, vậy tại sao hay làm ngược nhau? {b}Bạn sẽ đi qua bốn khác biệt: thời gian, mục tiêu, thông tin, kỷ luật. {c}Và quan trọng hơn, bạn sẽ biết trong bốn thứ ấy, thứ nào mình đổi được ngay. {:than_thien}Đây là {d}bài cuối của phần ba.
+> cot cao=310
+a | hoi | Vì sao ngược nhau? | Cùng muốn có lợi nhuận mà
+b | so | Bốn khác biệt | Thời gian, mục tiêu, thông tin, kỷ luật | den
+c | sua | Thứ nào đổi được? | Bắt đầu từ hôm nay
+> dai d
+
+@canh 1 | Khác biệt về thời gian
+Khác biệt thứ nhất là thời gian. {a}Ta thường nghĩ theo ngày, theo tuần. {b}Họ nghĩ theo quý, theo năm. {:nghiem_tuc}Hệ quả rất cụ thể. {c}Giá đi ngang bốn tháng, với người nghĩ theo tuần là mười sáu tuần thất vọng. {d}Với người nghĩ theo năm, đó là một phần ba năm đầu tiên, vẫn đúng kế hoạch. {:than_thien}{e}Cùng một khoảng thời gian, người thấy dài, người thấy ngắn, nên một bên bán, một bên mua.
+> bang cot=300,1fr,1fr dem=22 co=30 Thời gian | Ta | Dòng vốn lớn
+a,b | Đơn vị suy nghĩ | Ngày, tuần | Quý, năm
+c,d | Giá đi ngang bốn tháng | -16 tuần thất vọng | +Một phần ba năm đầu, đúng kế hoạch
+e,e | Kết quả | Bán ra | Mua vào
+> cau e co=34 | Cùng một khoảng thời gian | Người thấy dài, người thấy ngắn | vang
+
+@canh 1 | Khác biệt về mục tiêu
+Khác biệt thứ hai là mục tiêu. {a}Ta muốn giá tăng ngay, có lãi nhanh. {b}Họ muốn giá vốn thấp, đủ hàng, và hiệu quả lâu dài. {:hoai_nghi}Bạn thử đặt hai mục tiêu đó vào một ngày giá giảm 2 phần trăm. {c}Ta thấy: mục tiêu đang xa hơn. {d}Họ thấy: mục tiêu đang gần hơn, vì giá vốn thấp đi. {:nghiem_tuc}{e}Không cần ai có ác ý, hai mục tiêu khác nhau, tự nhiên tạo ra hai hành động khác nhau.
+> hang
+> ghi a | Ta muốn | nguoi | den
+a | • | Giá tăng ngay
+a | • | Có lãi nhanh
+> ghi b | Họ muốn | bank
+b | • | Giá vốn thấp, đủ hàng
+b | • | Hiệu quả lâu dài
+> /hang
+> bang cot=1fr,1fr dem=20 co=30 Hôm nay giá giảm 2% | Cảm nhận
+c | Ta | -Mục tiêu đang xa hơn
+d | Người đang mua gom | +Mục tiêu đang gần hơn
+> cau e | Không cần ai có ác ý | Hai mục tiêu khác nhau, tự tạo ra hai hành động khác nhau | vang
+
+@canh 1 | Khác biệt về thông tin
+Khác biệt thứ ba là thông tin. {a}Họ dành hàng tháng để phân tích doanh nghiệp, đánh giá ngành, xem bối cảnh chung, dựng mô hình định giá. {b}Ta thường nhìn biểu đồ, đọc tin, và lướt mạng xã hội. {:nghiem_tuc}Nói rõ một điều: {c}đây không phải chuyện ai thông minh hơn. {d}Phần lớn thứ họ đọc, bạn cũng đọc được: báo cáo tài chính, nghị quyết, số liệu ngành. {:than_thien}Khác nhau ở chỗ, {e}họ đọc trước khi mua, còn ta hay đọc sau khi mua.
+> hang
+> ghi a | Họ dành hàng tháng để | sach
+a | • | Phân tích doanh nghiệp, đánh giá ngành
+a | • | Xem bối cảnh chung, dựng mô hình định giá
+> ghi b | Ta thường | noi | den
+b | • | Nhìn biểu đồ, đọc tin
+b | • | Lướt mạng xã hội
+> /hang
+> hang
+> cau c | Không phải chuyện | Ai thông minh hơn ai | den
+> cau d | Phần lớn thứ họ đọc | Bạn cũng đọc được
+> /hang
+> cau e co=34 | Khác nhau ở chỗ | Họ đọc trước khi mua, ta hay đọc sau khi mua | vang
+
+@canh 1 | Khác biệt về kỷ luật
+Khác biệt thứ tư là kỷ luật, và đây là khác biệt lớn nhất. {a}Họ đi theo một thứ tự: nghiên cứu, bằng chứng, giả thuyết, mức tin cậy, phân bổ, theo dõi. {b}Ta hay đi theo thứ tự khác: giá tăng, cảm xúc, mua, hy vọng, hoảng loạn, bán. {:bat_ngo}{c}Bạn nhìn chữ mua xem, nó đứng ở đâu? {:nghiem_tuc}{d}Ở quy trình của họ, tiền đi ra ở bước thứ năm. {e}Ở phía ta, tiền đi ra ở bước thứ ba, ngay sau cảm xúc.
+> hang
+> dong co=26 dem=9 Quy trình của họ | xanh
+a | Nghiên cứu
+a | Bằng chứng
+a | Giả thuyết
+a | Tin cậy
+a | Phân bổ
+a | Theo dõi
+> dong co=26 dem=9 Thứ tự ta hay đi | do
+b | Giá tăng
+b | Cảm xúc
+b | Mua
+b | Hy vọng
+b | Hoảng loạn
+b | Bán
+> /hang
+||
+> cau c | Tiền đi ra ở bước nào? | Nhìn chữ "phân bổ" và chữ "mua" | den
+> cau d | Bên trái | Bước thứ năm
+> cau e | Bên phải | Bước thứ ba, ngay sau cảm xúc | do
+
+@canh 1 | Ghép lại trên một chu kỳ
+Ghép bốn khác biệt lên biểu đồ. {a}Vùng thấp: ta hết kiên nhẫn, họ đang đúng kế hoạch. {b}Đang tăng: ta mua thử, họ giữ. {c}Vùng cao: ta tự tin nhất, họ tìm người mua. {d}Đang giảm: ta hy vọng rồi hoảng, họ cầm tiền mặt. {:nghiem_tuc}Bạn thấy không, {e}hai bên ngược nhau ở cả bốn đoạn, mà không cần một âm mưu nào.
+> nen chienDichTuan hien=2 cao=470
+a | chay | het1 | 1.4
+b | chay | dinh | 1.2
+c | chay | het3 | 1.2
+d | chay | cuoi | 1.2
+||
+> bang cot=160,1fr,1fr dem=13 co=24 Đoạn | Ta | Họ
+a | Vùng thấp | Hết kiên nhẫn | Đúng kế hoạch
+b | Đang tăng | Mua thử | Giữ
+c | Vùng cao | Tự tin nhất | Tìm người mua
+d | Đang giảm | Hy vọng, rồi hoảng | Cầm tiền mặt
+> cau e | Ngược nhau ở cả bốn đoạn | Mà không cần một âm mưu nào | vang
+
+@canh 1 | Thứ nào đổi được ngay hôm nay
+{:hoai_nghi}Trong bốn khác biệt, cái nào ta đổi được? {a}Số vốn thì không. {b}Nhưng thời gian: đổi được, bạn có thể xem danh mục mỗi tuần, thay vì mỗi giờ. {c}Mục tiêu: đổi được, viết nó ra giấy. {d}Thông tin: đổi được, đọc trước khi mua. {e}Kỷ luật: đổi được, và miễn phí. {:nghiem_tuc}Tài liệu gốc kết luận: {f}khác biệt lớn nhất không nằm ở kiến thức, mà nằm ở quy trình ra quyết định.
+> the cot=2 cao=140
+b | gio | Thời gian | Xem danh mục mỗi tuần, thay vì mỗi giờ
+c | dich | Mục tiêu | Viết ra giấy
+d | sach | Thông tin | Đọc trước khi mua
+e | viet | Kỷ luật | Đi đúng thứ tự, và miễn phí
+> hang
+> cau a | Không đổi được | Số vốn | den
+> cau f rong=2.2 | Khác biệt lớn nhất | Không nằm ở kiến thức, mà nằm ở quy trình ra quyết định | vang
+> /hang
+
+@canh 2 | Hai người, một cổ phiếu
+Ta tính cho hai người, trên cùng cổ phiếu mô phỏng. {a}An mua ở 26, bốn tháng sau chán quá, bán ở 25. {b}Rồi giá lên, tin tốt, An mua lại ở 44, và bán ở 36, vì sợ. {c}Bình mua cùng ngày, cũng ở 26, giữ theo kế hoạch, và bán dần, bình quân 45. {:hoai_nghi}{d}Mỗi cổ phiếu, An lãi hay lỗ bao nhiêu? Còn Bình? {:nghiem_tuc}Dừng lại và tính nhé.
+> bang cot=240,1fr,1fr dem=22 co=30 Người | Lần một | Lần hai
+a,b | An | Mua 26, bán 25 | Mua 44, bán 36
+c,c | Bình | Mua 26, bán dần bình quân 45 | ~Không có
+||
+> ghi d | Cần tính | tinh
+d | ? | An lãi hay lỗ, mỗi cổ phiếu?
+d | ? | Còn Bình?
+> nghi d | Nghìn đồng, chưa tính phí, thuế
+
+@canh 2 | Cùng cổ phiếu, hai kết quả
+An, {a}lần một lỗ 1 nghìn, {b}lần hai lỗ 8 nghìn, tổng cộng lỗ 9 nghìn mỗi cổ phiếu. {c}Bình lãi 19 nghìn. {:bat_ngo}Cùng một cổ phiếu, cùng ngày mua đầu tiên, cách nhau 28 nghìn. {:nghiem_tuc}An có chọn sai cổ phiếu không? {d}Không, An chọn đúng, và mua ở giá đẹp. {e}An chỉ thiếu một thứ: lý do để giữ, và lý do để bán, viết ra từ đầu.
+> thanh nhan=250 cao=52 Mỗi cổ phiếu, lãi hay lỗ? | 20 | a | Nghìn đồng, chưa tính phí, thuế
+a | An, lần một | 1 | lỗ 1 | do
+b | An, lần hai | 8 | lỗ 8 | do
+c | Bình | 19 | lãi 19
+> hang
+> cau d | An chọn sai cổ phiếu? | Không, An chọn đúng, và mua ở giá đẹp | den
+> cau e | An chỉ thiếu | Lý do để giữ, và lý do để bán, viết ra từ đầu | vang
+> /hang
+
+@canh 2 | Nói cho công bằng
+{:nghiem_tuc}Ví dụ của ta đẹp quá, nên cần nói thêm cho công bằng. {a}Nếu cổ phiếu ấy không tăng mà giảm về 15, thì Bình kiên nhẫn vẫn lỗ. {b}Kiên nhẫn không phải phép màu. {:hoai_nghi}Vậy kế hoạch của Bình cần thêm gì? {c}Một mức vô hiệu, ví dụ dưới 24. {d}Khi đó, trường hợp xấu chỉ mất khoảng 2 nghìn. {:than_thien}{e}Quy trình tốt gồm cả hai: lý do để ở lại, và lý do để đi ra.
+> hang
+> ghi a | Nếu giá giảm về 15 | giam | do
+a | ✕ | Bình kiên nhẫn vẫn lỗ
+b | ✕ | Kiên nhẫn không phải phép màu
+> ghi c | Kế hoạch cần thêm | khien
+c | ✓ | Mức vô hiệu, ví dụ dưới 24
+d | ✓ | Trường hợp xấu, mất khoảng 2 nghìn
+> /hang
+> cau e co=38 | Quy trình tốt gồm cả hai | Lý do để ở lại, và lý do để đi ra | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Khác biệt lớn nhất giữa Composite Man và phần đông nhà đầu tư cá nhân là gì? {a}A, trí thông minh. {b}B, tin nội bộ. {c}C, quy trình ra quyết định. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Khác biệt lớn nhất giữa hai bên là gì? | C
+a | A | Trí thông minh
+b | B | Tin nội bộ
+c | C | Quy trình ra quyết định
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Một bên để bằng chứng dẫn tới tiền, một bên để cảm xúc dẫn tới tiền. {a}Đáp án A sai, và cũng không công bằng với ai cả. {b}Đáp án B, giao dịch dựa trên tin nội bộ là vi phạm pháp luật, ta không xây phương pháp trên giả định đó. {:than_thien}Tin vui là, quy trình thì ai cũng xây được.
+> dap Khác biệt lớn nhất giữa hai bên là gì? | C | r
+a | A | Trí thông minh | Sai, và không công bằng với ai
+b | B | Tin nội bộ | Vi phạm pháp luật, không xây phương pháp trên đó
+c | C | Quy trình ra quyết định | Bằng chứng dẫn tới tiền, hay cảm xúc dẫn tới tiền
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm khi so hai bên. {a}Hiểu nhầm thứ nhất: muốn thắng thì phải luôn làm ngược số đông. {b}Số đông có lúc đúng rất lâu, làm ngược không phải là quy trình. {c}Hiểu nhầm thứ hai: phải giữ thật lâu mới là chuyên nghiệp. {d}Giữ lâu hay ngắn tùy kế hoạch, và phải có mức vô hiệu. {e}Hiểu nhầm thứ ba: vốn nhỏ thì không thể có quy trình. {f}Vốn nhỏ còn dễ hơn, vì ra vào nhanh.
+> nham
+a | b | Cứ làm ngược số đông là thắng | Số đông có lúc đúng rất lâu
+c | d | Giữ thật lâu mới chuyên nghiệp | Tùy kế hoạch, và phải có mức vô hiệu
+e | f | Vốn nhỏ thì không thể có quy trình | Vốn nhỏ còn dễ làm hơn, ra vào nhanh
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tập đi đúng thứ tự sáu bước. {a}Bước nghiên cứu và bằng chứng, xem trang Phương pháp Wyckoff và phần phân tích cơ bản. {b}Bước giả thuyết và mức tin cậy, xem tab Kịch bản. {c}Bước phân bổ, đặt lệnh ở trang Đầu tư giả lập, bằng tiền ảo. {d}Bước theo dõi, xem tab Danh mục mỗi tuần. {:nghiem_tuc}{e}Đi hết quy trình một lần, {:than_thien}bạn sẽ thấy nút mua nằm rất xa điểm bắt đầu.
+> buoc co=30 cach=12
+a | soi | Nghiên cứu, bằng chứng | Phương pháp Wyckoff, phân tích cơ bản
+b | can | Giả thuyết, mức tin cậy | Tab Kịch bản
+c | tien | Phân bổ | Đầu tư giả lập, tiền ảo
+d | gio | Theo dõi | Tab Danh mục, mỗi tuần
+||
+> cau e | Đi hết một lần | Nút mua nằm rất xa điểm bắt đầu | vang
+
+@canh 5 | Ba điều cần nhớ
+Khép lại phần ba bằng ba điều. {a}Thứ nhất, hai bên ngược nhau vì khác thời gian, mục tiêu, thông tin và kỷ luật, không cần âm mưu nào. {b}Thứ hai, khác biệt lớn nhất là quy trình: tiền đi ra sau bằng chứng, hay sau cảm xúc. {c}Thứ ba, trừ số vốn, thứ nào bạn cũng đổi được, bắt đầu từ hôm nay.
+> cot
+a | so | Bốn khác biệt | Thời gian, mục tiêu, thông tin, kỷ luật
+b | viet | Quy trình | Tiền đi ra sau bằng chứng, hay sau cảm xúc?
+c | sua | Đổi được | Tất cả, trừ số vốn
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đổi cuộc đua của mình. {a}Viết ra: bạn đang chạy một trăm mét, hay marathon? {b}Chọn lại nhịp xem danh mục, mỗi ngày hay mỗi tuần. {c}Lấy một mã muốn mua, đi đủ sáu bước trước khi đặt lệnh. {d}Viết hai dòng: lý do để ở lại, lý do để đi ra. {e}Làm trước trên trang Đầu tư giả lập. Phần bốn, ta gặp thực tế: {f}khi chu kỳ bị phá vỡ. {:vui}Hẹn gặp bạn ở bài 4.13.
+> viec Chọn cuộc đua của mình
+a | Cuộc đua nào? | 100 mét, hay marathon
+b | Nhịp xem danh mục | Mỗi ngày, hay mỗi tuần
+c | Đủ sáu bước | Trước khi đặt lệnh
+d | Hai dòng | Lý do ở lại, lý do đi ra
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập, tập với tiền ảo
+> ghi f | Bài sau · 4.13 | sach
+f | ? | Khi chu kỳ bị phá vỡ thì sao?
+> luuy f

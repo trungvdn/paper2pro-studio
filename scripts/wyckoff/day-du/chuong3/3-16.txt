@@ -1,0 +1,200 @@
+@bai 3.16 | Nỗ lực lớn nhưng kết quả nhỏ
+@canh 0 | Hai người đẩy một chiếc xe
+Một chiếc xe chết máy giữa đường. {a}Hai người khỏe mạnh xuống đẩy. {b}Họ gồng hết sức, mặt đỏ bừng, {c}mà chiếc xe chỉ nhích được vài phân. {:hoai_nghi}Bạn đứng nhìn từ xa, bạn sẽ nghĩ gì? {d}Hai người này yếu quá? {:nghiem_tuc}Hay là {e}có thứ gì đó đang chặn bánh xe? {:than_thien}Người nhìn kỹ sẽ cúi xuống xem gầm xe, trước khi chê người đẩy.
+> chuoi
+a | Hai người khỏe
+b | Gồng hết sức
+c | Xe nhích vài phân
+> hang
+> cau d | Nghĩ vội | Hai người này yếu quá | do
+> cau e | Nhìn kỹ | Có thứ gì đó đang chặn bánh xe
+> /hang
+> luuy e
+
+@canh 0 | Bài này học gì
+Đây là trường hợp mà Wyckoff đặc biệt quan tâm. {a}Bạn sẽ gặp nó trong xu hướng tăng: mua rất nhiều, mà giá không lên. {b}Bạn sẽ gặp nó trong xu hướng giảm: bán rất nhiều, mà giá không xuống. {c}Và bạn sẽ học một câu hỏi dùng cho cả hai: ai đang ở phía bên kia? {:than_thien}Bài này {d}nằm chính giữa phần bốn, và nối thẳng với bài hấp thụ 3.5.
+> cot cao=310
+a | nui | Trong xu hướng tăng | Mua rất nhiều, giá không lên | do
+b | nuoc | Trong xu hướng giảm | Bán rất nhiều, giá không xuống
+c | hoi | Một câu hỏi chung | Ai đang ở phía bên kia? | den
+> dai d
+
+@canh 1 | Trong xu hướng tăng
+Trường hợp thứ nhất: cổ phiếu mô phỏng này đang tăng đều. {a}Từ 30 lên 42 nghìn, các phiên tăng đều có kết quả. {b}Rồi trong vài ngày, xuất hiện ba phiên khối lượng gấp hai lần rưỡi. {c}Cả ba đều đóng cửa quanh 42,2. {:bat_ngo}Ba lần gồng hết sức, mà giá đứng yên một chỗ. {:nghiem_tuc}Trong phiên, giá có lúc lên 43, {d}nhưng lần nào cũng bị đẩy lùi về.
+> nen dinhNang hien=truoc
+b | chay | k3 | 1.8
+b | sang | k1
+b | sang | k2
+b | sang | k3
+b | nhan | k1-8 | vol | ba phiên, 2,5 lần | den
+d | nhan | k2-9 | 43.7 | lên 43, bị đẩy về | do
+||
+> ghi a | Trước đó | tang
+a | • | 30 lên 42, tăng đều
+> ghi b | Ba phiên nỗ lực lớn | vol | do
+b | • | Khối lượng gấp 2,5 lần
+c | • | Cả ba đóng cửa quanh 42,2
+d | • | Có lúc lên 43, đều bị đẩy về
+> luuy d
+
+@canh 1 | Câu hỏi đúng
+Trước cảnh đó, {a}câu hỏi thường gặp là: sao chưa tăng, chắc sắp rồi. {:nghiem_tuc}Câu hỏi đúng thì khác. {b}Ai đang hấp thụ toàn bộ lực mua này? {c}Lực mua là có thật, khối lượng cho thấy điều đó. {d}Mà giá không lên, tức là ở vùng 42 đến 43, có người bán ra vừa đủ để đáp ứng tất cả. {:lo_lang}Đây là dấu hiệu đầu tiên, {e}cho thấy nguồn cung có thể đang xuất hiện, và có thể là phân phối.
+> hang
+> cau a | Câu hỏi thường gặp | Sao chưa tăng, chắc sắp rồi? | do
+> cau b | Câu hỏi đúng | Ai đang hấp thụ toàn bộ lực mua này?
+> /hang
+> hang
+> ghi c | Nhìn thấy | mat | den
+c | • | Khối lượng lớn: lực mua có thật
+d | • | Giá không lên
+> ghi d | Suy ra | nao | do
+d | • | Ở vùng 42 đến 43, có người bán ra đủ cho tất cả
+> /hang
+> cau e | Dấu hiệu đầu tiên | Nguồn cung có thể đang xuất hiện, có thể là phân phối | vang
+
+@canh 1 | Chuyện xảy ra sau đó
+Trong ví dụ này, sau ba phiên đó, {a}giá mất dần sức, {b}và lùi về 37. {:nghiem_tuc}Nhưng tôi phải nói ngay một điều. {c}Đây là một ví dụ, không phải một quy luật có bảo đảm. {:hoai_nghi}Có lần nào nỗ lực lớn, kết quả nhỏ, mà giá vẫn lên tiếp không? {d}Có. Khi lượng bán ở vùng đó bị mua hết. {:than_thien}Lúc ấy, {e}giá vượt 43 và giữ được, chính là câu trả lời ngược lại.
+> nen dinhNang hien=k3 tu=14
+- | muc | 43 | vùng cản 43 | do | tren | 150
+a | chay | sau | 0.8
+b | chay | cuoi | 1.4
+b | nhan | cuoi-8 | 36.4 | lùi về 37 | do
+||
+> cau c | Nói cho rõ | Đây là một ví dụ, không phải một quy luật có bảo đảm | do
+> ghi d | Khi nào giá vẫn lên tiếp? | tang
+d | • | Khi lượng bán ở vùng đó bị mua hết
+e | • | Dấu hiệu: vượt 43, và giữ được
+
+@canh 1 | Trong xu hướng giảm
+Trường hợp thứ hai thì ngược lại. {a}Giá giảm đều, rồi một phiên rơi từ 22 xuống 20,6, khối lượng gấp ba. {:lo_lang}Trông rất đáng sợ. {b}Nhưng phiên sau, giá về 21,4. {c}Phiên sau nữa, về 22,1. {:bat_ngo}Hai ngày, lấy lại toàn bộ. {:nghiem_tuc}Bên bán đã bỏ ra một nỗ lực rất lớn, {d}mà sau hai ngày, kết quả gần bằng không. {e}Tức là lượng bán ấy đã bị hấp thụ gần hết.
+> nen banThao hien=truoc
+a | chay | phien | 0.7
+a | sang | phien
+a | nhan | phien-8 | 20.5 | rơi về 20,6 | do
+a | nhan | phien-7 | vol | gấp 3 lần | den
+b | chay | h1 | 0.4
+c | chay | h2 | 0.4
+c | nhan | h2+6 | 22.8 | hai ngày: 22,1 | xanh
+||
+> ghi a | Phiên bán tháo | giam | do
+a | • | 22 xuống 20,6, khối lượng gấp ba
+> ghi b | Hai phiên sau | tang
+b | • | Về 21,4
+c | • | Về 22,1: lấy lại toàn bộ
+> cau d | Nỗ lực bán rất lớn | Sau hai ngày, kết quả gần bằng không | den
+> cau e | Suy ra | Lượng bán ấy đã bị hấp thụ gần hết | vang
+
+@canh 1 | Tên gọi, và sự thận trọng
+Phiên như vậy có thể là {a}Selling Climax, tức là cao trào bán. {b}Cũng có thể chỉ là một lần hấp thụ, trong một quá trình dài hơn. {:nghiem_tuc}Bạn sẽ gặp lại hai cái tên này ở chương năm. {c}Điều quan trọng bây giờ không phải là tên. {d}Là cách bạn nhìn: bên bán đã dốc sức, mà không đạt được gì. {:than_thien}Khi một bên dốc sức mà không được gì, {e}cán cân có thể đang thay đổi.
+> hang
+> ghi a | Có thể là | canh
+a | • | Selling Climax, cao trào bán
+> ghi b | Cũng có thể là | nuoc | den
+b | • | Một lần hấp thụ trong quá trình dài hơn
+> /hang
+> hang
+> cau c | Chưa cần vội | Gọi đúng tên | den
+> cau d | Cần nhìn ra | Bên bán đã dốc sức, mà không đạt được gì
+> /hang
+> cau e | Khi một bên dốc sức mà không được gì | Cán cân có thể đang thay đổi | vang
+
+@canh 1 | Không kết luận từ một phiên
+Đây là điểm mà tài liệu gốc nhấn mạnh nhất. {a}Một phiên nỗ lực lớn, kết quả nhỏ, thì chưa đủ để kết luận. {:hoai_nghi}Vậy phải chờ bao nhiêu phiên? {:nghiem_tuc}Không có con số cố định, nhưng có một nguyên tắc: {b}lặp lại thì mức tin cậy tăng. {c}Một phiên, để ý. {d}Hai, ba phiên ở cùng một vùng giá, nghi ngờ nghiêm túc. {e}Thêm việc giá mất hỗ trợ gần nhất, thì hành động theo kế hoạch.
+> cau a | Tài liệu gốc nhấn mạnh | Một phiên thì chưa đủ để kết luận | do
+> binh cao=190
+c | 25 | Một phiên | Để ý, ghi lại | den
+d | 60 | Hai, ba phiên cùng vùng giá | Nghi ngờ nghiêm túc | den
+e | 90 | Thêm: mất hỗ trợ gần nhất | Hành động theo kế hoạch | do
+> cau b | Nguyên tắc | Lặp lại thì mức tin cậy tăng | vang
+
+@canh 2 | Bạn đang giữ cổ phiếu này
+Tình huống của bạn đây. {a}Bạn đang giữ một mã, lãi hai mươi phần trăm. {b}Trong mười phiên gần nhất, có ba phiên khối lượng rất lớn, mà giá không vượt nổi 50. {c}Hỗ trợ gần nhất ở 47. {:hoai_nghi}Diễn đàn thì viết: tích lũy ở vùng cao, chuẩn bị bay. {d}Bạn sẽ ghi gì vào nhật ký, và làm gì ngay hôm nay?
+> hang
+> ghi a | Vị thế của bạn | vi | den
+a | • | Đang lãi 20%
+> ghi b | Biểu đồ | nen | do
+b | • | Ba phiên khối lượng rất lớn
+b | • | Không vượt nổi 50
+c | • | Hỗ trợ gần nhất: 47
+> /hang
+> nghi d | Ghi gì vào nhật ký? Làm gì hôm nay?
+
+@canh 2 | Một câu trả lời cân bằng
+Nhật ký có thể ghi: {a}ba lần nỗ lực lớn, kết quả nhỏ, ở vùng 50. {b}Phân phối 50 phần trăm, tích lũy tiếp 35 phần trăm, khả năng khác 15 phần trăm. {c}Hôm nay, có thể giảm bớt một phần, và đặt mức dừng ở dưới 47 cho phần còn lại. {:hoai_nghi}Nếu giá vượt 50 và giữ được thì sao? {d}Thì phần còn lại vẫn hưởng lợi. {:nghiem_tuc}Bạn thấy không, {e}kế hoạch này không cần biết ai đúng, bạn hay diễn đàn.
+> cau a | Nhìn thấy | Ba lần nỗ lực lớn, kết quả nhỏ, ở vùng 50 | den
+> chia b
+50 | Phân phối | do
+35 | Tích lũy tiếp | xanh
+15 | Khả năng khác | den
+> hang
+> ghi c | Việc của hôm nay | viet
+c | • | Có thể giảm bớt một phần
+c | • | Mức dừng dưới 47 cho phần còn lại
+> ghi d | Nếu vượt 50 và giữ được | tang | den
+d | • | Phần còn lại vẫn hưởng lợi
+> /hang
+> cau e | Kế hoạch này | Không cần biết ai đúng, bạn hay diễn đàn | vang
+
+@canh 2 | Lật lại câu hỏi cho bên bán
+Để nhớ lâu, ta đặt hai tình huống cạnh nhau. {a}Mua nhiều mà giá không lên: ai đang bán? {b}Bán nhiều mà giá không xuống: ai đang mua? {:nghiem_tuc}Hai câu hỏi, một cấu trúc. {c}Vị trí giúp bạn thêm một bước. {d}Ở vùng cao, nghiêng về phân phối. {e}Ở vùng thấp, nghiêng về tích lũy. {:than_thien}Nghiêng thôi nhé, vẫn cần thêm bằng chứng.
+> bang cot=300,1fr,1fr dem=24 co=30 So sánh | Mua nhiều, giá không lên | Bán nhiều, giá không xuống
+a,b | Câu hỏi | Ai đang bán? | Ai đang mua?
+d,e | Vị trí thường gặp | -Vùng cao | +Vùng thấp
+d,e | Nghiêng về | -Phân phối | +Tích lũy
+> cau c | Nhớ xem vị trí | Cùng một hiện tượng, chỗ khác nhau thì nghiêng về hai phía | vang
+
+@canh 3 | Câu hỏi nhanh
+Bạn trả lời câu hỏi nhanh về chiếc xe nhé. Sau một nhịp tăng dài, có một phiên khối lượng gấp bốn, giá chỉ tăng 0,1 phần trăm. Phản ứng nào hợp lý nhất? {a}A, bán hết ngay, đây chắc chắn là đỉnh. {b}B, mua thêm, vì dòng tiền đang vào rất mạnh. {c}C, ghi lại, nâng mức cảnh giác, và xem nó có lặp lại không. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Khối lượng gấp bốn, giá chỉ +0,1%, sau một nhịp tăng dài. Làm gì? | C
+a | A | Bán hết ngay, đây chắc chắn là đỉnh
+b | B | Mua thêm, dòng tiền đang vào rất mạnh
+c | C | Ghi lại, nâng mức cảnh giác, xem nó có lặp lại không
+
+@canh 3 | Đáp án câu hỏi nhanh
+Phản ứng hợp lý nhất {r}là C. {c}Một phiên là một lời nhắc, chưa phải một bản án. {a}Đáp án A biến một dấu hiệu thành một sự thật. {b}Đáp án B chỉ nhìn nỗ lực, mà bỏ quên kết quả. Tiền vào mạnh như vậy, sao giá không lên? {:than_thien}Chính câu hỏi đó, đáng giá hơn cả hai đáp án A và B.
+> dap Khối lượng gấp bốn, giá chỉ +0,1%, sau một nhịp tăng dài. Làm gì? | C | r
+a | A | Bán hết ngay, đây chắc chắn là đỉnh | Biến dấu hiệu thành sự thật
+b | B | Mua thêm, dòng tiền đang vào rất mạnh | Quên hỏi sao giá không lên
+c | C | Ghi lại, nâng mức cảnh giác, xem nó có lặp lại không | Một lời nhắc, chưa phải bản án
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về ô này. {a}Hiểu nhầm thứ nhất: khối lượng lớn, giá đứng yên, là phân phối. {b}Đó không phải công thức. Ở vùng thấp, nó có thể là tích lũy. {c}Hiểu nhầm thứ hai: giá đứng yên là không có gì xảy ra. {d}Ngược lại, có hai bên đang tranh nhau rất quyết liệt. {e}Hiểu nhầm thứ ba: thấy dấu hiệu là phải làm gì đó ngay. {f}Việc đầu tiên là xem lại giả thuyết, chưa phải đặt lệnh.
+> nham
+a | b | Khối lượng lớn, giá đứng yên là phân phối | Không phải công thức, ở vùng thấp có thể là tích lũy
+c | d | Giá đứng yên là không có gì xảy ra | Hai bên đang tranh nhau quyết liệt
+e | f | Thấy dấu hiệu là phải đặt lệnh ngay | Việc đầu tiên là xem lại giả thuyết
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, dòng Nỗ lực, Kết quả có câu nói thẳng về trường hợp này. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, {c}chọn tab 3 Quy luật. {d}Phân kỳ, lực mua bị hấp thụ, nghĩa là đẩy lên mà không đi. {e}Phân kỳ, lực bán bị hấp thụ, nghĩa là đẩy xuống mà không đi. {:nghiem_tuc}Rồi bạn bật lớp VSA, {f}tìm xem các phiên đó nằm ở vùng cao, hay vùng thấp.
+> app
+a | Phương pháp Wyckoff
+b | Mã bất kỳ
+c | Tab 3 Quy luật
+> hang
+> ghi d | Phân kỳ: lực mua bị hấp thụ | nui | do
+d | • | Đẩy lên mà không đi
+> ghi e | Phân kỳ: lực bán bị hấp thụ | nuoc
+e | • | Đẩy xuống mà không đi
+> /hang
+> cau f | Bật lớp VSA | Các phiên đó nằm ở vùng cao, hay vùng thấp? | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ chiếc xe chết máy. {a}Thứ nhất, nỗ lực lớn mà kết quả nhỏ, là có một lực cản lớn ở phía bên kia. {b}Thứ hai, câu hỏi luôn là: ai đang hấp thụ? Rồi nhìn vị trí để biết nghiêng về đâu. {c}Thứ ba, một phiên thì để ý, lặp lại thì mới nâng mức tin cậy.
+> cot
+a | nui | Có lực cản | Nỗ lực lớn, kết quả nhỏ
+b | hoi | Ai đang hấp thụ? | Rồi nhìn vị trí: vùng cao hay vùng thấp
+c | lap | Chờ lặp lại | Một phiên để ý, lặp lại thì nâng mức tin cậy
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi tìm chiếc xe không chịu nhúc nhích. {a}Tìm một phiên khối lượng trên hai lần, mà giá đi chưa tới nửa phần trăm. {b}Ghi vị trí: vùng cao, hay vùng thấp. {c}Đếm xem hiện tượng này lặp lại mấy lần, trong ba tuần quanh đó. {d}Xem giá đi đâu trong hai mươi phiên sau. {e}Lớp VSA trên app giúp bạn tìm nhanh hơn. Bài sau, ta gặp điều ngược lại: {f}đẩy nhẹ một cái, mà xe chạy băng băng. {:vui}Hẹn gặp bạn ở bài 3.17.
+> viec Chiếc xe không nhúc nhích
+a | Tìm một phiên | Trên 2 lần khối lượng, giá đi dưới 0,5%
+b | Vị trí | Vùng cao, hay vùng thấp?
+c | Đếm | Lặp lại mấy lần trong ba tuần
+d | 20 phiên sau | Giá đi đâu?
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, lớp VSA
+> ghi f | Bài sau · 3.17 | sach
+f | ? | Đẩy nhẹ mà xe chạy băng băng?
+> luuy f

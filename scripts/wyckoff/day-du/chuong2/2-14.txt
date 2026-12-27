@@ -1,0 +1,187 @@
+@bai 2.14 | Phân bổ vốn: quyết định thật sự
+@canh 0 | Mua hay không mua
+Một câu hỏi quen thuộc trong mọi nhóm đầu tư: {a}mã này có mua được không? {:hoai_nghi}Người thì nói có, người thì nói không, và cuộc tranh luận kéo dài đến tối. {:nghiem_tuc}Nhưng cả hai phe đều bỏ quên một câu. {b}Mua bao nhiêu? {c}Mua 2 phần trăm tài khoản, và mua 80 phần trăm tài khoản, đều gọi là mua. {:lo_lang}Nhưng nếu sai, một bên chỉ là vết xước, bên kia là tai nạn. Quyết định thật sự của Composite Man {e}nằm ở con số, không nằm ở chữ mua.
+> hang
+> cau a | Câu ai cũng hỏi | Mã này có mua được không? | den
+> cau b | Câu bị bỏ quên | Mua bao nhiêu? | vang
+> /hang
+> hang
+> binh cao=170
+c | 2 | Cũng gọi là mua | Nếu sai: một vết xước
+> binh cao=170
+c | 80 | Cũng gọi là mua | Nếu sai: một tai nạn | do
+> /hang
+> cau e | Quyết định thật sự | Nằm ở con số, không nằm ở chữ mua
+
+@canh 0 | Bài này học gì
+Bước thứ tư là phân bổ vốn, tiếng Anh là Allocation. {a}Bạn sẽ thấy cách nối mức tin cậy với số tiền, qua ba mức thấp, trung bình và cao. {b}Bạn sẽ hiểu vì sao người quản lý danh mục gần như không bao giờ dồn hết vào một chỗ. {c}Và bạn sẽ tự lập được một bảng phân bổ cho riêng mình, có cả giới hạn rủi ro. {:than_thien}Đây là {d}bài thứ tư trong sáu bài của phần ba, bài mà suy nghĩ biến thành tiền.
+> cot cao=310
+a | banh | Tin bao nhiêu, bỏ bấy nhiêu | Ba mức thấp, trung bình, cao
+b | cam | Vì sao không dồn hết | Không giả thuyết nào đạt 100%
+c | viet | Bảng của riêng bạn | Có cả giới hạn rủi ro
+> dai d
+
+@canh 1 | Từ công tắc sang núm xoay
+Hãy nhìn hai thứ trong nhà bạn. {a}Công tắc đèn chỉ có hai trạng thái, bật và tắt. {b}Núm chỉnh âm lượng thì có rất nhiều mức. {:nghiem_tuc}Người chỉ nghĩ tới mua và bán đang dùng công tắc. {c}Composite Man dùng núm xoay. {d}Tin ít thì vặn nhỏ, {e}tin nhiều hơn thì vặn lên, {f}bằng chứng xấu đi thì vặn xuống. {:vui}Ông không cần chờ tới khi chắc chắn mới bật, và cũng không phải tắt hẳn khi hơi nghi ngờ.
+> hang
+> ghi a | Công tắc đèn | cam | do
+a | • | Chỉ có bật và tắt
+a | • | Chỉ có mua và bán
+> ghi b | Núm xoay âm lượng | do
+b | • | Có rất nhiều mức
+c | • | Cách Composite Man phân bổ vốn
+> /hang
+> bang cot=1fr,1fr dem=17 Khi | Vặn núm
+d | Tin ít | *Nhỏ
+e | Tin nhiều hơn | +Lên
+f | Bằng chứng xấu đi | -Xuống
+
+@canh 1 | Ba mức trong ví dụ
+Đây là ví dụ minh họa cho ý tưởng đó. {a}Mức tin cậy thấp, 25 phần trăm, {b}thì phân bổ 5 phần trăm. {c}Mức tin cậy trung bình, 60 phần trăm, {d}thì phân bổ 30. {e}Mức tin cậy rất cao, 90 phần trăm, {f}thì phân bổ 80. {:nghiem_tuc}Bạn đừng chép ba con số này về dùng ngay. {g}Chúng chỉ minh họa cho một nguyên tắc: tin nhiều hơn thì bỏ nhiều hơn, tin ít thì bỏ ít.
+> thanh nhan=440 cao=36 Mức tin cậy và phần vốn phân bổ | 100 | a | Ví dụ minh họa, không phải công thức
+a | Tin cậy thấp | 25 | 25% | den
+b | Phân bổ | 5 | 5%
+c | Tin cậy trung bình | 60 | 60% | den
+d | Phân bổ | 30 | 30%
+e | Tin cậy rất cao | 90 | 90% | den
+f | Phân bổ | 80 | 80%
+> cau g | Nguyên tắc | Tin nhiều hơn thì bỏ nhiều hơn, tin ít thì bỏ ít | vang
+
+@canh 1 | Đọc kỹ hơn ba con số
+Có hai chi tiết thú vị trong ví dụ đó. {a}Chi tiết thứ nhất: phân bổ luôn thấp hơn mức tin cậy. {b}Tin 60, chỉ bỏ 30. {:hoai_nghi}Vì sao? {c}Vì mức tin cậy là ước lượng, và ta thường ước lượng hơi quá tay. {d}Chi tiết thứ hai: ở mức 25 phần trăm, vẫn có 5 phần trăm tham gia. {:nghiem_tuc}Đó là một vị thế thăm dò. {e}Nhỏ thôi, đủ để bạn theo dõi nghiêm túc, mà nếu sai thì gần như không đau.
+> hang
+> ghi a | Chi tiết thứ nhất | phantram
+a | • | Phân bổ luôn thấp hơn mức tin cậy
+b | • | Tin 60%, chỉ bỏ 30%
+c | • | Vì ta thường ước lượng hơi quá tay
+> ghi d | Chi tiết thứ hai | mam | den
+d | • | Tin 25%, vẫn tham gia 5%
+d | • | Gọi là vị thế thăm dò
+e | • | Đủ để theo dõi nghiêm túc
+> /hang
+> cau e | Vị thế thăm dò | Nhỏ thôi: nếu sai thì gần như không đau
+
+@canh 1 | Vì sao không dồn hết
+Người quản lý danh mục gần như không bao giờ dồn hết vào, {a}tiếng Anh là All-in, và cũng ít khi rút sạch ra. {:hoai_nghi}Vì họ nhát sao? {:nghiem_tuc}Không. {b}Vì không có giả thuyết nào đạt 100 phần trăm. {c}Giả sử bạn đúng 9 lần trong 10, và lần nào cũng dồn hết. {:lo_lang}{d}Chỉ cần một lần sai mất 60 phần trăm, là phần lớn thành quả của các lần trước biến mất. {:nghiem_tuc}Người dồn hết {e}cần đúng mọi lần. Người phân bổ chỉ cần đúng đủ nhiều.
+> hang
+> cau a | Dồn hết, All-in | Gần như không bao giờ | do
+> cau b | Lý do | Không có giả thuyết nào đạt 100%
+> /hang
+> luoi o=66 c | 10 | 10 | Mười lần, lần nào cũng dồn hết
+c | 9 | 9 lần đúng | xanh
+d | 1 | 1 lần sai, mất 60% | do
+> cau e | Khác nhau | Người dồn hết cần đúng mọi lần. Người phân bổ chỉ cần đúng đủ nhiều. | vang
+
+@canh 1 | Hai giới hạn đi cùng nhau
+Mức tin cậy cho biết bạn muốn bỏ bao nhiêu. Nhưng còn một người gác cổng nữa. {a}Đó là giới hạn rủi ro ở bài 2.8. {b}Mức tin cậy nói: tôi muốn bỏ 30 phần trăm. {c}Rủi ro nói: nếu sai, chỉ được mất tối đa 1 phần trăm tài khoản. {d}Nếu mức vô hiệu cách giá mua 10 phần trăm, thì 1 chia 10, chỉ được bỏ 10 phần trăm. {:nghiem_tuc}Hai con số khác nhau, thì {e}luôn lấy con số nhỏ hơn.
+> bang cot=1fr,1.4fr,300 dem=20 co=30 Người gác cổng | Cách tính | Cho phép
+b | Mức tin cậy | Tin 60%, theo ví dụ minh họa | *30%
+c,d | Giới hạn rủi ro | Mất tối đa 1%, vô hiệu cách 10%: 1 : 10 | -10%
+e | Kết quả | Lấy con số nhỏ hơn | +10%
+> cau a | Đừng quên bài 2.8 | Mức tin cậy cho biết bạn muốn bỏ bao nhiêu, rủi ro cho biết bạn được bỏ bao nhiêu | vang
+
+@canh 1 | Đi từng nấc
+Phân bổ cũng không cần làm trong một lần. {a}Nấc thứ nhất: bỏ một phần ba, khi giả thuyết mới có vài bằng chứng. {b}Nấc thứ hai: thêm một phần ba, khi có xác nhận. {c}Nấc thứ ba: phần còn lại, khi giá giữ được sau xác nhận. {:nghiem_tuc}Nếu bằng chứng xấu đi ở giữa đường, {d}bạn dừng lại, và mới chỉ dùng một phần tiền. {:than_thien}Cách này không giúp bạn mua được giá thấp nhất. {e}Nó giúp số tiền của bạn lớn lên cùng với bằng chứng.
+> buoc co=32
+a | mam | Một phần ba thứ nhất | Giả thuyết mới có vài bằng chứng
+b | dung | Một phần ba thứ hai | Khi có xác nhận
+c | khien | Phần còn lại | Khi giá giữ được sau xác nhận
+||
+> ghi d | Nếu bằng chứng xấu đi | canh | do
+d | • | Dừng lại
+d | • | Mới chỉ dùng một phần tiền
+> cau e | Ý nghĩa | Số tiền lớn lên cùng với bằng chứng
+
+@canh 2 | Lập kế hoạch cho 500 triệu
+Ta làm một ví dụ trọn vẹn. {a}Tài khoản 500 triệu đồng. {b}Mức tin cậy 60 phần trăm, theo bảng minh họa thì muốn bỏ 30. {c}Giá mua 50 nghìn, mức vô hiệu 46 nghìn. {d}Giới hạn: mỗi lần sai chỉ mất tối đa 1 phần trăm tài khoản. {:hoai_nghi}Vậy {e}bạn được mua tối đa bao nhiêu cổ phiếu, và đó là bao nhiêu phần trăm tài khoản? Dừng lại và tính thử nhé.
+> bang cot=560,1fr dem=17 Dữ kiện | Con số giả định
+a | Tài khoản | 500 triệu đồng
+b | Mức tin cậy và phần muốn bỏ | 60%, muốn bỏ 30%
+c | Giá mua, mức vô hiệu | 50.000 và 46.000 đồng
+d | Mất tối đa mỗi lần sai | -1% tài khoản
+||
+> ghi e | Cần tính | tinh
+e | 1 | Tối đa bao nhiêu cổ phiếu?
+e | 2 | Bằng bao nhiêu phần trăm tài khoản?
+> nghi e | Lấy con số nhỏ hơn nhé
+
+@canh 2 | Hai con số, chọn số nhỏ
+Theo mức tin cậy: {a}30 phần trăm của 500 triệu là 150 triệu, mua được 3 nghìn cổ phiếu. {b}Theo rủi ro: được mất tối đa 5 triệu. {c}Mỗi cổ phiếu có thể mất 4 nghìn. {d}5 triệu chia 4 nghìn, được 1.250 cổ phiếu. {e}Tốn 62,5 triệu, bằng 12,5 phần trăm tài khoản. {:nghiem_tuc}Hai kết quả, 3 nghìn và 1.250. {f}Ta chọn 1.250, và ở sàn HOSE, lô giao dịch là 100, nên làm tròn xuống 1.200.
+> bang cot=1fr,1fr dem=14 Bước tính | Kết quả
+a | Theo mức tin cậy: 30% × 500 triệu : 50.000 | *3.000 cổ phiếu
+b | Được mất tối đa: 1% × 500 triệu | -5 triệu đồng
+c | Mỗi cổ phiếu có thể mất | 4.000 đồng
+d | Theo rủi ro: 5 triệu : 4.000 | +1.250 cổ phiếu
+e | Số tiền: 1.250 × 50.000 | 62,5 triệu, bằng 12,5% tài khoản
+> cau f | Chọn số nhỏ hơn | 1.250, làm tròn xuống theo lô 100 còn 1.200 cổ phiếu | vang
+
+@canh 2 | Khi mức tin cậy thay đổi
+Phân bổ xong, công việc chưa hết. {a}Giả sử một tuần sau, có bằng chứng xấu, và mức tin cậy từ 60 xuống còn 25. {:nghiem_tuc}Theo ví dụ minh họa, {b}phần muốn bỏ chỉ còn 5 phần trăm, trong khi bạn đang nắm 12. {c}Vậy là bạn giảm bớt, dù giá chưa chạm mức vô hiệu. {:hoai_nghi}Khó chịu không? Có. {d}Nhưng đây chính là núm xoay: {e}số tiền đi theo mức tin cậy, cả khi lên lẫn khi xuống.
+> hang
+> so
+a | 25% | Mức tin cậy mới | giảm từ 60% | do
+> so
+b | 5% | Phần muốn bỏ | đang nắm 12% | den
+> /hang
+> hang
+> ghi c | Việc cần làm | giam | do
+c | → | Giảm bớt, dù giá chưa chạm mức vô hiệu
+> ghi d | Khó chịu, nhưng đúng | do
+d | • | Đây chính là núm xoay, không phải công tắc
+> /hang
+> cau e | Nguyên tắc | Số tiền đi theo mức tin cậy, cả khi lên lẫn khi xuống
+
+@canh 3 | Câu hỏi nhanh
+Bạn cùng tôi làm câu hỏi nhanh của bài phân bổ vốn. Mức tin cậy cho phép bỏ 30 phần trăm, giới hạn rủi ro chỉ cho phép 12. Bạn nên bỏ bao nhiêu? {a}A, 30 phần trăm, vì mình tin vào phân tích. {b}B, tối đa 12 phần trăm. {c}C, 21 phần trăm, lấy trung bình cho hài hòa. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Mức tin cậy cho phép 30%, giới hạn rủi ro chỉ cho phép 12%. Nên bỏ bao nhiêu? | B
+a | A | 30%, vì mình tin vào phân tích
+b | B | Tối đa 12%
+c | C | 21%, lấy trung bình cho hài hòa
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án đúng cho tài khoản này {r}là B. {b}Giới hạn rủi ro là trần nhà. Muốn cao hơn cũng không được. {a}Đáp án A dùng niềm tin để đẩy trần nhà lên. {c}Đáp án C nghe rất dễ chịu, nhưng một nửa vi phạm thì vẫn là vi phạm. {:nghiem_tuc}Giới hạn chỉ có tác dụng khi nó thắng được mong muốn của bạn, đúng vào lúc bạn mong muốn nhất.
+> dap Mức tin cậy cho phép 30%, giới hạn rủi ro chỉ cho phép 12%. Nên bỏ bao nhiêu? | B | r
+a | A | 30%, vì mình tin vào phân tích | Dùng niềm tin để đẩy trần nhà lên
+b | B | Tối đa 12% | Giới hạn rủi ro là trần nhà
+c | C | 21%, lấy trung bình cho hài hòa | Một nửa vi phạm vẫn là vi phạm
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về phân bổ vốn. {a}Hiểu nhầm thứ nhất: muốn giàu thì phải dồn hết. {b}Dồn hết chỉ cần sai một lần là phải làm lại gần như từ đầu. {c}Hiểu nhầm thứ hai: chia đều cho mọi mã là an toàn nhất. {d}Chia đều nghĩa là bạn tin mọi mã ngang nhau. Hiếm khi đúng như vậy. {e}Hiểu nhầm thứ ba: mua thêm khi giá giảm để kéo giá vốn xuống. {f}Chỉ thêm tiền khi bằng chứng tốt lên, không phải chỉ vì giá thấp đi.
+> nham
+a | b | Muốn giàu thì phải dồn hết | Sai một lần là làm lại gần như từ đầu
+c | d | Chia đều mọi mã là an toàn nhất | Nghĩa là tin mọi mã ngang nhau, hiếm khi đúng
+e | f | Giá giảm thì mua thêm kéo giá vốn | Chỉ thêm khi bằng chứng tốt lên
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro có sẵn công cụ để tập phân bổ. {a}Mở trang Đầu tư giả lập, tab Danh mục. {b}Bạn sẽ thấy tỷ trọng từng mã, và phần cân tỷ trọng. {c}Khi đặt lệnh, phiếu lệnh cũng cho biết tỷ trọng của mã đó trước và sau khi mua. {:nghiem_tuc}Hãy tập thói quen {d}nhìn vào con số tỷ trọng sau khi mua, trước khi bấm nút. {:than_thien}Con số đó mới là quyết định của bạn. Nút mua chỉ là cách thực hiện nó.
+> app
+a | Đầu tư giả lập
+a | Tab Danh mục
+b | Cân tỷ trọng
+> hang
+> ghi c | Trên phiếu lệnh | viet | den
+c | • | Tỷ trọng của mã trước khi mua
+c | • | Tỷ trọng của mã sau khi mua
+> cau d | Thói quen | Nhìn tỷ trọng sau khi mua, trước khi bấm nút
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Bài phân bổ vốn gói lại trong ba điều. {a}Thứ nhất, quyết định thật sự là bỏ bao nhiêu, không phải mua hay bán. {b}Thứ hai, số tiền đi theo mức tin cậy, nhưng luôn nằm dưới giới hạn rủi ro. Hai con số khác nhau thì lấy số nhỏ. {c}Thứ ba, không dồn hết, vì không có giả thuyết nào đạt 100 phần trăm.
+> cot
+a | banh | Bỏ bao nhiêu? | Đó mới là quyết định thật sự
+b | khien | Lấy số nhỏ hơn | Giữa mức tin cậy và giới hạn rủi ro
+c | cam | Không dồn hết | Không giả thuyết nào đạt 100%
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tự lập bảng phân bổ của mình. {a}Ghi ba mức tin cậy: thấp, trung bình, cao. {b}Bên cạnh, ghi phần vốn tối đa bạn chấp nhận cho mỗi mức. {c}Ghi giới hạn lỗ cho một lần sai. {d}Rồi thử áp dụng cho một mã, và đặt lệnh bằng tiền ảo {e}ở trang Đầu tư giả lập. Bài sau, ta nói về việc mà nhiều người bỏ quên ngay sau khi mua: {f}theo dõi. {:vui}Hẹn gặp bạn ở bài 2.15.
+> viec Bảng phân bổ của riêng bạn
+a | Mức tin cậy | Thấp, trung bình, cao
+b | Phần vốn tối đa | Ba con số của bạn
+c | Lỗ tối đa một lần sai | Bao nhiêu phần trăm?
+d | Thử cho một mã | Lấy số nhỏ hơn
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Đầu tư giả lập, đặt lệnh bằng tiền ảo
+> ghi f | Bài sau · 2.15 | sach
+f | ? | Mua xong rồi thì làm gì?
+> luuy f

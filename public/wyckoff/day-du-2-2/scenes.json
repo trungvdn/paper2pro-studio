@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-2",
+ "title": "Composite Man có thật không",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Một câu hỏi trong mọi lớp học",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Không phải một người, cũng không phải một hội kín",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Phía sau là những ai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Không quen nhau vẫn đi cùng hướng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Người đứng ngoài thấy gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Khoa học cũng làm như vậy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Một mô hình tốt cần hai điều",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Một phiên, ba quỹ",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Ta nói được gì, và không nói được gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Hai cách nói về cùng một điều",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

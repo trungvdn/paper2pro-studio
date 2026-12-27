@@ -1,0 +1,97 @@
+{
+ "course": "wyckoff",
+ "lesson": "1-6",
+ "title": "Khung ra quyết định đầu tư",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Mua trước, nghĩ sau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Toàn bộ khung, tám bước",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Dữ liệu và bằng chứng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Giả thuyết và độ tin cậy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Phân bổ danh mục",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Quản trị rủi ro",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Làm mẫu: tính số cổ phiếu",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene9",
+   "title": "Lời giải từng bước",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene10",
+   "title": "Khi con số không như dự tính",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Quyết định và đánh giá lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Không giao dịch cũng là quyết định",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Thực hành và bài sau",
+   "padAfter": 2.0
+  }
+ ]
+}

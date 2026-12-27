@@ -1,0 +1,97 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-1",
+ "title": "Vì sao Wyckoff tạo ra Composite Man",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Những chuyển động lặp lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Người ngồi quan sát băng giá",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Bốn đoạn cứ lặp lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Một đám đông có tự xếp hàng không",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Vì sao lượng vốn lớn để lại dấu vết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Gom tất cả thành một nhân vật",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Một bài tập, không phải một âm mưu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Khi đổi ghế, câu hỏi cũng đổi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene10",
+   "title": "Thử ngồi vào ghế đó",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene11",
+   "title": "Điều bạn vừa nhận ra",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Nhìn lại biểu đồ đầu bài",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene14",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

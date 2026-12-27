@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-10",
+ "title": "Kết quả là gì?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Nồi nước trên bếp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Kết quả không tự xuất hiện",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Hai chữ kết quả",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Khi giá tăng thì chuyện đã gần xong",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Hai nhóm, hai thời điểm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Mua lúc kết quả có sai không",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Chiều đi của sự chú ý",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Đánh dấu trên một chu kỳ",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Hai cặp nhân quả",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Hỏi ngược từ kết quả",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

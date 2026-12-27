@@ -1,0 +1,186 @@
+@bai 4.18 | Framework ra quyết định
+
+@canh 0 | Ngày mai làm bao nhiêu ổ bánh?
+Chín giờ tối, chủ tiệm bánh mì ngồi tính: {a}ngày mai làm bao nhiêu ổ? {b}Làm nhiều quá thì ế, {c}làm ít quá thì hết sớm. {:nghiem_tuc}Cô không biết chắc mai bán được bao nhiêu. {d}Dự báo sáu mươi phần trăm trời nắng, thì làm khoảng ba trăm ổ, {e}để sẵn bột, sáng thấy đông khách thì nướng thêm. {:hoai_nghi}Cô có biết trước tương lai đâu, {:than_thien}mà ngày nào cũng quyết định được.
+> cau a co=36 | 9 giờ tối, chủ tiệm bánh mì tính | Ngày mai làm bao nhiêu ổ? | den
+> hang
+> cau b | Làm nhiều quá | Thì ế | do
+> cau c | Làm ít quá | Thì hết sớm | do
+> /hang
+> ghi d | Quyết định khi chưa biết chắc | can
+d | 1 | 60% trời nắng: làm khoảng 300 ổ
+e | 2 | Để sẵn bột, sáng thấy đông khách thì nướng thêm
+
+@canh 0 | Bài này học gì
+Bài trước ta có phần trăm. Bài này, {a}từ phần trăm, ta đi tới số tiền. {b}Bạn sẽ học cách chia vốn theo mức tin cậy: tăng dần khi bằng chứng mạnh lên, giảm dần khi bằng chứng yếu đi. {c}Và ta làm thử, từng bước, trên đúng cổ phiếu ở bài trước. {:than_thien}Đây là {d}bài thứ hai của phần năm.
+> cot cao=310
+a | tien | Từ phần trăm tới tiền | Bước còn thiếu
+b | can | Vốn theo mức tin cậy | Tăng dần, giảm dần | den
+c | nen | Làm thử từng bước | Trên cổ phiếu của bài trước
+> dai d
+
+@canh 1 | Từ một câu nói, thành một phân bố
+So sánh hai câu sau. {a}Câu một: mã này đang tích lũy. {b}Câu hai: tích lũy 60 phần trăm, đi ngang tiếp 30, giảm tiếp 10. {:hoai_nghi}Câu nào giúp bạn quyết định số tiền? {:nghiem_tuc}{c}Câu một chỉ có hai lựa chọn: tin, hoặc không tin. Mà đã tin, thì dễ dồn hết. {d}Câu hai cho bạn cả một dải lựa chọn, {:than_thien}vì nó thừa nhận: {e}vẫn có 40 phần trăm khả năng mình không đúng.
+> hang
+> cau a | Câu một | Mã này đang tích lũy | do
+> cau b | Câu hai | Tích lũy 60%, đi ngang tiếp 30%, giảm tiếp 10%
+> /hang
+> chia b
+60 | Tích lũy | xanh
+30 | Đi ngang tiếp | den
+10 | Giảm tiếp | do
+> hang
+> ghi c | Với câu một | cam | do
+c | • | Tin, hoặc không tin. Đã tin thì dễ dồn hết.
+> ghi d | Với câu hai | can
+d | • | Có cả một dải lựa chọn
+> /hang
+> cau e | Câu hai thừa nhận | Vẫn có 40% khả năng mình không đúng | vang
+
+@canh 1 | Vốn tăng theo mức tin cậy
+Dòng vốn lớn thường không đổ tiền một lần. {:nghiem_tuc}Đây là ví dụ trong tài liệu gốc. {a}Mới có giả thuyết, tin cậy 25 phần trăm, dùng 10 phần trăm số vốn dành cho ý tưởng này. {b}Giá phản ứng tích cực, tin cậy lên 60, dùng 40 phần trăm. {c}Cầu lộ rõ, tin cậy 85, dùng 80 phần trăm. {:than_thien}{d}Bằng chứng đi trước, tiền đi sau, từng nấc một.
+> binh cao=330
+a | 10 | Vốn 10% | Tin cậy 25%, mới có giả thuyết | den
+b | 40 | Vốn 40% | Tin cậy 60%, giá phản ứng tích cực | vang
+c | 80 | Vốn 80% | Tin cậy 85%, cầu lộ rõ | xanh
+> cau d co=36 | Từng nấc một | Bằng chứng đi trước, tiền đi sau | vang
+
+@canh 1 | Đọc các con số cho đúng
+Dừng lại một chút, vì mấy con số này rất dễ hiểu sai. {:nghiem_tuc}{a}80 phần trăm ở đây không phải 80 phần trăm tài khoản. {b}Đó là 80 phần trăm của phần vốn bạn dành cho ý tưởng này. {c}Phần vốn đó lớn bao nhiêu, vẫn do giới hạn rủi ro quyết định, như ở bài 2.8. {:than_thien}{d}Và các con số chỉ là minh họa. Ở bài 2.14, ta dùng một bộ nấc khác, cùng một nguyên tắc.
+> hang
+> cau a co=36 | 80% ở đây | Không phải 80% tài khoản | do
+> cau b co=36 | Mà là | 80% của phần vốn dành cho ý tưởng này
+> /hang
+> ghi c | Đọc cho đúng | khien | den
+c | • | Phần vốn đó lớn bao nhiêu: do giới hạn rủi ro quyết định, bài 2.8
+d | • | Các con số chỉ là minh họa, bài 2.14 dùng bộ nấc khác
+d | • | Nguyên tắc thì giống nhau
+
+@canh 1 | Vì sao không đợi chắc chắn rồi mới mua?
+{:hoai_nghi}Có bạn sẽ hỏi: sao không đợi thật chắc rồi mua một lần? {a}Vì lúc thật chắc, giá thường đã đi xa. {b}Thế sao không mua hết từ đầu, cho rẻ? {c}Vì lúc đó khả năng sai còn lớn. {:nghiem_tuc}Đây là một cuộc trao đổi. {d}Càng sớm thì càng rẻ, nhưng càng dễ sai. Càng muộn thì càng rõ, nhưng càng đắt. {:than_thien}{e}Chia nấc là cách để không phải chọn hẳn một bên.
+> hang
+> ghi a | Đợi thật chắc | gio | den
+a | • | Giá thường đã đi xa
+> ghi b | Mua hết từ đầu | mua | do
+c | • | Khả năng sai còn lớn
+> /hang
+> bang cot=1fr,1fr,1fr dem=20 co=31 Thời điểm | Giá | Khả năng sai
+d | Càng sớm | +Càng rẻ | -Càng lớn
+d | Càng muộn | -Càng đắt | +Càng nhỏ
+> cau e | Chia nấc | Là cách để không phải chọn hẳn một bên | vang
+
+@canh 1 | Đi xuống cũng theo nấc
+Thang có đi lên, thì cũng phải có đi xuống. {:nghiem_tuc}Khi bằng chứng yếu đi, {a}giảm mức tin cậy trước, {b}rồi giảm số tiền theo. {c}Tới mức vô hiệu thì ra hết, không cần đủ ba nấc. {:hoai_nghi}Bạn thấy điểm khác không? {d}Đi lên thì từ từ, từng nấc. {e}Đi xuống, thì có thể rất nhanh. {:than_thien}Lên cầu thang bộ, xuống thang máy, nhưng là xuống theo kế hoạch.
+> buoc so=1 co=32 cach=14
+a | can | Bằng chứng yếu đi | Giảm mức tin cậy trước
+b | tien | Số tiền | Giảm theo
+c | khien | Tới mức vô hiệu | Ra hết, không cần đủ ba nấc | do
+> hang
+> cau d | Đi lên | Từ từ, từng nấc
+> cau e | Đi xuống | Có thể rất nhanh, theo kế hoạch | vang
+> /hang
+
+@canh 1 | Ra quyết định khi chưa đủ thông tin
+{:nghiem_tuc}Câu quan trọng nhất của bài này. {a}Chuyên gia không phải người biết hết, rồi mới quyết định. {b}Đó là người quyết định được, khi chưa biết hết. {:than_thien}{c}Cô chủ tiệm bánh không chờ biết chính xác số khách. {d}Bác sĩ không chờ đủ một trăm phần trăm mới kê đơn. {:hoai_nghi}Họ có chung điều gì? {e}Một quy trình, để sai thì sửa được, và không sai quá to.
+> hang
+> cau a | Không phải | Người biết hết, rồi mới quyết định | do
+> cau b | Mà là | Người quyết định được, khi chưa biết hết
+> /hang
+> hang
+> ghi c | Cô chủ tiệm bánh | nguoi | den
+c | • | Không chờ biết chính xác số khách
+> ghi d | Bác sĩ | bacsi | den
+d | • | Không chờ đủ 100% mới kê đơn
+> /hang
+> cau e co=36 | Điểm chung | Một quy trình, để sai thì sửa được, và không sai quá to | vang
+
+@canh 2 | Đi từng nấc với cổ phiếu bài trước
+Trở lại cổ phiếu ở bài trước. {a}Bạn dành tối đa 100 triệu cho ý tưởng này. {b}Nấc một, ngay sau phiên chạm 74 rồi bật lên, giá 77, tin cậy mới 25, mua 10 triệu. {c}Rồi nhịp giảm sau nhẹ hẳn, giá đang ở 80, và biên bản bài trước ghi 60 phần trăm. {:hoai_nghi}{d}Giờ mua thêm bao nhiêu? Và chờ thấy điều gì, mới lên nấc ba? {:nghiem_tuc}Dừng lại, viết kế hoạch của bạn.
+> nen nhanDien hien=ht-1 tu=vung-4
+a | vung | 74 | 82
+b | chay | ht | 0.6
+b | nhan | ht | 71.6 | nấc một: 10 triệu | xanh | -20
+c | chay | nay | 1.6
+c | nhan | nay-4 | 85 | tin cậy 60%, mua bao nhiêu? | vang | -120
+||
+> ghi a | Vốn cho ý tưởng này | tien | den
+a | • | Tối đa 100 triệu
+> cau b | Nấc một | Tin cậy 25%, giá 77, mua 10 triệu
+> nghi d | Mua thêm bao nhiêu? Chờ gì cho nấc ba?
+
+@canh 2 | Một kế hoạch mẫu
+Một cách làm. {a}Tin cậy 60, mua thêm 30 triệu ở giá 80, tổng cộng 40. {b}Phiên vượt lên 85, khoan mua thêm, chờ xem giá có giữ được không. {c}Mười phiên sau, vẫn trên 82, đóng cửa 86: tin cậy 85, mua thêm 40 triệu, tổng 80. {d}Giá bình quân khoảng 82,6. {:nghiem_tuc}Còn nếu không giữ được trên 82, thì ở lại nấc hai. {:than_thien}{e}Mỗi nấc có một điều kiện, viết ra từ trước.
+> nen nhanDien hien=nay tu=ht-8
+a | vung | 74 | 82
+a | nhan | nay-6 | 85.6 | nấc hai: tổng 40 | xanh | -120
+b | chay | vuot | 0.9
+c | chay | giu | 1.1
+c | nhan | giu | 92.4 | nấc ba: tổng 80 | xanh | -60
+||
+> bang cot=1fr,120,130 dem=13 co=26 Bằng chứng | Tin cậy | Tổng
+a | Nhịp giảm sau nhẹ hẳn | 60% | +40
+b | Vượt lên 85 | ~Chờ | ~40
+c | Mười phiên trên 82 | 85% | +80
+d | Giá bình quân | | *82,6
+> cau e | Mỗi nấc, một điều kiện | Tổng tính bằng triệu đồng | vang
+
+@canh 2 | Nếu sai, thì mất bao nhiêu?
+Câu hỏi không được quên: nếu sai thì sao? {a}Đang ở nấc ba, 80 triệu, giá bình quân 82,6. {b}Mức thoát ra ở 78, khi giá đã lùi sâu lại vào trong vùng, tức là giảm khoảng 5,5 phần trăm. {c}Lỗ khoảng 4,4 triệu. {:nghiem_tuc}{d}Nếu tài khoản của bạn là 500 triệu, thì mất chưa tới 1 phần trăm. {:than_thien}Đau một chút, nhưng không ai mất ngủ. {e}Phần trăm tin cậy có thể sai, còn giới hạn rủi ro thì phải đúng.
+> bang cot=1.3fr,1fr dem=24 co=32 Tính trước khi vào | Con số
+a | Đang có, giá bình quân 82,6 | 80 triệu
+b | Thoát ra ở 78 | Giảm khoảng 5,5%
+c | Nếu sai, lỗ | -Khoảng 4,4 triệu
+d | So với tài khoản 500 triệu | +Chưa tới 1%
+> cau e co=36 | Phần trăm tin cậy có thể sai | Còn giới hạn rủi ro thì phải đúng | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Mức tin cậy của bạn đang là 60 phần trăm. Cách phân bổ nào hợp lý nhất? {a}A, dồn hết, vì 60 lớn hơn 50. {b}B, chưa mua gì, chờ đủ 100 phần trăm. {c}C, dùng một phần vốn dành cho ý tưởng này, và để dành phần còn lại. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Mức tin cậy 60%. Phân bổ thế nào hợp lý nhất? | C
+a | A | Dồn hết, vì 60 lớn hơn 50
+b | B | Chưa mua gì, chờ đủ 100%
+c | C | Dùng một phần vốn, để dành phần còn lại
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Tin một phần, thì vào một phần. {a}Đáp án A quên mất 40 phần trăm còn lại: cứ mười lần thì có bốn lần mình không đúng. {b}Đáp án B thì sẽ chờ mãi, {:vui}vì 100 phần trăm chỉ có trong quá khứ. {:than_thien}Nhớ cô chủ tiệm bánh, để sẵn bột, thấy khách đông thì nướng thêm.
+> dap Mức tin cậy 60%. Phân bổ thế nào hợp lý nhất? | C | r
+a | A | Dồn hết, vì 60 lớn hơn 50 | Cứ mười lần, có bốn lần không đúng
+b | B | Chưa mua gì, chờ đủ 100% | 100% chỉ có trong quá khứ
+c | C | Dùng một phần vốn, để dành phần còn lại | Tin một phần, vào một phần
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về chia nấc. {a}Hiểu nhầm thứ nhất: giá giảm thì mua thêm, cũng là chia nấc. {b}Chia nấc là thêm khi bằng chứng mạnh lên, không phải khi giá rẻ đi. {c}Hiểu nhầm thứ hai: phải đi đủ ba nấc. {d}Dừng ở nấc một là chuyện bình thường. {e}Hiểu nhầm thứ ba: tin cậy 85 thì bỏ được mức vô hiệu. {f}Càng nhiều tiền, càng cần mức vô hiệu.
+> nham
+a | b | Giá giảm thì mua thêm, cũng là chia nấc | Chỉ thêm khi bằng chứng mạnh lên
+c | d | Phải đi đủ ba nấc | Dừng ở nấc một là bình thường
+e | f | Tin cậy 85% thì bỏ được mức vô hiệu | Càng nhiều tiền, càng cần mức vô hiệu
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tập chia nấc bằng tiền ảo. {a}Xem tab Kịch bản ở trang Phương pháp Wyckoff, lấy tỷ lệ tham khảo. {b}Viết phần trăm của riêng bạn. {c}Vào trang Đầu tư giả lập, đặt lệnh nấc một. {d}Ghi sẵn điều kiện cho nấc hai và nấc ba. {:nghiem_tuc}{e}Tuần sau mở lại, {:than_thien}điều kiện đã có chưa? Chưa có, thì không thêm tiền.
+> buoc so=1 co=29 cach=12
+a | can | Tab Kịch bản | Lấy tỷ lệ tham khảo
+b | viet | Phần trăm của riêng bạn | Viết ra trước khi đặt lệnh
+c | tien | Đầu tư giả lập | Đặt lệnh nấc một
+d | giay | Nấc hai, nấc ba | Ghi sẵn điều kiện
+||
+> cau e | Tuần sau mở lại | Điều kiện chưa có, thì không thêm tiền | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ tiệm bánh mì. {a}Thứ nhất, viết phần trăm cho từng khả năng, thay vì một câu khẳng định. {b}Thứ hai, tiền đi theo bằng chứng, từng nấc một, lên từ từ và xuống nhanh. {c}Thứ ba, phần trăm có thể sai, còn giới hạn rủi ro thì phải đúng.
+> cot
+a | can | Phần trăm | Thay vì một câu khẳng định
+b | lop | Từng nấc một | Lên từ từ, xuống nhanh
+c | khien | Giới hạn rủi ro | Luôn phải đúng
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn viết cái thang của mình. {a}Lấy biên bản ở bài 4.17. {b}Quyết định số vốn tối đa cho ý tưởng đó. {c}Viết ba nấc: điều kiện, và số tiền. {d}Tính trước, nếu sai ở nấc ba thì mất bao nhiêu phần trăm tài khoản. {e}Đặt nấc một bằng tiền ảo trên app. Bài sau, ta lùi lại một bước: {f}chương này nằm ở đâu trong cả khóa học? {:vui}Hẹn gặp bạn ở bài 4.19.
+> viec Cái thang của bạn
+a | Biên bản bài 4.17 | Lấy ba phần trăm đã ghi
+b | Số vốn tối đa | Cho ý tưởng này
+c | Ba nấc | Điều kiện, và số tiền
+d | Nếu sai ở nấc ba | Mất bao nhiêu % tài khoản?
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập, đặt nấc một
+> ghi f | Bài sau · 4.19 | sach
+f | ? | Chương này nằm ở đâu trong cả khóa?
+> luuy f

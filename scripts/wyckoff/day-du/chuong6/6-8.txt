@@ -1,0 +1,203 @@
+@bai 6.8 | Phase B, chuyển giao hàng
+
+@canh 0 | Kho bánh trung thu
+Một đại lý, còn năm nghìn hộp bánh trung thu, và hai mươi ngày nữa là tới rằm. {:hoai_nghi}Bán thế nào đây? {a}Hạ giá một nửa ngay hôm nay, khách sẽ nghĩ bánh có vấn đề. {b}Giữ giá thật cao, thì khách đi quầy bên cạnh. {:nghiem_tuc}{c}Nên mỗi ngày, bày ra một ít, bán vừa đủ người mua, rồi lại bày tiếp. {d}Quầy lúc nào trông cũng bình thường. {e}Còn trong kho, thì vơi đi từng ngày.
+> hang
+> ghi a | Hạ giá một nửa | giam | do
+a | ✕ | Khách nghĩ bánh có vấn đề
+> ghi b | Giữ giá thật cao | tang | den
+b | ✕ | Khách đi quầy bên cạnh
+> ghi c | Bày ra một ít mỗi ngày | kho
+c | ✓ | Bán vừa đủ người mua
+> /hang
+> hang
+> cau d | Quầy hàng | Lúc nào trông cũng bình thường | den
+> cau e | Trong kho | Vơi đi từng ngày | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Phase B là giai đoạn dài nhất, và quan trọng nhất của phân phối. {a}Bạn sẽ hiểu, vì sao giá phải đi ngang, thì mới giao hết được hàng. {b}Bạn sẽ học cách nhìn khối lượng, lúc giá lên sát mép trên. {c}Và bạn sẽ thấy, vì sao vùng này rất giống một nhịp nghỉ. {:than_thien}Đây là {d}bài ba của phần hai.
+> cot cao=310
+a | kho | Vì sao đi ngang | Để giao hết hàng
+b | vol | Khối lượng ở mép trên | Dấu vết đáng nhìn nhất | den
+c | gio | Giống một nhịp nghỉ | Nên rất khó thấy
+> dai d
+
+@canh 1 | Lợi nhuận được lấy về ở đây
+Vì sao nói giai đoạn này quan trọng nhất? {a}Phiên cao trào, không đủ rộng để giao cả kho. {b}Lúc giá đã đi xuống, thì người mua chạy hết. {:nghiem_tuc}{c}Chỉ có đoạn đi ngang này, vừa đông, vừa dài. {d}Cổ phiếu của ta, đi ngang 69 phiên, mỗi phiên trung bình năm triệu cổ phiếu. {:bat_ngo}{e}Tổng cộng, gần ba trăm năm mươi triệu cổ phiếu qua tay. {:nghiem_tuc}Kho một trăm triệu, giao lẫn vào trong đó, thì gần như không ai thấy.
+> nen phanPhoi hien=st den=utad+2
+a | nhan | bc | 53.4 | hẹp quá | den
+c | vung | 45 | 50
+c | chay | hetB | 1.6
+d | nhan | b1-2 | 42.6 | 69 phiên, 5 triệu mỗi phiên | vang
+||
+> ghi a | Giao hàng ở đâu? | hoi | den
+a | ✕ | Phiên cao trào: quá hẹp
+b | ✕ | Lúc đi xuống: người mua chạy hết
+c | ✓ | Đoạn đi ngang: vừa đông, vừa dài
+> cau e | Gần 350 triệu cổ phiếu qua tay | Kho 100 triệu, lẫn vào trong đó | vang
+
+@canh 1 | Vì sao giá phải đi ngang
+Vùng đi ngang, không phải do ai cầm thước kẻ ra. {a}Bán mà giá cứ rơi, người mua sợ, và bỏ đi. {b}Để giá lên cao quá, người mua chê đắt, cũng bỏ đi. {:nghiem_tuc}{c}Ở giữa, có một vùng mà người mua vẫn thấy hợp lý, {d}và hàng đưa ra, vừa bằng hàng mua vào. {:than_thien}Quầy bánh cũng có một mức giá như vậy. {e}Vùng đi ngang, là dấu vết của sự vừa đủ.
+> buoc co=32 cach=14
+b | tang | Lên cao quá | Người mua chê đắt, bỏ đi | do
+c | can | Ở giữa | Người mua vẫn thấy hợp lý
+a | giam | Rơi mãi | Người mua sợ, bỏ đi | do
+||
+> cau d | Ở vùng ấy | Hàng đưa ra, vừa bằng hàng mua vào | den
+> cau e co=36 | Vùng đi ngang | Là dấu vết của sự vừa đủ | vang
+
+@canh 1 | Đông người mua, mà giá không lên
+Vậy tìm dấu vết ở đâu? {a}Ở mép trên của vùng. {b}Lần thứ nhất, giá lên gần 68, khối lượng hơn gấp đôi, mà đóng cửa lùi xuống. {c}Lần thứ hai, y như vậy. {d}Lần thứ ba, lại y như vậy. {:nghiem_tuc}{e}Đông người mua, mà giá không đi tiếp được, tức là có rất nhiều hàng đang đứng đó, bán ra. {:than_thien}Ở chương năm, bạn thấy chuyện này ở mép dưới. {f}Bây giờ, nó lật lên trên.
+> nen banTren hien=vung den=cuoi+2
+a | muc | 68 | mép trên 68 | do | duoi
+b | chay | b1 | 0.6
+b | sang | b1
+b | nhan | b1 | 63.4 | lần 1 | do
+c | chay | b2 | 0.9
+c | sang | b2
+c | nhan | b2 | 63.4 | lần 2 | do
+d | chay | b3 | 0.9
+d | sang | b3
+d | nhan | b3 | 63.2 | lần 3 | do
+||
+> ghi b | Ba lần, một dấu vết | soi | do
+b | • | Khối lượng hơn gấp đôi
+b | • | Đóng cửa lùi xuống
+> cau e | Đông người mua, giá không đi tiếp | Có nhiều hàng đang đứng đó, bán ra | vang
+> cau f | Chương năm ở mép dưới | Bây giờ, lật lên trên | den
+
+@canh 1 | Khối lượng không tự nói
+Ta hay nghe: khối lượng cao, là tốt. {:nghiem_tuc}{a}Khối lượng chỉ là tiếng ồn trong chợ. {b}Nó không cho biết, ai mua, và ai bán. {c}Khối lượng lớn, giá đi xa: người mua đang thắng. {d}Khối lượng lớn, giá đứng yên: hai bên đang giằng nhau, {e}và ở vùng cao, bên đang giao hàng, thường là bên đã cầm hàng từ dưới thấp. {:than_thien}{f}Nghe tiếng ồn xong, phải nhìn xem ai xách giỏ đi ra.
+> bang cot=1fr,1fr,1.5fr dem=20 co=31 Khối lượng | Giá | Nghĩa là
+c | Lớn | +Đi xa | Người mua đang thắng
+d | Lớn | *Đứng yên | Hai bên đang giằng nhau
+> hang
+> cau a | Khối lượng | Chỉ là tiếng ồn trong chợ | den
+> cau b | Nó không cho biết | Ai mua, và ai bán | den
+> /hang
+> hang
+> cau e | Ở vùng cao | Bên giao hàng, thường đã cầm hàng từ dưới thấp | den
+> cau f | Nghe tiếng ồn xong | Nhìn xem ai xách giỏ đi ra | vang
+> /hang
+
+@canh 1 | Nhìn từ ngoài: chỉ là đang nghỉ
+Còn từ ngoài nhìn vào, vùng này giống cái gì? {a}Giống một nhịp nghỉ, lấy đà để lên tiếp. {b}Người ta vẽ lá cờ, vẽ tách cà phê, vẽ tam giác. {c}Hình nào, cũng kết bằng một mũi tên chỉ lên. {:nghiem_tuc}{d}Và mỗi hình vẽ ấy, lại gọi thêm một nhóm người mua mới. {:than_thien}Vẽ hình không có lỗi gì đâu. {e}Chỉ là, hình vẽ trả lời câu, giá sẽ đi đâu. Còn câu cần hỏi, là ai đang bán cho mình.
+> hang
+> ghi a | Từ ngoài nhìn vào | mat | den
+a | • | Một nhịp nghỉ, lấy đà
+b | • | Lá cờ, tách cà phê, tam giác
+c | • | Hình nào cũng có mũi tên chỉ lên
+> ghi d | Tác dụng phụ | nhom
+d | • | Gọi thêm một nhóm người mua mới
+> /hang
+> cau e co=36 | Câu cần hỏi | Ai đang bán cho mình? | vang
+
+@canh 1 | Tin cậy lên dần, hàng vơi dần
+Trong lúc ấy, bên giao hàng cập nhật từng bước. {a}Đầu Phase B, còn giữ 85 phần trăm. {b}Giữa chừng, còn 70. {c}Cuối giai đoạn, còn 55. {:nghiem_tuc}{d}Mức tin cậy vào giả thuyết phân phối, cũng lên dần, khoảng 60 phần trăm. {e}Đủ để bớt tiếp, mà chưa đủ để bán sạch. {:than_thien}Con số là ví dụ, nhưng nhịp điệu thì đúng: {f}bán một lớp, nhìn, rồi mới bán lớp nữa.
+> binh cao=330
+a | 85 | Đầu Phase B | Còn giữ 85% | xanh
+b | 70 | Giữa chừng | Còn giữ 70% | xanh
+c | 55 | Cuối giai đoạn | Còn giữ 55% | vang
+d | 60 | Tin cậy | Khoảng 60% | den
+> hang
+> cau e | 60% | Đủ để bớt tiếp, chưa đủ để bán sạch | den
+> cau f | Nhịp điệu | Bán một lớp, nhìn, rồi bán lớp nữa | vang
+> /hang
+
+@canh 2 | Nghỉ lấy đà, hay đang giao hàng?
+Bài tập. Hai vùng đi ngang, cùng sau một đà tăng dài. {a}Vùng một: khối lượng nhỏ dần theo thời gian. {b}Ở mép trên, vài phiên nhẹ nhàng, không ồn ào. Ở mép dưới, người bán rất ít. {c}Vùng hai: khối lượng lúc nào cũng lớn. {d}Ở mép trên, ba lần đông đúc mà không qua được. {:hoai_nghi}{e}Vùng nào nghỉ lấy đà, vùng nào giống giao hàng? {:nghiem_tuc}Dừng video, và viết ra lý do.
+> bang cot=1fr,1.2fr,1.2fr dem=19 co=30 Dấu vết | Vùng một | Vùng hai
+a,c | Khối lượng cả vùng | +Nhỏ dần | -Lúc nào cũng lớn
+b,d | Ở mép trên | Nhẹ nhàng, không ồn | -Ba lần đông, không qua
+b | Ở mép dưới | +Người bán rất ít | Chưa rõ
+||
+> ghi e | Cần trả lời | hoi
+e | 1 | Vùng nào nghỉ lấy đà?
+e | 2 | Vùng nào giống giao hàng?
+> nghi e | Viết ra lý do
+
+@canh 2 | Khối lượng cạn, hay khối lượng đầy
+{a}Vùng một, có vẻ là nghỉ lấy đà. {b}Khối lượng nhỏ dần, nghĩa là ít ai muốn bán, hàng vẫn nằm yên trong tay chủ cũ. {c}Vùng hai, có vẻ là giao hàng. {d}Khối lượng cứ đầy mãi, nghĩa là hàng đang đổi tay liên tục. {:nghiem_tuc}{e}Có vẻ thôi nhé. Cả hai mới dựa trên hai dấu vết. {:than_thien}{f}Bằng chứng thứ ba, sẽ tới khi giá chọn hướng, và ta không cần đoán trước nó.
+> hang
+> ghi a | Vùng một, có vẻ nghỉ lấy đà | gio
+b | • | Khối lượng nhỏ dần
+b | • | Hàng nằm yên trong tay chủ cũ
+> ghi c | Vùng hai, có vẻ giao hàng | loc | do
+d | • | Khối lượng cứ đầy mãi
+d | • | Hàng đổi tay liên tục
+> /hang
+> hang
+> cau e | Có vẻ thôi | Mới dựa trên hai dấu vết | den
+> cau f | Bằng chứng thứ ba | Tới khi giá chọn hướng, không cần đoán trước | vang
+> /hang
+
+@canh 2 | Giá chưa giảm, có gì phải lo?
+Câu hay nghe nhất ở giai đoạn này, là: {a}giá có giảm đâu, lo gì. {:nghiem_tuc}{b}Đúng, giá chưa giảm. {c}Nhưng phân phối không bắt đầu khi giá giảm, {d}nó bắt đầu, khi chủ bắt đầu đổi. {:than_thien}Khách mua bánh nhìn quầy, thấy hộp nào cũng ngay ngắn. {e}Chỉ người giữ chìa khóa kho mới biết, bên trong còn mấy hộp. {:nghiem_tuc}{f}Ta không có chìa khóa. Ta chỉ có khối lượng.
+> hang
+> ghi a | Câu hay nghe | noi | den
+a | • | Giá có giảm đâu, lo gì
+b | ✓ | Đúng, giá chưa giảm
+> ghi c | Phân phối bắt đầu | xua
+c | ✕ | Không phải khi giá giảm
+d | ✓ | Mà khi chủ bắt đầu đổi
+> /hang
+> hang
+> cau e | Người giữ chìa khóa kho | Biết bên trong còn mấy hộp | den
+> cau f | Ta không có chìa khóa | Ta chỉ có khối lượng | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Vì sao phân phối thường tạo ra một vùng đi ngang? {a}A, vì người lớn thích hình chữ nhật. {b}B, vì thị trường đang hết tiền. {c}C, vì ở đó, hàng bán ra vừa đủ với hàng mua vào. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vì sao phân phối thường tạo ra một vùng đi ngang? | C
+a | A | Vì người lớn thích hình chữ nhật
+b | B | Vì thị trường đang hết tiền
+c | C | Vì ở đó, hàng bán ra vừa đủ với hàng mua vào
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Vừa đủ, nên giao được lâu, mà giá không động. {b}Đáp án B, hết tiền thì lấy ai mua, đang rất đông người mua là khác. {a}Còn đáp án A, {:than_thien}nếu đúng vậy, thì hỏi thợ lát gạch, chắc biết trước thị trường.
+> dap Vì sao phân phối thường tạo ra một vùng đi ngang? | C | r
+a | A | Vì người lớn thích hình chữ nhật | Vậy thì nên hỏi thợ lát gạch
+b | B | Vì thị trường đang hết tiền | Đang rất đông người mua là khác
+c | C | Hàng bán ra vừa đủ với hàng mua vào | Giao được lâu mà giá không động
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về Phase B. {a}Hiểu nhầm thứ nhất: đi ngang trên cao, là chuẩn bị lên tiếp. {b}Có khi đúng, có khi là đang giao hàng, phải nhìn khối lượng. {c}Hiểu nhầm thứ hai: khối lượng lớn ở vùng cao, là tin vui. {d}Lớn mà giá không đi, thì là một câu hỏi. {e}Hiểu nhầm thứ ba: giao hàng thì phải có một ngày bán khổng lồ. {f}Thường là nhiều ngày trông rất bình thường.
+> nham
+a | b | Đi ngang trên cao là sắp lên tiếp | Có khi là đang giao hàng
+c | d | Khối lượng lớn ở vùng cao là tin vui | Lớn mà giá không đi là một câu hỏi
+e | f | Phải có một ngày bán khổng lồ | Thường là nhiều ngày rất bình thường
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đứng ở mép trên, và nhìn. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đang đi ngang trên cao. {c}Bật lớp VSA, tìm chấm Áp lực bán, và Cạn cầu. {d}Đếm xem bao nhiêu chấm, nằm ở nửa trên của vùng. {e}Rồi so khối lượng tháng này, với tháng đầu của vùng. {:nghiem_tuc}{f}Nhỏ dần, hay vẫn đầy? Một câu ấy, đáng giá hơn mọi hình vẽ.
+> app
+a | Phương pháp Wyckoff
+b | Mã đi ngang trên cao
+c | Lớp VSA
+> hang
+> ghi d | Đếm và so | so | den
+d | 1 | Số chấm ở nửa trên của vùng
+e | 2 | Khối lượng tháng này, và tháng đầu
+> cau f | Tự hỏi | Nhỏ dần, hay vẫn đầy? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ quầy bánh trung thu. {a}Thứ nhất, Phase B dài, vì giao hàng cần thời gian, và cần giá đứng yên. {b}Thứ hai, dấu vết đáng nhìn nhất là ở mép trên: đông người mua, mà giá không qua. {c}Thứ ba, giá chưa giảm, không có nghĩa là chưa có gì xảy ra.
+> cot
+a | gio | Dài, vì cần giao hết | Và cần giá đứng yên
+b | vol | Nhìn mép trên | Đông người mua, mà giá không qua
+c | mat | Giá chưa giảm | Chủ có thể đã đổi
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn làm người đếm hộp bánh. {a}Chọn một mã đi ngang trên ba tháng, ở vùng cao. {b}Chia vùng làm ba khúc bằng nhau. {c}Ghi khối lượng trung bình mỗi khúc. {d}Viết một câu: cạn dần, hay vẫn đầy? {e}App có sẵn dữ liệu cho bạn. Bài sau, giá bỗng vượt đỉnh: {f}đó là khởi hành, hay chỉ là hỏi thử lần cuối? {:vui}Hẹn gặp bạn ở bài 6.9.
+> viec Đếm hộp bánh trong kho
+a | Một mã | Đi ngang trên ba tháng, ở vùng cao
+b | Ba khúc | Chia vùng làm ba phần bằng nhau
+c | Khối lượng | Trung bình mỗi khúc
+d | Một câu | Cạn dần, hay vẫn đầy?
+||
+> ghi e | Trên app Paper2Pro | vol | den
+e | → | Phương pháp Wyckoff, lớp VSA
+> ghi f | Bài sau · 6.9 | sach
+f | ? | Khởi hành, hay hỏi thử lần cuối?
+> luuy f

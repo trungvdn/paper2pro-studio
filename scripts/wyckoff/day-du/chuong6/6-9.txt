@@ -1,0 +1,188 @@
+@bai 6.9 | Phase C, bài thử Upthrust
+
+@canh 0 | Người gõ búa hỏi lần cuối
+Trong một phiên đấu giá, giá đã lên khá cao. {a}Người điều khiển giơ búa, và hỏi: một tỷ hai, lần thứ nhất. {b}Cả phòng im. {c}Một tỷ hai, lần thứ hai. {:hoai_nghi}Người ấy đang chờ cái gì? {:nghiem_tuc}{d}Chờ xem, còn ai giơ tay nữa không. {e}Phase C của phân phối, là lần hỏi cuối cùng ấy. Hỏi xong, thì búa gõ xuống.
+> buoc co=32 cach=13
+a | noi | Một tỷ hai, lần thứ nhất | Giơ búa, và hỏi
+b | nhom | Cả phòng im | Chưa ai giơ tay | den
+c | noi | Một tỷ hai, lần thứ hai | Hỏi thêm một lần nữa
+> hang
+> cau d | Đang chờ | Xem còn ai giơ tay nữa không | den
+> cau e | Phase C của phân phối | Là lần hỏi cuối cùng ấy | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Hôm nay, ta gặp nhân vật nổi tiếng nhất của phân phối: {a}Upthrust, cú vượt lên rồi quay về. {b}Bạn sẽ biết nó đang thử điều gì. {c}Bạn sẽ thấy ba chặng của một cú Upthrust, và lúc nào thì nó thất bại. {:than_thien}Đây là {d}bài bốn của phần hai.
+> cot cao=310
+a | tang | Upthrust | Vượt lên, rồi quay về
+b | hoi | Đang thử điều gì? | Không phải để bẫy ai | den
+c | soi | Ba chặng | Và lúc nào thì thất bại
+> dai d
+
+@canh 1 | Soi gương với Spring
+Nhớ Spring ở bài 5.9 chứ? {a}Giá thủng xuống dưới, để xem còn ai muốn bán không. {b}Upthrust là hình trong gương: giá vượt lên trên, để xem còn ai muốn mua không. {:nghiem_tuc}{c}Một bên đo hàng còn lại, một bên đo tiền còn lại. {:than_thien}{d}Cả hai, đều là bài kiểm tra. {e}Và bài kiểm tra nào, cũng có thể đậu, hoặc rớt.
+> bang cot=0.9fr,1.2fr,1.2fr dem=20 co=31 So sánh | Spring, chương năm | Upthrust, chương sáu
+a,b | Giá đi đâu? | Thủng xuống, rồi quay về | Vượt lên, rồi quay về
+c | Đo cái gì? | Hàng muốn bán còn lại | *Tiền muốn mua còn lại
+> hang
+> cau d | Cả hai | Đều là bài kiểm tra | den
+> cau e | Bài kiểm tra nào | Cũng có thể đậu, hoặc rớt | vang
+> /hang
+
+@canh 1 | Ba chặng của một cú vượt
+Ta xem trên cổ phiếu của chương. {a}Chặng một, giá vượt 50, lên tới 52. Người đứng ngoài nhào vào. {b}Chặng hai, hàng được đưa ra, khối lượng gấp hơn hai lần. {c}Chặng ba, đóng cửa còn 49,6, giá quay lại trong vùng. {:nghiem_tuc}{d}Năm phiên sau, nó lùi về 47. {:than_thien}{e}Giơ tay thì đông, nhưng giá không ở lại được trên đó.
+> nen phanPhoi tu=b1-20 hien=hetB den=test+4
+a | muc | 50 | mép trên 50 | den | duoi
+a | chay | utad | 0.7
+a | nhan | utad | 53.4 | lên 52 | do
+b | sang | utad
+c | nhan | utad-14 | 52 | đóng cửa 49,6 | den
+d | chay | lui | 0.9
+d | nhan | lui | 45.6 | về 47 | do
+||
+> ghi a | Ba chặng | soi
+a | 1 | Vượt đỉnh, người ngoài nhào vào
+b | 2 | Hàng đưa ra, khối lượng gấp hơn hai
+c | 3 | Đóng cửa lại trong vùng
+> cau e | Giơ tay thì đông | Giá không ở lại được trên đó | vang
+
+@canh 1 | Nhìn chỗ đứng, đừng nhìn cú nhảy
+Điều đáng nhìn, không phải là cú vượt. {a}Ai cũng thấy cú vượt cả. {:nghiem_tuc}Đáng nhìn là những gì xảy ra sau đó. {b}Giá có đứng được bên trên không? {c}Khối lượng những phiên sau, thế nào? {d}Người mua mới, còn vào tiếp không? {:than_thien}Nhảy lên bàn thì đứa trẻ nào cũng nhảy được. {e}Đứng yên trên đó mười phút, mới là chuyện khác.
+> ghi b co=30 | Ba câu hỏi, sau cú vượt | soi
+b | 1 | Giá có đứng được bên trên không?
+c | 2 | Khối lượng những phiên sau, thế nào?
+d | 3 | Người mua mới, còn vào tiếp không?
+||
+> cau a | Cú vượt | Ai cũng thấy cả | den
+> cau e co=34 | Nhảy lên thì dễ | Đứng yên trên đó mới khó | vang
+
+@canh 1 | Không phải để bẫy ai
+Nhiều sách gọi đây là cái bẫy, tiếng Anh là Bull Trap. {:nghiem_tuc}Tôi mời bạn nghĩ khác một chút. {a}Người điều khiển đấu giá hỏi lần cuối, đâu phải để bẫy ai. {b}Người ấy cần biết, trong phòng còn tiền không. {c}Có người giơ tay, thì phiên đấu tiếp tục. {d}Không ai giơ, thì kết thúc. {:than_thien}{e}Gọi là bẫy, thì ta bận tức giận. Gọi là bài thử, thì ta chịu khó đọc kết quả.
+> hang
+> ghi c | Có người giơ tay | nhom
+c | → | Phiên đấu tiếp tục
+> ghi d | Không ai giơ tay | dung | do
+d | → | Phiên đấu kết thúc
+> /hang
+> hang
+> cau a | Hỏi lần cuối | Đâu phải để bẫy ai | den
+> cau b | Chỉ cần biết | Trong phòng còn tiền không | den
+> /hang
+> cau e | Gọi là bẫy, thì ta bận tức giận | Gọi là bài thử, thì ta chịu khó đọc kết quả | vang
+
+@canh 1 | Khi có người giơ tay thật
+Và đây là lúc bài thử cho kết quả ngược lại. {a}Cũng vùng 45 tới 50, cũng sau một đà tăng dài. {b}Giá vượt lên, đóng cửa 51,6, khối lượng lớn. {c}Bốn phiên sau, lùi nhẹ, mà vẫn đứng trên 50, khối lượng rất nhỏ. {d}Rồi đi tiếp. {:nghiem_tuc}{e}Người mua có thật, giả thuyết phân phối yếu hẳn đi. {:than_thien}{f}Lúc này, người khôn không cãi. Họ sửa lại con số trong đầu.
+> nen vuotThat hien=het den=cuoi+2
+a | vung | 45 | 50
+b | chay | vuot | 0.6
+b | nhan | vuot | 54.6 | đóng cửa 51,6 | xanh | -40
+c | chay | giu | 0.8
+c | nhan | giu | 47.4 | đứng trên 50 | xanh
+d | chay | cuoi | 1.2
+||
+> cau e | Người mua có thật | Giả thuyết phân phối yếu hẳn đi | den
+> cau f | Người khôn không cãi | Họ sửa lại con số trong đầu | vang
+
+@canh 1 | Ba ô kết quả
+Gom lại, sau một cú vượt đỉnh, có ba ô kết quả. {a}Vượt lên, đứng vững, khối lượng lùi nhỏ: người mua còn khỏe. {b}Vượt lên, rơi lại ngay trong vùng: người mua đã mỏng. {c}Vượt lên, lơ lửng quanh mép, không đi đâu: chưa biết, chờ thêm. {:nghiem_tuc}{d}Ô thứ hai, mới đưa giả thuyết phân phối lên cao, ví dụ 85 phần trăm. {:than_thien}{e}Đừng quên ô thứ ba, nó gặp nhiều nhất, và hay bị bỏ qua nhất.
+> bang cot=1.5fr,1.2fr,0.9fr dem=18 co=30 Sau cú vượt | Nghĩa là | Giả thuyết phân phối
+a | Đứng vững, khối lượng lùi nhỏ | +Người mua còn khỏe | Yếu đi
+b,d | Rơi lại ngay trong vùng | -Người mua đã mỏng | *Lên khoảng 85%
+c | Lơ lửng quanh mép | ~Chưa biết | Chờ thêm
+> cau e | Ô thứ ba | Gặp nhiều nhất, và hay bị bỏ qua nhất | vang
+
+@canh 2 | Ba cú vượt, một câu hỏi
+Bài tập. Ba cổ phiếu, cùng vượt đỉnh một vùng đi ngang trên cao. {a}Cổ phiếu A: khối lượng gấp đôi, đóng cửa sát mức cao nhất. Ba phiên sau, vẫn ở trên. {b}Cổ phiếu B: khối lượng gấp đôi, đóng cửa rơi về giữa vùng. Hôm sau giảm tiếp. {c}Cổ phiếu C: khối lượng bình thường, đóng cửa ngay tại mép. {:hoai_nghi}{d}Cổ phiếu nào giống Upthrust? {e}Cổ phiếu nào chưa kết luận được? {:nghiem_tuc}Dừng video, và xếp vào ba ô nhé.
+> bang cot=0.6fr,1fr,1.4fr,1.2fr dem=18 co=29 Mã | Khối lượng | Đóng cửa | Sau đó
+a | A | Gấp đôi | Sát mức cao nhất | Ba phiên, vẫn ở trên
+b | B | Gấp đôi | Rơi về giữa vùng | Hôm sau giảm tiếp
+c | C | Bình thường | Ngay tại mép | Chưa có gì
+||
+> ghi d | Cần trả lời | hoi
+d | 1 | Mã nào giống Upthrust?
+e | 2 | Mã nào chưa kết luận được?
+> nghi e | Xếp vào ba ô
+
+@canh 2 | A đứng vững, B quay về, C chờ
+{a}Mã B giống Upthrust nhất. {b}Đông người giơ tay, mà không giữ nổi giá, hôm sau lại yếu tiếp. {c}Mã A thì ngược lại, nó đứng được. Giữ giả thuyết phân phối ở đây, là cãi với thị trường. {d}Mã C, chưa có gì để nói. {:nghiem_tuc}{e}Để ý nhé: khối lượng của A và B, y hệt nhau. {f}Khác nhau nằm ở chỗ đóng cửa, và ở ngày hôm sau.
+> hang
+> ghi a | Mã B, giống Upthrust | giam | do
+b | • | Đông người, mà không giữ nổi giá
+b | • | Hôm sau yếu tiếp
+> ghi c | Mã A, đứng vững | tang
+c | • | Giữ ý cũ, là cãi với thị trường
+> ghi d | Mã C, chờ thêm | gio | den
+d | • | Chưa có gì để nói
+> /hang
+> hang
+> cau e | Khối lượng của A và B | Y hệt nhau | den
+> cau f | Khác nhau | Ở chỗ đóng cửa, và ngày hôm sau | vang
+> /hang
+
+@canh 2 | Hai người ở hai đầu cây nến
+Cùng cây nến vượt đỉnh ấy, có hai người. {a}Người thứ nhất vừa mua, và nghĩ: vượt đỉnh rồi, lên thôi. {b}Giá quay về, người ấy nghĩ: chắc chỉ rung lắc. {c}Giá xuống nữa: giữ vậy, thế nào cũng về lại. {:nghiem_tuc}{d}Người thứ hai vừa bán xong lô hàng áp chót. {e}Không ai trong hai người, nghĩ mình đang làm sai. {:than_thien}{f}Khác ở chỗ, người thứ hai đã viết sẵn câu trả lời cho cả hai trường hợp.
+> hang
+> ghi a | Người vừa mua | nguoi | do
+a | 1 | Vượt đỉnh rồi, lên thôi
+b | 2 | Chắc chỉ rung lắc
+c | 3 | Giữ vậy, thế nào cũng về lại
+> ghi d | Người vừa bán | bank
+d | • | Lô hàng áp chót đã đi
+f | ✓ | Viết sẵn câu trả lời cho cả hai trường hợp
+> /hang
+> cau e co=36 | Không ai trong hai người | Nghĩ mình đang làm sai | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Upthrust, thật ra đang thử điều gì? {a}A, thử xem người bán còn nhiều không. {b}B, thử xem người mua còn khỏe không. {c}C, thử lòng kiên nhẫn của bạn. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Upthrust thật ra đang thử điều gì? | B
+a | A | Người bán còn nhiều không
+b | B | Người mua còn khỏe không
+c | C | Lòng kiên nhẫn của bạn
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Vượt lên trên, là hỏi xem còn ai chịu mua cao hơn không. {a}Đáp án A là việc của Spring, ở chương năm. {c}Còn đáp án C, {:than_thien}thị trường không biết bạn là ai đâu. Lòng kiên nhẫn của bạn, thường do hàng phím thử.
+> dap Upthrust thật ra đang thử điều gì? | B | r
+a | A | Người bán còn nhiều không | Đó là việc của Spring
+b | B | Người mua còn khỏe không | Còn ai chịu mua cao hơn?
+c | C | Lòng kiên nhẫn của bạn | Thị trường không biết bạn là ai
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về Upthrust. {a}Hiểu nhầm thứ nhất: vượt đỉnh trên cao, luôn là bẫy. {b}Có cú vượt là thật, phải chờ xem nó có đứng được không. {c}Hiểu nhầm thứ hai: Upthrust là một cây nến có bóng dài. {d}Nó là một câu hỏi, và câu trả lời của những phiên sau. {e}Hiểu nhầm thứ ba: không có Upthrust, thì không phải phân phối. {f}Nhiều vùng đi thẳng xuống, không hỏi thêm câu nào.
+> nham
+a | b | Vượt đỉnh trên cao luôn là bẫy | Có cú vượt là thật, chờ xem đứng được không
+c | d | Là một cây nến có bóng dài | Là câu hỏi, và câu trả lời của phiên sau
+e | f | Không có Upthrust thì không phải phân phối | Nhiều vùng đi thẳng xuống
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi nghe lại những lần gõ búa. {a}Mở trang Phương pháp Wyckoff, {b}ở danh sách mã, chọn bộ lọc Phân phối. {c}Bật lớp Sự kiện, tìm nhãn UT, hoặc UTAD. {d}Xem giá đóng cửa phiên ấy, nằm trong hay ngoài vùng. {e}Rồi xem ba phiên sau. {:nghiem_tuc}{f}Tự xếp vào ba ô, trước khi đọc hệ thống nói gì.
+> app
+a | Phương pháp Wyckoff
+b | Bộ lọc Phân phối
+c | Lớp Sự kiện
+> hang
+> ghi d | Đọc kết quả | soi | den
+d | 1 | Đóng cửa trong hay ngoài vùng?
+e | 2 | Ba phiên sau thế nào?
+> cau f | Tự xếp vào ba ô | Trước khi đọc hệ thống nói gì | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ phòng đấu giá. {a}Thứ nhất, Upthrust là bài thử người mua, hình trong gương của Spring. {b}Thứ hai, đừng nhìn cú nhảy, hãy nhìn xem nó có đứng được không. {c}Thứ ba, vượt mà đứng vững, thì sửa giả thuyết, đừng cãi.
+> cot
+a | hoi | Bài thử người mua | Hình trong gương của Spring
+b | mat | Nhìn chỗ đứng | Đừng nhìn cú nhảy
+c | lap | Đứng vững thì sửa | Đừng cãi với thị trường
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn làm người giữ búa. {a}Tìm ba lần giá vượt đỉnh cũ, trên mã bất kỳ. {b}Ghi chỗ đóng cửa của từng phiên. {c}Ghi giá sau ba phiên. {d}Xếp vào ba ô: đứng vững, quay về, lơ lửng. {e}Dùng lớp Sự kiện trên app, để dò lại. Bài sau, búa đã gõ: {f}khi không còn phải đỡ giá nữa, thì chuyện gì xảy ra? {:vui}Hẹn gặp bạn ở bài 6.10.
+> viec Ba lần vượt đỉnh
+a | Ba lần | Giá vượt đỉnh cũ, mã bất kỳ
+b | Đóng cửa | Trong hay ngoài vùng?
+c | Ba phiên sau | Giá ở đâu?
+d | Ba ô | Đứng vững, quay về, lơ lửng
+||
+> ghi e | Trên app Paper2Pro | soi | den
+e | → | Phương pháp Wyckoff, lớp Sự kiện
+> ghi f | Bài sau · 6.10 | sach
+f | ? | Không còn phải đỡ giá, thì sao?
+> luuy f

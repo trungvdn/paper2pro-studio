@@ -1,0 +1,180 @@
+@bai 4.11 | Nhà đầu tư cá nhân nhìn thị trường thế nào?
+
+@canh 0 | Trên tàu lượn siêu tốc
+Bạn đã đi tàu lượn siêu tốc bao giờ chưa? {a}Lúc tàu leo chậm, ai cũng nói chuyện, chụp ảnh. {b}Lên gần đỉnh, mọi người giơ tay hò reo. {c}Rồi tàu lao xuống, {:bat_ngo}tim như rớt ra ngoài, có người hét: cho tôi xuống! {:than_thien}Buồn cười là, {d}đường ray thì đứng yên, ai cũng nhìn thấy từ dưới đất. {:nghiem_tuc}{e}Chỉ người đang ngồi trên tàu, mới thấy mọi thứ quay cuồng.
+> hang
+> ghi a | Người ngồi trên tàu | nhip | do
+a | 1 | Leo chậm: nói chuyện, chụp ảnh
+b | 2 | Gần đỉnh: giơ tay hò reo
+c | 3 | Lao xuống: cho tôi xuống!
+> ghi d | Người đứng dưới đất | mat
+d | • | Thấy cả đường ray, đứng yên
+> /hang
+> cau e co=36 | Cùng một đường ray | Chỉ người đang ngồi trên tàu mới thấy mọi thứ quay cuồng | vang
+
+@canh 0 | Bài này học gì
+Bài hôm nay nói về chính chúng ta, những nhà đầu tư cá nhân. {a}Bạn sẽ thấy ta thường nhìn thị trường như một chuỗi cảm xúc. {b}Bạn sẽ nhận ra bốn chặng tâm lý khi giá giảm, có tên gọi hẳn hoi. {c}Và bạn sẽ có một chiếc phanh cho từng chặng. {:than_thien}Đây là {d}bài thứ ba của phần ba. Không có gì phải xấu hổ, cảm xúc là chuyện bình thường, ai cũng có.
+> cot cao=310
+a | tim | Chuỗi cảm xúc | Cách ta thường nhìn thị trường
+b | giam | Bốn chặng khi giá giảm | Có tên gọi hẳn hoi | do
+c | canh | Chiếc phanh | Cho từng chặng
+> dai d
+
+@canh 1 | Hai cách nhìn cùng một đường giá
+Bài trước, Composite Man nhìn thị trường như {a}một chiến dịch, có bước một, bước hai. {b}Ta thì thường nhìn nó như một chuỗi cảm xúc: chán, tò mò, vui, sợ. {:nghiem_tuc}Không phải vì ta kém hơn. {c}Mà vì ta nhìn giá mỗi ngày, và mỗi con số đều dính tới tiền của mình. {:hoai_nghi}Ai mà không thấy gì khi {d}tài khoản giảm 20 triệu trong một buổi sáng? {:than_thien}Người không thấy gì, mới là người lạ.
+> hang
+> ghi a | Composite Man | co
+a | • | Một chiến dịch, có thứ tự các bước
+> ghi b | Ta | tim | den
+b | • | Một chuỗi cảm xúc: chán, tò mò, vui, sợ
+> /hang
+> cau c | Không phải vì ta kém hơn | Ta nhìn giá mỗi ngày, và mỗi con số đều dính tới tiền của mình | vang
+> cau d | Tài khoản giảm 20 triệu trong một buổi sáng | Người không thấy gì, mới là người lạ | den
+
+@canh 1 | Khi giá đi ngang
+Bắt đầu từ đoạn đi ngang. {a}Trong đầu ta thường có hai câu. {b}Câu một: cổ phiếu này chẳng có gì hấp dẫn. {c}Câu hai: tiền của mình đang bị chôn. {:lo_lang}Nhìn quanh, mã nào cũng chạy, chỉ mã mình đứng. {d}Thế là nhiều người bán. {:nghiem_tuc}{e}Ở phía bên kia, người mua gom đang vui, vì vừa nhận thêm hàng, từ tay một người hết kiên nhẫn.
+> hang
+> ghi a | Trong đầu ta | noi | den
+b | 1 | Chẳng có gì hấp dẫn
+c | 2 | Tiền của mình đang bị chôn
+> ghi d | Việc ta làm | mua | do
+d | → | Bán, để tìm mã khác đang chạy
+> /hang
+> cau e co=36 | Ở phía bên kia | Người mua gom vừa nhận thêm hàng, từ tay một người hết kiên nhẫn | vang
+
+@canh 1 | Khi giá bắt đầu tăng, rồi tăng mạnh
+Giá nhích lên. {a}Ta bắt đầu để ý: có lẽ xu hướng mới rồi đấy. {b}Vài người mua thử, một ít thôi. {c}Giá tăng mạnh hơn, tin tốt liên tục, bạn bè bàn tán. {:bat_ngo}{d}Lúc này, cảm giác sợ lỡ lấn át tất cả. {:nghiem_tuc}Và đây là điều trớ trêu nhất: {e}ta mua nhiều nhất đúng vào lúc tự tin nhất, mà lúc tự tin nhất, thường lại là lúc giá đã đi xa nhất.
+> the cot=2 cao=150
+a | mat | Giá nhích lên | Có lẽ xu hướng mới rồi đấy
+b | mam | Vài người mua thử | Một ít thôi
+c | tin | Giá tăng mạnh | Tin tốt liên tục, bạn bè bàn tán
+d | xe | Sợ lỡ, FOMO | Lấn át tất cả | do
+> cau e | Điều trớ trêu | Mua nhiều nhất lúc tự tin nhất, mà lúc đó giá thường đã đi xa nhất | vang
+
+@canh 1 | Bốn chặng khi giá giảm
+Rồi giá giảm. Tâm lý thường đi qua bốn chặng. {a}Phủ nhận: chỉ là điều chỉnh thôi, vài hôm lại lên. {b}Hy vọng: về lại giá vốn là mình bán. {c}Sợ hãi: hình như mình sai thật rồi. {:lo_lang}{d}Hoảng loạn: bán hết, giá nào cũng bán. {:nghiem_tuc}Bạn để ý thứ tự nhé. {e}Ở hai chặng đầu, lỗ còn nhỏ thì ta không làm gì. Ở chặng cuối, lỗ đã lớn thì ta mới hành động.
+> the cot=2 cao=150
+a | cam | Phủ nhận | Chỉ là điều chỉnh thôi, vài hôm lại lên
+b | tim | Hy vọng | Về lại giá vốn là mình bán
+c | canh | Sợ hãi | Hình như mình sai thật rồi | do
+d | giam | Hoảng loạn | Bán hết, giá nào cũng bán | do
+> cau e | Thứ tự rất đáng tiếc | Lỗ còn nhỏ thì không làm gì, lỗ đã lớn mới hành động | vang
+
+@canh 1 | Nhìn bốn chặng trên biểu đồ
+Trên biểu đồ mô phỏng, đỉnh ở khoảng 62. {a}Giá về 56,5, phần lớn còn phủ nhận. {b}Hồi lên gần 59, hy vọng quay lại. {c}Xuống 49, sợ hãi. {d}Rồi một phiên giảm hơn 6 phần trăm, về dưới 40, khối lượng gấp ba lần bình thường: hoảng loạn. {:nghiem_tuc}Và sau phiên đó, {e}giá đi ngang, quanh 40 đến 42. {:hoai_nghi}Có người đã mua ở đó, khi hàng nghìn người cùng bán.
+> nen camXuc hien=dinh tu=tang1
+a | chay | pn | 0.9
+b | chay | hv | 0.8
+c | chay | sh | 0.9
+d | chay | hl | 1.2
+e | chay | cuoi | 1.4
+a | nhan | pn-1 | 54.4 | phủ nhận | den | -50
+b | nhan | hv+1 | 61 | hy vọng | xanh | 40
+c | nhan | sh-1 | 47 | sợ hãi | do | -70
+d | nhan | hl | 37.6 | hoảng loạn | do | -60
+d | nhan | hl | vol | gấp ba | do | -80 | 10
+||
+> ghi e | Sau phiên hoảng loạn | mat | den
+e | • | Giá đi ngang, quanh 40 đến 42
+e | • | Có người đã mua, khi hàng nghìn người cùng bán
+
+@canh 1 | Cảm xúc không phải kẻ thù
+{:nghiem_tuc}Nói tới đây, tôi muốn dừng lại một chút. {a}Cảm xúc không phải kẻ thù. {b}Sợ giúp ta tránh nguy hiểm. Vui giúp ta kiên trì. {c}Người làm chuyên nghiệp cũng sợ, cũng tham, y như ta. {:hoai_nghi}Vậy họ khác ở đâu? {d}Họ không để cảm xúc bấm nút. {e}Giữa cảm xúc và cái nút, họ đặt một quy trình. {:than_thien}Đó là thứ ta hoàn toàn tập được, với bất kỳ số vốn nào.
+> hang
+> cau a | Cảm xúc | Không phải kẻ thù
+> cau c | Người chuyên nghiệp | Cũng sợ, cũng tham, y như ta | den
+> /hang
+> hang
+> ghi b | Cảm xúc có ích | tim
+b | • | Sợ giúp ta tránh nguy hiểm
+b | • | Vui giúp ta kiên trì
+> ghi d | Khác nhau ở đâu | khien
+d | • | Họ không để cảm xúc bấm nút
+> /hang
+> cau e co=36 | Bí quyết | Giữa cảm xúc và cái nút, đặt một quy trình | vang
+
+@canh 2 | Bốn trang nhật ký
+Đọc giúp tôi bốn dòng nhật ký của một nhà đầu tư. {a}Ngày mùng 3: công ty này tốt mà, giảm vài hôm rồi lên thôi. {b}Ngày 11: hồi rồi! Lên thêm chút nữa, hòa vốn là mình bán. {c}Ngày 25: mất ngủ hai đêm, hay là mình sai? {d}Ngày 2 tháng sau: bán hết rồi, nhẹ cả người. {:hoai_nghi}{e}Mỗi dòng thuộc chặng nào? Và ở dòng nào, người ấy còn nhiều lựa chọn nhất?
+> bang cot=190,1fr,200 dem=16 co=28 Ngày | Nhật ký | Chặng nào?
+a | Mùng 3 | Công ty này tốt mà, giảm vài hôm rồi lên thôi | ~?
+b | Ngày 11 | Hồi rồi! Lên thêm chút nữa, hòa vốn là mình bán | ~?
+c | Ngày 25 | Mất ngủ hai đêm, hay là mình sai? | ~?
+d | Ngày 2 tháng sau | Bán hết rồi, nhẹ cả người | ~?
+||
+> nghi e | Chặng nào, và lúc nào còn nhiều lựa chọn nhất?
+
+@canh 2 | Còn nhiều lựa chọn nhất là lúc nào
+{a}Dòng một, phủ nhận. {b}Dòng hai, hy vọng. {c}Dòng ba, sợ hãi. {d}Dòng bốn, hoảng loạn, và nhẹ người vì hết phải nghĩ. {:nghiem_tuc}Nhiều lựa chọn nhất là ngày 11. {e}Giá vừa hồi, lỗ còn nhỏ, đầu óc còn tỉnh. {:lo_lang}Nhưng chính lúc đó, câu hòa vốn là mình bán, đã khóa mất mọi lựa chọn. {f}Giá vốn của bạn, thị trường không hề biết.
+> bang cot=250,1.6fr,1fr dem=17 co=28 Ngày | Nhật ký | Chặng
+a | Mùng 3 | Công ty này tốt mà, giảm vài hôm rồi lên thôi | Phủ nhận
+b | Ngày 11 | Hồi rồi! Lên thêm chút nữa, hòa vốn là mình bán | *Hy vọng
+c | Ngày 25 | Mất ngủ hai đêm, hay là mình sai? | -Sợ hãi
+d | Ngày 2 tháng sau | Bán hết rồi, nhẹ cả người | -Hoảng loạn
+> hang
+> cau e | Nhiều lựa chọn nhất: ngày 11 | Giá vừa hồi, lỗ còn nhỏ, đầu óc còn tỉnh
+> cau f | Câu khóa mọi lựa chọn | "Hòa vốn là mình bán". Thị trường không biết giá vốn của bạn. | vang
+> /hang
+
+@canh 2 | Chiếc phanh cho từng chặng
+Mỗi chặng, ta lắp một chiếc phanh, là một câu hỏi viết sẵn. {a}Khi phủ nhận: điều gì sẽ cho mình biết đây không phải là điều chỉnh? {b}Khi hy vọng: nếu hôm nay chưa có cổ phiếu này, mình có mua không? {c}Khi sợ hãi: mức vô hiệu mình ghi từ đầu là bao nhiêu? {d}Khi hoảng loạn: {:nghiem_tuc}tắt máy ba mươi phút, rồi đọc lại kế hoạch. {:than_thien}{e}Viết bốn câu này lúc bình tĩnh, để dùng lúc không bình tĩnh.
+> bang cot=300,1fr dem=22 co=31 Chặng | Câu hỏi viết sẵn
+a | Phủ nhận | Điều gì sẽ cho mình biết đây không phải là điều chỉnh?
+b | Hy vọng | Nếu hôm nay chưa có, mình có mua cổ phiếu này không?
+c | Sợ hãi | Mức vô hiệu mình ghi từ đầu là bao nhiêu?
+d | Hoảng loạn | *Tắt máy 30 phút, rồi đọc lại kế hoạch
+> cau e co=34 | Viết lúc bình tĩnh | Để dùng lúc không bình tĩnh | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Bốn chặng tâm lý khi giá giảm, theo đúng thứ tự, là gì? {a}A, sợ hãi, phủ nhận, hoảng loạn, hy vọng. {b}B, phủ nhận, hy vọng, sợ hãi, hoảng loạn. {c}C, hoảng loạn, sợ hãi, hy vọng, phủ nhận. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Bốn chặng tâm lý khi giá giảm, theo thứ tự? | B
+a | A | Sợ hãi, phủ nhận, hoảng loạn, hy vọng
+b | B | Phủ nhận, hy vọng, sợ hãi, hoảng loạn
+c | C | Hoảng loạn, sợ hãi, hy vọng, phủ nhận
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Đầu tiên là không tin, rồi mong nó quay lại, rồi sợ, rồi buông tay. {a}Đáp án A đảo lộn thứ tự: chưa tin là có chuyện, thì chưa thấy sợ. {c}Đáp án C là đi ngược. {:nghiem_tuc}Nhớ thứ tự này để làm gì? {:than_thien}Để khi thấy mình ở chặng một, bạn biết chặng hai sắp tới.
+> dap Bốn chặng tâm lý khi giá giảm, theo thứ tự? | B | r
+a | A | Sợ hãi, phủ nhận, hoảng loạn, hy vọng | Chưa tin là có chuyện, thì chưa thấy sợ
+b | B | Phủ nhận, hy vọng, sợ hãi, hoảng loạn | Không tin, mong nó quay lại, sợ, buông tay
+c | C | Hoảng loạn, sợ hãi, hy vọng, phủ nhận | Đi ngược thứ tự
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về tâm lý nhà đầu tư cá nhân. {a}Hiểu nhầm thứ nhất: cá nhân luôn sai, cứ làm ngược lại là thắng. {b}Có rất nhiều nhà đầu tư cá nhân có quy trình tốt. {c}Hiểu nhầm thứ hai: thấy hoảng loạn là phải mua ngay. {d}Sau hoảng loạn, giá có thể đi ngang lâu, hoặc giảm tiếp. {e}Hiểu nhầm thứ ba: học xong sẽ hết sợ. {f}Sẽ vẫn sợ, chỉ là bạn biết phải làm gì khi sợ.
+> nham
+a | b | Cá nhân luôn sai, cứ làm ngược lại | Rất nhiều người có quy trình tốt
+c | d | Thấy hoảng loạn là phải mua ngay | Giá có thể đi ngang lâu, hoặc giảm tiếp
+e | f | Học xong sẽ hết sợ | Vẫn sợ, nhưng biết phải làm gì
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn lắp phanh cho từng mã đang giữ. {a}Vào trang Đầu tư giả lập, {b}tab Danh mục. {c}Với mỗi mã, tự hỏi: mình đang ở chặng cảm xúc nào? {d}Rồi mở trang Phương pháp Wyckoff của mã đó, đọc phần phản biện ở tab Tổng quan. {:nghiem_tuc}{e}Nếu đọc phần phản biện mà thấy khó chịu, {:than_thien}đó là dấu hiệu rất đáng ghi lại.
+> app
+a | Đầu tư giả lập
+b | Tab Danh mục
+d | Phương pháp Wyckoff
+> hang
+> ghi c | Với mỗi mã đang giữ | tim | den
+c | ? | Mình đang ở chặng cảm xúc nào?
+d | • | Đọc phần phản biện ở tab Tổng quan
+> cau e | Đọc phản biện mà thấy khó chịu | Là dấu hiệu rất đáng ghi lại | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ chuyến tàu lượn. {a}Thứ nhất, ta thường nhìn thị trường như một chuỗi cảm xúc, vì nhìn giá mỗi ngày. {b}Thứ hai, khi giá giảm có bốn chặng: phủ nhận, hy vọng, sợ hãi, hoảng loạn. {c}Thứ ba, cảm xúc không phải kẻ thù, chỉ cần đặt một quy trình ở giữa cảm xúc và cái nút.
+> cot
+a | tim | Chuỗi cảm xúc | Vì nhìn giá mỗi ngày
+b | giam | Bốn chặng | Phủ nhận, hy vọng, sợ hãi, hoảng loạn
+c | khien | Đặt quy trình ở giữa | Cảm xúc và cái nút
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn viết lại một chuyến tàu của mình. {a}Nhớ một lần bạn lỗ, và ghi lại bốn mốc thời gian. {b}Ở mỗi mốc, bạn đã nghĩ gì, và làm gì? {c}Mốc nào còn nhiều lựa chọn nhất? {d}Viết bốn câu phanh của riêng bạn, dán cạnh màn hình. {e}Tập trước trên trang Đầu tư giả lập. Bài sau, một câu hỏi lớn: {f}vì sao hai bên cứ làm ngược nhau? {:vui}Hẹn gặp bạn ở bài 4.12.
+> viec Viết lại một chuyến tàu
+a | Nhớ một lần lỗ | Ghi bốn mốc thời gian
+b | Nghĩ gì, làm gì? | Ở từng mốc
+c | Nhiều lựa chọn nhất | Là mốc nào?
+d | Bốn câu phanh | Dán cạnh màn hình
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập, tập với tiền ảo
+> ghi f | Bài sau · 4.12 | sach
+f | ? | Vì sao hai bên cứ làm ngược nhau?
+> luuy f

@@ -1,0 +1,182 @@
+@bai 6.28 | Observation ở vùng cao
+
+@canh 0 | Camera trước cửa nhà
+Nhà bạn lắp camera trước cửa. Tối qua, có một đoạn ghi hình. {a}Camera ghi: 23 giờ 10, một người áo mưa, đứng trước cổng ba phút, rồi đi. {b}Bà nội xem xong, nói: trộm đấy. {c}Bố nói: chắc shipper giao nhầm. {d}Em gái nói: người ta hâm mộ con. {:hoai_nghi}Ai đang tả lại đoạn phim? {:nghiem_tuc}{e}Không ai cả. Cả ba, đều đang kể chuyện của riêng mình.
+> cau a co=36 | Camera ghi | 23 giờ 10, một người áo mưa, đứng ba phút, rồi đi | den
+> bang cot=0.8fr,2fr dem=17 co=33 Người xem | Nói gì
+b | Bà nội | Trộm đấy
+c | Bố | Shipper giao nhầm
+d | Em gái | Người ta hâm mộ con
+> cau e co=36 | Không ai tả lại đoạn phim | Cả ba, đều đang kể chuyện của riêng mình | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Phần sáu, ta dựng lại cả cách suy nghĩ, từ viên gạch đầu tiên. {a}Hôm nay, bạn tập nói như cái camera: chỉ thấy gì, nói nấy. {b}Bạn sẽ thấy, vì sao ở vùng cao, việc này khó hơn ở vùng thấp. {c}Và bạn có một câu, để bắt mình tả lại cho đúng. {:than_thien}Phần sáu có năm bài, {d}đi từ nhìn, tới tiền.
+> cot cao=310
+a | mat | Nói như camera | Thấy gì, nói nấy
+b | nui | Ở vùng cao | Vì sao khó hơn? | den
+c | but | Một câu | Bắt mình tả cho đúng
+> dai d
+
+@canh 1 | Năm bậc, từ nhìn tới tiền
+Cả phần sáu, là một cầu thang năm bậc. {a}Bậc một, Observation, nhìn thấy gì. {b}Bậc hai, Evidence, nhiều cái nhìn thấy, cùng nói một ý. {c}Bậc ba, Hypothesis, vậy có thể là chuyện gì. {d}Bậc bốn, Confidence, tin bao nhiêu. {e}Bậc năm, Allocation, vậy để bao nhiêu tiền. {:nghiem_tuc}{f}Phần lớn sai lầm, là nhảy từ bậc một, thẳng tới bậc năm. {:than_thien}Nhảy vậy, thì gãy chân không phải tại cầu thang.
+> buoc so=1 co=31 cach=11
+a | mat | Observation | Nhìn thấy gì?
+b | soi | Evidence | Nhiều cái cùng nói một ý
+c | hoi | Hypothesis | Có thể là chuyện gì?
+d | can | Confidence | Tin bao nhiêu?
+e | tien | Allocation | Để bao nhiêu tiền? | vang
+||
+> cau f co=34 | Phần lớn sai lầm | Nhảy từ bậc một, thẳng tới bậc năm | vang
+
+@canh 1 | Đoạn phim trên biểu đồ
+Đây là đoạn phim của ta. {a}Ngày 28 tháng Mười, giá lên 52. {b}Đóng cửa 49,6. {c}Khối lượng 11 triệu, gấp hơn hai lần thường ngày. {:nghiem_tuc}Ba dòng ấy, là toàn bộ những gì camera thấy. {:hoai_nghi}{e}Bẫy, xả hàng, sắp sập: ba chữ này, có trong phim không? {:than_thien}Không có. Ta tự lồng tiếng vào đấy.
+> nen phanPhoi tu=b1+6 hien=hetB den=utad+5
+a | chay | utad | 0.6
+a | nhan | utad | 53.6 | lên 52 | den
+b | nhan | utad-2 | 46.4 | đóng cửa 49,6 | den
+c | nhan | utad | vol | 11 triệu | den | -20 | -6
+||
+> ghi a | Camera thấy | mat
+a | 1 | Lên 52
+b | 2 | Đóng cửa 49,6
+c | 3 | 11 triệu, gấp hơn hai lần
+> ghi e | Ta tự lồng tiếng | noi | do
+e | ✕ | Bẫy, xả hàng, sắp sập
+
+@canh 1 | Vì sao ở vùng cao khó hơn?
+{:hoai_nghi}Ở chương năm, ta đã tập nhìn rồi, sao phải tập lại? {:nghiem_tuc}{a}Vì ở vùng thấp, bạn đứng ngoài, tay trống. {b}Ở vùng cao, bạn thường đang giữ hàng, và đang có lãi. {c}Mắt của người đang lãi, thấy cái gì cũng xanh. {d}Mắt của người vừa bán xong, thì thấy cái gì cũng sắp sập. {:than_thien}{e}Cùng một đoạn phim, mà người xem nào cũng đeo sẵn một cặp kính màu.
+> bang cot=1.1fr,1.6fr dem=20 co=33 Bạn đang | Mắt bạn thấy
+a | Đứng ngoài, tay trống | Khá trong
+b,c | Giữ hàng, đang lãi | +Cái gì cũng xanh
+d | Vừa bán xong | -Cái gì cũng sắp sập
+> cau e co=36 | Cùng một đoạn phim | Người xem nào cũng đeo sẵn cặp kính màu | vang
+
+@canh 1 | Không tốt, cũng không xấu
+Điều này, hơi khó chịu lúc đầu. {a}Khối lượng lớn: không tốt, không xấu. {b}Vượt đỉnh: không tốt, không xấu. {c}Giảm 5 phần trăm: cũng không tốt, không xấu. {:nghiem_tuc}{d}Nó chỉ có nghĩa, khi đặt vào một hoàn cảnh. {e}Vượt đỉnh sau ba năm ngủ yên, khác với vượt đỉnh sau khi đã tăng gấp ba. {:than_thien}Có người gõ cửa. Ba giờ chiều, thì mở. {f}Ba giờ sáng, thì khoan đã.
+> hang
+> cau a | Khối lượng lớn | Không tốt, không xấu | den
+> cau b | Vượt đỉnh | Không tốt, không xấu | den
+> cau c | Giảm 5% | Không tốt, không xấu | den
+> /hang
+> hang
+> ghi d | Chỉ có nghĩa khi có hoàn cảnh | laban
+e | • | Vượt đỉnh sau ba năm ngủ yên
+e | • | Vượt đỉnh sau khi đã tăng gấp ba
+> cau f | Có người gõ cửa | Ba giờ chiều thì mở, ba giờ sáng thì khoan đã | vang
+> /hang
+
+@canh 1 | Ghi cả những thứ không vừa ý
+Camera có một đức tính, ta rất nên học. {a}Nó ghi hết, không chọn cảnh đẹp. {b}Còn ta, khi thích một mã, thì ghi: vượt đỉnh, khối lượng lớn. {c}Mà quên ghi: đóng cửa lại trong vùng. {:nghiem_tuc}{d}Bỏ sót một dòng, là đủ đổi cả câu chuyện. {:than_thien}Cách đơn giản nhất: {e}mỗi khi ghi một điều mình thích, thì ghi thêm một điều mình không thích.
+> hang
+> ghi b | Hay ghi lại | but
+b | ✓ | Vượt đỉnh
+b | ✓ | Khối lượng lớn
+> ghi c | Hay quên ghi | xua | do
+c | ✕ | Đóng cửa lại trong vùng
+> /hang
+> hang
+> cau a | Camera | Ghi hết, không chọn cảnh đẹp | den
+> cau d | Bỏ sót một dòng | Đủ đổi cả câu chuyện | den
+> /hang
+> cau e | Ghi một điều mình thích | Thì ghi thêm một điều mình không thích | vang
+
+@canh 1 | Từ sự kiện, về lại điều nhìn thấy
+Bảy dấu chân ở phần năm, cũng nên về đúng chỗ. {a}BC, UT, SOW, đều là tên gọi ta dán lên. {b}Phía dưới cái tên, là điều nhìn thấy. {c}BC: tăng dài, khối lượng gấp ba, đóng cửa không giữ được chỗ cao. {d}SOW: đóng cửa dưới 45, khối lượng lớn, lần đầu tiên. {:nghiem_tuc}{e}Có tranh cãi, thì bỏ cái tên, đọc lại dòng bên dưới. {:than_thien}Người ta cãi nhau về cái tên thì lâu, về con số thì nhanh lắm.
+> bang cot=0.7fr,2.2fr dem=20 co=31 Cái tên ta dán | Điều nhìn thấy bên dưới
+c | BC | Tăng dài, khối lượng gấp ba, không giữ chỗ cao
+d | SOW | Đóng cửa dưới 45, khối lượng lớn, lần đầu tiên
+> hang
+> cau a | BC, UT, SOW | Là tên gọi ta dán lên | den
+> cau b | Phía dưới cái tên | Là điều nhìn thấy | den
+> /hang
+> cau e | Có tranh cãi | Bỏ cái tên, đọc lại dòng bên dưới | vang
+
+@canh 2 | Lọc tiếng lồng
+Bài tập. Năm câu, viết về cùng một phiên. {a}Một: giá đóng cửa 78, thấp hơn mép 80. {b}Hai: người lớn đang xả hàng. {c}Ba: khối lượng gấp 1,8 lần, trung bình hai mươi phiên. {d}Bốn: nhà đầu tư đang hoang mang. {e}Năm: đây là lần đầu trong ba tháng, giá đóng dưới 80. {:hoai_nghi}{f}Câu nào là camera, câu nào là lồng tiếng? {:nghiem_tuc}Dừng video, đánh dấu C, hoặc L nhé.
+> ghi a co=28 | Năm câu, cùng một phiên | viet | den
+a | 1 | Đóng cửa 78, thấp hơn mép 80
+b | 2 | Người lớn đang xả hàng
+c | 3 | Khối lượng gấp 1,8 lần trung bình
+d | 4 | Nhà đầu tư đang hoang mang
+e | 5 | Lần đầu trong ba tháng, đóng dưới 80
+||
+> cau f | Đánh dấu từng câu | C là camera, L là lồng tiếng | vang
+> nghi f | C, hoặc L
+
+@canh 2 | Ba câu camera, hai câu lồng tiếng
+{a}Câu một, ba, năm, là camera. Ai mở biểu đồ ra, cũng thấy giống nhau. {b}Câu hai, bốn, là lồng tiếng. {:hoai_nghi}Hai câu ấy, có thể đúng không? {:nghiem_tuc}{c}Có thể đúng. Nhưng chúng thuộc bậc ba, chứ không thuộc bậc một. {d}Cách thử rất nhanh: hai người không quen nhau, có viết ra cùng câu ấy không? {:than_thien}{e}Cùng, là camera. Khác, là lồng tiếng.
+> hang
+> ghi a | Câu 1, 3, 5: camera | mat
+a | ✓ | Ai mở biểu đồ cũng thấy giống nhau
+> ghi b | Câu 2, 4: lồng tiếng | noi | do
+c | • | Có thể đúng, nhưng thuộc bậc ba
+> /hang
+> hang
+> cau d | Cách thử nhanh | Hai người không quen, có viết ra cùng câu không? | den
+> cau e | Cùng, là camera | Khác, là lồng tiếng | vang
+> /hang
+
+@canh 2 | Bản tin một phút
+Bạn tập đọc một bản tin, đúng một phút, theo mẫu này. {a}Giá: đóng cửa ở đâu, so với hai mép. {b}Khối lượng: gấp mấy lần thường ngày. {c}Nến: đóng cửa ở khúc nào. {d}Lần đầu, hay đã từng xảy ra. {:nghiem_tuc}{e}Hết. Không bình luận. {:than_thien}Làm hai tuần, bạn sẽ khó chịu khi đọc những bài viết toàn là lồng tiếng. Khó chịu ấy, là dấu hiệu tốt.
+> ghi a co=30 | Bản tin một phút | gio
+a | 1 | Đóng cửa ở đâu, so với hai mép?
+b | 2 | Khối lượng gấp mấy lần thường ngày?
+c | 3 | Đóng cửa ở khúc nào của cây nến?
+d | 4 | Lần đầu, hay đã từng xảy ra?
+||
+> cau e co=34 | Hết | Không bình luận | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Câu nào sau đây, là một Observation? {a}A, cổ phiếu này hết thời rồi. {b}B, có kẻ đang gài bẫy. {c}C, giá vượt 50, rồi đóng cửa ở 49,6. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Câu nào sau đây, là một Observation? | C
+a | A | Cổ phiếu này hết thời rồi
+b | B | Có kẻ đang gài bẫy
+c | C | Giá vượt 50, rồi đóng cửa ở 49,6
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Ai mở biểu đồ, cũng thấy đúng con số ấy. {a}Đáp án A, là một lời tiên tri. {b}Còn đáp án B, {:than_thien}giống bà nội xem camera. Bà thương cháu nên lo, chứ người áo mưa kia, chỉ đứng trú mưa ba phút.
+> dap Câu nào sau đây, là một Observation? | C | r
+a | A | Cổ phiếu này hết thời rồi | Là một lời tiên tri
+b | B | Có kẻ đang gài bẫy | Giống bà nội xem camera
+c | C | Giá vượt 50, rồi đóng cửa ở 49,6 | Ai mở ra cũng thấy như vậy
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm trước màn hình camera. {a}Hiểu nhầm thứ nhất: nhìn thì ai chẳng biết. {b}Nhìn mà không lồng tiếng, phải tập. {c}Hiểu nhầm thứ hai: khối lượng lớn, tự nó là tin xấu. {d}Nó chỉ là khối lượng lớn, hoàn cảnh mới cho nó nghĩa. {e}Hiểu nhầm thứ ba: ghi nhiều cho chắc. {f}Bốn dòng đúng, hơn bốn mươi dòng cảm xúc.
+> nham
+a | b | Nhìn thì ai chẳng biết | Nhìn mà không lồng tiếng, phải tập
+c | d | Khối lượng lớn, tự nó là tin xấu | Hoàn cảnh mới cho nó nghĩa
+e | f | Ghi nhiều cho chắc | Bốn dòng đúng, hơn bốn mươi dòng cảm xúc
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tập làm camera. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã bạn đang có lãi. {c}Bật lớp Khối lượng, nhìn năm phiên gần nhất. {d}Viết bản tin một phút, đủ bốn dòng. {e}Rồi mới mở tab Tổng quan, đọc phần hệ thống ghi nhận. {:nghiem_tuc}{f}Bạn sót dòng nào, thì dòng ấy, là chỗ cặp kính đang che.
+> app
+a | Phương pháp Wyckoff
+b | Mã đang có lãi
+c | Lớp Khối lượng
+> hang
+> ghi d | Làm theo thứ tự | but | den
+d | 1 | Viết bản tin một phút
+e | 2 | Rồi mới mở tab Tổng quan
+> cau f | Sót dòng nào | Là chỗ cặp kính đang che | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ cái camera. {a}Thứ nhất, thấy gì nói nấy, đừng lồng tiếng. {b}Thứ hai, ở vùng cao, ta đeo kính màu, nên phải ghi cả điều không thích. {c}Thứ ba, tên gọi là do ta dán, con số bên dưới mới là điều nhìn thấy.
+> cot
+a | mat | Thấy gì nói nấy | Đừng lồng tiếng
+b | nui | Ghi cả điều không thích | Vì ta đang đeo kính màu
+c | but | Tên gọi là do ta dán | Con số mới là điều thấy
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn làm phát thanh viên. {a}Chọn một mã đang giữ. {b}Năm ngày liền, mỗi ngày viết bốn dòng. {c}Nhờ một người khác, đọc và khoanh những chữ lồng tiếng. {d}Xóa những chữ ấy đi. {e}Lớp Khối lượng trên app, cho bạn đủ con số. Bài sau, ta đi sửa xe: {f}một tiếng động lạ, và ba tiếng động lạ, khác nhau ra sao? {:vui}Hẹn gặp bạn ở bài 6.29.
+> viec Làm phát thanh viên
+a | Một mã | Đang giữ
+b | Năm ngày | Mỗi ngày bốn dòng
+c | Nhờ người khác | Khoanh chữ lồng tiếng
+d | Xóa | Những chữ ấy đi
+||
+> ghi e | Trên app Paper2Pro | vol | den
+e | → | Phương pháp Wyckoff, lớp Khối lượng
+> ghi f | Bài sau · 6.29 | sach
+f | ? | Một tiếng lạ, và ba tiếng lạ, khác ra sao?
+> luuy f

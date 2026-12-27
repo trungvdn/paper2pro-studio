@@ -1,0 +1,192 @@
+@bai 5.22 | Automatic Rally
+
+@canh 0 | Thang máy quá tải
+Thang máy kêu tít tít, báo quá tải, đứng im. {a}Bốn người bước ra. {b}Cửa đóng lại, thang chạy lên ngay. {:hoai_nghi}Có ai vừa thay động cơ mạnh hơn không? {:nghiem_tuc}{c}Không. Động cơ vẫn vậy. {d}Chỉ là, sức nặng đã bớt đi. {:than_thien}Bật lên được, {e}chưa chắc vì có sức kéo mới. Có khi chỉ vì, bớt đi thứ đang ghì xuống.
+> chuoi
+a | Quá tải, đứng im
+a | Bốn người bước ra
+b | Thang chạy lên
+> hang
+> cau c | Động cơ | Vẫn vậy | den
+> cau d | Sức nặng | Đã bớt đi | den
+> /hang
+> cau e co=38 | Bật lên được | Có khi chỉ vì bớt đi thứ đang ghì xuống | vang
+
+@canh 0 | Bài này học gì
+Đó chính là Automatic Rally, nhịp hồi tự nhiên. {a}Bạn sẽ thấy vì sao giá bật lên, mà không cần thêm người mua nào. {b}Bạn sẽ học cách đo một nhịp hồi, mạnh hay yếu. {c}Và bạn sẽ gặp một nhịp hồi rất đẹp, mà vẫn thất bại. {:than_thien}Đây là {d}sự kiện thứ hai của phần năm.
+> cot cao=310
+a | can | Bật lên, không cần thêm người mua | Vì sao được?
+b | tinh | Đo một nhịp hồi | Mạnh, hay yếu? | den
+c | canh | Hồi rất đẹp, vẫn hỏng | Một ví dụ
+> dai d
+
+@canh 1 | Phép tính một trăm và bốn mươi
+Dùng số cho dễ thấy. {a}Trước đây, mỗi ngày có 100 phần muốn bán, và 40 phần muốn mua. Bán nhiều hơn mua, giá giảm. Rồi tới phiên bán tháo, phần lớn người cần bán gấp, đã bán xong. {c}Hôm sau, chỉ còn 40 muốn bán, gặp 40 muốn mua. {:hoai_nghi}Người mua có tăng không? {:nghiem_tuc}{d}Không tăng một phần nào. {:than_thien}{e}Vậy mà giá không giảm nữa, và chỉ cần nhích thêm chút, là bật lên.
+> thanh nhan=330 cao=50 Lực bán và lực mua, số giả định | 110 | a | Phần
+a | Trước: muốn bán | 100 | 100 | do
+a | Trước: muốn mua | 40 | 40
+c | Sau: muốn bán | 40 | 40 | do
+c | Sau: muốn mua | 40 | 40
+> hang
+> cau d | Người mua | Không tăng một phần nào | den
+> cau e | Vậy mà giá | Không giảm nữa, sắp bật lên | vang
+> /hang
+
+@canh 1 | Nhịp hồi trên cổ phiếu của ta
+Xem trên biểu đồ. {a}Sau phiên bán tháo, đóng cửa ở 20,8, {b}giá lên bảy phiên liền, tới 23,65. {c}Tức là hồi gần 14 phần trăm. {:nghiem_tuc}Còn khối lượng? {d}Chỉ quanh mức bình thường, không có gì ầm ĩ. {:than_thien}Bật xa mà không tốn nhiều sức, {e}nghĩa là phía trên không còn nhiều người chờ bán.
+> nen tichLuy tu=truoc-18 hien=sc den=ar+5
+a | nhan | sc | 18.8 | 20,8 | do | -10
+b | chay | ar | 1.2
+b | nhan | ar | 25.4 | 23,65 | xanh | -10
+d | nhan | ar-2 | vol | bình thường | den | 10 | -10
+||
+> ghi b | Đo nhịp hồi | tinh
+b | • | Bảy phiên
+c | • | Hồi gần 14%
+d | • | Khối lượng quanh mức bình thường
+> cau e | Bật xa mà không tốn nhiều sức | Phía trên không còn nhiều người chờ bán | vang
+
+@canh 1 | Nó chỉ nói một nửa câu
+Nghe kỹ nhé, vì chỗ này rất hay nhầm. {a}Automatic Rally nói: người bán, không còn áp đảo nữa. {b}Nó chưa nói: người mua, đã áp đảo. {:nghiem_tuc}Hai câu gần giống nhau, mà khác hẳn. {c}Kẻ bắt nạt đi khỏi sân, không có nghĩa bạn vừa thành người khỏe nhất. {:than_thien}Nên người mua lớn thấy nhịp hồi, {d}chỉ gật đầu: thú vị đấy, để xem tiếp.
+> hang
+> ghi a | Nó nói | noi
+a | ✓ | Người bán không còn áp đảo nữa
+> ghi b | Nó chưa nói | mat | do
+b | ✕ | Người mua đã áp đảo
+> /hang
+> cau c | Kẻ bắt nạt đi khỏi sân | Không có nghĩa bạn vừa thành người khỏe nhất | den
+> cau d co=36 | Người mua lớn thấy nhịp hồi | Thú vị đấy, để xem tiếp | vang
+
+@canh 1 | Đỉnh nhịp hồi, là mép trên của vùng
+Nhịp hồi này còn để lại một thứ rất có ích. {a}Đáy của phiên bán tháo, cho ta mép dưới, quanh 20. {b}Đỉnh của nhịp hồi, cho ta mép trên, quanh 24. {c}Nối hai mép, ta có vùng giá, nơi mọi chuyện sắp diễn ra trong nhiều tháng. {:nghiem_tuc}{d}Trước Automatic Rally, bạn chưa vẽ được vùng nào cả. {:than_thien}Có vùng rồi, {e}mới có mép để thử, và có đáy để thủng.
+> nen tichLuy tu=truoc-8 hien=ar den=st+44
+a | nhan | sc | 18.8 | mép dưới | do | -10
+b | nhan | ar | 25.4 | mép trên | xanh | -10
+c | vung | 20 | 24
+c | chay | st+40 | 1.4
+||
+> ghi a | Hai mép của vùng | bando
+a | 1 | Đáy phiên bán tháo: quanh 20
+b | 2 | Đỉnh nhịp hồi: quanh 24
+> cau d | Trước Automatic Rally | Chưa vẽ được vùng nào cả | den
+> cau e | Có vùng rồi | Mới có mép để thử, có đáy để thủng | vang
+
+@canh 1 | Hồi rất đẹp, mà vẫn hỏng
+Giờ là một ví dụ ngược. {a}Cổ phiếu này bán tháo xuống 40, đóng cửa 41, khối lượng gấp ba. {b}Rồi hồi sáu phiên, lên hơn 46. Hồi tới 13 phần trăm, đẹp chẳng kém. {:vui}Nhiều người reo: đáy rồi. {:nghiem_tuc}{c}Giá quay lại, khối lượng lớn dần. {d}Rồi thủng 40, xuống tới 34,6. {:lo_lang}{e}Trong một đà giảm dài, những nhịp hồi mạnh, xảy ra rất thường xuyên.
+> nen hoiHong hien=truoc den=cuoi+2
+a | chay | ban | 0.4
+a | nhan | ban | vol | gấp 3 | do | -20 | -4
+b | chay | hoi | 0.7
+b | nhan | hoi | 49 | hồi hơn 13% | xanh
+c | chay | ve | 0.7
+d | chay | cuoi | 1
+d | nhan | cuoi | 38.4 | 34,6 | do | -20
+||
+> ghi b | Trông giống hệt | mat | den
+a | ✓ | Bán tháo, khối lượng gấp 3
+b | ✓ | Hồi mạnh, hơn 13%
+> ghi c | Khác ở phần sau | canh | do
+c | ✕ | Quay lại, khối lượng lớn dần
+d | ✕ | Thủng 40, xuống 34,6
+> cau e | Trong một đà giảm dài | Nhịp hồi mạnh xảy ra rất thường xuyên | vang
+
+@canh 1 | Vậy nhịp hồi có ích gì
+{:hoai_nghi}Nếu đẹp mà vẫn hỏng, thì đo nó làm gì? {:nghiem_tuc}{a}Vì nhịp hồi yếu, thì gần như chắc là chưa xong. {b}Bán tháo xong, mà chỉ lết lên được vài phần trăm, nghĩa là người bán vẫn đứng chờ ngay phía trên. {c}Còn nhịp hồi mạnh, thì được đi tiếp vào vòng sau. {:than_thien}Nó giống vòng sơ loại. {d}Rớt thì về, đậu thì chưa có huy chương, chỉ được thi tiếp.
+> hang
+> ghi a | Hồi yếu | giam | do
+b | • | Chỉ lết lên vài phần trăm
+b | ✕ | Người bán vẫn chờ ngay phía trên
+> ghi c | Hồi mạnh | tang
+c | • | Người bán đã thưa
+c | → | Đi tiếp vào vòng sau
+> /hang
+> cau d co=36 | Giống vòng sơ loại | Đậu thì chưa có huy chương, chỉ được thi tiếp | vang
+
+@canh 2 | Ba nhịp hồi, ba con số
+Tới lượt bạn đo. {a}Cổ phiếu X, đáy 50, hồi năm phiên lên 57, khối lượng trung bình. {b}Cổ phiếu Y, đáy 80, hồi năm phiên lên 82, khối lượng gấp đôi trung bình. {c}Cổ phiếu Z, đáy 30, hồi hai mươi phiên, lên 33. {:hoai_nghi}{d}Tính phần trăm hồi, và tốc độ. Cổ phiếu nào người bán có vẻ đã thưa nhất? {e}Và cổ phiếu Y, vì sao đáng lo? {:nghiem_tuc}Dừng video và tính.
+> bang cot=0.6fr,0.7fr,1fr,1.2fr dem=18 co=31 Cổ phiếu | Đáy | Hồi tới | Khối lượng
+a | X | 50 | 57, năm phiên | Trung bình
+b | Y | 80 | 82, năm phiên | Gấp đôi
+c | Z | 30 | 33, hai mươi phiên | Không rõ
+||
+> ghi d | Đo và trả lời | tinh
+d | 1 | Người bán thưa nhất ở đâu?
+e | 2 | Vì sao Y đáng lo?
+> nghi e | Phần trăm hồi, và tốc độ
+
+@canh 2 | Nỗ lực, và kết quả
+{a}X hồi 14 phần trăm trong năm phiên, sức vừa phải. Người bán có vẻ đã thưa. {b}Z hồi 10 phần trăm, nhưng mất hai mươi phiên. Tạm được, mà chậm. {c}Y thì đáng lo nhất. Hồi có 2,5 phần trăm, mà khối lượng gấp đôi. {:nghiem_tuc}{d}Bỏ sức rất nhiều, nhích lên rất ít, nghĩa là có người đang bán ra ngay lúc hồi. {:than_thien}Đây là quy luật nỗ lực và kết quả, bạn đã gặp ở chương ba.
+> bang cot=0.5fr,1fr,1fr,1.5fr dem=17 co=30 Cổ phiếu | Kết quả | Nỗ lực | Đọc thế nào
+a | X | +14%, năm phiên | Vừa phải | +Người bán có vẻ đã thưa
+b | Z | 10%, hai mươi phiên | Không rõ | Tạm được, mà chậm
+c | Y | -2,5%, năm phiên | -Gấp đôi | -Có người bán ra ngay lúc hồi
+> cau d co=36 | Bỏ sức nhiều, nhích lên ít | Quy luật nỗ lực và kết quả, đã gặp ở chương ba | vang
+
+@canh 2 | Đang kẹt hàng, gặp nhịp hồi
+Giờ một tình huống rất đời. {a}Bạn mua ở 30, đang lỗ nặng, và giá vừa hồi từ 20 lên 23. {:hoai_nghi}Bán, giữ, hay mua thêm? {:nghiem_tuc}{b}Đừng quyết bằng nhịp hồi, vì nó chỉ nói nửa câu. {c}Quay về lý do mua. Lý do hỏng, thì đây là lúc bán đỡ đau hơn hôm trước. {d}Lý do còn, thì đợi lần quay lại đáy, xem khối lượng. {:than_thien}Còn mua thêm, để gỡ cho nhanh, {e}thì đó là cảm xúc đang nói.
+> cau a | Tình huống | Mua ở 30, giá vừa hồi từ 20 lên 23 | den
+> hang
+> ghi c | Lý do mua đã hỏng | canh | do
+c | → | Bán, đỡ đau hơn hôm trước
+> ghi d | Lý do mua còn đúng | dung
+d | → | Đợi lần quay lại đáy, xem khối lượng
+> /hang
+> hang
+> cau b | Đừng quyết bằng nhịp hồi | Vì nó chỉ nói nửa câu | vang
+> cau e | Mua thêm để gỡ cho nhanh? | Đó là cảm xúc đang nói | den
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Automatic Rally cho biết điều gì? {a}A, xu hướng tăng mới đã bắt đầu. {b}B, người bán không còn áp đảo như trước. {c}C, người mua lớn đã mua đủ hàng. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Automatic Rally cho biết điều gì? | B
+a | A | Xu hướng tăng mới đã bắt đầu
+b | B | Người bán không còn áp đảo như trước
+c | C | Người mua lớn đã mua đủ hàng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Thang chạy lên, vì bớt người, chứ chưa phải vì động cơ mạnh hơn. {a}Đáp án A là quá vội, ví dụ xuống 34,6 vừa rồi là bằng chứng. {c}Còn đáp án C, {:than_thien}thì kho mới có vài phần trăm, {:nghiem_tuc}việc gom hàng còn chưa thật sự bắt đầu.
+> dap Automatic Rally cho biết điều gì? | B | r
+a | A | Xu hướng tăng mới đã bắt đầu | Quá vội, ví dụ vừa rồi vẫn hỏng
+b | B | Người bán không còn áp đảo như trước | Thang chạy lên, vì bớt người
+c | C | Người mua lớn đã mua đủ hàng | Việc gom hàng còn chưa bắt đầu
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về Automatic Rally. {a}Hiểu nhầm thứ nhất: hồi mạnh là có người mua lớn. {b}Có thể chỉ vì người bán đã vơi. {c}Hiểu nhầm thứ hai: khối lượng nhịp hồi phải thật lớn. {d}Lớn, vừa hay nhỏ đều gặp, quan trọng là giá đi được bao xa với sức ấy. {e}Hiểu nhầm thứ ba: hồi xong là hết giảm. {f}Còn phải chờ giá quay lại, mới biết.
+> nham
+a | b | Hồi mạnh là có người mua lớn | Có thể chỉ vì người bán đã vơi
+c | d | Khối lượng nhịp hồi phải thật lớn | Xem giá đi được bao xa với sức ấy
+e | f | Hồi xong là hết giảm | Chờ giá quay lại, mới biết
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đo một nhịp hồi có thật. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã từng bán tháo, {c}bật lớp Sự kiện và lớp Khối lượng. {d}Từ đáy, đếm số phiên, và tính phần trăm hồi. {e}So khối lượng lúc hồi, với trung bình. {:nghiem_tuc}{f}Rồi viết một câu: bỏ ra bao nhiêu sức, đi được bao xa? {:than_thien}Đó là cách đọc nhịp hồi, của người quan sát.
+> app
+a | Phương pháp Wyckoff
+b | Mã từng bán tháo
+c | Lớp Sự kiện, Khối lượng
+> hang
+> ghi d | Đo nhịp hồi | tinh | den
+d | 1 | Mấy phiên, bao nhiêu phần trăm?
+e | 2 | Khối lượng so với trung bình?
+> cau f | Viết một câu | Bỏ ra bao nhiêu sức, đi được bao xa? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ chiếc thang máy. {a}Thứ nhất, giá bật lên được, chỉ nhờ người bán bớt đi. {b}Thứ hai, đo nhịp hồi bằng ba số: phần trăm, số phiên, khối lượng. {c}Thứ ba, hồi yếu thì gần như loại, hồi mạnh thì chỉ được đi tiếp, chưa phải đích.
+> cot
+a | can | Bớt sức ghì xuống | Là đủ để bật lên
+b | tinh | Đo bằng ba số | Phần trăm, số phiên, khối lượng
+c | loc | Giống vòng sơ loại | Hồi mạnh, chỉ được đi tiếp
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn so hai nhịp hồi. {a}Tìm một mã từng hồi mạnh, rồi tạo đáy. {b}Tìm một mã từng hồi mạnh, rồi giảm tiếp. {c}Ghi ba con số của mỗi nhịp hồi. {d}Hai nhịp hồi có khác nhau không, hay khác ở phần sau? {e}Lớp Sự kiện có trên app. Bài sau, ta ấn lại vào chỗ đau: {f}lần này, còn đau không? {:vui}Hẹn gặp bạn ở bài 5.23.
+> viec So hai nhịp hồi
+a | Mã thứ nhất | Hồi mạnh, rồi tạo đáy
+b | Mã thứ hai | Hồi mạnh, rồi giảm tiếp
+c | Ghi ba con số | Phần trăm, số phiên, khối lượng
+d | So sánh | Khác ở nhịp hồi, hay ở phần sau?
+||
+> ghi e | Trên app Paper2Pro | tang | den
+e | → | Phương pháp Wyckoff, lớp Sự kiện
+> ghi f | Bài sau · 5.23 | sach
+f | ? | Ấn lại vào chỗ đau, còn đau không?
+> luuy f

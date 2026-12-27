@@ -1,0 +1,181 @@
+@bai 5.18 | Vì sao Retail luôn bán ở đáy?
+
+@canh 0 | Bưng tô phở nóng
+Bạn bưng một tô phở đầy, từ bếp ra bàn. {a}Bước đầu, chỉ thấy ấm tay. {b}Bước thứ năm, bắt đầu rát. {c}Bước thứ chín, bạn không nghĩ được gì nữa, {:lo_lang}chỉ muốn buông. {:hoai_nghi}Và nhiều người buông, ở đâu? {:nghiem_tuc}{d}Ngay trước cái bàn một bước. {:than_thien}Không phải vì họ không biết cái bàn ở gần. {e}Mà vì cái nóng, đã chiếm hết chỗ trong đầu.
+> chuoi
+a | Bước 1: ấm tay
+b | Bước 5: bắt đầu rát
+c | Bước 9: chỉ muốn buông
+d | Bàn, cách một bước | vang
+> cau d | Nhiều người buông | Ngay trước cái bàn một bước | den
+> cau e co=38 | Không phải vì không biết | Mà vì cái nóng đã chiếm hết chỗ trong đầu | vang
+
+@canh 0 | Bài này học gì
+Nhiều người thắc mắc: sao mình hay bán đúng ngay trước khi giá lên? {a}Bạn sẽ hiểu vì sao mất tiền, đau hơn được tiền thì vui. {b}Bạn sẽ thấy sự mệt mỏi, mới là người đặt lệnh bán. {c}Và bạn có một cách, đặt sẵn quyết định, trước khi tay bị nóng. {:than_thien}Đây là {d}bài hai của phần bốn, có lẽ là bài gần với chúng ta nhất.
+> cot cao=310
+a | can | Mất đau hơn được | Đầu óc ta vốn vậy
+b | nhiet | Mệt mỏi đặt lệnh bán | Không phải phân tích | den
+c | khien | Quyết định sẵn | Trước khi tay bị nóng
+> dai d
+
+@canh 1 | Mất một đồng, đau hơn được một đồng
+Thử nhé. Tung một đồng xu, ngửa thì bạn được 1 triệu, sấp thì mất 1 triệu. {:hoai_nghi}Bạn chơi không? {:nghiem_tuc}{a}Phần lớn mọi người lắc đầu, dù được và mất ngang nhau. {b}Phải cho thắng khoảng 2 triệu, nhiều người mới chịu chơi. Các nhà nghiên cứu gọi đó là Loss Aversion, sợ mất mát. {d}Mất một đồng, đau gấp khoảng hai lần, niềm vui được một đồng. {:than_thien}{e}Ai cũng vậy cả, đầu óc ta được sinh ra như thế.
+> hang
+> cau a | Được 1 triệu, hoặc mất 1 triệu | Phần lớn lắc đầu | den
+> cau b | Được 2 triệu, hoặc mất 1 triệu | Nhiều người mới chịu chơi | den
+> /hang
+> thanh nhan=330 cao=56 Cảm giác, ước chừng | 2.6 | d | Loss Aversion: sợ mất mát
+d | Vui khi được một đồng | 1 | 1 phần
+d | Đau khi mất một đồng | 2 | Khoảng 2 phần | do
+> cau e | Ai cũng vậy | Đầu óc ta được sinh ra như thế | vang
+
+@canh 1 | Từ năm phần trăm, tới ba mươi phần trăm
+Đặt cảm giác ấy lên biểu đồ. Giả sử bạn mua ở 33. {a}Giá về 31, lỗ 6 phần trăm, bạn vẫn bình tĩnh. {b}Về 27, lỗ gần 20 phần trăm, bắt đầu mất ngủ. {c}Về 21, lỗ hơn 35 phần trăm. {:lo_lang}Trong đầu chỉ còn một ý: thoát ra. {:nghiem_tuc}{d}Bạn bán ở 21, trong phiên bán tháo. {e}Lúc bán, bạn không còn nhìn biểu đồ. Bạn chỉ muốn hết đau.
+> nen tichLuy tu=truoc-34 hien=truoc-30 den=st+3
+a | nhan | truoc-30 | 34.0 | mua 33 | den | 70
+a | chay | truoc-27 | 0.6
+a | nhan | truoc-27 | 29 | lỗ 6% | den | -20
+b | chay | truoc-9 | 0.8
+b | nhan | truoc-9 | 24 | lỗ gần 20% | do | -20
+c | chay | sc | 0.8
+d | nhan | sc | 18.6 | bán ở 21 | do | -40
+||
+> ghi a | Trong đầu bạn | tim | den
+a | • | 31: vẫn bình tĩnh
+b | • | 27: bắt đầu mất ngủ
+c | • | 21: chỉ muốn thoát ra
+> cau e | Lúc bán | Không nhìn biểu đồ nữa, chỉ muốn hết đau | vang
+
+@canh 1 | Không ai bán ngay từ đầu
+Để ý kỹ, ít ai bán ngay phiên giảm đầu tiên. {a}Đầu tiên là: không sao, sẽ hồi thôi. {b}Rồi: đợi thêm chút nữa. {c}Rồi: không thể giảm mãi được. {d}Rồi hy vọng, rồi thất vọng. {e}Và cuối cùng, kiệt sức. {:nghiem_tuc}{f}Lệnh bán được đặt ở bước cuối, bởi sự mệt mỏi, chứ không phải bởi phân tích. {:than_thien}Cho nên nó hay nằm rất gần đáy.
+> buoc co=31 cach=9
+a | mat | Không sao, sẽ hồi thôi
+b | cho | Đợi thêm chút nữa
+c | hoi | Không thể giảm mãi được
+d | giam | Hy vọng, rồi thất vọng
+e | tim | Kiệt sức | Lệnh bán nằm ở đây | do
+||
+> cau f co=36 | Ai đặt lệnh bán? | Sự mệt mỏi, không phải phân tích | vang
+
+@canh 1 | Vì sao nhiều người mệt cùng lúc
+{:hoai_nghi}Nhưng sao lại trùng nhau, cả đám đông cùng bán một ngày? {:nghiem_tuc}{a}Vì mọi người cùng mua ở một vùng giá cao, nên cùng lỗ như nhau. {b}Cùng đọc một tin xấu. {c}Cùng nhìn một cây nến đỏ. {d}Nên sức chịu đựng, cũng cạn gần như cùng lúc. {e}Đó là phiên khối lượng gấp ba, mà ta gọi là Selling Climax. {:than_thien}{f}Đáy của giá, thường nằm rất gần đáy của tâm trạng.
+> cot cao=260
+a | nguoi | Cùng mua ở vùng cao | Nên cùng lỗ như nhau
+b | tin | Cùng đọc một tin xấu | Trong một buổi sáng | den
+c | giam | Cùng nhìn một nến đỏ | Trên cùng bảng giá
+> hang
+> cau d | Sức chịu đựng | Cạn gần như cùng lúc | den
+> cau e | Phiên khối lượng gấp ba | Selling Climax | den
+> /hang
+> cau f co=36 | Đáy của giá | Thường nằm rất gần đáy của tâm trạng | vang
+
+@canh 1 | Người nhận hàng nghĩ gì
+Cùng ngày hôm đó, ở phía bên kia. {a}Ta bán vì cảm xúc. {b}Có người mua, vì thấy bằng chứng lực bán sắp cạn. {:nghiem_tuc}Họ có tạo ra nỗi sợ ấy không? {c}Ta không biết, và không cần kết luận vậy. {d}Chỉ cần hiểu: khi nỗi sợ lên cao nhất, lượng hàng bán ra cũng nhiều nhất. {:than_thien}Ai đang cần hàng trăm triệu cổ phiếu, thì ngày ấy là ngày dễ mua nhất.
+> hang
+> dong Ta | do
+a | Cảm xúc
+a | Bán
+> dong Người nhận hàng | xanh
+b | Bằng chứng
+b | Mua từng phần
+> /hang
+> cau c | Họ có tạo ra nỗi sợ không? | Ta không biết, và không cần kết luận vậy | den
+> cau d co=36 | Nỗi sợ lên cao nhất | Lượng hàng bán ra cũng nhiều nhất | vang
+
+@canh 1 | Đặt câu hỏi khác đi
+Vậy đừng hỏi: sao mình dở thế. {:nghiem_tuc}{a}Hãy hỏi: điều gì khiến nhiều người cùng muốn bán, đúng lúc này? {b}Có phải doanh nghiệp vừa hỏng thật? {c}Hay chỉ là, mọi người cùng mệt? {d}Hỏng thật, thì bán là đúng, dù đang lỗ. {e}Chỉ là mệt, thì thường có một khoảng lặng ngay sau đó. {:than_thien}Hỏi được câu này, là bạn đã đặt tô phở xuống, nhìn lại bàn tay.
+> cau a co=36 | Đổi câu hỏi | Điều gì khiến nhiều người cùng muốn bán, đúng lúc này? | vang
+> hang
+> ghi b | Doanh nghiệp hỏng thật? | nha | do
+d | → | Bán là đúng, dù đang lỗ
+> ghi c | Hay mọi người cùng mệt? | tim
+e | → | Thường có khoảng lặng ngay sau đó
+> /hang
+
+@canh 2 | Hai lệnh bán, một buổi sáng
+Cùng một buổi sáng, hai người cùng bán cổ phiếu ở 21. {a}Người thứ nhất viết trong sổ, từ ngày mua: thủng 28 thì xem lại, lý do mua hỏng thì bán. {b}Người thứ hai không có sổ, chỉ thấy đau quá. {:hoai_nghi}{c}Người thứ nhất, nếu làm đúng sổ, thì đã xem lại ở giá nào, lỗ bao nhiêu phần trăm? {d}Cả hai mua ở 33. Dừng video, tính thử, {:nghiem_tuc}rồi so với người thứ hai.
+> hang
+> ghi a | Người thứ nhất, mua 33 | but
+a | 1 | Thủng 28 thì xem lại
+a | 2 | Lý do mua hỏng thì bán
+> ghi b | Người thứ hai, mua 33 | tim | do
+b | • | Không có sổ
+b | • | Bán ở 21, vì đau quá
+> /hang
+||
+> ghi c | Tính thử | tinh
+c | 1 | Người có sổ xem lại ở mấy phần trăm lỗ?
+d | 2 | Người kia lỗ bao nhiêu?
+> nghi d | So hai con số
+
+@canh 2 | Mười lăm, và ba mươi sáu
+{a}Người có sổ dừng ở 28, lỗ khoảng 15 phần trăm. {b}Người kia bán ở 21, lỗ hơn 36 phần trăm. {:nghiem_tuc}{c}Muốn về lại vốn, người lỗ 15 cần lãi 18 phần trăm. {d}Người lỗ 36, cần lãi hơn 57 phần trăm. {:bat_ngo}Gấp ba lần. {:nghiem_tuc}{e}Hai người thông minh như nhau. Chỉ khác là một người quyết định, từ lúc tay chưa nóng.
+> bang cot=1.4fr,1fr,1fr dem=19 co=32 So sánh | Có sổ | Không có sổ
+a,b | Bán ở | 28 | 21
+a,b | Lỗ | +Khoảng 15% | -Hơn 36%
+c,d | Cần lãi để về vốn | +Khoảng 18% | -Hơn 57%
+> cau e co=36 | Hai người thông minh như nhau | Một người quyết định, từ lúc tay chưa nóng | vang
+
+@canh 2 | Ba cái lót tay
+Muốn bưng tô phở tới bàn, ta dùng miếng lót tay. {a}Miếng thứ nhất: viết mức xem lại, trước khi mua. {b}Miếng thứ hai: mua ít hơn một chút, để lỗ 10 phần trăm vẫn ngủ được. {c}Miếng thứ ba: hẹn 24 giờ. Muốn bán vì đau, thì viết lý do ra, hôm sau đọc lại rồi mới bán. {:nghiem_tuc}Riêng lý do mua đã hỏng, {d}thì không cần hẹn, bán luôn.
+> buoc so=1 co=32 cach=14
+a | but | Viết mức xem lại | Trước khi mua
+b | phantram | Mua ít hơn một chút | Lỗ 10% vẫn ngủ được
+c | gio | Hẹn 24 giờ | Viết lý do ra, hôm sau đọc lại
+||
+> cau d co=36 | Riêng khi lý do mua đã hỏng | Không cần hẹn, bán luôn | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Vì sao nhiều người hay bán gần đáy? {a}A, vì sau nhiều lần chịu đựng, họ kiệt sức cùng lúc. {b}B, vì họ không biết đọc biểu đồ. {c}C, vì có người ra lệnh cho họ bán. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vì sao nhiều người hay bán gần đáy? | A
+a | A | Chịu đựng nhiều lần, rồi kiệt sức cùng lúc
+b | B | Họ không biết đọc biểu đồ
+c | C | Có người ra lệnh cho họ bán
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Đau thêm một lần nữa, là quá sức chịu. {b}Đáp án B không đúng, vì người đọc biểu đồ giỏi cũng từng bán đáy. {c}Còn đáp án C, {:than_thien}thì chẳng ai cần ra lệnh cả, {:nghiem_tuc}nỗi sợ tự làm việc đó rất giỏi.
+> dap Vì sao nhiều người hay bán gần đáy? | A | r
+a | A | Chịu đựng nhiều lần, rồi kiệt sức cùng lúc | Đau thêm một lần nữa là quá sức
+b | B | Họ không biết đọc biểu đồ | Người giỏi cũng từng bán đáy
+c | C | Có người ra lệnh cho họ bán | Nỗi sợ tự làm việc đó
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về chuyện bán đáy. {a}Hiểu nhầm thứ nhất: vậy thì đừng bao giờ bán lỗ. {b}Lý do mua đã hỏng, thì bán lỗ là đúng. {c}Hiểu nhầm thứ hai: thấy đám đông bán tháo là mua ngay. {d}Đó mới là Phase A, còn phải chờ nhiều bằng chứng. {e}Hiểu nhầm thứ ba: học nhiều thì hết sợ. {f}Vẫn sợ, nên mới cần viết sẵn quyết định.
+> nham
+a | b | Đừng bao giờ bán lỗ | Lý do mua hỏng, thì bán lỗ là đúng
+c | d | Đám đông bán tháo là mua ngay | Mới là Phase A, còn phải chờ
+e | f | Học nhiều thì hết sợ | Vẫn sợ, nên cần viết sẵn
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn chuẩn bị miếng lót tay. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đang giữ, {c}xem tab Mức giá, tìm Mức vô hiệu. {d}Tính từ giá mua tới mức đó, là bao nhiêu phần trăm. {:hoai_nghi}{e}Lỗ chừng ấy, bạn có ngủ được không? {:nghiem_tuc}Không, thì phần bạn đang giữ lớn quá. {:than_thien}{f}Sửa con số lúc này, dễ hơn sửa lúc đang đau nhiều.
+> app
+a | Phương pháp Wyckoff
+b | Mã đang giữ
+c | Tab Mức giá
+> hang
+> ghi d | Mức vô hiệu | khien | den
+d | 1 | Cách giá mua bao nhiêu phần trăm?
+e | 2 | Lỗ chừng ấy, có ngủ được không?
+> cau f | Sửa con số lúc này | Dễ hơn sửa lúc đang đau nhiều | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ tô phở nóng. {a}Thứ nhất, mất tiền đau hơn được tiền, ai cũng vậy. {b}Thứ hai, lệnh bán ở đáy, thường do sự mệt mỏi đặt, và nhiều người mệt cùng lúc. {c}Thứ ba, viết sẵn quyết định trước khi mua, thì lúc đau, chỉ cần đọc lại.
+> cot
+a | can | Mất đau hơn được | Ai cũng vậy
+b | tim | Mệt mỏi đặt lệnh bán | Và nhiều người mệt cùng lúc
+c | but | Viết sẵn quyết định | Lúc đau, chỉ cần đọc lại
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn soi lại một lần bán. {a}Chọn một lần bạn đã bán lỗ. {b}Viết: lúc đó lỗ bao nhiêu phần trăm? {c}Bán vì lý do mua hỏng, hay vì quá mệt? {d}Nếu làm lại, bạn sẽ viết mức xem lại ở đâu? {e}Tab Mức giá trên app sẽ giúp bạn. Bài sau, chuyện ngược lại: {f}lúc giá tốt nhất, sao ta không dám mua? {:vui}Hẹn gặp bạn ở bài 5.19.
+> viec Soi lại một lần bán
+a | Chọn một lần | Bạn đã bán lỗ
+b | Lúc đó | Lỗ bao nhiêu phần trăm?
+c | Vì sao bán | Lý do hỏng, hay quá mệt?
+d | Nếu làm lại | Viết mức xem lại ở đâu?
+||
+> ghi e | Trên app Paper2Pro | khien | den
+e | → | Phương pháp Wyckoff, tab Mức giá
+> ghi f | Bài sau · 5.19 | sach
+f | ? | Lúc giá tốt nhất, sao ta không dám mua?
+> luuy f

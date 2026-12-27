@@ -122,7 +122,7 @@ const ColumnCard: React.FC<{ card: ColumnCardDef; height: number }> = ({ card, h
   const color = toneOf(card.tone);
   const Icon = card.icon;
   return (
-    <div style={{ ...cardBase, flex: 1, minWidth: 0, height, padding: "34px 32px", borderTop: `8px solid ${color}`, display: "flex", flexDirection: "column", gap: 18, ...a }}>
+    <div style={{ ...cardBase, flex: 1, minWidth: 0, minHeight: height, boxSizing: "border-box", padding: "34px 32px", borderTop: `8px solid ${color}`, display: "flex", flexDirection: "column", gap: 18, ...a }}>
       <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
         <div style={{ width: 84, height: 84, borderRadius: 22, background: color === BP.loss ? BP.lossSoft : BP.tealSoft, display: "grid", placeItems: "center" }}>
           <Icon size={46} color={color} strokeWidth={2.2} />
@@ -505,7 +505,7 @@ const ChipCard: React.FC<{ chip: Chip; current: boolean; height: number }> = ({ 
   const color = toneOf(chip.tone);
   const Icon = chip.icon;
   return (
-    <div style={{ ...cardBase, height, padding: "20px 22px", display: "flex", gap: 16, border: `2px solid ${current ? color : BP.border}`, ...a }}>
+    <div style={{ ...cardBase, minHeight: height, padding: "20px 22px", display: "flex", gap: 16, border: `2px solid ${current ? color : BP.border}`, ...a }}>
       <div style={{ width: 58, height: 58, flex: "none", borderRadius: 16, background: color === BP.loss ? BP.lossSoft : BP.tealSoft, display: "grid", placeItems: "center" }}>
         <Icon size={32} color={color} strokeWidth={2.3} />
       </div>

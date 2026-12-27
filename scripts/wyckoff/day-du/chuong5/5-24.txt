@@ -1,0 +1,208 @@
+@bai 5.24 | Spring
+
+@canh 0 | Rung cây một cái
+Cuối mùa, bác làm vườn muốn biết, trên cây còn bao nhiêu trái chín. {a}Đứng dưới nhìn lên, lá che gần hết. {b}Bác ôm thân cây, rung một cái thật mạnh. {c}Trái rụng như mưa, là còn nhiều. {d}Rụng một hai trái, rồi im, là gần hết rồi. {:nghiem_tuc}Bác không rung cây để hại cây. {:than_thien}{e}Bác rung, để biết điều mắt không thấy được.
+> chuoi
+a | Lá che, không nhìn thấy
+b | Rung thật mạnh
+b | Đếm trái rụng
+> hang
+> ghi c | Rụng như mưa | giam | do
+c | • | Trên cây còn rất nhiều
+> ghi d | Rụng một hai trái | dung
+d | • | Trên cây gần hết rồi
+> /hang
+> cau e co=38 | Rung cây | Để biết điều mắt không thấy được | vang
+
+@canh 0 | Bài này học gì
+Bài 5.9 đã cho bạn biết, Spring là một phép thử. {a}Bài này, ta soi từng phiên, bằng giá và khối lượng. {b}Ta xem hai kiểu Spring, một kiểu ồn, một kiểu rất im. {c}Và ta học bốn câu hỏi, để chấm một phiên thủng đáy, ngay trong ngày hôm sau. {:than_thien}Đây là {d}sự kiện thứ tư, và cũng là sự kiện hay bị hiểu sai nhất.
+> cot cao=310
+a | soi | Soi từng phiên | Bằng giá và khối lượng
+b | vol | Hai kiểu Spring | Một ồn, một im | den
+c | hoi | Bốn câu để chấm | Ngay ngày hôm sau
+> dai d
+
+@canh 1 | Ba nhịp của một cú rung
+Một Spring có ba nhịp. {a}Nhịp một, giá thủng đáy vùng. Ai đặt lệnh cắt lỗ dưới đáy, lệnh tự chạy. {b}Nhịp hai, số hàng ấy được mua hết, giá quay về trong vùng. {c}Nhịp ba, hay bị bỏ quên nhất: những phiên sau đó, im lặng. {:nghiem_tuc}Nhịp một, thì cổ phiếu xấu nào cũng có. {d}Phải đủ cả ba nhịp, {:than_thien}mới gọi là một cú rung cho kết quả tốt.
+> buoc
+a | giam | Nhịp một: thủng | Lệnh cắt lỗ tự chạy
+b | nguoi | Nhịp hai: có người mua hết | Giá quay về trong vùng
+c | gio | Nhịp ba: im lặng | Không còn ai bán đuổi
+||
+> cau a | Nhịp một | Cổ phiếu xấu nào cũng có | den
+> cau d co=32 | Phải đủ cả ba nhịp | Mới là kết quả tốt | vang
+
+@canh 1 | Soi từng phiên một
+Phóng to lên nhé. {a}Phiên rung cây, giá xuống 19,3, dưới đáy vùng 20. {b}Đóng cửa ở 20,4, đã về trong vùng ngay trong ngày. {:than_thien}Râu nến dài bên dưới, là dấu vết của cú rung. {c}Năm phiên sau, giá lên 21,7. {d}Rồi giá lùi về 20,9, khối lượng rất nhỏ. {:nghiem_tuc}{e}Không ai bán đuổi nữa. Nhịp ba, đã có.
+> nen tichLuy tu=hetB-16 hien=hetB den=test+8
+a | chay | spring | 0.4
+a | nhan | spring | 18.6 | xuống 19,3 | do | -20
+b | nhan | spring | 22.3 | đóng cửa 20,4 | den | -30
+c | chay | bat | 0.7
+c | nhan | bat | 22.8 | 21,7 | xanh | 20
+d | chay | test | 0.6
+d | nhan | test | vol | rất nhỏ | xanh | 20 | -14
+e | chay | test+5 | 0.6
+||
+> ghi a | Ba nhịp trên biểu đồ | soi
+a | 1 | Thủng: 19,3
+b | 2 | Về vùng ngay trong ngày: 20,4
+d | 3 | Lùi về 20,9, khối lượng rất nhỏ
+> cau e | Không ai bán đuổi nữa | Nhịp ba, đã có | vang
+
+@canh 1 | Hai kiểu Spring
+Khối lượng lúc thủng, nên to hay nhỏ? {a}Có hai kiểu. {b}Kiểu ồn: khối lượng lớn, mà giá vẫn quay lên. Rất nhiều hàng rơi ra, và có người hứng trọn. {c}Kiểu im: khối lượng nhỏ. Rung mạnh, mà gần như không có trái nào rụng. {:nghiem_tuc}{d}Kiểu ồn cần được thử lại, vì hàng vừa ra nhiều, có thể còn nữa. {e}Kiểu im thì sạch sẽ hơn, nhưng cũng phải chờ người mua xuất hiện.
+> hang
+> ghi b | Kiểu ồn | vol | den
+b | • | Khối lượng lớn, giá vẫn quay lên
+b | • | Hàng rơi nhiều, có người hứng trọn
+> ghi c | Kiểu im | gio
+c | • | Khối lượng nhỏ
+c | • | Rung mạnh, không trái nào rụng
+> /hang
+> hang
+> cau d | Kiểu ồn | Cần thử lại, hàng có thể còn nữa | den
+> cau e | Kiểu im | Phải chờ người mua xuất hiện | den
+> /hang
+> cau a co=36 | Khối lượng lúc thủng, to hay nhỏ? | Cả hai đều gặp, cách đọc khác nhau | vang
+
+@canh 1 | Một cú rung rất im
+Xem kiểu im, ở cổ phiếu này, vùng từ 60 tới 70. {a}Giá thủng xuống 59,2, {b}khối lượng chỉ bằng một nửa trung bình. {:than_thien}Đáy của mấy tháng bị phá, mà chẳng ai buồn bán. {c}Giá lên lại gần 64, {d}lùi nhẹ, {e}rồi đi về gần 70, mép trên của vùng. {:nghiem_tuc}Cú rung không làm ra đà tăng. {:than_thien}{f}Nó chỉ cho thấy, trên cây đã hết trái.
+> nen springNho tu=het-30 hien=het den=cuoi+2
+a | chay | thung | 0.4
+a | nhan | thung | 63.6 | xuống 59,2 | do | -10
+b | nhan | thung | vol | một nửa trung bình | den | -50 | -8
+c | chay | bat | 0.6
+c | nhan | bat | 66.6 | gần 64 | xanh
+d | chay | test | 0.4
+e | chay | cuoi | 1
+e | nhan | cuoi | 69.4 | gần 70 | xanh | -100
+||
+> ghi a | Kiểu im | gio
+a | ✓ | Đáy mấy tháng bị phá
+b | ✓ | Khối lượng chỉ bằng nửa trung bình
+c | ✓ | Người mua xuất hiện
+> cau f | Cú rung không làm ra đà tăng | Nó chỉ cho thấy, trên cây đã hết trái | vang
+
+@canh 1 | Khi trái rụng như mưa
+Còn đây là một cú rung, cho kết quả xấu. {a}Vùng từ 50 tới 58, giá thủng xuống dưới 49, {b}khối lượng gấp hơn hai lần rưỡi. {:hoai_nghi}Có quay về vùng không? {:nghiem_tuc}{c}Bốn phiên sau, vẫn nằm dưới 50. {d}Rồi đi xuống 42. {:lo_lang}Trái rụng như mưa, và chưa ai hứng. {:nghiem_tuc}{e}Lúc này, gọi nó là Spring, chỉ là tự an ủi. Phải đổi giả thuyết.
+> nen springHong tu=het-28 hien=het den=cuoi+2
+a | chay | thung | 0.4
+a | nhan | thung | 46.6 | dưới 49 | do | -30
+b | nhan | thung | vol | gấp hơn 2,5 | do | -30 | -4
+c | chay | sau | 0.7
+c | nhan | sau | 52.6 | vẫn dưới 50 | den | 20
+d | chay | cuoi | 1
+d | nhan | cuoi | 47.4 | về 42 | do | 0
+||
+> ghi a | Không đủ ba nhịp | canh | do
+a | ✓ | Nhịp một: thủng
+c | ✕ | Nhịp hai: không về lại vùng
+d | ✕ | Nhịp ba: người bán vẫn đông
+> cau e | Gọi nó là Spring | Chỉ là tự an ủi, phải đổi giả thuyết | vang
+
+@canh 1 | Bốn câu, chấm ngay hôm sau
+Vậy khi gặp một phiên thủng đáy, bạn hỏi bốn câu. {a}Một, vùng này đã có đủ bằng chứng trước đó chưa? {b}Hai, giá về lại trong vùng sau mấy phiên? {c}Ba, về bằng sức thế nào, đóng cửa ở đâu? {d}Bốn, khi giá lùi lại lần nữa, khối lượng có nhỏ đi không? {:nghiem_tuc}{e}Câu một là quan trọng nhất. Rung một cây còn xanh, {:than_thien}thì trái rụng hay không, cũng chẳng nói được gì.
+> ghi a co=25 | Bốn câu cho một phiên thủng đáy | hoi
+a | 1 | Trước đó, vùng đã có đủ bằng chứng chưa?
+b | 2 | Về lại trong vùng sau mấy phiên?
+c | 3 | Về bằng sức thế nào, đóng cửa ở đâu?
+d | 4 | Lùi lại lần nữa, khối lượng có nhỏ đi?
+> cau e co=36 | Câu một quan trọng nhất | Rung một cây còn xanh, chẳng nói được gì | vang
+
+@canh 2 | Hai phiên thủng đáy
+Tới bạn. Hai cổ phiếu, cùng vừa thủng đáy vùng 30. {a}Cổ phiếu A: đi ngang năm tháng, khối lượng nhỏ dần. Thủng xuống 29,1, đóng cửa 30,3. Hôm sau lên 31. {b}Cổ phiếu B: mới đi ngang ba tuần, sau một đợt giảm ngắn. Thủng xuống 28,8, đóng cửa 29. Hôm sau đứng ở 29,2. {:hoai_nghi}{c}Chấm bốn câu cho mỗi mã. {d}Mã nào đáng theo dõi tiếp? {:nghiem_tuc}Dừng video và chấm nhé.
+> hang
+> ghi a | Cổ phiếu A | soi
+a | • | Đi ngang năm tháng, khối lượng nhỏ dần
+a | • | Thủng 29,1, đóng 30,3
+a | • | Hôm sau lên 31
+> ghi b | Cổ phiếu B | soi | den
+b | • | Mới đi ngang ba tuần
+b | • | Thủng 28,8, đóng 29
+b | • | Hôm sau 29,2
+> /hang
+||
+> ghi c | Việc của bạn | viet
+c | 1 | Chấm bốn câu cho mỗi mã
+d | 2 | Mã nào đáng theo dõi tiếp?
+> nghi d | Bốn câu, hai mã
+
+@canh 2 | Chấm từng câu
+{a}Câu một: A có năm tháng bằng chứng, B mới có ba tuần. {b}Câu hai: A về vùng ngay trong ngày, B thì chưa về. {c}Câu ba: A đóng cửa cao, B đóng cửa sát đáy ngày. {d}Câu bốn: cả hai đều chưa biết, vì chưa có lần lùi lại nào. {:nghiem_tuc}{e}A đáng theo dõi, và vẫn chỉ được ba câu trên bốn. {:than_thien}Bác làm vườn cũng vậy, {f}rung xong, còn đứng chờ thêm một lúc.
+> bang cot=1.5fr,1.2fr,1.2fr dem=17 co=30 Bốn câu | A | B
+a | Bằng chứng trước đó | +Năm tháng | -Ba tuần
+b | Về lại trong vùng | +Ngay trong ngày | -Chưa về
+c | Đóng cửa | +Cao, trong vùng | -Sát đáy ngày
+d | Lùi lại, khối lượng nhỏ? | *Chưa biết | *Chưa biết
+> hang
+> cau e | A đáng theo dõi | Nhưng mới được ba câu trên bốn | den
+> cau f | Rung xong | Còn phải đứng chờ thêm một lúc | vang
+> /hang
+
+@canh 2 | Không có Spring thì sao
+{:hoai_nghi}Nếu chờ mãi, mà không thấy Spring? {:nghiem_tuc}{a}Hoàn toàn bình thường. Nhiều vùng tích lũy, giá không hề thủng đáy lần nào. {b}Có cây, trái đã hái hết từ trước, cần gì rung. {c}Lúc ấy, những lần thử nhẹ ở gần đáy, và phiên vượt vùng, sẽ trả lời thay. {:than_thien}Câu cần nhớ: {d}Spring thì không bắt buộc. {e}Bằng chứng thì bắt buộc.
+> hang
+> cau a | Chờ mãi không thấy Spring | Hoàn toàn bình thường | den
+> cau b | Có cây trái đã hái hết | Cần gì rung | den
+> /hang
+> cau c | Trả lời thay | Lần thử nhẹ ở gần đáy, và phiên vượt vùng | den
+> so
+d | Spring | Không bắt buộc | có thì tốt
+e | Bằng chứng | Bắt buộc | luôn luôn
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Giá vừa thủng đáy vùng, rồi đóng cửa về lại trong vùng. Điều gì còn thiếu, để kết luận tốt hơn? {a}A, những phiên sau, người bán có im lặng không. {b}B, giá phải thủng sâu hơn nữa. {c}C, có nhiều người cùng gọi đó là Spring. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Thủng đáy, rồi đóng cửa về lại vùng. Còn thiếu điều gì? | A
+a | A | Những phiên sau, người bán có im lặng không
+b | B | Giá phải thủng sâu hơn nữa
+c | C | Có nhiều người cùng gọi đó là Spring
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Nhịp ba, nhịp im lặng, mới cho biết trái đã hết chưa. {b}Đáp án B thì ngược, thủng càng sâu, càng đáng lo. {c}Còn đáp án C, {:than_thien}thì cả làng cùng đoán, trái trên cây cũng không vì thế mà ít đi.
+> dap Thủng đáy, rồi đóng cửa về lại vùng. Còn thiếu điều gì? | A | r
+a | A | Những phiên sau, người bán có im lặng không | Nhịp ba, cho biết trái đã hết chưa
+b | B | Giá phải thủng sâu hơn nữa | Càng sâu, càng đáng lo
+c | C | Có nhiều người cùng gọi đó là Spring | Nhiều người đoán, không thành bằng chứng
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về Spring. {a}Hiểu nhầm thứ nhất: Spring là cú lừa, ai đó dựng lên. {b}Ta không biết ý định của ai, ta chỉ đọc kết quả. {c}Hiểu nhầm thứ hai: thủng đáy phải có khối lượng thật nhỏ. {d}To hay nhỏ đều gặp, giá phản ứng thế nào mới đáng nói. {e}Hiểu nhầm thứ ba: Spring đẹp là chắc thắng. {f}Tin cậy lên khoảng 80 phần trăm, tức là vẫn sai hai lần trong mười.
+> nham
+a | b | Spring là cú lừa, ai đó dựng lên | Không biết ý định, chỉ đọc kết quả
+c | d | Phải có khối lượng thật nhỏ | To hay nhỏ, xem giá phản ứng
+e | f | Spring đẹp là chắc thắng | Khoảng 80%, vẫn sai 2 lần trên 10
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tập nhìn ba nhịp. {a}Mở trang Phương pháp Wyckoff, {b}ở danh sách mã, chọn bộ lọc Pha C. {c}Mở một mã, xem bước Spring, Test, trong tab Tiến trình. {d}Rồi tìm trên biểu đồ: đâu là nhịp thủng, đâu là nhịp quay về? {e}Còn nhịp im lặng, đã có chưa? {:nghiem_tuc}{f}Chưa có, thì bạn biết mình đang chờ gì.
+> app
+a | Phương pháp Wyckoff
+b | Bộ lọc Pha C
+c | Tab Tiến trình
+> hang
+> ghi d | Tìm ba nhịp | tim | den
+d | 1 | Nhịp thủng
+d | 2 | Nhịp quay về
+e | 3 | Nhịp im lặng, đã có chưa?
+> cau f | Nhịp ba chưa có | Bạn biết mình đang chờ gì | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ bác làm vườn. {a}Thứ nhất, một Spring tốt có đủ ba nhịp: thủng, quay về, và im lặng. {b}Thứ hai, rung cây chỉ có ý nghĩa, khi vùng đã có đủ bằng chứng trước đó. {c}Thứ ba, Spring không bắt buộc, bằng chứng mới bắt buộc.
+> cot
+a | gio | Đủ ba nhịp | Thủng, quay về, im lặng
+b | mam | Cây phải đủ chín | Vùng đã có bằng chứng trước
+c | can | Không bắt buộc | Bằng chứng mới bắt buộc
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn chấm một phiên thủng đáy có thật. {a}Tìm một mã, từng thủng đáy vùng đi ngang. {b}Chấm bốn câu của bài hôm nay. {c}Đánh dấu ngày của từng nhịp. {d}Viết mức tin cậy của bạn, vào ngày hôm đó. {e}Tab Tiến trình có trên app. Bài sau, ta gom mọi loại Test lại: {f}chúng khác nhau ở chỗ nào? {:vui}Hẹn gặp bạn ở bài 5.25.
+> viec Chấm một phiên thủng đáy
+a | Tìm một mã | Từng thủng đáy vùng đi ngang
+b | Chấm | Bốn câu của bài hôm nay
+c | Đánh dấu | Ngày của từng nhịp
+d | Viết | Mức tin cậy vào hôm đó
+||
+> ghi e | Trên app Paper2Pro | mam | den
+e | → | Phương pháp Wyckoff, tab Tiến trình
+> ghi f | Bài sau · 5.25 | sach
+f | ? | Các loại Test khác nhau ở chỗ nào?
+> luuy f

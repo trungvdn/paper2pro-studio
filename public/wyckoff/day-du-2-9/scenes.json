@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-9",
+ "title": "Composite Man nhìn lợi nhuận kỳ vọng",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Hai cơ hội trên bàn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Kỳ vọng không phải lời hứa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Công thức hai phép nhân",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Tính cho cơ hội A và B",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Vì sao ta hay chọn A",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Xác suất lấy ở đâu ra",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Vì sao cần nhiều kịch bản",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Bài tập có bẫy",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Cái bẫy của tỷ lệ thắng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Giới hạn của phép tính",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

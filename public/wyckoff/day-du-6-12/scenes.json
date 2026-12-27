@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-12",
+ "title": "Tư duy trong Phase A",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Đi khám lúc đang khỏe",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Mọi thứ đều đẹp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Giai đoạn của câu hỏi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Biên bản cuộc họp thứ nhất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Đi tìm người cãi mình",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Những con số vừa lệch",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "35 phần trăm thì làm được gì?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Tới lượt bạn chủ trì",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một biên bản mẫu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu không ai nói trong phòng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

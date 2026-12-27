@@ -1,0 +1,183 @@
+@bai 3.9 | Nguyên nhân là gì?
+@canh 0 | Hai người cùng chuẩn bị sáu tháng
+Có hai người cùng đăng ký một giải chạy bốn mươi hai cây số. {a}Cả hai đều nói: tôi đã chuẩn bị sáu tháng. {b}Người thứ nhất chạy ba buổi mỗi tuần, tuần sau dài hơn tuần trước. {c}Người thứ hai mua một đôi giày rất đẹp, rồi để ở góc nhà. {:hoai_nghi}Cùng sáu tháng. Tới ngày chạy, bạn đoán ai về đích? {:nghiem_tuc}{d}Thời gian giống nhau, sự chuẩn bị thì khác hẳn. {e}Thị trường cũng có những khoảng sáu tháng như vậy.
+> bang cot=300,1fr,1fr dem=24 co=30 Sáu tháng | Người thứ nhất | Người thứ hai
+a | Nói rằng | Tôi đã chuẩn bị sáu tháng | Tôi đã chuẩn bị sáu tháng
+b,c | Thật sự làm | +Chạy ba buổi mỗi tuần, dài dần | -Mua giày đẹp, để góc nhà
+> hang
+> cau d | Khác nhau ở đâu | Thời gian giống nhau, sự chuẩn bị khác hẳn
+> cau e | Trên thị trường | Cũng có những khoảng sáu tháng như vậy | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Ta bước sang định luật thứ hai: nguyên nhân và kết quả, tiếng Anh là Cause and Effect. {a}Bạn sẽ hiểu nguyên nhân là cả một quá trình, không phải một phiên. {b}Bạn sẽ gỡ hiểu lầm lớn nhất: cứ đi ngang lâu là sẽ tăng mạnh. {c}Và bạn sẽ biết phải đo cái gì, thay vì chỉ đếm ngày. {:than_thien}Phần ba {d}có năm bài, trả lời câu hỏi: vì sao có xu hướng đi rất xa, có xu hướng chết yểu.
+> cot cao=310
+a | mam | Nguyên nhân | Cả một quá trình, không phải một phiên
+b | gio | Hiểu lầm lớn nhất | Đi ngang lâu là sẽ tăng mạnh | do
+c | do | Đo cái gì | Thay vì chỉ đếm ngày
+> dai d
+
+@canh 1 | Kết quả lớn cần chuẩn bị dài
+Trong đời sống, ta hiểu chuyện này rất rõ. {a}Một công ty ra sản phẩm hay, vì đã nghiên cứu nhiều năm. {b}Một vận động viên vô địch, vì đã tập hàng nghìn giờ. {c}Một cây lớn, vì đã có thời gian đâm rễ. {:hoai_nghi}Thế mà nhìn cổ phiếu tăng mạnh, ta lại hay hỏi: {d}hôm nay có tin gì? {:nghiem_tuc}Wyckoff cho rằng, {e}xu hướng lớn không sinh ra từ một phiên. Nó là kết quả của một sự chuẩn bị, bắt đầu từ rất lâu trước đó.
+> the cot=3 cao=165
+a | nha | Sản phẩm hay | Nghiên cứu nhiều năm
+b | co | Nhà vô địch | Tập hàng nghìn giờ
+c | mam | Cây lớn | Thời gian đâm rễ
+> hang
+> cau d | Ta hay hỏi | Hôm nay có tin gì? | do
+> cau e | Wyckoff cho rằng | Xu hướng lớn là kết quả của sự chuẩn bị từ rất lâu trước đó
+> /hang
+
+@canh 1 | Nguyên nhân là cả quá trình
+Wyckoff gọi sự chuẩn bị ấy là nguyên nhân, là Cause. {a}Nó không phải một cây nến. {b}Không phải một phiên giao dịch. {c}Cũng không phải một mẫu hình. {:nghiem_tuc}{d}Nó là toàn bộ quá trình thị trường chuẩn bị, cho một chuyển động lớn tiếp theo. {:than_thien}Giống như chiếc lò xo. {e}Bạn không nhìn thấy sức bật, bạn chỉ thấy nó bị nén lại, từng chút một.
+> hang
+> ghi a | Nguyên nhân không phải | sai | do
+a | ✕ | Một cây nến
+b | ✕ | Một phiên giao dịch
+c | ✕ | Một mẫu hình
+> cau d | Nguyên nhân là | Toàn bộ quá trình chuẩn bị cho một chuyển động lớn tiếp theo
+> /hang
+> cau e co=36 | Giống như chiếc lò xo | Bạn chỉ thấy nó bị nén lại, từng chút một | vang
+
+@canh 1 | Bốn tháng buồn tẻ
+Nhìn một nguyên nhân đang hình thành trông thế nào. {a}Cổ phiếu mô phỏng này đi ngang từ 18 đến 20 nghìn, bốn tháng liền. {b}Với phần lớn mọi người, đây là quãng rất chán. Mở ra xem, rồi đóng lại. {:nghiem_tuc}Với người đang mua dần thì khác. {c}Mỗi lần có người bán ở gần 18, họ nhận lấy. {d}Khối lượng những lần sau nhỏ đi, vì người muốn bán đã bán bớt. {:than_thien}{e}Buồn tẻ ở bề mặt, bận rộn ở bên dưới.
+> nen gom hien=vung+3
+a | vung | 18 | 20
+a | chay | ba | 2.2
+d | nhan | hai+14 | vol | nhỏ dần | den
+||
+> ghi b | Phần lớn mọi người thấy | mat | den
+b | • | Bốn tháng chẳng có gì
+> ghi c | Người đang mua dần thấy | kho
+c | • | Mỗi lần giá về gần 18, có hàng để nhận
+d | • | Người muốn bán cứ ít dần
+> cau e | Hai tầng | Buồn tẻ ở bề mặt, bận rộn ở bên dưới | vang
+
+@canh 1 | Hiểu lầm về thời gian
+Giờ tới hiểu lầm lớn nhất. {a}Nhiều người nói: đi ngang càng lâu, nguyên nhân càng lớn. {:nghiem_tuc}Chưa chính xác. {b}Xem cổ phiếu này, đi ngang năm tháng, còn lâu hơn mã vừa rồi. {c}Nhưng khối lượng thấp lè tè từ đầu tới cuối. {d}Không có ai bán mạnh để thử, cũng chẳng có ai nhận hàng. {e}Kết cục là giá trôi dần xuống, về quanh 11. {:than_thien}Đây chính là người mua giày rồi để ở góc nhà.
+> nen ngangRong hien=vung+3
+b | vung | 12 | 12.8
+b | chay | het | 1.6
+c | nhan | vung+50 | vol | thấp từ đầu tới cuối | den
+e | chay | cuoi | 1
+||
+> cau a | Câu chưa chính xác | Đi ngang càng lâu, nguyên nhân càng lớn | do
+> ghi b | Mã này | gio | den
+b | • | Đi ngang năm tháng
+c | • | Khối lượng thấp suốt
+d | • | Không ai bán mạnh, không ai nhận hàng
+> cau e | Kết cục | Giá trôi dần xuống, về quanh 11 | do
+
+@canh 1 | Đo bằng hàng đã đổi chủ
+{:hoai_nghi}Không đo bằng thời gian, thì đo bằng gì? {:nghiem_tuc}Tài liệu gốc đưa ra một câu hỏi rất hay. {a}Trong khoảng thời gian đó, bao nhiêu nguồn cung đã được hấp thụ? {b}Nói cách khác, cổ phiếu đã chuyển từ tay ai, sang tay ai. {c}Từ người sẵn sàng bán ở giá này, {d}sang người muốn giữ tới giá cao hơn. {:than_thien}Vậy, nguyên nhân chính là {e}mức độ thay đổi của cấu trúc sở hữu.
+> cau a co=34 | Câu hỏi đúng | Trong khoảng thời gian đó, bao nhiêu nguồn cung đã được hấp thụ?
+> hang
+> ghi c | Từ tay | toi | do
+c | • | Người sẵn sàng bán ở giá này
+> ghi d | Sang tay | khoa
+d | • | Người muốn giữ tới giá cao hơn
+> /hang
+> hang
+> cau b | Nói cách khác | Hàng đã đổi chủ bao nhiêu? | den
+> cau e | Nguyên nhân là | Mức độ thay đổi của cấu trúc sở hữu | vang
+> /hang
+
+@canh 1 | Ba dấu vết của sự chuẩn bị
+Ta không có danh sách cổ đông mỗi ngày, vậy tìm dấu vết ở đâu? {a}Dấu vết một, có những phiên bán mạnh mà giá không thủng vùng, tức là có người nhận hàng. {b}Dấu vết hai, những lần giá xuống lại vùng thấp, khối lượng nhỏ dần. {c}Dấu vết ba, giá bắt đầu phản ứng tốt hơn với cùng một lượng mua. {:nghiem_tuc}Có đủ ba, {d}thì khoảng đi ngang ấy đáng gọi là chuẩn bị. {e}Không có cái nào, thì chỉ là thời gian trôi qua.
+> cot cao=300
+a | nuoc | Bán mạnh mà không thủng | Có người nhận hàng
+b | vol | Về vùng thấp, khối lượng nhỏ dần | Người muốn bán ít đi
+c | tang | Phản ứng tốt hơn | Cùng lượng mua, giá đi xa hơn
+> hang
+> cau d | Có đủ ba dấu vết | Đáng gọi là một sự chuẩn bị
+> cau e | Không có cái nào | Chỉ là thời gian trôi qua | do
+> /hang
+
+@canh 2 | So hai vùng đi ngang
+Đến lượt bạn phân xử. Có hai cổ phiếu cùng đi ngang. {a}Mã M đi ngang hai tháng. Có ba lần bị bán mạnh, lần nào cũng giữ được đáy vùng. {b}Mã N đi ngang tám tháng. Mỗi ngày chỉ vài chục nghìn cổ phiếu khớp, giá gần như không cử động. {:hoai_nghi}{c}Theo bạn, mã nào có nguyên nhân lớn hơn? {:nghiem_tuc}Đừng vội trả lời theo số tháng. Hãy tìm dấu vết của việc hàng đổi chủ.
+> bang cot=360,1fr,1fr dem=24 co=30 So sánh | Mã M | Mã N
+a,b | Đi ngang | 2 tháng | 8 tháng
+a,b | Khối lượng | Có ba phiên rất lớn | Vài chục nghìn cổ phiếu mỗi ngày
+a,b | Khi bị bán mạnh | Ba lần đều giữ được đáy | Chưa từng bị bán mạnh
+> nghi c | Mã nào có nguyên nhân lớn hơn?
+
+@canh 2 | Hai tháng thắng tám tháng
+Mã M có cơ sở hơn. {a}Ba lần bị bán mạnh mà giữ được đáy, nghĩa là ba lần có người nhận một lượng hàng lớn. {b}Mã N thì tám tháng gần như không có giao dịch. {:nghiem_tuc}Muốn đổi chủ, trước hết phải có giao dịch. {c}Vài chục nghìn cổ phiếu mỗi ngày, thì đổi chủ được bao nhiêu? {:hoai_nghi}Vậy N có thể tăng không? {d}Có thể, nhưng không phải vì nó đã đi ngang tám tháng.
+> hang
+> ghi a | Mã M | dung
+a | ✓ | Ba lần có người nhận lượng hàng lớn
+a | ✓ | Có dấu vết của sự chuẩn bị
+> ghi b | Mã N | gio | do
+b | ✕ | Tám tháng gần như không có giao dịch
+c | ✕ | Hàng đổi chủ được rất ít
+> /hang
+> cau d co=34 | N vẫn có thể tăng | Nhưng không phải vì nó đã đi ngang tám tháng | vang
+
+@canh 2 | Nói thế nào cho đúng
+Bây giờ ta tập viết lại một câu quen thuộc. {a}Câu cũ: mã này đi ngang tám tháng rồi, sắp nổ thôi. {b}Bước một, bỏ chữ sắp. Ta không biết khi nào. {c}Bước hai, thay số tháng bằng dấu vết. {d}Câu mới: vùng này đã có ba lần hấp thụ lượng bán lớn, nên khả năng có một nhịp đi đáng kể đang tăng lên. {:nghiem_tuc}Câu mới có {e}bằng chứng, có mức độ, và không hứa hẹn.
+> cau a | Câu cũ | Mã này đi ngang tám tháng rồi, sắp nổ thôi | do
+> buoc co=31
+b | sua | Bỏ chữ sắp | Ta không biết khi nào
+c | soi | Thay số tháng bằng dấu vết | Bao nhiêu lần hàng được hấp thụ?
+||
+> cau d | Câu mới | Đã có ba lần hấp thụ lượng bán lớn, nên khả năng có một nhịp đi đáng kể đang tăng lên
+> ghi e | Câu mới có | dung
+e | ✓ | Bằng chứng
+e | ✓ | Mức độ
+e | ✓ | Không hứa hẹn
+
+@canh 3 | Câu hỏi nhanh
+Bạn làm câu hỏi nhanh về nguyên nhân nhé. Điều gì cho biết nguyên nhân đang lớn dần? {a}A, số tháng cổ phiếu đi ngang. {b}B, lượng hàng đã chuyển sang tay người muốn giữ lâu. {c}C, một cây nến tăng mạnh khỏi vùng. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Điều gì cho biết nguyên nhân đang lớn dần? | B
+a | A | Số tháng cổ phiếu đi ngang
+b | B | Lượng hàng đã chuyển sang tay người muốn giữ lâu
+c | C | Một cây nến tăng mạnh khỏi vùng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Nguyên nhân lớn dần khi {r}là B. {b}Cấu trúc sở hữu thay đổi, đó mới là sự chuẩn bị thật. {a}Đáp án A đếm ngày, mà quên xem trong những ngày đó có gì xảy ra. {c}Đáp án C là kết quả, không phải nguyên nhân. Cây nến ấy chỉ cho biết lò xo vừa bật. {:than_thien}Nhớ đôi giày ở góc nhà nhé, nó cũng đã chuẩn bị đúng sáu tháng.
+> dap Điều gì cho biết nguyên nhân đang lớn dần? | B | r
+a | A | Số tháng cổ phiếu đi ngang | Đếm ngày, quên xem có gì xảy ra
+b | B | Lượng hàng đã chuyển sang tay người muốn giữ lâu | Cấu trúc sở hữu thay đổi
+c | C | Một cây nến tăng mạnh khỏi vùng | Đó là kết quả, không phải nguyên nhân
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về định luật này. {a}Hiểu nhầm thứ nhất: nguyên nhân là tin tức. {b}Tin tức có thể châm ngòi, còn nguyên nhân là lượng hàng đã đổi chủ từ trước. {c}Hiểu nhầm thứ hai: đi ngang nào cũng là chuẩn bị tăng. {d}Đi ngang ở vùng cao có thể là chuẩn bị giảm, bài 3.12 sẽ nói. {e}Hiểu nhầm thứ ba: tìm ra nguyên nhân là biết ngày bắt đầu. {f}Lò xo nén rồi, vẫn không ai biết giờ nào nó bật.
+> nham
+a | b | Nguyên nhân là tin tức | Tin chỉ châm ngòi, hàng đổi chủ mới là nguyên nhân
+c | d | Đi ngang nào cũng là chuẩn bị tăng | Ở vùng cao có thể là chuẩn bị giảm
+e | f | Có nguyên nhân là biết ngày bắt đầu | Lò xo nén rồi, không ai biết giờ nào bật
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, dòng thứ hai của tab 3 Quy luật nói về nguyên nhân. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đang đi ngang, {c}chọn tab 3 Quy luật. {d}Hệ thống nhìn độ dài của vùng đi ngang để ước lượng. {:nghiem_tuc}Đó là phần máy đo dễ. {e}Phần của bạn là kiểm tra chất lượng: trong vùng đó, có lần nào bị bán mạnh mà vẫn giữ được đáy không? {:than_thien}Máy đếm ngày, bạn tìm dấu vết.
+> app
+a | Phương pháp Wyckoff
+b | Mã đang đi ngang
+c | Tab 3 Quy luật
+> hang
+> ghi d | Phần của máy | tinh | den
+d | • | Đo độ dài của vùng đi ngang
+> ghi e | Phần của bạn | soi
+e | • | Có lần nào bị bán mạnh mà vẫn giữ được đáy?
+e | • | Về vùng thấp, khối lượng có nhỏ dần?
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều mở đầu cho định luật thứ hai. {a}Thứ nhất, nguyên nhân là cả quá trình chuẩn bị, không phải một phiên hay một mẫu hình. {b}Thứ hai, thời gian một mình thì chưa đủ. Tám tháng im lìm có thể thua hai tháng bận rộn. {c}Thứ ba, hãy đo bằng lượng hàng đã đổi chủ, từ người muốn bán sang người muốn giữ.
+> cot
+a | mam | Cả quá trình | Không phải một phiên, một mẫu hình
+b | gio | Thời gian chưa đủ | Tám tháng im lìm có thể thua hai tháng bận rộn
+c | kho | Hàng đã đổi chủ | Từ người muốn bán, sang người muốn giữ
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi tìm lò xo thật và lò xo giả. {a}Tìm hai mã đang đi ngang từ hai tháng trở lên. {b}Với mỗi mã, đếm số lần bị bán mạnh mà giữ được đáy. {c}So khối lượng đầu vùng với cuối vùng. {d}Viết một câu: đang chuẩn bị, hay chỉ là thời gian trôi. {e}Trên app, bạn kéo biểu đồ khoảng một năm. Bài sau, ta xem khi lò xo bật thì gọi là gì, và {f}vì sao phần lớn người ta chỉ nhìn thấy lúc nước đã sôi? {:vui}Hẹn gặp bạn ở bài 3.10.
+> viec Lò xo thật, lò xo giả
+a | Tìm hai mã | Đi ngang từ hai tháng trở lên
+b | Đếm | Số lần bị bán mạnh mà giữ được đáy
+c | Khối lượng | Đầu vùng so với cuối vùng
+d | Viết một câu | Đang chuẩn bị, hay thời gian trôi?
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, khoảng một năm
+> ghi f | Bài sau · 3.10 | sach
+f | ? | Vì sao ta chỉ thấy lúc nước đã sôi?
+> luuy f

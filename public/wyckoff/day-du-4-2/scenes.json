@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "4-2",
+ "title": "Chu kỳ của ai?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Hai người nhìn một mùa vải",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Thị trường không có ý chí",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Góc nhìn qua giá",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Góc nhìn của Composite Man",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Chu kỳ của một chiến dịch",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Cùng một biểu đồ, hai câu chuyện",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Nhiều nhóm, nhiều chu kỳ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Đổi ba câu hỏi",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một cách đổi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Trả lời thử một câu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

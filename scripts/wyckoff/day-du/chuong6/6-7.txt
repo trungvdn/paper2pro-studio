@@ -1,0 +1,195 @@
+@bai 6.7 | Phase A, dừng đà tăng
+
+@canh 0 | Đoàn tàu phanh từ rất xa
+Bạn đứng ở sân ga, chờ tàu. {a}Đoàn tàu đang chạy rất nhanh, muốn dừng đúng ga, thì phải phanh từ rất xa. {b}Phanh rồi, tàu vẫn còn chạy về phía trước. {:hoai_nghi}Người ngồi trong toa, có biết tàu đang phanh không? {:than_thien}{c}Người tinh ý thì thấy ly nước nghiêng đi một chút. {:nghiem_tuc}{d}Phase A, là lúc ly nước nghiêng. Tàu chưa dừng, và cũng chưa hề chạy lùi.
+> buoc co=32 cach=13
+a | xe | Đang chạy rất nhanh | Muốn dừng, phải phanh từ xa
+b | tang | Phanh rồi, vẫn còn tiến | Chỉ là chậm dần | vang
+c | nuoc | Ly nước nghiêng đi một chút | Người tinh ý mới thấy | den
+> cau d co=36 | Phase A, là lúc ly nước nghiêng | Tàu chưa dừng, và chưa hề chạy lùi | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Hôm nay, ta mổ giai đoạn đầu tiên. {a}Bạn sẽ thấy ba dấu vết của Phase A trên biểu đồ. {b}Bạn sẽ hiểu, vì sao người lớn lúc này gần như chưa bán. {c}Và vì sao, họ sợ bán sớm, hơn là sợ giá giảm. {:than_thien}Đây là {d}bài hai của phần hai.
+> cot cao=310
+a | soi | Ba dấu vết | Của Phase A trên biểu đồ
+b | mat | Gần như chưa bán | Mới chỉ nhìn kỹ hơn | den
+c | gio | Sợ bán sớm | Hơn là sợ giá giảm
+> dai d
+
+@canh 1 | Việc của Phase A
+Ở chương năm, Phase A có một việc: dừng đà giảm. {a}Ở đây, nó cũng có một việc: dừng đà tăng, {b}tiếng Anh là Stop the Uptrend. {:nghiem_tuc}Người quản lý danh mục, sáng nay không hỏi mình đã lãi bao nhiêu. {c}Họ hỏi: phần thưởng còn lại, là bao nhiêu? {d}Họ chưa kết luận gì cả, họ mới chỉ nhìn. {:than_thien}{e}Nhìn, là động từ duy nhất của giai đoạn này.
+> hang
+> ghi a | Việc của Phase A | dung
+a | • | Dừng đà tăng
+b | • | Stop the Uptrend
+> ghi c | Câu hỏi sáng nay | hoi | den
+c | ✕ | Mình đã lãi bao nhiêu?
+c | ✓ | Phần thưởng còn lại, là bao nhiêu?
+> /hang
+> hang
+> cau d | Họ chưa kết luận gì | Mới chỉ nhìn | den
+> cau e | Nhìn | Động từ duy nhất của giai đoạn này | vang
+> /hang
+
+@canh 1 | Dấu vết một: cao trào mua
+Dấu vết thứ nhất, {a}Buying Climax, viết tắt BC, cao trào mua. {b}Trên cổ phiếu của ta, giá chạy lên 50, khối lượng gấp ba lần bình thường. {c}Mua đông như trẩy hội, mà cuối phiên, giá lại lùi về 48,8. {:nghiem_tuc}{d}Đông người mua nhất từ trước tới giờ, vậy mà giá không giữ được chỗ cao nhất. {:hoai_nghi}{e}Vậy thì ai đã bán cho cả đám đông ấy?
+> nen phanPhoi hien=truoc den=ar+10
+b | chay | bc | 0.6
+b | sang | bc
+b | nhan | bc | 53 | BC, lên 50 | do | -20
+c | nhan | bc+3 | 46.6 | đóng cửa 48,8 | den | 60
+||
+> cau a | Buying Climax, BC | Cao trào mua | den
+> ghi d | Điều hơi lạ | canh | do
+d | • | Đông người mua nhất từ trước tới giờ
+d | • | Giá không giữ được chỗ cao nhất
+> cau e | Câu hỏi | Ai đã bán cho cả đám đông ấy? | vang
+
+@canh 1 | Dấu vết hai và ba
+Dấu vết thứ hai, {a}Automatic Reaction, viết tắt AR, cú lùi tự nhiên. {b}Giá rơi từ gần 49 về 45,3, chỉ trong sáu phiên. {c}Rồi dấu vết thứ ba, Secondary Test, viết tắt ST: giá lên lại gần 50, {d}nhưng khối lượng chỉ còn chưa tới một phần tư lúc cao trào. {:nghiem_tuc}{e}Lần đầu chạy, sau lưng là cả đám đông. Lần hai chạy, sau lưng chỉ còn lác đác vài người.
+> nen phanPhoi hien=bc den=st+14
+a | nhan | bc | 53 | BC | den
+b | chay | ar | 0.9
+b | nhan | ar | 43 | AR, 45,3 | do
+c | chay | st | 1
+c | sang | st
+c | nhan | st | 53 | ST | vang
+||
+> cau a | Automatic Reaction, AR | Cú lùi tự nhiên | den
+> ghi c | Secondary Test, ST | soi
+c | • | Lên lại gần 50
+d | • | Khối lượng chưa tới một phần tư
+> cau e | Lần hai chạy | Sau lưng chỉ còn lác đác vài người | vang
+
+@canh 1 | Người lớn đã bán chưa?
+{:hoai_nghi}Thấy cao trào rồi, người lớn bán hết luôn phải không? {:nghiem_tuc}{a}Thường là chưa. {b}Mới có vài dấu vết, giả thuyết phân phối, giỏi lắm được chừng 35 phần trăm. {c}Nên tỷ trọng chỉ nhích một chút, từ 100, về 95, hay 90. {d}Mục đích không phải là thoát, mà là nhẹ người để nhìn cho rõ. {:than_thien}Giống như nhấc chân khỏi ga. {e}Chưa đạp phanh, chỉ là thôi không nhấn thêm.
+> binh cao=330
+b | 35 | Tin cậy 35% | Giả thuyết phân phối | den
+c | 90 | Còn giữ 90 tới 95% | Mới bớt một chút | xanh
+> hang
+> cau a | Bán hết chưa? | Thường là chưa | den
+> cau d | Mục đích | Nhẹ người, để nhìn cho rõ | den
+> /hang
+> cau e co=36 | Nhấc chân khỏi ga | Chưa đạp phanh, chỉ thôi không nhấn thêm | vang
+
+@canh 1 | Nỗi sợ lớn nhất: bán sớm
+Lúc này, họ sợ điều gì nhất? {a}Không phải sợ giá giảm. {:nghiem_tuc}{b}Họ sợ bán quá sớm. {c}Nhìn cổ phiếu này. Cũng một phiên tăng mạnh, khối lượng gấp ba, trông y như cao trào. {d}Nhưng cú lùi rất nông, khối lượng nhỏ xíu. {e}Rồi nó vượt lên, và đi thêm một quãng dài. {:than_thien}{f}Ai bán sạch ở cây nến ấy, đã đứng ở sân ga, vẫy tay chào đoàn tàu của mình.
+> nen bcTiep hien=truoc den=cuoi+2
+c | chay | bc | 0.6
+c | nhan | bc | 40.6 | trông y như cao trào | den | -40
+d | chay | lai | 1
+d | nhan | ar | 33.6 | lùi rất nông | xanh
+e | chay | cuoi | 1.3
+e | nhan | cuoi-6 | 48.6 | đi thêm một quãng dài | xanh | -40
+||
+> hang
+> cau a | Không phải sợ | Giá giảm | den
+> cau b | Họ sợ | Bán quá sớm | vang
+> /hang
+> cau f | Bán sạch ở cây nến ấy | Là đứng ở sân ga, vẫy tay chào tàu của mình | den
+
+@canh 1 | Cùng một cú lùi, hai cách nghĩ
+Cùng một cú lùi, hai người nghĩ hai kiểu. {a}Ta nghĩ: điều chỉnh lành mạnh, cơ hội mua thêm. {b}Người quản lý quỹ nghĩ: để xem, người mua quay lại có đông như trước không. {:nghiem_tuc}{c}Ta trả lời ngay, còn họ thì hỏi thêm. {:than_thien}Ta chưa chắc đã sai đâu nhé, {d}cú lùi này có thể đúng là cơ hội mua thêm thật. {e}Khác ở chỗ, họ chờ câu trả lời từ thị trường, còn ta trả lời thay cho nó.
+> hang
+> ghi a | Ta nghĩ | nguoi | den
+a | • | Điều chỉnh lành mạnh, mua thêm
+d | • | Có khi đúng thật
+> ghi b | Người quản lý quỹ nghĩ | bank
+b | ? | Người mua quay lại, có đông như trước không?
+> /hang
+> hang
+> cau c | Ta trả lời ngay | Họ thì hỏi thêm | den
+> cau e | Họ chờ thị trường trả lời | Ta trả lời thay cho nó | vang
+> /hang
+
+@canh 2 | Hai đoàn tàu
+Bài tập nhìn. Hai cổ phiếu, cùng có một phiên khối lượng gấp ba. {a}Cổ phiếu M: lùi 9 phần trăm trong sáu phiên, khối lượng lúc lùi vẫn lớn. {b}Lần lên lại, dừng dưới đỉnh, khối lượng rất nhỏ. {c}Cổ phiếu N: lùi 3 phần trăm, khối lượng lúc lùi bé tí. {d}Lần lên lại, chạm ngay đỉnh cũ, khối lượng tăng dần. {:hoai_nghi}{e}Cổ phiếu nào, giống Phase A hơn? {:nghiem_tuc}Dừng video, chọn và ghi lý do.
+> bang cot=1.1fr,1.3fr,1.3fr dem=19 co=30 So sánh | Cổ phiếu M | Cổ phiếu N
+a,c | Cú lùi | -9%, khối lượng lớn | 3%, khối lượng bé tí
+b,d | Lần lên lại | -Dưới đỉnh, khối lượng nhỏ | Chạm đỉnh, khối lượng tăng
+||
+> ghi e | Cần chọn | hoi
+e | 1 | Cổ phiếu nào giống Phase A hơn?
+e | 2 | Dựa vào điều gì?
+> nghi e | Chọn, và ghi lý do
+
+@canh 2 | Nhìn phản ứng, đừng nhìn cây nến
+{a}Cổ phiếu M giống Phase A hơn. {b}Lùi sâu, là người bán đông lên. {c}Lên lại mà ít người theo, là người mua thưa đi. {d}Cổ phiếu N thì chỉ đang lấy hơi, đường đi lên vẫn chưa có gì gãy. {:nghiem_tuc}{e}Phiên khối lượng gấp ba của hai bên, giống hệt nhau. {f}Câu trả lời nằm ở những phiên sau đó. {:than_thien}Và M cũng chỉ là giống hơn thôi, chưa phải là chắc.
+> hang
+> ghi a | Cổ phiếu M, giống Phase A hơn | giam | do
+b | • | Lùi sâu: người bán đông lên
+c | • | Lên lại, ít người theo
+> ghi d | Cổ phiếu N, đang lấy hơi | tang
+d | • | Lùi nông, người bán ít
+d | • | Đường đi lên chưa gãy
+> /hang
+> hang
+> cau e | Phiên khối lượng gấp ba | Hai bên giống hệt nhau | den
+> cau f | Câu trả lời | Nằm ở những phiên sau đó | vang
+> /hang
+
+@canh 2 | Bốn câu trong cuộc họp đầu tiên
+Nếu được ngồi nghe cuộc họp hôm ấy, bạn sẽ không nghe ai nói bán hết đi. {:nghiem_tuc}Bạn sẽ nghe bốn câu. {a}Đà tăng, còn khỏe không? {b}Người mua mới, còn đang đông lên không? {c}Bằng chứng, đủ chưa? {d}Có cần chuẩn bị kế hoạch bán không? {:than_thien}{e}Cả bốn câu, đều kết thúc bằng dấu hỏi. {f}Phase A là như vậy: nhiều dấu hỏi, chưa có dấu chấm.
+> buoc so=1 co=32 cach=12
+a | tang | Đà tăng còn khỏe không? | Nhịp sau so với nhịp trước
+b | nhom | Người mua mới còn đông lên không? | Khối lượng lúc lên
+c | soi | Bằng chứng đủ chưa? | Mới có một, hay đã có ba
+d | viet | Cần chuẩn bị kế hoạch bán không? | Chuẩn bị, chưa phải làm
+||
+> cau e | Cả bốn câu | Đều kết thúc bằng dấu hỏi | den
+> cau f co=36 | Phase A | Nhiều dấu hỏi, chưa có dấu chấm | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Ở Phase A, người bán lớn thường làm gì? {a}A, bán hết ngay ở phiên cao trào. {b}B, quan sát là chính, và bớt rất ít. {c}C, mua thêm cho đủ. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Ở Phase A, người bán lớn thường làm gì? | B
+a | A | Bán hết ngay ở phiên cao trào
+b | B | Quan sát là chính, và bớt rất ít
+c | C | Mua thêm cho đủ
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Bằng chứng còn mỏng, nên hành động cũng mỏng. {a}Đáp án A, một cây nến to, chưa đủ để thoát cả nghìn tỷ. {c}Còn đáp án C, {:than_thien}thấy tàu bắt đầu phanh mà còn chạy theo nhảy lên toa, thì tới ga rồi, nhà ga cũng cảm động lắm.
+> dap Ở Phase A, người bán lớn thường làm gì? | B | r
+a | A | Bán hết ngay ở phiên cao trào | Một cây nến chưa đủ để thoát nghìn tỷ
+b | B | Quan sát là chính, và bớt rất ít | Bằng chứng mỏng, hành động cũng mỏng
+c | C | Mua thêm cho đủ | Tàu đang phanh, còn nhảy lên toa
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về Phase A. {a}Hiểu nhầm thứ nhất: thấy cao trào, là giá sắp sập. {b}Phase A chỉ dừng đà tăng, chưa bắt đầu đà giảm. {c}Hiểu nhầm thứ hai: phiên khối lượng khổng lồ, luôn là đỉnh. {d}Phải chờ cú lùi, và lần lên lại, mới có cái để nói. {e}Hiểu nhầm thứ ba: đang nghi, thì phải làm gì đó ngay. {f}Nhìn kỹ hơn, cũng là làm rồi.
+> nham
+a | b | Thấy cao trào là giá sắp sập | Mới dừng đà tăng, chưa bắt đầu giảm
+c | d | Khối lượng khổng lồ luôn là đỉnh | Chờ cú lùi, và lần lên lại
+e | f | Đang nghi thì phải làm gì ngay | Nhìn kỹ hơn cũng là làm rồi
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi tìm ly nước nghiêng. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã tăng mạnh gần đây, {c}bật lớp Sự kiện. {d}Tìm nhãn BC, rồi nhãn AR, nếu có. {e}So khối lượng phiên BC, với lần giá quay lại gần đỉnh. {:hoai_nghi}{f}Lần sau nhỏ hơn hẳn, hay vẫn đông như cũ? {:nghiem_tuc}Không có nhãn nào cũng tốt, nghĩa là tàu vẫn đang chạy.
+> app
+a | Phương pháp Wyckoff
+b | Mã tăng mạnh
+c | Lớp Sự kiện
+> hang
+> ghi d | Tìm và so | soi | den
+d | 1 | Nhãn BC, rồi nhãn AR
+e | 2 | Khối lượng lần quay lại gần đỉnh
+> cau f | Tự hỏi | Nhỏ hơn hẳn, hay vẫn đông như cũ? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ sân ga. {a}Thứ nhất, Phase A để dừng đà tăng, chưa phải để giá giảm. {b}Thứ hai, ba dấu vết là cao trào, cú lùi, và lần thử lại. {c}Thứ ba, bằng chứng còn ít, nên nhìn nhiều, làm ít.
+> cot
+a | dung | Dừng đà tăng | Chưa phải bắt đầu giảm
+b | soi | Ba dấu vết | BC, AR, và ST
+c | mat | Nhìn nhiều, làm ít | Vì bằng chứng còn mỏng
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn làm người ngồi toa tàu. {a}Chọn một mã đang tăng tốt. {b}Đo nhịp tăng gần nhất, và nhịp trước đó. {c}So khối lượng của hai nhịp. {d}Ghi một dòng: ly nước đã nghiêng chưa? {e}Mọi con số có trên app. Bài sau, là giai đoạn dài nhất: {f}giao cả kho hàng, mà không ai để ý, kiểu gì? {:vui}Hẹn gặp bạn ở bài 6.8.
+> viec Ly nước đã nghiêng chưa?
+a | Một mã | Đang tăng tốt
+b | Hai nhịp | Đo nhịp gần nhất, và nhịp trước
+c | Khối lượng | So hai nhịp với nhau
+d | Một dòng | Đã nghiêng chưa?
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, lớp Sự kiện
+> ghi f | Bài sau · 6.8 | sach
+f | ? | Giao cả kho hàng mà không ai để ý?
+> luuy f

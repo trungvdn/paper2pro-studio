@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-8",
+ "title": "Phase B, chuyển giao hàng",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Kho bánh trung thu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Lợi nhuận được lấy về ở đây",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Vì sao giá phải đi ngang",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Đông người mua, mà giá không lên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Khối lượng không tự nói",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Nhìn từ ngoài: chỉ là đang nghỉ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Tin cậy lên dần, hàng vơi dần",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Nghỉ lấy đà, hay đang giao hàng?",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Khối lượng cạn, hay khối lượng đầy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Giá chưa giảm, có gì phải lo?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

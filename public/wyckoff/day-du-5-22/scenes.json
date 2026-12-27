@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-22",
+ "title": "Automatic Rally",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Thang máy quá tải",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Phép tính một trăm và bốn mươi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Nhịp hồi trên cổ phiếu của ta",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Nó chỉ nói một nửa câu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Đỉnh nhịp hồi, là mép trên của vùng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Hồi rất đẹp, mà vẫn hỏng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Vậy nhịp hồi có ích gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ba nhịp hồi, ba con số",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Nỗ lực, và kết quả",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Đang kẹt hàng, gặp nhịp hồi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

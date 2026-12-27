@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-2",
+ "title": "Vì sao Wyckoff xây dựng ba định luật?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Người thợ máy và mười hai chiếc đèn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Mọi thứ thay đổi, trừ một thứ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Một chu kỳ quen thuộc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Không thêm chỉ báo",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Ba định luật, ba câu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Đúng cả ngoài thị trường",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Không phải nút mua, nút bán",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ba câu hỏi cho một biểu đồ",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Ghép câu hỏi với định luật",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Từ định luật tới quyết định",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

@@ -1,0 +1,337 @@
+[
+ {
+  "text": "Bài",
+  "startMs": 0,
+  "endMs": 219
+ },
+ {
+  "text": "thực",
+  "startMs": 219,
+  "endMs": 437
+ },
+ {
+  "text": "hành,",
+  "startMs": 437,
+  "endMs": 656
+ },
+ {
+  "text": "bạn",
+  "startMs": 1121,
+  "endMs": 1300
+ },
+ {
+  "text": "viết",
+  "startMs": 1300,
+  "endMs": 1479
+ },
+ {
+  "text": "bảng",
+  "startMs": 1479,
+  "endMs": 1658
+ },
+ {
+  "text": "phân",
+  "startMs": 1658,
+  "endMs": 1837
+ },
+ {
+  "text": "bổ",
+  "startMs": 1837,
+  "endMs": 2016
+ },
+ {
+  "text": "của",
+  "startMs": 2016,
+  "endMs": 2195
+ },
+ {
+  "text": "mình.",
+  "startMs": 2195,
+  "endMs": 2374
+ },
+ {
+  "text": "Ghi",
+  "startMs": 3159,
+  "endMs": 3358
+ },
+ {
+  "text": "số",
+  "startMs": 3358,
+  "endMs": 3558
+ },
+ {
+  "text": "tiền",
+  "startMs": 3558,
+  "endMs": 3757
+ },
+ {
+  "text": "tối",
+  "startMs": 3757,
+  "endMs": 3957
+ },
+ {
+  "text": "đa",
+  "startMs": 3957,
+  "endMs": 4156
+ },
+ {
+  "text": "cho",
+  "startMs": 4156,
+  "endMs": 4355
+ },
+ {
+  "text": "một",
+  "startMs": 4355,
+  "endMs": 4555
+ },
+ {
+  "text": "mã.",
+  "startMs": 4555,
+  "endMs": 4754
+ },
+ {
+  "text": "Chia",
+  "startMs": 5491,
+  "endMs": 5695
+ },
+ {
+  "text": "ba",
+  "startMs": 5695,
+  "endMs": 5898
+ },
+ {
+  "text": "phần,",
+  "startMs": 5898,
+  "endMs": 6101
+ },
+ {
+  "text": "mỗi",
+  "startMs": 6471,
+  "endMs": 6699
+ },
+ {
+  "text": "phần",
+  "startMs": 6699,
+  "endMs": 6926
+ },
+ {
+  "text": "gắn",
+  "startMs": 6926,
+  "endMs": 7154
+ },
+ {
+  "text": "với",
+  "startMs": 7154,
+  "endMs": 7381
+ },
+ {
+  "text": "một",
+  "startMs": 7381,
+  "endMs": 7609
+ },
+ {
+  "text": "mẩu",
+  "startMs": 7609,
+  "endMs": 7836
+ },
+ {
+  "text": "bằng",
+  "startMs": 7836,
+  "endMs": 8064
+ },
+ {
+  "text": "chứng.",
+  "startMs": 8064,
+  "endMs": 8291
+ },
+ {
+  "text": "Ghi",
+  "startMs": 8998,
+  "endMs": 9194
+ },
+ {
+  "text": "mức",
+  "startMs": 9194,
+  "endMs": 9389
+ },
+ {
+  "text": "vô",
+  "startMs": 9389,
+  "endMs": 9585
+ },
+ {
+  "text": "hiệu.",
+  "startMs": 9585,
+  "endMs": 9781
+ },
+ {
+  "text": "Thử",
+  "startMs": 10482,
+  "endMs": 10682
+ },
+ {
+  "text": "với",
+  "startMs": 10682,
+  "endMs": 10882
+ },
+ {
+  "text": "một",
+  "startMs": 10882,
+  "endMs": 11083
+ },
+ {
+  "text": "mã,",
+  "startMs": 11083,
+  "endMs": 11283
+ },
+ {
+  "text": "bằng",
+  "startMs": 11464,
+  "endMs": 11651
+ },
+ {
+  "text": "tiền",
+  "startMs": 11651,
+  "endMs": 11838
+ },
+ {
+  "text": "giả.",
+  "startMs": 11838,
+  "endMs": 12025
+ },
+ {
+  "text": "Đầu",
+  "startMs": 12501,
+  "endMs": 12655
+ },
+ {
+  "text": "tư",
+  "startMs": 12655,
+  "endMs": 12809
+ },
+ {
+  "text": "giả",
+  "startMs": 12809,
+  "endMs": 12963
+ },
+ {
+  "text": "lập",
+  "startMs": 12963,
+  "endMs": 13117
+ },
+ {
+  "text": "có",
+  "startMs": 13374,
+  "endMs": 13560
+ },
+ {
+  "text": "trên",
+  "startMs": 13560,
+  "endMs": 13747
+ },
+ {
+  "text": "app.",
+  "startMs": 13747,
+  "endMs": 13933
+ },
+ {
+  "text": "Bài",
+  "startMs": 14631,
+  "endMs": 14843
+ },
+ {
+  "text": "sau",
+  "startMs": 14843,
+  "endMs": 15055
+ },
+ {
+  "text": "mở",
+  "startMs": 15298,
+  "endMs": 15503
+ },
+ {
+  "text": "phần",
+  "startMs": 15503,
+  "endMs": 15709
+ },
+ {
+  "text": "bảy:",
+  "startMs": 15709,
+  "endMs": 15914
+ },
+ {
+  "text": "làm",
+  "startMs": 16402,
+  "endMs": 16576
+ },
+ {
+  "text": "đúng",
+  "startMs": 16576,
+  "endMs": 16750
+ },
+ {
+  "text": "hết,",
+  "startMs": 16750,
+  "endMs": 16923
+ },
+ {
+  "text": "mà",
+  "startMs": 17294,
+  "endMs": 17480
+ },
+ {
+  "text": "vẫn",
+  "startMs": 17480,
+  "endMs": 17666
+ },
+ {
+  "text": "thất",
+  "startMs": 17666,
+  "endMs": 17852
+ },
+ {
+  "text": "bại,",
+  "startMs": 17852,
+  "endMs": 18038
+ },
+ {
+  "text": "thì",
+  "startMs": 18331,
+  "endMs": 18496
+ },
+ {
+  "text": "sao?",
+  "startMs": 18496,
+  "endMs": 18660
+ },
+ {
+  "text": "Hẹn",
+  "startMs": 19289,
+  "endMs": 19621
+ },
+ {
+  "text": "gặp",
+  "startMs": 19621,
+  "endMs": 19953
+ },
+ {
+  "text": "bạn",
+  "startMs": 19953,
+  "endMs": 20285
+ },
+ {
+  "text": "ở",
+  "startMs": 20531,
+  "endMs": 20797
+ },
+ {
+  "text": "bài",
+  "startMs": 20797,
+  "endMs": 21063
+ },
+ {
+  "text": "5.33.",
+  "startMs": 21063,
+  "endMs": 21329
+ }
+]

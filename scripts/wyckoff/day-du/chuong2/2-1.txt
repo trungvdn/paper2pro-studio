@@ -1,0 +1,202 @@
+@bai 2.1 | Vì sao Wyckoff tạo ra Composite Man
+@canh 0 | Những chuyển động lặp lại
+Hãy nhìn một cổ phiếu trong khoảng nửa năm. Lúc đầu, {a}giá đi ngang nhiều tuần, gần như không ai để ý. Rồi {b}giá bất ngờ tăng mạnh. Đến một lúc khác, {c}giá lại đi ngang, và sau đó {d}giảm nhanh. Bây giờ bạn mở một cổ phiếu khác, một ngành khác, và {:bat_ngo}lại thấy một câu chuyện khá giống. {:hoai_nghi}Hàng nghìn người mua bán riêng lẻ, không ai gọi cho ai, {e}vậy vì sao thị trường trông như đang đi theo một kế hoạch? Câu hỏi đó đã khiến Richard Wyckoff tạo ra một nhân vật tưởng tượng.
+> nen chuKy hien=het1-8
+a | chay | het1 | 1.5
+b | chay | dinh | 2
+c | chay | het2 | 1.6
+d | chay | cuoi | 1.8
+a | nhan | ngang1+12 | 20.9 | đi ngang | den
+b | nhan | het1+9 | 26.4 | tăng mạnh | xanh
+c | nhan | dinh+16 | 32 | lại đi ngang | den
+d | nhan | het2+14 | 28.4 | giảm nhanh | do | 20
+||
+> ghi a | Trên biểu đồ | mat | den
+a | 1 | Đi ngang nhiều tuần
+b | 2 | Bất ngờ tăng mạnh
+c | 3 | Đi ngang ở vùng cao
+d | 4 | Giảm nhanh
+> cau e | Câu hỏi của Wyckoff | Vì sao trông như có tổ chức? | vang
+
+@canh 0 | Bài này học gì
+Sau bài mở đầu chương 2 này, bạn trả lời được ba câu hỏi. {a}Một, Wyckoff đã nhìn thấy điều gì trên thị trường. {b}Hai, vì sao ông gom các dòng vốn lớn thành một nhân vật. {c}Ba, nhân vật đó dùng để làm gì, và không dùng để làm gì. {:nghiem_tuc}Phần đầu của chương gồm {d}bốn bài, cùng trả lời câu hỏi Composite Man là ai. Hiểu sai chỗ này thì những phần sau rất dễ biến thành chuyện đi săn cá mập.
+> cot cao=310
+a | mat | Điều ông nhìn thấy | Những chuyển động lặp lại ở nhiều cổ phiếu
+b | nguoi | Một nhân vật | Gom các dòng vốn lớn để dễ hình dung
+c | laban | Cách dùng đúng | Đổi góc nhìn, không phải tìm thủ phạm
+> dai d
+
+@canh 1 | Người ngồi quan sát băng giá
+Đầu thế kỷ 20, Richard Wyckoff làm việc giữa thị trường chứng khoán Mỹ. {a}Ông vào nghề từ khi còn trẻ, và dành nhiều năm chỉ để quan sát. Thời đó chưa có biểu đồ trên điện thoại. {b}Giá và khối lượng chạy ra trên một dải băng giấy, từng lệnh khớp một. Ông ngồi đọc dải băng đó, và ghi lại những gì lặp đi lặp lại. {:than_thien}Điều đáng học đầu tiên không phải là một công thức, mà là {c}thói quen của ông: nhìn đủ lâu, ghi đủ kỹ, rồi mới đặt câu hỏi.
+> buoc co=32
+a | xua | Nhiều năm quan sát | Thị trường chứng khoán Mỹ, đầu thế kỷ 20
+b | giay | Đọc băng giá | Giá và khối lượng của từng lệnh khớp
+c | hoi | Nhìn lâu, ghi kỹ | Rồi mới đặt câu hỏi
+||
+> cau c | Thói quen đáng học | Quan sát trước, giải thích sau
+> ghi b | Khác với bây giờ | gio | den
+b | • | Chưa có biểu đồ trên điện thoại
+c | • | Dữ liệu ít hơn, nhưng nhìn kỹ hơn
+
+@canh 1 | Bốn đoạn cứ lặp lại
+Điều ông thấy có thể tóm lại thành bốn đoạn. {a}Đoạn đi ngang ở vùng thấp, kéo dài và buồn tẻ. {b}Đoạn tăng, thường bắt đầu lúc nhiều người đã chán. {c}Đoạn đi ngang ở vùng cao, khi tin tức đang rất đẹp. Và {d}đoạn giảm, thường nhanh hơn đoạn tăng. {:nghiem_tuc}Không phải cổ phiếu nào cũng đi đúng thứ tự này, và {e}không có lịch cố định cho từng đoạn. Nhưng chúng xuất hiện đủ nhiều, ở đủ nhiều cổ phiếu, để một người quan sát nghiêm túc phải tự hỏi tại sao.
+> phac cao=400
+a | 1 | Đi ngang vùng thấp | Kéo dài, buồn tẻ | den | ngang
+b | 2 | Tăng | Lúc nhiều người đã chán | xanh | tang
+c | 3 | Đi ngang vùng cao | Tin tức đang rất đẹp | vang | ngang
+d | 4 | Giảm | Thường nhanh hơn lúc tăng | do | giam
+> cau e | Lưu ý | Không có lịch cố định, không phải mã nào cũng đi đúng thứ tự | den
+
+@canh 1 | Một đám đông có tự xếp hàng không
+Ta thử nghĩ như ông một chút. Hãy tưởng tượng một quảng trường có mười nghìn người đi dạo. {a}Mỗi người đi một hướng, nhìn từ trên cao xuống thì rất lộn xộn. {:bat_ngo}Bỗng nhiên, {b}cả một dòng người cùng đi về một phía. Bạn sẽ không nghĩ mười nghìn người tình cờ đổi ý cùng lúc. Bạn sẽ đoán {c}có một lực nào đó: một đoàn xe lớn vừa tới, hoặc một cánh cổng vừa mở. {:nghiem_tuc}Với thị trường cũng vậy. Wyckoff không tin rằng {d}hàng loạt lệnh nhỏ lẻ có thể tự tạo ra những chuyển động nhất quán như thế.
+> the cot=2 cao=152
+a | nhom | Bình thường | Mỗi người một hướng, rất lộn xộn
+b | toi | Bỗng cùng một phía | Trông như có tổ chức | xanh
+c | co | Phải có một lực | Đoàn xe lớn vừa tới, cổng vừa mở
+d | hoi | Trên thị trường | Lệnh nhỏ lẻ khó tự tạo ra chuyển động nhất quán | den
+> cau d | Suy luận của Wyckoff | Phía sau chuyển động lớn thường có lượng vốn lớn
+
+@canh 1 | Vì sao lượng vốn lớn để lại dấu vết
+Người có ít tiền mua xong trong một phút. {a}Người mua một nghìn cổ phiếu gần như không làm giá thay đổi. Còn {b}người cần mua hàng triệu cổ phiếu thì không thể làm vậy. Nếu đặt một lệnh khổng lồ, giá sẽ chạy lên ngay, và chính họ phải mua đắt. {c}Vì thế họ chia nhỏ, mua trong nhiều tuần, khi có người chịu bán. {:nghiem_tuc}Quá trình kéo dài đó {d}để lại dấu vết trên giá, trên khối lượng và trên thời gian. Wyckoff không nhìn thấy người mua. Ông chỉ nhìn thấy dấu chân.
+> bang cot=300,1fr,1fr dem=17 Việc | Vốn nhỏ | Vốn rất lớn
+a | Cần mua | 1.000 cổ phiếu | Hàng triệu cổ phiếu
+b | Nếu mua ngay | Giá gần như không đổi | -Tự đẩy giá lên, mua đắt
+c | Cách làm | Một lệnh, một phút | +Chia nhỏ, nhiều tuần
+d | Dấu vết để lại | ~Hầu như không có | *Giá, khối lượng, thời gian
+> cau d |  | Ta không thấy người mua, ta chỉ thấy dấu chân | vang
+
+@canh 1 | Gom tất cả thành một nhân vật
+Có một khó khăn khi muốn dạy điều này. Phía sau thị trường có {a}rất nhiều tổ chức, mỗi nơi một mục tiêu, một cách làm. Nếu phải theo dõi từng nơi, người học sẽ rối ngay. {:vui}Wyckoff chọn một cách rất khéo: {b}gộp toàn bộ những lực lượng đó thành một người tưởng tượng. Ông gọi người đó là {c}Composite Man, có thể hiểu là nhân vật tổng hợp. Từ đó, thay vì hỏi hàng trăm tổ chức đang làm gì, {d}ta chỉ cần hỏi một câu: nếu tất cả là một người, người đó đang muốn gì?
+> chuoi
+a | Nhiều tổ chức khác nhau
+b | Gộp thành một người
+c | Composite Man
+d | Hỏi một câu duy nhất
+> hang
+> ghi a | Trước khi gộp | nhom | do
+a | ✕ | Hàng trăm tổ chức, hàng trăm mục tiêu
+> ghi b | Sau khi gộp | nguoi
+b | ✓ | Một nhân vật, một câu hỏi
+> /hang
+> cau d | Câu hỏi | Nếu tất cả là một người, người đó đang muốn gì?
+
+@canh 1 | Một bài tập, không phải một âm mưu
+Đây là chỗ nhiều người học hiểu lệch. {a}Composite Man không được tạo ra để trả lời câu hỏi ai đang thao túng thị trường. {b}Ông được tạo ra để bạn tự hỏi: nếu tôi là người quản lý lượng vốn rất lớn, tôi sẽ hành động thế nào? {:nghiem_tuc}Câu thứ nhất khiến bạn đi tìm một thủ phạm. Câu thứ hai khiến bạn {c}phải suy nghĩ. Một câu dẫn tới tin đồn, một câu dẫn tới kỹ năng. {:than_thien}Hãy coi đây là {d}một bài tập tư duy, giống như người chơi cờ tự ngồi sang ghế của đối thủ để nhìn lại bàn cờ.
+> hang
+> dong Cách dùng sai | do
+a | Ai đang thao túng?
+a | Đi tìm thủ phạm
+c | Tin đồn
+> dong Cách dùng đúng | xanh
+b | Nếu là tôi, tôi sẽ làm gì?
+b | Đổi vị trí để nghĩ
+c | Kỹ năng
+> /hang
+> cau d | Giống như chơi cờ | Ngồi sang ghế đối diện để nhìn lại bàn cờ | vang
+
+@canh 1 | Khi đổi ghế, câu hỏi cũng đổi
+Bạn không còn chỉ nhìn giá hôm nay xanh hay đỏ. Bạn bắt đầu quan tâm tới bốn điều. {a}Ai đang mua? {b}Ai đang bán? {c}Vì sao họ lại hành động như vậy? Và {d}mục tiêu của họ là gì? {:hoai_nghi}Bạn sẽ không có câu trả lời chính xác cho cả bốn. Không ai có. {:nghiem_tuc}Nhưng {e}chỉ riêng việc đặt câu hỏi đã làm bạn chậm lại, nhìn khối lượng, nhìn vị trí, nhìn thời gian. Đó là bước đầu tiên để hiểu phương pháp Wyckoff.
+> buoc co=32 cach=14
+a | mua | Ai đang mua?
+b | tien | Ai đang bán?
+c | hoi | Vì sao họ hành động như vậy?
+d | dich | Mục tiêu của họ là gì?
+||
+> ghi e | Hỏi để làm gì | den
+e | • | Chậm lại một nhịp
+e | • | Nhìn khối lượng, vị trí, thời gian
+> cau e | Nhớ rằng | Không ai có câu trả lời chính xác cho cả bốn | den
+
+@canh 2 | Thử ngồi vào ghế đó
+Ta làm thử một lần với con số giả định. {a}Bạn quản lý một quỹ, và muốn mua 5 triệu cổ phiếu của một doanh nghiệp. {b}Mỗi ngày, cả thị trường chỉ giao dịch 1 triệu cổ phiếu của mã này. {c}Giá đang đi ngang quanh 20 nghìn đồng, và chưa ai để ý. {:hoai_nghi}Bạn sẽ làm gì ngay sáng mai? {d}Mua hết, mua một ít, hay chờ? Bạn hãy dừng lại vài giây và tự chọn, kèm một lý do.
+> so
+a | 5 triệu | Cần mua | cổ phiếu
+b | 1 triệu | Giao dịch mỗi ngày | cả thị trường
+> cau c | Tình hình | Giá đi ngang quanh 20 nghìn đồng, chưa ai để ý | den
+||
+> ghi d | Ba lựa chọn | hoi
+d | A | Mua hết ngay sáng mai
+d | B | Mua một ít mỗi ngày
+d | C | Chưa mua, chờ thêm
+> nghi d | Bạn chọn A, B hay C?
+
+@canh 2 | Điều bạn vừa nhận ra
+Phần lớn người chơi trò này đều chọn mua một ít mỗi ngày. {a}Mua hết ngay là gần như không thể, vì bạn cần gấp năm lần lượng giao dịch của cả ngày. {b}Nếu mỗi ngày bạn mua khoảng một phần năm lượng giao dịch, tức 200 nghìn cổ phiếu, thì cần chừng {c}25 phiên, hơn một tháng. {:vui}Và trong hơn một tháng đó, {d}bạn có muốn giá tăng không? Không. Bạn muốn giá đứng yên, tin tức im ắng. {:nghiem_tuc}Vậy là chỉ sau một phút đổi ghế, {e}bạn đã tự hiểu vì sao có những đoạn đi ngang rất dài.
+> bang cot=430,1fr dem=15 Phép tính | Kết quả
+a | Cần mua so với giao dịch một ngày | -Gấp 5 lần
+b | Mỗi ngày mua 1/5 lượng giao dịch | 200 nghìn cổ phiếu
+c | Số phiên cần có | *5 triệu : 200 nghìn = 25 phiên
+||
+> ghi d | Trong lúc đang mua | nguoi
+d | ✕ | Không muốn giá tăng
+d | ✓ | Muốn giá đứng yên, tin im ắng
+> cau e | Tự hiểu được | Vì sao có những đoạn đi ngang rất dài | vang
+
+@canh 2 | Nhìn lại biểu đồ đầu bài
+Bây giờ ta mở lại biểu đồ lúc nãy, và nhìn bằng con mắt mới. {a}Đoạn đi ngang đầu tiên có thể là lúc ai đó đang kiên nhẫn mua. {b}Đoạn tăng có thể là lúc lượng hàng bán ra đã cạn. {c}Đoạn đi ngang ở vùng cao có thể là lúc hàng được bán dần cho người đến sau. {:nghiem_tuc}Bạn để ý chữ {d}có thể. Biểu đồ không ghi tên người mua. Ta mới có một cách giải thích hợp lý, chưa phải một kết luận. Từ hợp lý tới đúng còn cần bằng chứng, và đó là việc của cả khóa học này.
+> nen chuKy
+a | nhan | ngang1+16 | 20.9 | có thể: đang mua | xanh
+b | nhan | het1+9 | 26.6 | có thể: hết hàng bán | xanh | -40
+c | nhan | dinh+16 | 32 | có thể: đang bán dần | do
+||
+> ghi a | Cách giải thích | den
+a | 1 | Kiên nhẫn mua ở vùng thấp
+b | 2 | Lượng bán cạn dần
+c | 3 | Bán dần cho người đến sau
+> cau d | Chữ quan trọng nhất | Có thể | vang
+
+@canh 3 | Câu hỏi nhanh
+Đến câu hỏi nhanh của bài đầu chương 2. Wyckoff tạo ra Composite Man chủ yếu để làm gì? {a}A, để chỉ ra tổ chức nào đang thao túng giá. {b}B, để người học tập nhìn thị trường từ vị trí của người quản lý vốn lớn. {c}C, để dự báo chính xác ngày giá bắt đầu tăng. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Wyckoff tạo ra Composite Man chủ yếu để làm gì? | B
+a | A | Chỉ ra tổ chức nào đang thao túng giá
+b | B | Tập nhìn từ vị trí người quản lý vốn lớn
+c | C | Dự báo chính xác ngày giá bắt đầu tăng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án đúng ở đây {r}là B. {b}Đây là một bài tập đổi vị trí để suy nghĩ. {a}Đáp án A biến một công cụ học tập thành một cuộc đi tìm thủ phạm, mà ta lại không có bằng chứng để buộc tội ai. {c}Đáp án C đòi hỏi điều không phương pháp nào làm được. {:nghiem_tuc}Nếu bạn chọn A, đừng ngại. Rất nhiều người bắt đầu từ đó, và bài sau sẽ gỡ hẳn chỗ này.
+> dap Wyckoff tạo ra Composite Man chủ yếu để làm gì? | B | r
+a | A | Chỉ ra tổ chức nào đang thao túng giá | Không có bằng chứng để buộc tội ai
+b | B | Tập nhìn từ vị trí người quản lý vốn lớn | Một bài tập đổi vị trí để suy nghĩ
+c | C | Dự báo chính xác ngày giá bắt đầu tăng | Không phương pháp nào làm được
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm hay gặp ngay từ bài đầu tiên. {a}Hiểu nhầm thứ nhất: vốn lớn luôn mua đúng đáy. Thật ra {b}họ mua trong cả một vùng, và có lúc mua sai. {c}Hiểu nhầm thứ hai: cứ đi ngang lâu là sắp tăng. {d}Đi ngang cũng có thể kết thúc bằng một cú giảm. {e}Hiểu nhầm thứ ba: phải biết tên quỹ nào đang mua thì mới phân tích được. {f}Bạn chỉ cần đọc dấu vết trên giá và khối lượng, và những thứ đó ai cũng xem được.
+> nham
+a | b | Vốn lớn luôn mua đúng đáy | Họ mua trong cả một vùng, và có lúc mua sai
+c | d | Đi ngang lâu là sắp tăng | Đi ngang cũng có thể kết thúc bằng một cú giảm
+e | f | Phải biết tên quỹ nào đang mua | Chỉ cần đọc dấu vết trên giá và khối lượng
+
+@canh 4 | Xem trên app
+Bạn có thể tập nhìn dấu vết ngay trên app Paper2Pro. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, rồi {c}kéo biểu đồ ra khoảng một năm. {d}Hãy tìm một đoạn giá đi ngang ít nhất hai tháng. Rồi nhìn xuống các cột khối lượng: {e}chúng lớn dần, nhỏ dần, hay không đổi? {:nghiem_tuc}Khoan đặt tên cho đoạn đó. Bạn chỉ cần mô tả được điều mình thấy, vì mô tả đúng luôn khó hơn đặt tên.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Biểu đồ một năm
+> hang
+> ghi d | Tìm | soi
+d | 1 | Một đoạn đi ngang ít nhất hai tháng
+> ghi e | Rồi nhìn khối lượng | vol
+e | 2 | Lớn dần, nhỏ dần hay không đổi?
+> /hang
+> cau e | Khoan đặt tên | Mô tả đúng luôn khó hơn đặt tên | vang
+
+@canh 5 | Ba điều cần nhớ
+Ta gom bài học hôm nay lại thành ba điều cần nhớ. {a}Thứ nhất, thị trường có những chuyển động lặp lại, trông như có tổ chức, vì phía sau có những lượng vốn đủ lớn. {b}Thứ hai, Composite Man là cách gom các lực lượng đó thành một nhân vật tưởng tượng, cho dễ hình dung. {c}Thứ ba, hãy dùng nhân vật này để đổi góc nhìn, bằng câu hỏi: nếu tôi quản lý lượng vốn rất lớn, tôi sẽ làm gì?
+> cot
+a | lap | Chuyển động lặp lại | Phía sau là những lượng vốn đủ lớn để ảnh hưởng tới giá
+b | nguoi | Một nhân vật tổng hợp | Gom nhiều lực lượng thành một người, cho dễ hình dung
+c | laban | Một câu hỏi | Nếu tôi quản lý lượng vốn rất lớn, tôi sẽ làm gì?
+
+@canh 5 | Thực hành và bài sau
+Đến phần thực hành của bài 2.1, chỉ cần khoảng mười phút. {a}Trên app, bạn mở trang Phương pháp Wyckoff, {b}nhập mã DEMO, rồi tìm một đoạn giá đi ngang. {c}Ghi ra giấy đoạn đó dài bao nhiêu tuần, {d}khối lượng thay đổi thế nào, và {e}viết một câu bắt đầu bằng: nếu tôi cần mua thật nhiều ở đây, tôi sẽ. {:than_thien}Bài sau trả lời câu hỏi mà ai học Wyckoff cũng từng hỏi: {f}Composite Man có thật không? {:vui}Hẹn gặp bạn ở bài 2.2.
+> viec Tìm một đoạn đi ngang, rồi đổi ghế
+c | Đoạn đi ngang dài | Bao nhiêu tuần
+d | Khối lượng | Lớn dần hay nhỏ dần
+e | Nếu tôi cần mua thật nhiều | Tôi sẽ...
+||
+> ghi a | Trên app Paper2Pro | viet | den
+a | → | Trang Phương pháp Wyckoff
+b | → | Mã DEMO
+> ghi f | Bài sau · 2.2 | sach
+f | ? | Composite Man có thật không?
+> luuy f

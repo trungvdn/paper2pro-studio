@@ -1,0 +1,176 @@
+@bai 4.4 | Từ Market Cycle đến Investment Campaign
+
+@canh 0 | Hai giờ trong rạp phim
+Bạn mua vé, ngồi hai giờ trong rạp, xem xong rồi về. {:hoai_nghi}Với nhà sản xuất, bộ phim ấy bắt đầu từ bao giờ? {a}Từ hai năm trước, khi họ mới chỉ có tiền. {b}Rồi thuê đoàn, quay từng cảnh. {c}Rồi dựng phim, quảng bá. {d}Rồi ra rạp, bán vé, thu tiền về. {:nghiem_tuc}Và có tiền rồi, {e}họ lại làm phim mới. {:than_thien}Khán giả thấy hai giờ. Nhà sản xuất thấy hai năm.
+> chuoi
+a | Có tiền
+b | Thuê đoàn, quay phim
+c | Dựng phim, quảng bá
+d | Ra rạp, thu tiền về
+> cau e co=38 | Rồi lại làm phim mới | Khán giả thấy hai giờ, nhà sản xuất thấy hai năm | vang
+
+@canh 0 | Bài này học gì
+Bài cuối của phần một ghép mọi thứ lại thành một đường đi. {a}Bạn sẽ thấy chiến dịch đầu tư bắt đầu bằng tiền mặt, và cũng kết thúc bằng tiền mặt. {b}Bạn biết sáu thứ mà người quản lý vốn thật sự quản lý, giá chỉ là phần nhỏ. {c}Và bạn đổi được câu hỏi quen thuộc, giai đoạn nào đây, thành ba câu. {:than_thien}Đây là {d}bài thứ tư, sau bài này là vào từng giai đoạn.
+> cot cao=310
+a | tien | Tiền mặt tới tiền mặt | Đường đi của một chiến dịch
+b | kho | Sáu thứ cần quản lý | Giá chỉ là phần nhỏ | den
+c | hoi | Ba câu hỏi mới | Thay cho câu: giai đoạn nào đây?
+> dai d
+
+@canh 1 | Bắt đầu bằng tiền mặt
+Mọi tổ chức đầu tư đều khởi đầu với cùng một thứ. {a}Tiền mặt. {:nghiem_tuc}Mà tiền mặt để yên thì không làm hài lòng ai cả. {b}Việc đầu tiên là chuyển tiền thành tài sản có khả năng tăng giá. {c}Việc thứ hai là để tài sản ấy tăng giá trị. {d}Việc thứ ba là chuyển tài sản trở lại thành tiền. {:hoai_nghi}Nghe đơn giản, vì nó đơn giản thật. {e}Bốn giai đoạn của chu kỳ chính là cách ba việc đó hiện lên biểu đồ.
+> cau a co=38 | Điểm xuất phát | Tiền mặt
+> the cot=3 cao=200
+b | kho | Việc thứ nhất | Chuyển tiền thành tài sản có khả năng tăng giá
+c | tang | Việc thứ hai | Để tài sản ấy tăng giá trị
+d | vi | Việc thứ ba | Chuyển tài sản trở lại thành tiền
+> cau e | Bốn giai đoạn | Là cách ba việc đó hiện lên biểu đồ | vang
+
+@canh 1 | Đường đi của một chiến dịch
+Vẽ thành vòng thì thế này. {a}Tiền mặt. {b}Tích lũy, Accumulation, tiền đổi thành danh mục. {c}Tăng giá, Markup, danh mục tăng giá trị. {d}Phân phối, Distribution, danh mục đổi lại thành tiền. {:nghiem_tuc}Khi họ đã đứng ngoài, {e}thị trường đi tìm mức cân bằng mới, đó là giảm giá, Markdown. {:than_thien}Rồi {f}tiền mặt lại chờ một chiến dịch khác.
+> vong ve=f chiến dịch mới | Investment Campaign: một chiến dịch đầu tư
+a | Tiền mặt
+b | Tích lũy
+c | Tăng giá
+d | Phân phối
+e | Giảm giá
+
+@canh 1 | Nhìn cả chiến dịch trên biểu đồ
+Đây là một cổ phiếu mô phỏng, bạn sẽ đi cùng nó suốt phần hai. {a}Mỗi nến là một tuần. {b}Vùng 24,5 đến 27: mua gom. {c}Từ 27 lên 45: tăng giá. {d}Vùng 43 đến 47,5: phân phối. {e}Rồi về quanh 31: giảm giá. {:nghiem_tuc}Cả hành trình khoảng một năm. {:hoai_nghi}Người chỉ xem mỗi ngày một cây nến, có thấy được hình này không? {:than_thien}Rất khó. Phải lùi ra xa.
+> nen chienDichTuan hien=1
+b | chay | het1 | 1.8
+c | chay | dinh | 1.4
+d | chay | het3 | 1.4
+e | chay | cuoi | 1.2
+b | nhan | vung+8 | 22.6 | tích lũy | xanh
+c | nhan | h1 | 40 | tăng giá | xanh | -70
+d | nhan | dinh+6 | 49.4 | phân phối | do
+e | nhan | g1+2 | 43 | giảm giá | do | 60
+||
+> ghi a | Một nến là một tuần | lich | den
+b | 1 | Vùng 24,5 đến 27: mua gom
+c | 2 | Từ 27 lên 45: tăng giá
+d | 3 | Vùng 43 đến 47,5: phân phối
+e | 4 | Về quanh 31: giảm giá
+
+@canh 1 | Sáu thứ cần quản lý
+Trong suốt năm ấy, người quản lý vốn bận rộn với điều gì? {a}Lượng hàng, tức Inventory, đang có bao nhiêu. {b}Thanh khoản, mua bán được bao nhiêu mỗi ngày. {c}Giá vốn. {d}Lợi nhuận. {e}Rủi ro. {f}Và phân bổ vốn, bao nhiêu tiền cho cổ phiếu này. {:nghiem_tuc}Bạn thấy không, chữ giá chỉ xuất hiện trong giá vốn. {g}Giá là một phần rất nhỏ của công việc này.
+> the cot=3 cao=170
+a | kho | Lượng hàng | Đang có bao nhiêu
+b | nuoc | Thanh khoản | Mua bán được bao nhiêu mỗi ngày
+c | xu | Giá vốn | Bình quân đã mua
+d | tang | Lợi nhuận | Trên giấy, hay đã thành tiền
+e | khien | Rủi ro | Nếu sai thì mất bao nhiêu | do
+f | banh | Phân bổ vốn | Bao nhiêu tiền cho cổ phiếu này
+> cau g co=34 | Giá | Là một phần rất nhỏ của công việc này | vang
+
+@canh 1 | Từ một câu hỏi sang ba câu hỏi
+Người học Wyckoff hay hỏi: {a}đây là giai đoạn nào, Phase nào? {:nghiem_tuc}Từ chương này, ta thay bằng ba câu. {b}Một, dòng vốn lớn đang thực hiện bước nào của chiến dịch? {c}Hai, mục tiêu của họ lúc này là gì? {d}Ba, nếu mục tiêu đó hoàn thành, thì điều gì thường tới tiếp theo? {:than_thien}Câu hỏi cũ cho bạn một cái nhãn. {e}Ba câu mới cho bạn một kế hoạch theo dõi.
+> cau a | Câu hỏi cũ | Đây là giai đoạn nào, Phase nào? | den
+> the cot=3 cao=200
+b | co | Đang ở bước nào? | Mua gom, tăng giá, phân phối, hay đứng ngoài
+c | dich | Mục tiêu lúc này là gì? | Thêm hàng, thêm giá trị, hay thêm tiền mặt
+d | toi | Hoàn thành rồi thì sao? | Bước nào thường tới tiếp theo
+> cau e | Khác nhau | Câu cũ cho một cái nhãn, ba câu mới cho một kế hoạch theo dõi | vang
+
+@canh 1 | Chiến dịch nhỏ của bạn
+{:hoai_nghi}Chuyện này có liên quan gì tới tài khoản vài trăm triệu? Có chứ. {a}Bạn cũng bắt đầu bằng tiền mặt. {b}Bạn cũng mua, giữ, rồi bán, và cuối cùng cũng quay về tiền mặt. {:nghiem_tuc}Khác biệt là, {c}bạn mua xong trong một phút, nên không cần bốn tháng để gom. {d}Và nhiều người trong chúng ta quên mất bước cuối. {:lo_lang}Mua thì có ngày giờ. {e}Còn bán thì để tới đâu hay tới đó.
+> hang
+> ghi a | Giống nhau | dung
+a | • | Bắt đầu bằng tiền mặt
+b | • | Mua, giữ, bán, rồi về tiền mặt
+> ghi c | Khác nhau | can | den
+c | • | Bạn mua xong trong một phút
+d | • | Nhiều người quên mất bước cuối
+> /hang
+> cau e co=36 | Chỗ hay hỏng | Mua thì có ngày giờ, bán thì để tới đâu hay tới đó | do
+
+@canh 2 | Cuốn sổ của một chiến dịch nhỏ
+Ta lập sổ cho một chiến dịch nhỏ. {a}Tài khoản 500 triệu đồng. {b}Bạn mua 10 nghìn cổ phiếu, giá vốn bình quân 26 nghìn. {c}Giá lên 45 nghìn, bạn bán 6 nghìn cổ phiếu. {:hoai_nghi}{d}Bây giờ tiền mặt là bao nhiêu? Cổ phiếu còn lại trị giá bao nhiêu? {e}Bao nhiêu lãi đã thành tiền, bao nhiêu còn trên giấy? {:nghiem_tuc}Bỏ qua phí và thuế cho dễ tính. Dừng lại và lấy máy tính ra nhé.
+> bang cot=430,1fr dem=20 Việc | Con số giả định
+a | Tài khoản | 500 triệu đồng tiền mặt
+b | Mua | 10.000 cổ phiếu, giá vốn 26.000 đồng
+c | Bán bớt | 6.000 cổ phiếu, ở giá 45.000 đồng
+||
+> ghi d | Cần tính | tinh
+d | 1 | Tiền mặt, cổ phiếu còn lại
+e | 2 | Lãi đã thành tiền, lãi còn trên giấy
+> nghi e | Chưa tính phí và thuế
+
+@canh 2 | Lời giải từng dòng
+Mua hết {a}260 triệu, tiền mặt còn 240. {b}Bán 6 nghìn cổ phiếu, thu 270 triệu, tiền mặt lên 510. {c}Còn 4 nghìn cổ phiếu, ở giá 45, trị giá 180 triệu. {:nghiem_tuc}Mỗi cổ phiếu lãi 19 nghìn. {d}Vậy lãi đã thành tiền là 114 triệu. {e}Lãi còn trên giấy là 76 triệu. {:than_thien}Cộng lại là 190 triệu, {f}nhưng hai phần này rất khác nhau, vì một phần vẫn có thể biến mất.
+> bang cot=1fr,1.3fr,330 dem=17 co=29 Dòng | Cách tính (triệu đồng) | Kết quả
+a | Tiền mặt sau khi mua | 500 − 260 | 240
+b | Tiền mặt sau khi bán bớt | 240 + 6.000 × 45.000 đồng | *510
+c | Cổ phiếu còn lại | 4.000 × 45.000 đồng | *180
+d | Lãi đã thành tiền | 6.000 × 19.000 đồng | +114
+e | Lãi còn trên giấy | 4.000 × 19.000 đồng | ~76
+> cau f | Cộng lại là 190 triệu | Nhưng hai phần rất khác nhau, một phần vẫn có thể biến mất | vang
+
+@canh 2 | Cùng một giá, hai trạng thái
+Tại giá 45, hãy so bạn trước và sau khi bán. {a}Tổng tài sản đều là 690 triệu. {b}Trước khi bán, cổ phiếu chiếm 65 phần trăm. {c}Sau khi bán, chỉ còn 26 phần trăm. {:hoai_nghi}Nếu ngày mai giá giảm 10 phần trăm thì sao? {d}Người trước mất 45 triệu, {e}người sau mất 18 triệu. {:nghiem_tuc}Cùng một biểu đồ, cùng một giá. {f}Bước trong chiến dịch khác nhau, nên cảm giác cũng khác nhau.
+> thanh nhan=330 cao=52 Cổ phiếu chiếm bao nhiêu phần tổng 690 triệu? | 100 | a | Phần trăm, làm tròn
+b | Trước khi bán bớt | 65 | 65% | do
+c | Sau khi bán bớt | 26 | 26%
+> hang
+> cau d | Giá giảm 10%, chưa bán bớt | Mất 45 triệu | do
+> cau e | Giá giảm 10%, đã bán bớt | Mất 18 triệu
+> /hang
+> cau f | Cùng một giá | Bước trong chiến dịch khác nhau, nên cảm giác cũng khác nhau | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Một chiến dịch đầu tư hoàn chỉnh kết thúc khi nào? {a}A, khi giá đạt đỉnh. {b}B, khi phần lớn tài sản đã trở lại thành tiền mặt. {c}C, khi báo chí viết về cổ phiếu đó. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Một chiến dịch đầu tư hoàn chỉnh kết thúc khi nào? | B
+a | A | Khi giá đạt đỉnh
+b | B | Khi phần lớn tài sản đã trở lại thành tiền mặt
+c | C | Khi báo chí viết về cổ phiếu đó
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Bắt đầu bằng tiền, kết thúc bằng tiền, phần ở giữa mới là cổ phiếu. {a}Đáp án A sai, vì ở đỉnh, lãi có thể vẫn nằm hết trên giấy. Mà đỉnh thì chỉ biết sau khi nó qua. {c}Đáp án C là lúc nhiều người bắt đầu mua, {:than_thien}thường là lúc một chiến dịch khác đang tìm lối ra.
+> dap Một chiến dịch đầu tư hoàn chỉnh kết thúc khi nào? | B | r
+a | A | Khi giá đạt đỉnh | Lãi có thể vẫn nằm hết trên giấy
+b | B | Khi phần lớn tài sản đã trở lại thành tiền mặt | Bắt đầu bằng tiền, kết thúc bằng tiền
+c | C | Khi báo chí viết về cổ phiếu đó | Thường là lúc có người đang tìm lối ra
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về chiến dịch. {a}Hiểu nhầm thứ nhất: có lãi trên giấy là đã xong. {b}Chưa bán thì chiến dịch chưa kết thúc. {c}Hiểu nhầm thứ hai: chiến dịch nào cũng đi đủ bốn bước. {d}Nhiều chiến dịch dừng giữa đường, bài 4.13 sẽ nói kỹ. {e}Hiểu nhầm thứ ba: cứ có tiền mặt là phải bắt đầu chiến dịch mới. {f}Chờ cũng là một bước, và nhiều khi là bước khó nhất.
+> nham
+a | b | Có lãi trên giấy là đã xong | Chưa bán thì chiến dịch chưa kết thúc
+c | d | Chiến dịch nào cũng đủ bốn bước | Nhiều chiến dịch dừng giữa đường
+e | f | Có tiền mặt là phải mua tiếp | Chờ cũng là một bước, có khi khó nhất
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn có thể theo dõi một chiến dịch bằng tiền ảo. {a}Vào trang Đầu tư giả lập, {b}tab Danh mục. {c}Với mỗi mã đang giữ, tìm ba thứ: số lượng, giá vốn, và lãi lỗ tạm tính. {d}Rồi ghi thêm một dòng app không ghi hộ bạn: {e}chiến dịch này đang ở bước nào, và điều gì sẽ kết thúc nó. {:nghiem_tuc}Mã nào không điền được dòng đó, {:than_thien}mã ấy đang chờ bạn suy nghĩ thêm.
+> app
+a | Đầu tư giả lập
+b | Tab Danh mục
+> hang
+> ghi c | App đã có | dulieu | den
+c | • | Số lượng
+c | • | Giá vốn
+c | • | Lãi lỗ tạm tính
+> ghi d | Bạn ghi thêm | but
+e | • | Đang ở bước nào?
+e | • | Điều gì sẽ kết thúc nó?
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Khép lại phần một bằng ba điều. {a}Thứ nhất, một chiến dịch bắt đầu bằng tiền mặt, và kết thúc bằng tiền mặt. {b}Thứ hai, người quản lý vốn lo sáu thứ: lượng hàng, thanh khoản, giá vốn, lợi nhuận, rủi ro, phân bổ. Giá chỉ là phần nhỏ. {c}Thứ ba, thay câu hỏi giai đoạn nào, bằng câu hỏi: đang ở bước nào, mục tiêu gì, và rồi sao nữa.
+> cot
+a | tien | Tiền mặt tới tiền mặt | Phần ở giữa mới là cổ phiếu
+b | kho | Sáu thứ cần quản lý | Giá chỉ là phần nhỏ
+c | hoi | Ba câu hỏi | Bước nào, mục tiêu gì, rồi sao nữa
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn lập sổ cho một khoản đầu tư. {a}Chọn một mã đang giữ, hoặc từng giữ. {b}Ghi ngày mua, giá vốn, số lượng. {c}Tính phần lãi đã thành tiền, và phần còn trên giấy. {d}Viết điều sẽ kết thúc chiến dịch đó. {e}Trên app có sẵn số liệu ở tab Danh mục. Bài sau ta vào giai đoạn một: {f}mua gom, mà không ai để ý. {:vui}Hẹn gặp bạn ở bài 4.5.
+> viec Lập sổ một chiến dịch
+a | Chọn một mã | Đang giữ, hoặc từng giữ
+b | Ba con số | Ngày mua, giá vốn, số lượng
+c | Hai phần lãi | Đã thành tiền, và còn trên giấy
+d | Điểm kết thúc | Điều gì sẽ kết thúc nó?
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập, tab Danh mục
+> ghi f | Bài sau · 4.5 | sach
+f | ? | Làm sao mua gom mà không ai để ý?
+> luuy f

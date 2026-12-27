@@ -1,0 +1,179 @@
+@bai 5.11 | Phase E: Leave Trading Range
+
+@canh 0 | Móng đã xong
+Gần nhà bạn có một công trường. {a}Suốt nửa năm, đi qua chỉ thấy một cái hố, đất bùn, và tiếng máy. {:hoai_nghi}Bạn nghĩ: họ làm gì mà lâu thế? {b}Rồi một ngày, chỉ sau mấy tuần, {:bat_ngo}đã thấy ba tầng nhà. {:nghiem_tuc}{c}Nửa năm kia, họ làm móng. {d}Móng xong rồi, thì không ai đào tiếp nữa. Họ dựng nhà. {:than_thien}{e}Người đi đường chỉ để ý, từ lúc nhà bắt đầu cao lên.
+> hang
+> ghi a | Nửa năm đầu | xay | den
+a | • | Chỉ thấy hố đất, bùn, tiếng máy
+c | • | Họ đang làm móng
+> ghi b | Vài tuần sau đó | tang
+b | • | Đã thấy ba tầng nhà
+d | • | Móng xong, không ai đào tiếp nữa
+> /hang
+> cau e co=36 | Người đi đường | Chỉ để ý, từ lúc nhà bắt đầu cao lên | vang
+
+@canh 0 | Bài này học gì
+Phase E, là lúc ngôi nhà cao lên. {a}Bạn sẽ thấy mọi mong muốn của người mua lớn đảo chiều. {b}Bạn sẽ biết ai đang mua, khi giá rời vùng cũ. {c}Và bạn sẽ tính được một điều hơi trái tai: lúc tin nhất, lại không phải lúc lời nhất. {:than_thien}Đây là {d}bài cuối của phần hai, chặng cuối trên bản đồ tích lũy.
+> cot cao=310
+a | lap | Mọi mong muốn đảo chiều | Từ thích rẻ, sang mong giá tăng
+b | nhom | Ai đang mua? | Khi giá rời vùng cũ | den
+c | can | Tin nhất, chưa chắc lời nhất | Tính bằng con số
+> dai d
+
+@canh 1 | Ba mong muốn đảo chiều
+Suốt bốn giai đoạn trước, họ thích giá thấp, cần người bán, và muốn không ai chú ý. {:nghiem_tuc}Từ Phase E, cả ba đảo ngược. {a}Giá thấp, thành giá tăng. {b}Cần người bán, thành cần người mua. {c}Muốn yên lặng, thành không ngại đám đông. {d}Và đây là lần đầu tiên, họ thật sự muốn giá đi lên. {:than_thien}Vùng đi ngang đã xong việc, {e}ở lại thêm cũng chẳng để làm gì.
+> bang cot=1fr,1fr dem=24 co=33 Từ Phase A tới Phase D | Từ Phase E
+a | Thích giá thấp | +Mong giá tăng
+b | Cần người bán | +Cần người mua
+c | Muốn yên lặng | +Không ngại đám đông
+> hang
+> cau d | Lần đầu tiên | Họ thật sự muốn giá đi lên | vang
+> cau e | Vùng đi ngang | Đã xong việc | den
+> /hang
+
+@canh 1 | Rời vùng trông ra sao
+Trên cổ phiếu chính của ta. {a}Giá rời hẳn vùng 20 tới 24, lên gần 30. {b}Rồi nghỉ vài phiên, lùi về 28,5, khối lượng nhỏ đi hẳn. {c}Rồi lại lên trên 32. {:nghiem_tuc}Để ý hai điều. {d}Đỉnh sau cao hơn đỉnh trước, đáy sau cao hơn đáy trước. {e}Và không lần nghỉ nào, chạm lại vùng cũ. {:than_thien}Giá không cần chạy thẳng, chỉ cần mỗi lần nghỉ, đứng ở một bậc cao hơn.
+> nen tichLuy tu=st+50 hien=hetD den=cuoi+3
+a | vung | 20 | 24
+a | chay | e1 | 0.9
+a | nhan | e1 | 30.6 | gần 30 | xanh | -40
+b | chay | e2 | 0.6
+b | nhan | e2 | 26.9 | nghỉ ở 28,5 | den
+b | nhan | e2 | vol | nhỏ hẳn | den | -4 | -26
+c | chay | cuoi | 0.9
+c | nhan | cuoi | 32.8 | trên 32 | xanh | -52
+||
+> ghi d | Để ý hai điều | soi
+d | 1 | Đỉnh sau cao hơn, đáy sau cũng cao hơn
+e | 2 | Không lần nghỉ nào chạm lại vùng cũ
+
+@canh 1 | Ai đang mua lúc này
+Người mua lớn không còn phải mua nhiều nữa. {:hoai_nghi}Vậy ai mua? {a}Quỹ đánh theo đà. {b}Quỹ đi theo xu hướng. {c}Quỹ chỉ số, và các chương trình giao dịch tự động. {d}Và rất nhiều nhà đầu tư cá nhân, vừa thấy tin tốt, thấy giá tăng. {:than_thien}Những người bán vì chán ở Phase B, {e}nhiều khi mua lại ở đây, với giá cao hơn. {:nghiem_tuc}Không phải để chê ai. Chỉ là, lúc này mới có đủ thứ để tin.
+> buoc co=32 cach=13
+a | nhip | Quỹ đánh theo đà | Thấy giá mạnh thì mua
+b | tang | Quỹ đi theo xu hướng | Đợi xu hướng rõ mới vào
+c | tinh | Quỹ chỉ số, giao dịch tự động | Mua theo quy tắc
+d | nhom | Nhà đầu tư cá nhân | Thấy tin tốt, thấy giá tăng
+||
+> cau e co=36 | Người bán vì chán ở Phase B | Nhiều khi mua lại ở đây, với giá cao hơn | vang
+
+@canh 1 | Điều gì giữ cho nhà đứng vững
+Một đà tăng bền, không đến từ một người mua mãi. {:nghiem_tuc}Nó đến từ một phép so sánh. {a}Một bên, là hàng nằm yên trong tay người giữ lâu, cộng thêm người mua mới. {b}Bên kia, là số hàng còn đang chờ bán. {c}Bên thứ nhất nặng hơn, thì giá đi lên. {:than_thien}Người mua lớn lo phần móng, thị trường góp phần gạch. {d}Thiếu một trong hai, ngôi nhà không lên được tầng ba.
+> hang
+> ghi a | Bên nâng đỡ | xay
+a | + | Hàng nằm yên trong tay người giữ lâu
+a | + | Người mua mới
+> ghi b | Bên kéo xuống | giam | do
+b | • | Số hàng còn đang chờ bán
+> /hang
+> cau c co=38 | Bên nâng đỡ nặng hơn | Thì giá đi lên | vang
+> cau d | Người mua lớn lo móng, thị trường góp gạch | Thiếu một trong hai, nhà không lên được tầng ba | den
+
+@canh 1 | Tin nhất, mà không rẻ nhất
+Đây là lúc mọi bằng chứng cùng nói một chuyện. {a}Ví dụ, khả năng đi lên 95 phần trăm, thất bại 5. {b}Người đi theo từ đầu, thường đã dùng gần hết phần vốn trong kế hoạch. {:hoai_nghi}Vậy đây có phải điểm mua tốt nhất? {:nghiem_tuc}{c}Chưa chắc. Giá đã đi xa khỏi vùng tích lũy, {d}phần lãi còn lại mỏng đi, mà nếu sai, thì rơi từ chỗ cao hơn. {e}Tin nhất, và lời nhất, hiếm khi là cùng một lúc.
+> chia a
+95 | Đi lên | xanh
+5 | Thất bại | do
+> cau b | Người đi theo từ đầu | Thường đã dùng gần hết phần vốn trong kế hoạch | den
+> hang
+> cau c | Giá | Đã đi xa khỏi vùng tích lũy | den
+> cau d | Phần lãi còn lại | Mỏng đi | den
+> /hang
+> cau e co=36 | Tin nhất, và lời nhất | Hiếm khi là cùng một lúc | vang
+
+@canh 1 | Vẫn chưa phải là chắc
+Và 95 phần trăm, vẫn không phải là 100. {a}Bốn chuyện có thể làm hỏng Phase E. {b}Giá quay lại vùng cũ. {c}Người bán bỗng đông lên. {d}Kinh tế chung thay đổi. {e}Hoặc lý do mua ban đầu không còn đúng. {:nghiem_tuc}Gặp một trong bốn, thì quay lại từ bước bằng chứng. {:than_thien}Người mua lớn không coi giai đoạn nào là thắng chắc, {f}nên họ mới còn ở lại với thị trường, nhiều chục năm.
+> ghi a | Bốn chuyện có thể làm hỏng Phase E | rui | do
+b | 1 | Giá quay lại vùng cũ
+c | 2 | Người bán bỗng đông lên
+d | 3 | Kinh tế chung thay đổi
+e | 4 | Lý do mua ban đầu không còn đúng
+> cau f co=36 | Không coi giai đoạn nào là thắng chắc | Nên họ còn ở lại với thị trường nhiều chục năm | vang
+
+@canh 2 | Ba người mua, một ngôi nhà
+Giờ tính thử nhé. Cả ba người cùng nhắm giá 34. {a}Người thứ nhất mua ở Phase B, giá 21, sai thì thoát ở 19, tin cậy 70 phần trăm. {b}Người thứ hai mua ở Phase D, giá 25, thoát ở 23, tin cậy 85. {c}Người thứ ba mua ở Phase E, giá 30, thoát ở 28, tin cậy 95. {:hoai_nghi}{d}Tính trung bình, mỗi cổ phiếu, ai được nhiều nhất? {:nghiem_tuc}Lấy phần được nhân xác suất, trừ phần mất nhân xác suất.
+> bang cot=1.3fr,0.7fr,0.9fr,0.9fr dem=21 co=30 Cùng nhắm giá 34 | Mua | Sai, thoát | Tin cậy
+a | Ở Phase B | 21 | 19 | 70%
+b | Ở Phase D | 25 | 23 | 85%
+c | Ở Phase E | 30 | 28 | 95%
+||
+> ghi d | Cách tính | tinh
+d | 1 | Phần được × xác suất đúng
+d | 2 | Trừ phần mất × xác suất sai
+> nghi d | Ai được nhiều nhất?
+
+@canh 2 | Tin hơn, mà được ít hơn
+{a}Người thứ nhất: được 13, mất 2. Trung bình, 8,5 nghìn đồng mỗi cổ phiếu. {b}Người thứ hai: được 9, mất 2. Trung bình khoảng 7,4. {c}Người thứ ba: được 4, mất 2. Trung bình 3,7. {:bat_ngo}Người tin nhất, lại được ít nhất. {:nghiem_tuc}Các con số này là giả định. {d}Nhưng chúng cho thấy, mua sớm được trả công, vì chịu bất định. {e}Mua muộn thì yên tâm hơn, và trả tiền cho sự yên tâm đó.
+> thanh nhan=330 cao=54 Kết quả trung bình mỗi cổ phiếu | 10 | a | Nghìn đồng, con số giả định
+a | Mua ở Phase B, giá 21 | 8.5 | 8,5
+b | Mua ở Phase D, giá 25 | 7.35 | 7,4
+c | Mua ở Phase E, giá 30 | 3.7 | 3,7 | do
+> hang
+> cau d | Mua sớm | Được trả công, vì chịu bất định | vang
+> cau e | Mua muộn | Yên tâm hơn, và trả tiền cho sự yên tâm đó | den
+> /hang
+
+@canh 2 | Lỡ rồi, thì làm gì
+Nếu tới Phase E, bạn mới nhìn thấy cổ phiếu này thì sao? {:hoai_nghi}Bỏ luôn à? {:nghiem_tuc}Không nhất thiết. Nhưng phải chơi khác đi. {a}Mua phần nhỏ hơn, vì phần lãi còn lại mỏng hơn. {b}Chờ một nhịp nghỉ, đừng mua lúc giá đang chạy. {c}Đặt mức vô hiệu ngay dưới đáy nhịp nghỉ ấy. {d}Và nếu tính ra không đáng, thì để nó đi. {:than_thien}Thị trường còn nhiều công trường khác, {e}đang ở giai đoạn đào móng.
+> buoc so=1 co=32 cach=13
+a | phantram | Mua phần nhỏ hơn | Phần lãi còn lại mỏng hơn
+b | cho | Chờ một nhịp nghỉ | Đừng mua lúc giá đang chạy
+c | khien | Đặt mức vô hiệu | Ngay dưới đáy nhịp nghỉ
+d | toi | Tính ra không đáng | Thì để nó đi | den
+||
+> cau e co=36 | Thị trường còn nhiều công trường khác | Đang ở giai đoạn đào móng | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Khi giá đã rời vùng tích lũy, lực mua chính đến từ đâu? {a}A, vẫn chỉ từ người mua lớn ban đầu. {b}B, không từ ai cả, giá tự lên. {c}C, từ những người mua mới của thị trường. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Giá đã rời vùng tích lũy, lực mua chính đến từ đâu? | C
+a | A | Vẫn chỉ từ người mua lớn ban đầu
+b | B | Không từ ai cả, giá tự lên
+c | C | Từ những người mua mới của thị trường
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Quỹ theo đà, quỹ theo xu hướng, nhà đầu tư cá nhân, cùng góp gạch. {a}Đáp án A không thể kéo dài, vì không ai mua một mình cho giá lên mãi được. {b}Còn đáp án B, {:than_thien}thì giá chưa bao giờ tự lên, lúc nào cũng có người bỏ tiền ra mua.
+> dap Giá đã rời vùng tích lũy, lực mua chính đến từ đâu? | C | r
+a | A | Vẫn chỉ từ người mua lớn ban đầu | Không ai mua một mình mãi được
+b | B | Không từ ai cả, giá tự lên | Lúc nào cũng có người bỏ tiền ra mua
+c | C | Từ những người mua mới của thị trường | Cùng góp gạch cho ngôi nhà
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về Phase E. {a}Hiểu nhầm thứ nhất: vượt vùng là điểm mua đẹp nhất. {b}Tin cậy cao nhất, nhưng phần lãi còn lại đã mỏng hơn. {c}Hiểu nhầm thứ hai: người mua lớn bán ngay khi giá vượt vùng. {d}Họ giữ, theo dõi xu hướng, và mới bắt đầu nghĩ tới lối ra. {e}Hiểu nhầm thứ ba: đã rời vùng thì không quay lại. {f}Có thể quay lại, và khi đó phải xem lại giả thuyết.
+> nham
+a | b | Vượt vùng là điểm mua đẹp nhất | Tin nhất, nhưng lãi còn lại mỏng hơn
+c | d | Người mua lớn bán ngay khi vượt vùng | Họ giữ, và mới nghĩ tới lối ra
+e | f | Đã rời vùng thì không quay lại | Có thể, và phải xem lại giả thuyết
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn xem một ngôi nhà đang lên tầng. {a}Mở trang Toàn cảnh Wyckoff, {b}chọn vùng Markup, lấy một mã. {c}Mở hồ sơ, xem tab Mức giá, có mức vô hiệu và mục tiêu. {d}Lấy mục tiêu trừ giá hôm nay, đó là phần có thể được. {e}Lấy giá hôm nay trừ mức vô hiệu, đó là phần có thể mất. {:nghiem_tuc}{f}Phần được có gấp đôi phần mất không? {:than_thien}Không, thì cứ đứng nhìn thôi.
+> app
+a | Toàn cảnh Wyckoff
+b | Vùng Markup
+c | Tab Mức giá
+> hang
+> ghi d | Hai phép trừ | tinh | den
+d | 1 | Mục tiêu trừ giá hôm nay: có thể được
+e | 2 | Giá hôm nay trừ mức vô hiệu: có thể mất
+> cau f | Tự hỏi | Phần được có gấp đôi phần mất không? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ công trường. {a}Thứ nhất, Phase E là lúc móng đã xong, mục tiêu đổi từ gom hàng, sang làm cho kho hàng lớn giá trị. {b}Thứ hai, người mua mới mới là lực đẩy chính. {c}Thứ ba, mức tin cậy cao nhất, thường đi cùng phần lãi còn lại mỏng nhất, nên phải tính trước khi mua.
+> cot
+a | xay | Móng đã xong | Mục tiêu đổi hẳn
+b | nhom | Người mua mới | Là lực đẩy chính
+c | can | Tính trước khi mua | Tin nhất, chưa chắc lời nhất
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tính thử cho một mã đang tăng. {a}Ghi giá hôm nay, mục tiêu, và mức vô hiệu. {b}Tính phần được, phần mất. {c}Ghi mức tin cậy của riêng bạn. {d}Nhân lại, xem có đáng không. {e}Ba con số có ở tab Mức giá trên app. Vậy là xong phần hai. Phần ba, ta bước hẳn vào phòng họp: {f}ở Phase A, người mua lớn nghĩ gì trong đầu? {:vui}Hẹn gặp bạn ở bài 5.12.
+> viec Tính thử một mã đang tăng
+a | Ghi ba con số | Giá hôm nay, mục tiêu, mức vô hiệu
+b | Tính | Phần được, phần mất
+c | Ghi thêm | Mức tin cậy của riêng bạn
+d | Nhân lại | Có đáng không?
+||
+> ghi e | Trên app Paper2Pro | dich | den
+e | → | Phương pháp Wyckoff, tab Mức giá
+> ghi f | Bài sau · 5.12 | sach
+f | ? | Ở Phase A, người mua lớn nghĩ gì trong đầu?
+> luuy f

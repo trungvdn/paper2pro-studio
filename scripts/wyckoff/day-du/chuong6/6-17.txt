@@ -1,0 +1,185 @@
+@bai 6.17 | Retail nghĩ gì trong từng Phase?
+
+@canh 0 | Năm dòng nhật ký
+Tôi có một người bạn, mỗi tháng viết một dòng vào nhật ký đầu tư. {a}Tháng Bảy: nghỉ chút thôi, còn đi xa. {b}Tháng Chín: tích lũy đẹp quá, mua thêm. {c}Tháng Mười: vượt đỉnh rồi, mình biết mà. {d}Tháng Mười Một: giảm chút, mua rẻ. {:lo_lang}{e}Tháng Mười Hai: trang ấy, để trắng. {:nghiem_tuc}{f}Dòng nào đọc lên cũng hợp lý. Ghép lại, thì là một cái đỉnh.
+> bang cot=0.8fr,2fr dem=16 co=31 Tháng | Dòng nhật ký
+a | Tháng 7 | Nghỉ chút thôi, còn đi xa
+b | Tháng 9 | Tích lũy đẹp quá, mua thêm
+c | Tháng 10 | +Vượt đỉnh rồi, mình biết mà
+d | Tháng 11 | Giảm chút, mua rẻ
+e | Tháng 12 | ~Để trắng
+> cau f | Dòng nào cũng hợp lý | Ghép lại, thì là một cái đỉnh | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Phần bốn, ta sang nhà bên kia, nhà của người mua. {a}Bạn sẽ đọc năm dòng nhật ký, đặt cạnh năm giai đoạn. {b}Bạn sẽ gặp ba thói quen của bộ não, khiến ta đổi ý rất chậm. {c}Và bạn có một câu hỏi, để tự kéo mình ra. {:than_thien}Phần bốn có bốn bài, {d}ta đọc với lòng thương nhé, vì ai cũng từng viết.
+> cot cao=310
+a | sach | Năm dòng nhật ký | Cạnh năm giai đoạn
+b | ngam | Ba thói quen bộ não | Khiến ta đổi ý chậm | den
+c | hoi | Một câu hỏi | Để tự kéo mình ra
+> dai d
+
+@canh 1 | Dòng một và dòng hai
+Ta đặt nhật ký lên biểu đồ. {a}Phase A, giá vừa lên 50 rồi lùi. Người bạn tôi đang lãi, nên viết: nghỉ chút thôi. {b}Phase B, giá đi ngang ba tháng. Bạn ấy lật sách, tìm được lá cờ, tách cà phê, tam giác, {c}hình nào cũng kết luận: sắp lên. {:hoai_nghi}Có sai không? {:nghiem_tuc}{d}Không sai. Nhiều lần trước, đúng là như vậy thật. {:than_thien}{e}Chỉ là, bạn ấy đi tìm hình, sau khi đã có câu trả lời.
+> nen phanPhoi hien=truoc-6 den=hetB+3
+a | chay | st | 1
+a | nhan | bc+10 | 53.6 | nghỉ chút thôi | den
+b | chay | hetB | 1.8
+b | nhan | b1 | 42.6 | tích lũy đẹp quá | xanh
+||
+> ghi b | Lật sách, tìm hình | sach
+b | • | Lá cờ, tách cà phê, tam giác
+c | → | Hình nào cũng kết luận: sắp lên
+> cau d | Có sai không? | Nhiều lần trước, đúng là vậy thật | den
+> cau e co=32 | Vấn đề | Đi tìm hình, sau khi đã có câu trả lời | vang
+
+@canh 1 | Dòng ba, và hai cột đối nhau
+{a}Phase C, giá vượt 50. Dòng nhật ký có ba dấu chấm than. {b}Đó là ngày bạn ấy tin nhất, khoảng 95 phần trăm. {c}Ở phòng họp bên kia, cũng có một con số, khoảng 90 phần trăm. {:hoai_nghi}Cả hai cùng rất chắc, thì ai nhầm? {:nghiem_tuc}{d}Khác nhau ở chỗ, một bên chắc vì giá vừa lên, {e}một bên chắc, vì lên mà không ai mua theo. {:than_thien}Cùng một cây nến, đọc bằng hai cặp kính.
+> thanh nhan=300 cao=62 Mức tin, con số minh họa | 100 | b | Phần trăm
+b | Người bạn tôi: sẽ lên | 95 | 95% | xanh
+c | Phòng họp: là phân phối | 90 | 90% | do
+> cau a | Phase C, giá vượt 50 | Dòng nhật ký có ba dấu chấm than | den
+> hang
+> cau d | Một bên chắc | Vì giá vừa lên | den
+> cau e | Một bên chắc | Vì lên mà không ai mua theo | vang
+> /hang
+
+@canh 1 | Dòng bốn, và trang giấy trắng
+{a}Phase D, giá xuống 44. Bạn ấy viết: giảm chút, mua rẻ. {:hoai_nghi}Rẻ so với cái gì? {:nghiem_tuc}{b}So với 52, cái giá cao nhất mà mắt vừa thấy. {c}Phase E, xuống dưới 37. {:lo_lang}Trang nhật ký để trắng. {:nghiem_tuc}{d}Không viết, không phải vì bận. Mà vì viết ra, thì phải nhìn vào nó. {:than_thien}{e}Trang trắng ấy, thật ra là dòng thật nhất trong cả cuốn.
+> nen phanPhoi tu=utad-14 hien=hetC den=cuoi+3
+a | chay | lpsy | 1
+a | nhan | lpsy | 48 | giảm chút, mua rẻ | xanh
+c | chay | e1 | 0.9
+c | nhan | e1 | 33.4 | trang trắng | do
+b | nhan | utad+9 | 52.6 | 52, mắt vừa thấy | den
+||
+> cau b | Rẻ so với cái gì? | So với giá cao nhất vừa thấy | den
+> cau d | Không viết | Vì viết ra, thì phải nhìn vào nó | den
+> cau e co=32 | Trang trắng ấy | Là dòng thật nhất trong cả cuốn | vang
+
+@canh 1 | Vì sao đổi ý chậm: hai thói quen đầu
+{:hoai_nghi}Vì sao thông minh vậy, mà đổi ý chậm? {:nghiem_tuc}Có ba thói quen của bộ não. {a}Thói quen một, chỉ nhặt cái thuận ý, tiếng Anh là Confirmation Bias. {b}Tìm trên mạng, bạn ấy gõ: vì sao mã này sẽ tăng. {c}Thói quen hai, neo vào một con số, là Anchoring. {d}Đã thấy 52, thì 44 tự nhiên thành rẻ. {:than_thien}{e}Cái áo ghi giá cũ một triệu, gạch đi còn năm trăm. Bạn cũng thấy rẻ, đúng không?
+> hang
+> ghi a | Confirmation Bias | tim | do
+a | • | Chỉ nhặt cái thuận ý
+b | • | Gõ tìm: vì sao mã này sẽ tăng
+> ghi c | Anchoring | but | do
+c | • | Neo vào một con số
+d | • | Thấy 52 rồi, thì 44 thành rẻ
+> /hang
+> cau e co=36 | Áo ghi giá cũ một triệu, còn năm trăm | Bạn cũng thấy rẻ, đúng không? | vang
+
+@canh 1 | Thói quen thứ ba
+Thói quen thứ ba, nặng nhất. {a}Loss Aversion, ghét mất hơn thích được. {b}Mất một triệu, buồn gấp khoảng hai lần, niềm vui được một triệu. {:nghiem_tuc}{c}Nên khi lỗ, ta không bán. Vì chưa bán, thì trong đầu, chưa gọi là mất. Ta giữ lâu hơn kế hoạch, rồi lâu hơn nữa. {:than_thien}{e}Quả sầu riêng rơi xuống đất rồi, mà ta vẫn chưa chịu cúi xuống nhìn.
+> thanh nhan=330 cao=60 Cảm giác, con số minh họa | 2.4 | b | Độ mạnh
+b | Vui khi được 1 triệu | 1 | 1 | xanh
+b | Buồn khi mất 1 triệu | 2 | Khoảng 2 | do
+> hang
+> cau a | Loss Aversion | Ghét mất, hơn thích được | den
+> cau c | Chưa bán | Thì trong đầu, chưa gọi là mất | den
+> /hang
+> cau e | Quả đã rơi xuống đất | Mà ta chưa chịu cúi xuống nhìn | vang
+
+@canh 1 | Hai đường đi của một cây nến
+Cuối cùng, ta đặt hai cách nghĩ cạnh nhau. {a}Bạn tôi: thấy giá, tới cảm xúc, tới quyết định. {b}Phòng họp: thấy giá, tìm bằng chứng, đặt giả thuyết, ghi mức tin, rồi mới tới tiền. {:nghiem_tuc}{c}Một bên ba bước, một bên năm bước. Hai bước thêm vào ấy, chỉ mất vài phút. {:than_thien}{e}Mà vài phút ấy, cứu được cả một năm nhật ký.
+> hang
+> ghi a | Người bạn tôi | nguoi | do
+a | 1 | Thấy giá
+a | 2 | Cảm xúc
+a | 3 | Quyết định
+> ghi b | Phòng họp | nhom
+b | 1 | Thấy giá
+b | 2 | Tìm bằng chứng
+b | 3 | Đặt giả thuyết
+b | 4 | Ghi mức tin
+b | 5 | Rồi mới tới tiền
+> /hang
+> hang
+> cau c | Ba bước, và năm bước | Hai bước thêm, chỉ mất vài phút | den
+> cau e | Vài phút ấy | Cứu được cả một năm nhật ký | vang
+> /hang
+
+@canh 2 | Đoán xem dòng nào, Phase nào
+Bài tập, bốn dòng nhật ký, bị xé khỏi cuốn. {a}Một: doanh nghiệp vẫn tốt, chắc thủng giả thôi. {b}Hai: lần này khác, không mua là lỡ cả đời. {c}Ba: cái cốc sắp hoàn thành rồi, kiên nhẫn. {d}Bốn: lãi thế này, nghỉ vài hôm là đúng. {:hoai_nghi}{e}Mỗi dòng, thuộc giai đoạn nào? {:nghiem_tuc}Dừng video, ghi A tới E bên cạnh nhé.
+> ghi a co=29 | Bốn dòng bị xé | sach | den
+a | 1 | Doanh nghiệp vẫn tốt, chắc thủng giả thôi
+b | 2 | Lần này khác, không mua là lỡ cả đời
+c | 3 | Cái cốc sắp hoàn thành, kiên nhẫn
+d | 4 | Lãi thế này, nghỉ vài hôm là đúng
+||
+> cau e | Mỗi dòng | Thuộc giai đoạn nào? | vang
+> nghi e | Ghi A tới E
+
+@canh 2 | Bốn dòng, bốn chỗ
+{a}Dòng bốn là Phase A, vừa lên xong, lòng còn rất vui. {b}Dòng ba là Phase B, đang ngồi tìm hình. {c}Dòng hai là Phase C, lúc niềm tin cao nhất. {d}Dòng một là Phase E, hoặc cuối Phase D, hy vọng thay cho kế hoạch. {:nghiem_tuc}{e}Để ý xem, càng về cuối, câu càng ít nói về giá, càng nhiều chữ: chắc là. {:than_thien}Trong nhật ký, chữ chắc là, đáng khoanh đỏ.
+> bang cot=0.6fr,1.6fr,1.2fr dem=18 co=30 Phase | Dòng nhật ký | Lòng đang
+a | A | Nghỉ vài hôm là đúng | Rất vui
+b | B | Cái cốc sắp hoàn thành | Kiên nhẫn, tìm hình
+c | C | Không mua là lỡ cả đời | *Tin nhất
+d | E | Chắc thủng giả thôi | -Hy vọng thay kế hoạch
+> cau e | Càng về cuối | Càng nhiều chữ: chắc là | vang
+
+@canh 2 | Một câu hỏi để tự kéo mình ra
+Vậy mỗi tháng, bạn viết thêm một dòng nữa thôi. {a}Tháng này, điều gì xuất hiện, thì mình đổi ý? {:hoai_nghi}Người bạn tôi thử viết lại tháng Chín. {b}Mình nghĩ sẽ lên, {c}nhưng nếu vượt 50 mà năm phiên sau không giữ được, thì mình nhầm. {:nghiem_tuc}{d}Tới tháng Mười, đúng chuyện ấy xảy ra. {:than_thien}{e}Lần này, dòng ấy tự nói chuyện với bạn, bằng chính nét chữ của bạn.
+> ghi b co=30 | Tháng 9, viết lại | viet
+b | 1 | Mình nghĩ sẽ lên
+c | 2 | Vượt 50 mà năm phiên sau không giữ được
+c | → | Thì mình nhầm
+||
+> cau a | Mỗi tháng thêm một dòng | Thấy gì thì mình đổi ý? | den
+> cau d | Tháng 10 | Đúng chuyện ấy xảy ra | den
+> cau e co=32 | Dòng ấy tự nói chuyện | Bằng chính nét chữ của bạn | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Giá xuống 44, bạn thấy rẻ, chỉ vì tháng trước nó ở 52. Đó là thói quen nào? {a}A, Anchoring, neo vào một con số. {b}B, Loss Aversion, ghét mất. {c}C, thói quen mua đồ giảm giá của cả nhà. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Thấy 44 là rẻ, chỉ vì tháng trước ở 52. Đó là thói quen nào? | A
+a | A | Anchoring, neo vào một con số
+b | B | Loss Aversion, ghét mất
+c | C | Thói quen mua đồ giảm giá của cả nhà
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Con số 52 cắm neo trong đầu, mọi giá sau đó đều bị đem ra so. {b}Đáp án B, là lý do ta không chịu bán, chứ không phải lý do thấy rẻ. {c}Còn đáp án C, {:than_thien}cũng gần đúng, tôi phải công nhận. Chỉ khác là, cái áo mua rồi còn mặc được.
+> dap Thấy 44 là rẻ, chỉ vì tháng trước ở 52. Đó là thói quen nào? | A | r
+a | A | Anchoring, neo vào một con số | 52 cắm neo, giá nào cũng bị đem ra so
+b | B | Loss Aversion, ghét mất | Là lý do không chịu bán
+c | C | Thói quen mua đồ giảm giá của cả nhà | Cái áo thì còn mặc được
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm khi đọc nhật ký người khác. {a}Hiểu nhầm thứ nhất: họ mua ở vùng cao vì kém. {b}Từng dòng một, đều rất hợp lý. {c}Hiểu nhầm thứ hai: biết tên ba thói quen là hết bị. {d}Biết rồi vẫn bị, nên phải viết ra giấy. {e}Hiểu nhầm thứ ba: người chuyên nghiệp thì không có cảm xúc. {f}Có chứ, họ chỉ đặt thêm hai bước ở giữa.
+> nham
+a | b | Mua ở vùng cao là vì kém | Từng dòng một, đều rất hợp lý
+c | d | Biết tên ba thói quen là hết bị | Biết vẫn bị, nên phải viết ra giấy
+e | f | Người chuyên nghiệp không có cảm xúc | Có chứ, họ đặt thêm hai bước ở giữa
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn lật lại nhật ký của mình. {a}Mở trang Đầu tư giả lập, {b}vào Lịch sử lệnh, chọn một lệnh mua. {c}Mở trang Phương pháp Wyckoff, xem ngày ấy, mã ấy đang ở giai đoạn nào. {d}Viết lại câu bạn đã nghĩ hôm đó. {:nghiem_tuc}{e}Có chữ chắc là, thì khoanh đỏ.
+> app
+a | Đầu tư giả lập
+b | Lịch sử lệnh
+c | Phương pháp Wyckoff
+> hang
+> ghi c | Ngày ấy | lich | den
+c | 1 | Mã đang ở giai đoạn nào?
+d | 2 | Bạn đã nghĩ câu gì?
+> cau e | Có chữ: chắc là | Thì khoanh đỏ | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ cuốn nhật ký. {a}Thứ nhất, mua ở vùng cao không phải vì kém, mà vì từng bước đều hợp lý. {b}Thứ hai, ba thói quen: nhặt cái thuận ý, neo vào con số, ghét mất. {c}Thứ ba, viết trước điều gì sẽ làm mình đổi ý.
+> cot
+a | sach | Từng bước đều hợp lý | Ghép lại mới là cái đỉnh
+b | ngam | Ba thói quen | Thuận ý, neo số, ghét mất
+c | viet | Viết trước | Điều gì làm mình đổi ý
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn mở một cuốn nhật ký. {a}Chọn ba mã đang theo dõi. {b}Mỗi mã, viết một dòng: mình nghĩ gì. {c}Thêm dòng thứ hai: thấy gì thì mình đổi ý. {d}Hẹn cuối tháng, mở ra đọc lại. {e}Lịch sử lệnh trên app sẽ là cuốn đầu tiên. Bài sau, ta hỏi thẳng: {f}vì sao hay mua gần đỉnh thế? {:vui}Hẹn gặp bạn ở bài 6.18.
+> viec Cuốn nhật ký hai dòng
+a | Ba mã | Đang theo dõi
+b | Dòng một | Mình nghĩ gì?
+c | Dòng hai | Thấy gì thì mình đổi ý?
+d | Cuối tháng | Mở ra đọc lại
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập, Lịch sử lệnh
+> ghi f | Bài sau · 6.18 | sach
+f | ? | Vì sao hay mua gần đỉnh thế?
+> luuy f

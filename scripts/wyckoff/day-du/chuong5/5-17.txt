@@ -1,0 +1,195 @@
+@bai 5.17 | Retail nghĩ gì trong từng Phase?
+
+@canh 0 | Năm tin nhắn trong nhóm chat
+Bạn mở lại nhóm chat cũ, kéo lên một năm trước, tìm tên một cổ phiếu. {a}Tháng Sáu: bán đi, còn giảm nữa đấy. {b}Tháng Tám: mã này chết rồi, chán quá. {c}Tháng Mười: thủng đáy rồi, thoát thôi. {d}Tháng Mười một: chắc lại bẫy, đợi giảm hẵng mua. {e}Tháng Một: lên đều quá, còn kịp không mọi người? {:than_thien}{f}Vẫn một nhóm người, vẫn một cổ phiếu. {:hoai_nghi}Câu nào, bạn cũng từng gõ một lần chưa?
+> bang cot=0.6fr,2fr dem=16 co=32 Tháng | Tin nhắn
+a | ~Tháng 6 | Bán đi, còn giảm nữa đấy
+b | ~Tháng 8 | Mã này chết rồi, chán quá
+c | ~Tháng 10 | Thủng đáy rồi, thoát thôi
+d | ~Tháng 11 | Chắc lại bẫy, đợi giảm hẵng mua
+e | ~Tháng 1 | Lên đều quá, còn kịp không mọi người?
+> cau f co=36 | Vẫn một nhóm người | Vẫn một cổ phiếu | vang
+
+@canh 0 | Bài này học gì
+Phần bốn, ta rời phòng họp, về lại ghế của mình. {a}Bạn sẽ đi qua năm cảm xúc, ứng với năm giai đoạn. {b}Bạn sẽ thấy, mỗi cảm xúc đều có lý do rất dễ hiểu. {c}Và bạn dùng chính cảm xúc của mình, làm một dụng cụ đo. {:than_thien}Bài này không chê ai cả. {d}Người đọc và người viết, đều từng ngồi trong nhóm chat ấy.
+> cot cao=310
+a | tim | Năm cảm xúc | Ứng với năm giai đoạn
+b | hoi | Vì sao dễ hiểu | Cảm xúc nào cũng có lý do | den
+c | nhiet | Dụng cụ đo | Là chính cảm xúc của mình
+> dai d
+
+@canh 1 | Hai người, hai khoảng cách
+Vì sao cùng nhìn một biểu đồ, mà nghĩ khác nhau? {a}Một phần, là khoảng cách. {b}Người quản lý quỹ nhìn cả sáu tháng, như nhìn thành phố từ máy bay. {c}Ta thường nhìn từng ngày, như đứng ở một ngã tư. {d}Hôm nay xanh thì vui, hôm nay đỏ thì lo. {:nghiem_tuc}Đứng ở ngã tư không sai. {e}Chỉ là từ đó, không thấy được con đường đang dẫn đi đâu.
+> hang
+> ghi b | Nhìn từ máy bay | bando
+b | • | Cả sáu tháng một lần
+b | • | Thấy con đường dẫn đi đâu
+> ghi c | Đứng ở ngã tư | nguoi | den
+c | • | Từng ngày một
+d | • | Xanh thì vui, đỏ thì lo
+> /hang
+> cau a | Cùng một biểu đồ | Khác nhau ở khoảng cách | den
+> cau e co=36 | Đứng ở ngã tư không sai | Chỉ là không thấy đường đang dẫn đi đâu | vang
+
+@canh 1 | Phase A: sợ
+Đi từng chặng nhé, trên cổ phiếu quen của ta. {a}Giá rơi từ trên 26, xuống 20, chỉ trong vài tuần. {b}Tin xấu, nhóm chat toàn tin bán. Ta sợ. {:nghiem_tuc}Nỗi sợ này rất tự nhiên. {c}Đầu óc ta thấy cái gì đang giảm, thì mặc định nó sẽ còn giảm. {d}Cùng lúc đó, người quan sát hỏi một câu khác: lực bán, có đang yếu đi không? {:than_thien}Người nhìn giá, người nhìn số người bán.
+> nen tichLuy tu=truoc-22 hien=truoc-14 den=st+3
+a | chay | sc | 1
+a | nhan | sc | 18.9 | xuống 20 | do | -30
+b | chay | st | 1
+b | nhan | ar | 25.6 | sợ | do
+||
+> ghi b | Ta nghĩ | nguoi | do
+b | • | Tin xấu, ai cũng bán
+c | • | Đang giảm, chắc còn giảm
+> ghi d | Người quan sát hỏi | soi
+d | ? | Lực bán có đang yếu đi không?
+
+@canh 1 | Phase B: chán
+Rồi tới mấy tháng đi ngang. {a}Giá sáng 21, chiều 21, tuần sau 22, tháng sau lại 21. {b}Không ai sợ nữa, mà chán. {c}Mã khác đang chạy, tiền thì nằm im ở đây. {:nghiem_tuc}Con người chịu đau giỏi hơn chịu chán. {d}Nên nhiều người, giữ được lúc giảm mạnh, lại bán đúng lúc không có gì xảy ra. {:than_thien}Cùng lúc ấy, {e}có người thầm mong nó buồn tẻ thêm một tháng nữa.
+> nen tichLuy tu=truoc-10 hien=st den=hetB+4
+a | vung | 20 | 24
+a | chay | hetB | 2
+b | nhan | st+36 | 25.4 | chán | den
+||
+> ghi b | Ta nghĩ | nguoi | den
+b | • | Mã này chết rồi
+c | • | Mã khác chạy, tiền nằm im ở đây
+> cau d | Giữ được lúc giảm mạnh | Lại bán đúng lúc không có gì xảy ra | vang
+> cau e | Cùng lúc ấy | Có người mong nó buồn tẻ thêm một tháng | den
+
+@canh 1 | Phase C: hoảng
+Rồi một buổi sáng, giá thủng đáy. {a}Xuống 19,3. {b}Người đã kiên nhẫn mấy tháng, giờ nghĩ: vậy là mình sai rồi. {:lo_lang}Bán. {:nghiem_tuc}{c}Và làm vậy không hề vô lý, nhiều sách vẫn dạy: thủng đáy thì thoát. {d}Người quan sát cũng thấy cú thủng ấy, nhưng hỏi thêm: ai bán, bán bao nhiêu, có ai nhận không? {:than_thien}Cùng một cây nến, {e}người thì đọc chữ hết, người thì đọc dấu hỏi.
+> nen tichLuy tu=st+44 hien=hetB den=test+4
+a | vung | 20 | 24
+a | chay | spring | 0.5
+a | nhan | spring | 18.7 | xuống 19,3 | do | -20
+b | nhan | spring | 22.6 | hoảng | do | 50
+||
+> ghi b | Ta nghĩ | nguoi | do
+b | • | Vậy là mình sai rồi, bán
+c | • | Nhiều sách dạy: thủng đáy thì thoát
+> ghi d | Người quan sát hỏi | soi
+d | ? | Ai bán, bán bao nhiêu, có ai nhận không?
+> cau e | Cùng một cây nến | Người đọc chữ hết, người đọc dấu hỏi | vang
+
+@canh 1 | Phase D và E: nghi, rồi hứng
+Hai chặng cuối. {a}Giá vượt 24. Ta nghi: chắc lại bẫy thôi. {b}Mấy tháng nay, lần nào lên rồi cũng quay xuống mà. {c}Rồi giá lên 28, lên 32. Tin tốt đầy trang nhất. {d}Giờ ta mới thấy: rõ ràng rồi, an toàn rồi. {:nghiem_tuc}Trớ trêu ở chỗ, {e}lúc ta thấy an toàn nhất, thì người mua từ sớm đã gần như không mua nữa.
+> nen tichLuy tu=st+50 hien=hetC den=cuoi+3
+a | vung | 20 | 24
+a | chay | hetD | 0.8
+a | nhan | sos+4 | 27.6 | nghi | den | -30
+c | chay | cuoi | 1.4
+d | nhan | cuoi | 32.8 | hứng | xanh | -150
+||
+> ghi a | Vừa vượt vùng, ta nghĩ | nguoi | den
+a | • | Chắc lại bẫy thôi
+b | • | Lần nào lên cũng quay xuống
+> ghi c | Lên 32, ta nghĩ | nguoi
+d | • | Rõ ràng rồi, an toàn rồi
+> cau e | Lúc ta thấy an toàn nhất | Người mua sớm gần như không mua nữa | vang
+
+@canh 1 | Năm giai đoạn, hai cột
+Xếp lại thành một bảng. {a}Phase A: ta sợ, họ quan sát. {b}Phase B: ta chán, họ xây kho. {c}Phase C: ta hoảng, họ kiểm tra. {d}Phase D: ta nghi, họ chuẩn bị. {e}Phase E: ta hứng, họ giữ đà. {:nghiem_tuc}Đừng đọc bảng này là ta dở, họ giỏi. {:than_thien}{f}Hãy đọc là: cột bên trái là cảm xúc, cột bên phải là việc phải làm.
+> bang cot=0.7fr,1fr,1.2fr dem=16 co=32 Giai đoạn | Ta thấy | Họ làm
+a | Phase A | -Sợ | Quan sát
+b | Phase B | ~Chán | Xây kho
+c | Phase C | -Hoảng | Kiểm tra
+d | Phase D | ~Nghi | Chuẩn bị
+e | Phase E | +Hứng | Giữ đà
+> cau f co=36 | Đọc bảng này thế nào? | Bên trái là cảm xúc, bên phải là việc phải làm | vang
+
+@canh 2 | Đoán giai đoạn, từ một câu nói
+Giờ chơi thử nhé. {a}Tôi đọc bốn câu trong nhóm chat, bạn đoán xem cổ phiếu có thể đang ở giai đoạn nào. {b}Câu một: bán đi mua mã khác, mã này ngủ đông rồi. {c}Câu hai: mới mua hôm qua, ai cũng khen, giá mục tiêu còn xa lắm. {d}Câu ba: đợi nó về lại vùng cũ rồi mua. {e}Câu bốn: thôi bỏ, giữ bốn tháng mà giờ thủng đáy. {:hoai_nghi}Dừng video, ghi bốn chữ cái.
+> bang cot=0.3fr,2.2fr dem=17 co=31 Câu | Trong nhóm chat
+b | 1 | Bán đi mua mã khác, mã này ngủ đông rồi
+c | 2 | Ai cũng khen, giá mục tiêu còn xa lắm
+d | 3 | Đợi nó về lại vùng cũ rồi mua
+e | 4 | Giữ bốn tháng mà giờ thủng đáy, thôi bỏ
+||
+> ghi a | Đoán giai đoạn | hoi
+a | ? | A, B, C, D, hay E?
+> nghi e | Ghi bốn chữ cái
+
+@canh 2 | Bốn chữ cái
+{a}Câu một, giọng chán: thường là Phase B. {b}Câu hai, giọng hứng: thường là Phase E, hoặc muộn hơn nữa. {c}Câu ba, giọng nghi: thường là Phase D. {d}Câu bốn, giọng bỏ cuộc: thường là Phase C. {:nghiem_tuc}Khoan mừng, vì có một cái bẫy. {e}Cổ phiếu xấu thật, cũng làm người ta chán, và bỏ cuộc y như vậy. {:than_thien}Nên câu chat chỉ là gợi ý. {f}Biểu đồ và khối lượng, mới là bằng chứng.
+> bang cot=0.3fr,1fr,1.3fr dem=15 co=31 Câu | Giọng nói | Thường gặp ở
+a | 1 | Chán | *Phase B
+b | 2 | Hứng | *Phase E, hoặc muộn hơn
+c | 3 | Nghi | *Phase D
+d | 4 | Bỏ cuộc | *Phase C
+> hang
+> cau e | Cái bẫy | Cổ phiếu xấu thật, cũng làm người ta chán y như vậy | den
+> cau f | Câu chat là gợi ý | Biểu đồ và khối lượng, mới là bằng chứng | vang
+> /hang
+
+@canh 2 | Dùng cảm xúc làm nhiệt kế
+Vậy cảm xúc có ích gì không? {:than_thien}{a}Có, nếu bạn đọc nó như đọc nhiệt kế. {b}Nhiệt kế chỉ 39 độ, bạn đâu có làm theo nhiệt kế, bạn đi tìm nguyên nhân. {c}Cảm xúc cũng vậy. Thấy chán, thì hỏi: chán vì giá đứng yên, hay vì lý do mua đã hỏng? {d}Thấy hứng, thì hỏi: hứng vì bằng chứng, hay vì ai cũng khen? {:nghiem_tuc}{e}Gọi được tên cảm xúc, là đã chậm lại được một nhịp.
+> cau a | Cảm xúc | Đọc nó như đọc nhiệt kế | vang
+> hang
+> ghi c | Thấy chán | nhiet | den
+c | ? | Vì giá đứng yên?
+c | ? | Hay vì lý do mua đã hỏng?
+> ghi d | Thấy hứng | nhiet
+d | ? | Vì bằng chứng?
+d | ? | Hay vì ai cũng khen?
+> /hang
+> hang
+> cau b | Nhiệt kế chỉ 39 độ | Bạn đi tìm nguyên nhân | den
+> cau e | Gọi được tên cảm xúc | Là đã chậm lại được một nhịp | den
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Giữa Phase B, cảm xúc nào hay khiến ta bán cổ phiếu nhất? {a}A, hoảng sợ, vì giá rơi mạnh. {b}B, hưng phấn, vì giá tăng nhanh. {c}C, chán nản, vì mãi không có gì xảy ra. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Giữa Phase B, cảm xúc nào hay khiến ta bán nhất? | C
+a | A | Hoảng sợ, vì giá rơi mạnh
+b | B | Hưng phấn, vì giá tăng nhanh
+c | C | Chán nản, vì mãi không có gì xảy ra
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Đi ngang nhiều tháng, thứ cạn trước tiên là lòng kiên nhẫn. {a}Hoảng sợ ở đáp án A, thường gặp ở Phase A và Phase C. {b}Hưng phấn ở đáp án B, là chuyện của Phase E. {:than_thien}Bán vì chán cũng được, {:nghiem_tuc}nhưng nên biết là mình đang bán vì chán.
+> dap Giữa Phase B, cảm xúc nào hay khiến ta bán nhất? | C | r
+a | A | Hoảng sợ, vì giá rơi mạnh | Thường ở Phase A và Phase C
+b | B | Hưng phấn, vì giá tăng nhanh | Là chuyện của Phase E
+c | C | Chán nản, vì mãi không có gì xảy ra | Cạn trước tiên là lòng kiên nhẫn
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về cách ta nghĩ. {a}Hiểu nhầm thứ nhất: nhà đầu tư cá nhân thua vì kém thông minh. {b}Vì nhìn quá gần, và vì cảm xúc rất tự nhiên. {c}Hiểu nhầm thứ hai: cứ làm ngược đám đông là thắng. {d}Đám đông cũng nhiều lúc đúng, cổ phiếu xấu thật thì nên bán. {e}Hiểu nhầm thứ ba: người giỏi thì không có cảm xúc. {f}Họ có, và họ có quy trình để không làm theo nó ngay.
+> nham
+a | b | Thua vì kém thông minh | Vì nhìn quá gần, và cảm xúc rất tự nhiên
+c | d | Cứ làm ngược đám đông là thắng | Đám đông cũng nhiều lúc đúng
+e | f | Người giỏi thì không có cảm xúc | Có, nhưng có quy trình
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tập lùi ra xa. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã bạn hay xem, {c}rồi bấm nút 1W, để xem nến tuần. {d}Ngày hôm nay của bạn, giờ chỉ là một mẩu của cây nến cuối. {:nghiem_tuc}Nhìn cả một năm, {e}và chỉ xem bạn đã mua, đã bán ở đâu. {:than_thien}{f}Lúc ấy bạn đang thấy gì: sợ, chán, hoảng, nghi, hay hứng?
+> app
+a | Phương pháp Wyckoff
+b | Mã bạn hay xem
+c | Nút 1W
+> hang
+> ghi d | Lùi ra xa | bando | den
+d | • | Hôm nay chỉ là một mẩu của cây nến cuối
+e | ? | Bạn đã mua, đã bán ở đâu?
+> cau f | Lúc ấy bạn đang thấy gì? | Sợ, chán, hoảng, nghi, hay hứng? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ nhóm chat cũ. {a}Thứ nhất, năm giai đoạn đi cùng năm cảm xúc: sợ, chán, hoảng, nghi, hứng. {b}Thứ hai, cảm xúc nào cũng có lý do, nên không cần xấu hổ, chỉ cần nhận ra. {c}Thứ ba, đọc cảm xúc như đọc nhiệt kế, rồi đi tìm bằng chứng.
+> cot
+a | tim | Năm cảm xúc | Sợ, chán, hoảng, nghi, hứng
+b | hoi | Nhận ra là đủ | Không cần xấu hổ
+c | nhiet | Đọc như nhiệt kế | Rồi đi tìm bằng chứng
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn viết nhật ký cảm xúc. {a}Chọn một mã đang giữ, hoặc đang theo dõi. {b}Mỗi tối, ghi đúng một chữ: sợ, chán, hoảng, nghi, hay hứng. {c}Ghi trong hai tuần. {d}Rồi đặt cạnh biểu đồ, xem hai thứ có đi cùng nhau không. {e}Nến tuần có trên app. Bài sau, ta dừng lại ở cảm xúc đắt tiền nhất: {f}vì sao hay bán đúng ngay đáy? {:vui}Hẹn gặp bạn ở bài 5.18.
+> viec Nhật ký cảm xúc
+a | Chọn một mã | Đang giữ, hoặc đang theo dõi
+b | Mỗi tối | Ghi đúng một chữ
+c | Kéo dài | Hai tuần
+d | Đặt cạnh biểu đồ | Có đi cùng nhau không?
+||
+> ghi e | Trên app Paper2Pro | bando | den
+e | → | Phương pháp Wyckoff, nút 1W
+> ghi f | Bài sau · 5.18 | sach
+f | ? | Vì sao hay bán đúng ngay đáy?
+> luuy f

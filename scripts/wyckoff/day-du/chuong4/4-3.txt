@@ -1,0 +1,179 @@
+@bai 4.3 | Chu kỳ giá hay chu kỳ sở hữu?
+
+@canh 0 | Tòa nhà một trăm căn hộ
+Có một tòa nhà một trăm căn hộ. {a}Suốt một năm, đi ngang qua, bạn thấy nó y như cũ: màu sơn ấy, giá rao ấy, bác bảo vệ ấy. {:nghiem_tuc}Nhưng nếu mở sổ chủ nhà ra xem, {b}đầu năm là một trăm người khác nhau, mỗi người một căn. {c}Cuối năm, {:bat_ngo}sáu mươi căn đứng tên một công ty. {:hoai_nghi}Vậy năm vừa rồi, {d}tòa nhà này có thay đổi gì không? {:nghiem_tuc}Nhìn từ ngoài đường thì không. Nhìn vào cuốn sổ, thì thay đổi rất nhiều.
+> hang
+> ghi a | Nhìn từ ngoài đường | nha | den
+a | • | Vẫn màu sơn ấy, giá rao ấy
+> ghi b | Mở sổ chủ nhà | sach
+b | • | Đầu năm: 100 người, mỗi người một căn
+c | • | Cuối năm: 60 căn đứng tên một công ty
+> /hang
+> cau d co=38 | Câu hỏi | Tòa nhà này có thay đổi gì không? | vang
+
+@canh 0 | Bài này học gì
+Bài hôm nay giữ một trong những ý quan trọng nhất của cả khóa học. {a}Bạn sẽ thấy, thứ thay đổi nhiều nhất trong một chu kỳ không phải là giá. {b}Bạn sẽ theo một trăm triệu cổ phiếu, chuyển từ tay nhóm này sang tay nhóm khác, bằng con số cụ thể. {c}Và bạn biết những dữ liệu nào cho ta nhìn vào cuốn sổ ấy, dữ liệu nào thì không. {:than_thien}Đây là {d}bài thứ ba, trái tim của phần một.
+> cot cao=310
+a | sach | Thứ thay đổi nhiều nhất | Không phải là giá
+b | kho | 100 triệu cổ phiếu | Đi từ tay nhóm này sang nhóm khác
+c | dulieu | Cuốn sổ ở đâu? | Dữ liệu nào có, dữ liệu nào không | den
+> dai d
+
+@canh 1 | Ai đang sở hữu cổ phiếu
+Đa số nhà đầu tư nghĩ, chu kỳ thị trường là {a}chu kỳ của giá. {:nghiem_tuc}Bây giờ thử nhìn khác đi. {b}Từ đầu tới cuối một chu kỳ, giá có thể quay về gần chỗ cũ. {c}Còn danh sách người đang giữ cổ phiếu, thì đã thay đổi gần như hoàn toàn, có khi hai lần. {:than_thien}Vậy câu hỏi trung tâm không phải là giá đang ở đâu. {d}Câu hỏi là: ai đang sở hữu cổ phiếu này?
+> hang
+> ghi a | Chu kỳ của giá | nen | den
+b | • | Có thể quay về gần chỗ cũ
+> ghi c | Danh sách người giữ | nhom
+c | • | Thay đổi gần như hoàn toàn
+c | • | Có khi hai lần trong một chu kỳ
+> /hang
+> cau d co=40 | Câu hỏi trung tâm | Ai đang sở hữu cổ phiếu này? | vang
+
+@canh 1 | Một trăm triệu cổ phiếu
+Tưởng tượng một doanh nghiệp có {a}một trăm triệu cổ phiếu lưu hành. {b}Đầu chu kỳ, tám mươi triệu nằm trong tay các nhà đầu tư cá nhân. {c}Hai mươi triệu thuộc về các tổ chức. {d}Rồi mỗi ngày, các tổ chức mua ròng bốn trăm nghìn cổ phiếu. {:hoai_nghi}Nghe nhỏ nhỉ? Mỗi ngày sàn giao dịch khoảng hai triệu, họ chỉ lấy một phần năm. {:nghiem_tuc}Nhưng {e}một trăm ngày như vậy là bốn mươi triệu.
+> chia b
+80 | Cá nhân | den
+20 | Tổ chức | xanh
+> bang cot=1fr,1fr dem=20 co=30 Mỗi ngày | Sau 100 ngày
+d | Tổ chức mua ròng 0,4 triệu cổ phiếu | *0,4 × 100 = 40 triệu cổ phiếu
+c | Sàn giao dịch khoảng 2 triệu | ~Họ chỉ lấy một phần năm
+> hang
+> cau a | Doanh nghiệp | 100 triệu cổ phiếu đang lưu hành | den
+> cau e | Một trăm ngày như vậy | 40 triệu cổ phiếu đã đổi chủ | vang
+> /hang
+
+@canh 1 | Một trăm phiên lặng lẽ
+Nhìn trên biểu đồ mô phỏng, một trăm phiên ấy trông thế này. {a}Giá đi trong vùng 30 đến 33, {b}khối lượng nhỏ dần. {:nghiem_tuc}Bắt đầu ở 31,6, {c}kết thúc ở 32,8, cả trăm phiên tăng chưa tới bốn phần trăm. {:bat_ngo}Còn cuốn sổ thì sao? {d}Cá nhân từ tám mươi còn bốn mươi triệu. {e}Tổ chức từ hai mươi lên sáu mươi triệu. {:than_thien}Giá gần như không kể gì. Cuốn sổ thì kể cả một câu chuyện.
+> nen chuyenTay hien=vung+4 den=het+3
+a | vung | 30 | 33
+a | chay | het | 2.4
+b | nhan | vung+72 | vol | nhỏ dần | den | 0 | -14
+c | nhan | het-6 | 34 | 32,8 | xanh
+||
+> ghi c | Giá | nen | den
+c | • | 31,6 lên 32,8, chưa tới 4%
+> thanh nhan=150 cao=44 Cuốn sổ sau 100 phiên | 100 | d | Triệu cổ phiếu
+d | Cá nhân | 40 | 80 còn 40 | den
+e | Tổ chức | 60 | 20 lên 60
+
+@canh 1 | Vì sao sau đó giá dễ tăng
+Bây giờ ta xem phần tiếp theo. {a}Mười tám phiên sau, giá từ 32,8 lên trên 41, tăng khoảng 27 phần trăm. {:hoai_nghi}Chắc phải có rất nhiều người mua? {b}Không, khối lượng trung bình gần như không đổi so với lúc đi ngang. {:nghiem_tuc}Lời giải thích nằm ở cuốn sổ. {c}Hàng đã nằm trong tay người chưa muốn bán, nên lượng hàng chờ bán rất ít. {d}Chỉ cần một lượng mua vừa phải là giá đi lên. {e}Nhịp tăng là hệ quả, việc chuyển tay đã xong từ trước.
+> nen chuyenTay hien=het tu=vung+40
+a | vung | 30 | 33
+a | chay | cuoi | 1.8
+a | nhan | cuoi-12 | 39.6 | 18 phiên: +27% | xanh | -60
+b | nhan | cuoi-8 | vol | trung bình gần như không đổi | den | -60 | -14
+||
+> ghi c | Vì sao dễ tăng | sach
+c | • | Hàng nằm trong tay người chưa muốn bán
+d | • | Mua vừa phải, giá đã đi lên
+> cau e | Nhịp tăng | Là hệ quả, việc chuyển tay đã xong từ trước | vang
+
+@canh 1 | Chuyển giao ngược lại
+Cuối chu kỳ, cuốn sổ lại đổi, theo chiều ngược lại. {a}Các tổ chức bán dần. {b}Các nhà đầu tư cá nhân mua vào, vì tin tốt, và giá đang đẹp. {c}Sáu mươi triệu trong tay tổ chức, dần còn hai mươi. {d}Bốn mươi triệu trong tay cá nhân, dần lên tám mươi. {:nghiem_tuc}Trên biểu đồ, bạn thấy một vùng đi ngang nữa, ở trên cao. {:bat_ngo}{e}Còn cuốn sổ, đã quay lại đúng như đầu chu kỳ.
+> bang cot=1.2fr,1fr,1fr dem=20 co=30 Thời điểm | Cá nhân | Tổ chức
+a,a | Đầu chu kỳ | 80 triệu | 20 triệu
+a,a | Sau vùng mua gom | -40 triệu | +60 triệu
+c,d | Sau vùng phân phối | 80 triệu | 20 triệu
+> hang
+> cau b | Vì sao cá nhân mua vào | Tin tốt, và giá đang đẹp | den
+> cau e | Cuốn sổ | Đã quay lại đúng như đầu chu kỳ | vang
+> /hang
+
+@canh 1 | Một cái tên đúng hơn
+Vì vậy, có người gọi chu kỳ thị trường bằng một cái tên khác: {a}Ownership Cycle, chu kỳ sở hữu. {:nghiem_tuc}Bốn giai đoạn, đọc theo cách này, sẽ rất gọn. {b}Tích lũy: cổ phiếu đi từ nhiều người sang ít người. {c}Tăng giá: người giữ chưa muốn bán. {d}Phân phối: cổ phiếu đi từ ít người sang nhiều người. {e}Giảm giá: nhiều người giữ, và cùng muốn bán. {:than_thien}Không có dòng nào bắt đầu bằng chữ giá cả.
+> cau a co=38 | Ownership Cycle | Chu kỳ sở hữu | vang
+> the cot=2 cao=150
+b | kho | Tích lũy | Cổ phiếu đi từ nhiều người sang ít người
+c | tang | Tăng giá | Người giữ chưa muốn bán
+d | nhom | Phân phối | Cổ phiếu đi từ ít người sang nhiều người
+e | giam | Giảm giá | Nhiều người giữ, và cùng muốn bán | do
+
+@canh 2 | Tính thử một cuốn sổ
+Ta làm một phép tính nhỏ. {a}Doanh nghiệp B có 50 triệu cổ phiếu lưu hành. {b}Mỗi phiên sàn giao dịch khoảng một triệu. {c}Một nhóm tổ chức mua ròng 15 phần trăm lượng đó, đều đặn trong 80 phiên. {d}Giá đầu và cuối đều quanh 20 nghìn. {:hoai_nghi}{e}Họ đã gom được bao nhiêu phần trăm doanh nghiệp? {:nghiem_tuc}Dừng lại và tính, con số có thể làm bạn ngạc nhiên.
+> bang cot=560,1fr dem=20 Dữ kiện | Con số giả định
+a | Cổ phiếu lưu hành | 50 triệu
+b | Giao dịch mỗi phiên | 1 triệu
+c | Tổ chức mua ròng | 15% mỗi phiên, trong 80 phiên
+d | Giá đầu và cuối | Quanh 20 nghìn
+||
+> ghi e | Cần tính | tinh
+e | ? | Họ gom được bao nhiêu phần trăm doanh nghiệp?
+> nghi e | Lấy giấy ra tính thử
+
+@canh 2 | Lời giải
+Mỗi phiên, {a}15 phần trăm của một triệu là 150 nghìn cổ phiếu. {b}Nhân với 80 phiên, là 12 triệu cổ phiếu. {c}Chia cho 50 triệu, là 24 phần trăm. {:bat_ngo}Gần một phần tư doanh nghiệp đã đổi chủ, mà {d}giá vẫn quanh 20 nghìn. {:nghiem_tuc}Nếu chỉ nhìn giá, bạn sẽ nói: bốn tháng qua, không có gì xảy ra. {e}Nếu nhìn cuốn sổ, bốn tháng qua là đoạn quan trọng nhất của cả chu kỳ.
+> bang cot=1.2fr,1fr dem=22 co=32 Phép tính | Kết quả
+a | 15% × 1 triệu | 150 nghìn cổ phiếu mỗi phiên
+b | 150 nghìn × 80 phiên | 12 triệu cổ phiếu
+c | 12 triệu : 50 triệu | *24% doanh nghiệp
+> hang
+> cau d | Nhìn giá | Vẫn quanh 20 nghìn, không có gì xảy ra | den
+> cau e | Nhìn cuốn sổ | Đoạn quan trọng nhất của cả chu kỳ | vang
+> /hang
+
+@canh 2 | Cuốn sổ thật nằm ở đâu
+{:hoai_nghi}Vậy ngoài đời, ta xem cuốn sổ này ở đâu? {a}Có thứ công bố hằng ngày: giao dịch của khối ngoại, và của tự doanh công ty chứng khoán. {b}Có thứ công bố khi có thay đổi: cổ đông lớn, nắm từ 5 phần trăm trở lên. {c}Có thứ công bố chậm: danh mục của các quỹ. {:nghiem_tuc}{d}Phần còn lại, không ai cho bạn biết. {e}Vì thế ta phải đọc dấu vết trên giá và khối lượng, và luôn nói: có vẻ, chứ không nói: chắc chắn.
+> buoc co=31 cach=13
+a | lich | Hằng ngày | Khối ngoại, tự doanh công ty chứng khoán
+b | canh | Khi có thay đổi | Cổ đông lớn, từ 5% trở lên
+c | gio | Công bố chậm | Danh mục của các quỹ
+d | hoi | Phần còn lại | Không ai cho bạn biết | do
+||
+> cau e | Vì thế | Đọc dấu vết trên giá và khối lượng, và nói "có vẻ", không nói "chắc chắn" | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Giá đi ngang năm tháng, gần như không đổi. Điều gì có thể đã thay đổi nhiều nhất? {a}A, không có gì, vì giá không đổi. {b}B, giá trị thật của doanh nghiệp, chắc chắn đã tăng. {c}C, danh sách những người đang sở hữu cổ phiếu. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Giá đi ngang năm tháng. Điều gì có thể đã thay đổi nhiều nhất? | C
+a | A | Không có gì, vì giá không đổi
+b | B | Giá trị thật của doanh nghiệp, chắc chắn đã tăng
+c | C | Danh sách những người đang sở hữu cổ phiếu
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Mỗi phiên chuyển tay một ít, năm tháng có thể đổi chủ cả một phần tư doanh nghiệp. {a}Đáp án A là cách nhìn từ ngoài đường, chưa mở sổ. {b}Đáp án B có thể đúng, có thể sai, và giá đi ngang không cho ta biết điều đó. {:than_thien}Chữ có thể trong câu hỏi rất quan trọng, vì cũng có những vùng đi ngang mà chẳng ai gom gì cả.
+> dap Giá đi ngang năm tháng. Điều gì có thể đã thay đổi nhiều nhất? | C | r
+a | A | Không có gì, vì giá không đổi | Mới nhìn từ ngoài đường, chưa mở sổ
+b | B | Giá trị thật của doanh nghiệp, chắc chắn đã tăng | Giá đi ngang không cho biết điều đó
+c | C | Danh sách những người đang sở hữu cổ phiếu | Mỗi phiên một ít, cộng lại rất nhiều
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm quanh chuyện sở hữu. {a}Hiểu nhầm thứ nhất: có người mua thì phải có giá tăng. {b}Mỗi giao dịch luôn có cả người mua và người bán, giá chỉ đổi khi một bên phải nhượng bộ. {c}Hiểu nhầm thứ hai: tổ chức gom thì giá chắc chắn tăng. {d}Họ có thể sai, và doanh nghiệp có thể xấu đi. {e}Hiểu nhầm thứ ba: khối ngoại mua ròng là đang tích lũy. {f}Đó chỉ là một nhóm, trong một ngày, cần nhìn cả quá trình.
+> nham
+a | b | Có người mua thì giá phải tăng | Giá chỉ đổi khi một bên phải nhượng bộ
+c | d | Tổ chức gom thì giá chắc chắn tăng | Họ có thể sai, doanh nghiệp có thể xấu đi
+e | f | Khối ngoại mua ròng là tích lũy | Chỉ là một nhóm, cần nhìn cả quá trình
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tập nhìn vào cuốn sổ qua dấu vết. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đang đi ngang. {c}Bật lớp VSA trên biểu đồ. {d}Đếm số lần có nhãn Hấp thụ cung, và Cạn cung, trong vùng đó. {:nghiem_tuc}{e}Mỗi nhãn như vậy là một ngày mà hàng có thể đã sang tay. {:than_thien}Một nhãn thì chưa nói lên gì. Nhiều nhãn, trong nhiều tháng, thì bắt đầu thành câu chuyện.
+> app
+a | Phương pháp Wyckoff
+b | Mã đang đi ngang
+c | Bật lớp VSA
+> hang
+> ghi d | Đếm trong vùng đi ngang | soi | den
+d | • | Số lần Hấp thụ cung
+d | • | Số lần Cạn cung
+> cau e | Mỗi nhãn | Là một ngày mà hàng có thể đã sang tay | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ tòa nhà một trăm căn. {a}Thứ nhất, thứ thay đổi nhiều nhất trong một chu kỳ là người sở hữu, không phải giá. {b}Thứ hai, nhịp tăng là hệ quả, vì hàng đã chuyển sang tay người chưa muốn bán. {c}Thứ ba, cuốn sổ thật không mở cho ta xem hết, nên ta đọc dấu vết, và luôn chừa chỗ cho khả năng mình sai.
+> cot
+a | sach | Người sở hữu | Thay đổi nhiều hơn giá
+b | tang | Tăng là hệ quả | Hàng đã chuyển tay từ trước
+c | soi | Đọc dấu vết | Và chừa chỗ cho khả năng mình sai
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn thử ước lượng một cuốn sổ. {a}Chọn một mã đi ngang ít nhất ba tháng. {b}Ghi số cổ phiếu lưu hành, và khối lượng trung bình mỗi phiên. {c}Giả sử có người mua ròng 10 phần trăm mỗi phiên, tính xem họ gom được bao nhiêu. {d}Ghi thêm một câu: bằng chứng nào ủng hộ, bằng chứng nào chưa có? {e}Số liệu có trên app. Bài sau, {f}ta ghép bốn giai đoạn thành một chiến dịch. {:vui}Hẹn gặp bạn ở bài 4.4.
+> viec Ước lượng một cuốn sổ
+a | Chọn mã | Đi ngang ít nhất ba tháng
+b | Hai con số | Cổ phiếu lưu hành, khối lượng trung bình
+c | Thử 10% mỗi phiên | Gom được bao nhiêu?
+d | Bằng chứng | Có gì, và còn thiếu gì
+||
+> ghi e | Trên app Paper2Pro | dulieu | den
+e | → | Trang của từng mã, và biểu đồ khối lượng
+> ghi f | Bài sau · 4.4 | sach
+f | ? | Một chiến dịch đầu tư gồm những bước nào?
+> luuy f

@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-13",
+ "title": "Tư duy trong Phase B",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Bộ tem còn thiếu một nửa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Cuộc họp thứ hai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Một ngày, hai cảm xúc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Im lặng là lợi thế",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Nỗi sợ lớn nhất: lên quá sớm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Họ đang nhìn gì trên biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Tin hơn, mà vẫn để dành",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Năm tin buổi sáng",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Chấm từng tin",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Ghế của bạn khác ghế của họ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

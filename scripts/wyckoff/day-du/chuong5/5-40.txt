@@ -1,0 +1,218 @@
+@bai 5.40 | Ví dụ thực chiến
+
+@canh 0 | Rời sân tập, ra đường thật
+Bạn nhớ hôm đầu tiên, lái xe ra đường thật không? {a}Trong sân tập, cọc nào cũng đứng yên. {:lo_lang}{b}Ngoài đường, thì có xe máy cắt ngang, có đèn vàng, có người bấm còi. {:than_thien}Bài thì vẫn vậy: gương, côn, phanh. {:nghiem_tuc}{c}Chỉ khác là, bạn phải làm khi chưa biết chuyện gì sắp tới. {d}Hôm nay, ta lái một cổ phiếu, đúng như thế.
+> hang
+> ghi a | Trong sân tập | co | den
+a | • | Cọc nào cũng đứng yên
+> ghi b | Ngoài đường thật | xe | do
+b | • | Xe máy cắt ngang, đèn vàng, tiếng còi
+> /hang
+> cau c | Bài thì vẫn vậy | Chỉ là làm khi chưa biết chuyện gì sắp tới | den
+> cau d co=36 | Hôm nay | Ta lái một cổ phiếu, đúng như thế | vang
+
+@canh 0 | Bài này học gì
+Một cổ phiếu mô phỏng, bạn chưa thấy bao giờ. {a}Ta dừng ở bốn chỗ, và mỗi chỗ, đi đủ năm ô cửa. {b}Ở mỗi chỗ, bạn chỉ được thấy phần đã xảy ra, không được nhìn trước. {c}Và cuối cùng, bạn sẽ xem hai kết cục, của cùng một biểu đồ. {:nghiem_tuc}Đúng vậy, hai kết cục. {d}Vì ngoài đường thật, là như thế.
+> cot cao=310
+a | dung | Bốn chỗ dừng | Mỗi chỗ, đủ năm câu hỏi
+b | mat | Không nhìn trước | Chỉ thấy phần đã xảy ra | den
+c | loc | Hai kết cục | Của cùng một biểu đồ
+> dai d
+
+@canh 1 | Chỗ dừng một: sau cú rơi
+Chỗ dừng thứ nhất. {a}Giá từ 60, rơi về 33, mất 45 phần trăm. {b}Phiên này xuống 32, khối lượng gấp hơn ba lần. {c}Rồi hồi lên 37,6. {:nghiem_tuc}{d}Có vẻ người bán vừa kiệt sức. Câu chuyện: có thể bắt đầu tích lũy, hoặc chỉ là nghỉ giữa đà giảm. {e}Tin cậy, khoảng 50. {f}Quyết định: đặt rất ít, chờ lần thử lại.
+> nen thucChien hien=8 den=ar+8
+a | chay | truoc | 0.9
+b | chay | sc | 0.3
+b | nhan | sc | vol | gấp hơn 3 | do | -40 | -4
+c | chay | ar | 0.6
+c | nhan | ar | 41.4 | 37,6 | den | 10
+||
+> ghi a | Chỗ dừng một | co | den
+a | • | Rơi từ 60 về 33
+b | • | Xuống 32, khối lượng gấp hơn ba
+c | • | Hồi lên 37,6
+> ghi d | Trả lời | but
+d | → | Tích lũy, hay nghỉ giữa đà giảm?
+e | → | Tin cậy khoảng 50
+f | → | Đặt rất ít, chờ thử lại
+
+@canh 1 | Chỗ dừng hai: lần thử lại
+Chỗ dừng thứ hai. {a}Giá về lại 32,9, gần sát đáy cũ, khối lượng chỉ bằng hai phần ba trung bình. {b}Rồi đi ngang, hơn hai tháng, từ 32 tới 38. {:nghiem_tuc}{c}Có vẻ người bán thưa đi thật. {d}Tin cậy lên khoảng 65. {e}Quyết định: tăng thêm một chút, viết mức vô hiệu, là dưới 31. {:than_thien}Chưa có gì vội cả.
+> nen thucChien tu=sc-10 hien=ar den=hetB+6
+a | chay | st | 0.6
+a | nhan | st | vol | hai phần ba | xanh | 20 | -12
+b | chay | hetB | 1.2
+b | vung | 32 | 38
+||
+> ghi a | Chỗ dừng hai | co | den
+a | • | Về 32,9, khối lượng nhỏ
+b | • | Đi ngang hơn hai tháng
+> ghi c | Trả lời | but
+c | → | Người bán có vẻ thưa đi thật
+d | → | Tin cậy khoảng 65
+e | → | Tăng một chút, vô hiệu dưới 31
+
+@canh 1 | Chỗ dừng ba: cú thủng
+Chỗ dừng thứ ba. {:lo_lang}{a}Giá thủng xuống 31,2. {:nghiem_tuc}Bình tĩnh, nhìn lúc đóng cửa. {b}Đóng cửa 32,8, về lại trong vùng ngay trong ngày. {c}Năm phiên sau, lên 34,6. {d}Lùi lần nữa, về 33,5, khối lượng rất nhỏ. {:than_thien}Quả bóng nổi lên thật. {e}Tin cậy, khoảng 80. Quyết định: tăng tiếp, vẫn giữ mức vô hiệu cũ.
+> nen thucChien tu=hetB-34 hien=hetB den=test+8
+a | chay | spring | 0.3
+a | nhan | spring | 30.4 | 31,2 | do | -30
+c | chay | bat | 0.6
+c | nhan | bat | 36.4 | 34,6 | xanh | 0
+d | chay | test+1 | 0.5
+d | nhan | test | vol | rất nhỏ | xanh | 0 | -12
+||
+> ghi a | Chỗ dừng ba | co | den
+a | • | Thủng xuống 31,2
+b | • | Đóng cửa 32,8, trong vùng
+d | • | Lùi về 33,5, khối lượng rất nhỏ
+> ghi e | Trả lời | but
+e | → | Tin cậy khoảng 80
+e | → | Tăng tiếp, vô hiệu giữ nguyên
+
+@canh 1 | Chỗ dừng bốn: phiên vượt vùng
+Chỗ dừng thứ tư. {a}Một phiên vượt lên 39,4, khối lượng gấp hơn hai lần. Hai phiên sau, chạm 40. {:nghiem_tuc}{b}Người mua đã ra mặt. {c}Ba câu chuyện bây giờ: đi lên tiếp 85, quay lại vùng 10, còn lại 5. {d}Tin cậy khoảng 85. {e}Quyết định: vốn từ 35, lên 65 phần trăm dự định. {:hoai_nghi}{f}Sao chưa đặt hết? Vì vẫn còn 15 điểm, ở phía bên kia.
+> nen thucChien tu=spring-20 hien=hetC den=dinh+8
+a | chay | dinh | 0.7
+a | nhan | sos | 40.6 | 39,4 | xanh | -40
+a | nhan | sos | vol | gấp hơn 2 | xanh | -30 | -4
+||
+> ghi c | Ba câu chuyện | can
+c | A | Đi lên tiếp: 85
+c | B | Quay lại vùng: 10
+c | C | Còn lại: 5
+> ghi b | Trả lời | but | den
+b | → | Người mua đã ra mặt
+d | → | Tin cậy khoảng 85
+e | → | Vốn từ 35 lên 65%
+> cau f | Sao chưa đặt hết? | Vẫn còn 15 điểm ở phía bên kia | vang
+
+@canh 1 | Viết trước điều khiến mình đổi ý
+Trước khi đi tiếp, viết ba điều khiến mình đổi ý. {a}Một, phiên vượt vùng hỏng, giá rơi lại dưới 38. {b}Hai, khối lượng lớn, ở những phiên giảm. {c}Ba, giá xuống dưới đáy của cú thủng, 31,2. {:nghiem_tuc}{d}Một điều xảy ra, thì hạ tin cậy, bớt tiền. {e}Điều thứ ba xảy ra, thì dừng hẳn. {:than_thien}Viết lúc này, vì năm phút nữa, bạn sẽ hết bình tĩnh.
+> buoc
+a | giam | Rơi lại dưới 38 | Phiên vượt vùng hỏng
+b | vol | Khối lượng lớn, phiên giảm | Người bán quay lại
+c | khien | Xuống dưới 31,2 | Dưới đáy của cú thủng
+||
+> bang cot=1fr,1.3fr dem=15 co=28 Nếu | Thì
+d | Một điều | Hạ tin cậy, bớt tiền
+e | Điều thứ ba | -Dừng hẳn
+
+@canh 1 | Kết cục thứ nhất
+Kết cục thứ nhất. {a}Giá lùi về 38,7, vẫn trên mép vùng, khối lượng chỉ còn một phần ba. {b}Rồi đi tiếp, tới 47. {:nghiem_tuc}Không điều nào trong ba điều xảy ra. {c}Tin cậy nhích lên 90, vốn lên gần đủ. {:than_thien}{d}Dễ quá, phải không? Kết cục đẹp, thì ai cũng lái được.
+> nen thucChien tu=spring-10 hien=dinh den=cuoi+3
+a | muc | 38 | mép vùng | xanh | net
+a | chay | lps | 0.6
+a | nhan | lps | 36.4 | 38,7 | xanh | 30
+b | chay | cuoi | 0.8
+b | nhan | cuoi | 46.6 | 47 | xanh | -60
+||
+> ghi a | Kết cục một | dung
+a | ✓ | Lùi nhẹ, vẫn trên mép vùng
+b | ✓ | Đi tiếp tới 47
+> ghi c | Cập nhật | but | den
+c | ↑ | Tin cậy 90, vốn gần đủ
+> cau d | Kết cục đẹp | Thì ai cũng lái được | vang
+
+@canh 2 | Kết cục thứ hai: bạn cầm lái
+Giờ tới lượt bạn. Vẫn biểu đồ ấy, giống hệt tới phiên chạm 40. {a}Hôm sau, giá rơi về 37,4, khối lượng gấp gần ba lần. {:lo_lang}Đã đặt 65 phần trăm vốn dự định. {b}Trên bàn là ba điều đã viết. {:hoai_nghi}{c}Điều nào vừa xảy ra? {d}Bạn hạ tin cậy còn bao nhiêu, vốn còn bao nhiêu? {:nghiem_tuc}Dừng video và quyết định nhé.
+> nen thucChienHong tu=spring-10 hien=dinh den=cuoi+3
+a | muc | 38 | mép vùng | den | net
+a | chay | roi | 0.4
+a | nhan | roi | 34.6 | 37,4 | do | 50
+a | nhan | roi | vol | gấp gần 3 | do | 40 | -4
+||
+> ghi b | Ba điều đã viết | giay | den
+c | ? | Điều nào vừa xảy ra?
+d | ? | Tin cậy, và vốn, còn bao nhiêu?
+> nghi d | Còn 65% vốn đang đặt
+
+@canh 2 | Hai điều cùng lúc
+{a}Hai điều vừa xảy ra: rơi lại dưới 38, và khối lượng lớn, ở phiên giảm. {b}Tin cậy từ 85, về khoảng 45. {c}Vốn từ 65, về 15 phần trăm. {:nghiem_tuc}{d}Mười hai phiên sau, giá về 31. Điều thứ ba xảy ra, dừng hẳn. {:than_thien}{e}Lỗ, nhưng là lỗ của một phần nhỏ. {f}Ở kết cục này, người lái giỏi, là người đạp phanh đúng lúc.
+> nen thucChienHong tu=spring-10 hien=roi den=cuoi+3
+d | chay | cuoi | 0.9
+d | nhan | cuoi | 33.6 | 31 | do | 10
+||
+> ghi a | Hai điều cùng lúc | canh | do
+a | 1 | Rơi lại dưới 38
+a | 2 | Khối lượng lớn, phiên giảm
+> ghi b | Cập nhật | but
+b | ↓ | Tin cậy 85, còn 45
+c | ↓ | Vốn 65%, còn 15%
+d | ✕ | Về 31: dừng hẳn
+> cau f | Người lái giỏi | Là người đạp phanh đúng lúc | vang
+> luuy e
+
+@canh 2 | Quyết định đúng, kết quả có thể khác
+Nhìn lại cả hai kết cục. {a}Ở chỗ dừng bốn, hai biểu đồ giống nhau từng cây nến. {b}Quyết định cũng giống nhau. {c}Vậy mà một bên lãi, một bên lỗ. {:hoai_nghi}Quyết định đó đúng hay sai? {:nghiem_tuc}{d}Đúng, trong cả hai lần. {:than_thien}{e}85 điểm nghĩa là, cứ một trăm lần như vậy, có chừng mười lăm lần không như ý. {f}Bạn chỉ cần sống sót qua mười lăm lần đó.
+> hang
+> ghi a | Kết cục một | tang
+a | • | Giống tới phiên chạm 40
+c | ✓ | Lãi
+> ghi a | Kết cục hai | giam | do
+a | • | Giống tới phiên chạm 40
+c | ✕ | Lỗ nhỏ
+> /hang
+> hang
+> cau b | Quyết định ở chỗ dừng bốn | Giống nhau | den
+> cau d | Đúng hay sai? | Đúng, trong cả hai lần | den
+> /hang
+> cau e | 85 điểm | Một trăm lần, chừng mười lăm lần không như ý | den
+> luuy f
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Giá rơi lại vào vùng, khối lượng lớn, sau khi vừa vượt lên. Nên làm gì trước tiên? {a}A, mua thêm vì rẻ hơn hôm qua. {b}B, mở lại ba điều đã viết, hạ tin cậy, và bớt tiền. {c}C, tắt máy, tháng sau xem lại. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vừa vượt vùng, giá rơi lại, khối lượng lớn. Làm gì trước? | B
+a | A | Mua thêm vì rẻ hơn hôm qua
+b | B | Mở lại ba điều đã viết, hạ tin cậy, bớt tiền
+c | C | Tắt máy, tháng sau xem lại
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Bạn đã viết sẵn lúc bình tĩnh, giờ chỉ việc làm theo. {a}Đáp án A là thêm tiền, đúng lúc bằng chứng xấu đi. {c}Còn đáp án C, {:than_thien}nhắm mắt giữa ngã tư, thì xe vẫn chạy đấy ạ.
+> dap Vừa vượt vùng, giá rơi lại, khối lượng lớn. Làm gì trước? | B | r
+a | A | Mua thêm vì rẻ hơn hôm qua | Thêm tiền lúc bằng chứng xấu đi
+b | B | Mở lại ba điều đã viết, hạ tin cậy, bớt tiền | Đã viết sẵn lúc bình tĩnh
+c | C | Tắt máy, tháng sau xem lại | Nhắm mắt giữa ngã tư
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm khi ra đường thật. {a}Hiểu nhầm thứ nhất: lỗ là quyết định sai. {b}Quyết định đúng, vẫn có lúc lỗ. {c}Hiểu nhầm thứ hai: phải đợi thật chắc mới làm. {d}Chắc rồi, thì giá cũng đi xa rồi. {e}Hiểu nhầm thứ ba: máy phân tích sẽ nói cho mình mua hay bán. {f}Máy sắp xếp bằng chứng, tay lái vẫn ở bạn.
+> nham
+a | b | Lỗ là quyết định sai | Quyết định đúng, vẫn có lúc lỗ
+c | d | Phải đợi thật chắc mới làm | Chắc rồi, giá đã đi xa
+e | f | Máy sẽ nói mua hay bán | Máy sắp bằng chứng, bạn cầm lái
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn lái thử bằng tiền giả. {a}Chọn một mã, ở trang Phương pháp Wyckoff, {b}xem nó đang ở chỗ dừng nào trong bốn chỗ, {c}ở tab Tiến trình. {d}Viết ba điều khiến bạn đổi ý, đối chiếu với tab Mức giá. {e}Rồi đặt một phần nhỏ, ở Đầu tư giả lập. {:nghiem_tuc}{f}Sai ở đây, thì chỉ mất vài con số trên màn hình.
+> app
+a | Phương pháp Wyckoff
+c | Tab Tiến trình
+d | Tab Mức giá
+e | Đầu tư giả lập
+> hang
+> ghi b | Tự hỏi | xe | den
+b | ? | Đang ở chỗ dừng nào?
+d | ? | Ba điều nào khiến mình đổi ý?
+> cau f | Sai ở đây | Chỉ mất vài con số trên màn hình | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ chuyến lái hôm nay. {a}Thứ nhất, mỗi chỗ dừng, trả lời đủ năm câu, chỉ bằng những gì đã thấy. {b}Thứ hai, viết trước điều khiến mình đổi ý, lúc còn bình tĩnh. {c}Thứ ba, chấm quyết định bằng quy trình, đừng chấm bằng một lần lãi lỗ.
+> cot
+a | mat | Chỉ dùng điều đã thấy | Đủ năm câu mỗi chỗ dừng
+b | but | Viết trước điều đổi ý | Lúc còn bình tĩnh
+c | can | Chấm bằng quy trình | Đừng chấm bằng một lần lãi lỗ
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn lái một đoạn đường cũ. {a}Mở một mã đã đi ngang rồi vượt vùng, che phần sau. {b}Dừng bốn chỗ, mỗi chỗ viết tin cậy, và vốn. {c}Viết ba điều đổi ý. {d}Mở dần ra, và làm đúng điều đã viết. {e}Đầu tư giả lập có trên app. Bài sau là bài cuối chương, ta quay lại phiên chợ hôm nào: {f}một trăm ký gạo ấy, giờ bạn nhìn thấy gì? {:vui}Hẹn gặp bạn ở bài 5.41.
+> viec Lái một đoạn đường cũ
+a | Mở một mã | Từng vượt vùng, che phần sau
+b | Dừng bốn chỗ | Mỗi chỗ viết tin cậy, và vốn
+c | Viết | Ba điều khiến mình đổi ý
+d | Mở dần ra | Làm đúng điều đã viết
+||
+> ghi e | Trên app Paper2Pro | xe | den
+e | → | Đầu tư giả lập
+> ghi f | Bài sau · 5.41 | sach
+f | ? | 100 ký gạo ấy, giờ bạn thấy gì?
+> luuy f

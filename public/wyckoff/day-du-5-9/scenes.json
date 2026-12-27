@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-9",
+ "title": "Phase C: Final Test",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Ba mươi xe tải giữa cầu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Họ cũng không biết chắc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Spring là gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Vì sao thử ở dưới đáy vùng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Khi mặt cầu trở về như cũ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Khi mặt cầu không trở lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Phòng kiểm định, không phải nơi ăn mừng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ba buổi sáng hôm sau",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Ba con số khác nhau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Nếu chẳng có Spring nào cả",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

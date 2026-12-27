@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-6",
+ "title": "Tổng quan Investment Campaign",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Máy bay hạ cánh từ lúc nào?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Hai nửa của một chiến dịch",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Năm giai đoạn, năm việc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Năm giai đoạn, trên một biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Soi gương với chương năm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Khung suy nghĩ không đổi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Bán có kế hoạch, không phải vì sợ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Xếp năm câu vào năm chỗ",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Năm câu, năm chỗ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Bản đồ này không phải lịch tàu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

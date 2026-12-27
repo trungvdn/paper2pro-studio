@@ -1,0 +1,197 @@
+@bai 5.23 | Secondary Test
+
+@canh 0 | Ấn lại vào chỗ đau
+Bạn bị trẹo mắt cá chân. {a}Hôm đầu, chạm nhẹ cũng đau. {b}Một tuần sau, đi lại thấy êm. {:hoai_nghi}Khỏi chưa? {:nghiem_tuc}{c}Bác sĩ không hỏi bạn đi có êm không. Bác sĩ ấn lại đúng chỗ cũ. {d}Ấn mà chỉ hơi ê, là đang lành. {:lo_lang}{e}Ấn mà đau như hôm đầu, thì chưa. {:than_thien}Cái ấn tay ấy không chữa được gì. Nó chỉ cho biết sự thật.
+> hang
+> cau a | Hôm đầu | Chạm nhẹ cũng đau | den
+> cau b | Một tuần sau | Đi lại thấy êm | den
+> /hang
+> cau c co=36 | Bác sĩ | Ấn lại đúng chỗ cũ | vang
+> hang
+> ghi d | Chỉ hơi ê | dung
+d | ✓ | Đang lành
+> ghi e | Đau như hôm đầu | canh | do
+e | ✕ | Chưa khỏi
+> /hang
+
+@canh 0 | Bài này học gì
+Secondary Test, là cái ấn tay lên đáy cũ. {a}Bạn sẽ thấy nó kiểm tra người bán, chứ không kiểm tra giá. {b}Bạn sẽ gặp một lần thử thủng đáy, mà vẫn đậu. {c}Và một lần giữ được đáy, mà lại đáng lo. {:than_thien}Đây là {d}sự kiện thứ ba, và là mẩu bằng chứng nặng nhất của Phase A.
+> cot cao=310
+a | nguoi | Kiểm tra người bán | Không phải kiểm tra giá
+b | dung | Thủng đáy, vẫn đậu | Vì sao được? | den
+c | canh | Giữ đáy, mà đáng lo | Vì sao vậy?
+> dai d
+
+@canh 1 | Vì sao phải thử lại
+Làm thí nghiệm, không ai tin một lần đo. {a}Phiên bán tháo, là một lần đo. {b}Nhịp hồi, là phản ứng đầu tiên. {c}Còn một câu chưa trả lời được: người bán yếu đi thật, hay chỉ đang nghỉ? {:nghiem_tuc}{d}Muốn biết, thì giá phải quay lại đúng chỗ đau cũ. {:than_thien}Nên khi thấy giá lại giảm, đừng vội buồn. {e}Đó là lúc thị trường tự làm thí nghiệm lần hai, miễn phí cho bạn xem.
+> chuoi
+a | Bán tháo: lần đo một
+b | Nhịp hồi: phản ứng
+c | Quay lại đáy: lần đo hai
+> cau c co=36 | Câu chưa trả lời được | Người bán yếu đi thật, hay chỉ đang nghỉ? | vang
+> hang
+> cau d | Muốn biết | Giá phải quay lại đúng chỗ đau cũ | den
+> cau e | Giá lại giảm | Là thí nghiệm lần hai, miễn phí | den
+> /hang
+
+@canh 1 | Một lần thử đẹp
+Trên cổ phiếu của ta. {a}Từ 23,65, giá lùi dần về 20,4, gần sát đáy cũ. {b}Khối lượng lần này, chỉ bằng khoảng một phần tư phiên bán tháo. {c}Biên độ cũng hẹp hẳn. {:nghiem_tuc}Đúng mức giá mà ba tuần trước, người ta bán tán loạn. {:bat_ngo}Bây giờ, gần như không còn ai muốn bán ở đó nữa. {:than_thien}{e}Giá thì giống, còn người bán thì đã khác.
+> nen tichLuy tu=truoc-14 hien=ar den=st+8
+a | chay | st | 1
+a | nhan | st | 22.8 | 20,4 | den | 0
+b | nhan | sc | vol | bán tháo | do | -30 | -4
+b | nhan | st | vol | một phần tư | xanh | 20 | -12
+e | chay | st+5 | 0.5
+||
+> ghi a | Lần đo thứ hai | soi
+a | ✓ | Về gần sát đáy cũ
+b | ✓ | Khối lượng khoảng một phần tư
+c | ✓ | Biên độ hẹp hẳn
+> cau e | Giá thì giống | Người bán thì đã khác | vang
+
+@canh 1 | Thử người bán, không thử giá
+Đây là câu quan trọng nhất của bài. {a}Nhiều người nghĩ, Secondary Test là xem giá có giữ được đáy không. {:nghiem_tuc}{b}Đúng hơn, nó xem người bán còn bao nhiêu. {c}Giá chỉ là cái ấn tay. Người bán, mới là chỗ đau. {:than_thien}Nên có bốn thứ cần nhìn: {d}khối lượng, biên độ, tốc độ giảm, {e}và giá có người đỡ không.
+> hang
+> cau a | Hay nghĩ | Xem giá có giữ được đáy không | den
+> cau b | Đúng hơn | Xem người bán còn bao nhiêu | vang
+> /hang
+> hang
+> ghi d | Bốn thứ cần nhìn | mat
+d | 1 | Khối lượng có nhỏ hẳn đi?
+d | 2 | Biên độ có hẹp lại?
+d | 3 | Giảm có chậm hơn?
+e | 4 | Có người đỡ giá không?
+> cau c | Giá chỉ là cái ấn tay | Người bán, mới là chỗ đau | den
+> /hang
+
+@canh 1 | Thủng đáy, mà vẫn đậu
+Xem cổ phiếu này. {a}Bán tháo xuống 30, khối lượng gấp ba. {b}Hồi lên gần 35. {c}Rồi quay lại, xuống 29,7, thủng đáy cũ một chút. {:hoai_nghi}Trượt rồi sao? {:nghiem_tuc}{d}Nhìn khối lượng: chỉ hơn nửa mức trung bình. {e}Đáy mới, mà gần như không ai bán theo. {:than_thien}Rồi giá đi lên lại. {f}Đây vẫn là một lần thử đạt, dù trên giá, nó xấu hơn một chút.
+> nen stThung hien=truoc den=cuoi+2
+a | chay | sc | 0.4
+a | nhan | sc | vol | gấp 3 | do | -20 | -4
+b | chay | ar | 0.6
+c | chay | st | 0.6
+c | nhan | st | 34.2 | 29,7 | do | 0
+d | nhan | st | vol | hơn nửa trung bình | xanh | 50 | -10
+f | chay | cuoi | 1
+||
+> ghi c | Giá nói một đằng | giam | den
+c | ✕ | Thủng đáy cũ một chút
+> ghi d | Người bán nói một nẻo | dung
+d | ✓ | Khối lượng rất nhỏ
+e | ✓ | Đáy mới, không ai bán theo
+> cau f | Vẫn là một lần thử đạt | Dù trên giá, nó xấu hơn một chút | vang
+
+@canh 1 | Giữ được đáy, mà đáng lo
+Còn ca ngược lại, cổ phiếu ở bài trước. {a}Từ hơn 46, giá quay lại. {b}Tới đây, giá vẫn đang trên đáy cũ 40. {:than_thien}Nhìn giá thì yên tâm. {:nghiem_tuc}{c}Nhưng bảy phiên lùi, khối lượng lớn hơn cả lúc hồi. {:lo_lang}Người bán chưa hề vơi, chỉ là đang bị đỡ lại. {d}Vài phiên sau, thủng. {:nghiem_tuc}{e}Đáy vẫn còn đó, không có nghĩa là chỗ đau đã lành.
+> nen hoiHong hien=hoi den=cuoi+2
+a | nhan | hoi | 49 | hơn 46 | den | -10
+b | chay | ve | 0.8
+c | nhan | ve-3 | vol | lớn hơn lúc hồi | do | 10 | -10
+d | chay | cuoi | 1
+d | nhan | thung | 37 | thủng | do | -30
+||
+> ghi b | Nhìn giá | mat | den
+b | ✓ | Vẫn trên đáy cũ 40
+> ghi c | Nhìn người bán | canh | do
+c | ✕ | Lùi, mà khối lượng lớn hơn lúc hồi
+d | ✕ | Vài phiên sau, thủng
+> cau e | Đáy vẫn còn đó | Không có nghĩa là chỗ đau đã lành | vang
+
+@canh 1 | Thử một lần, hay nhiều lần
+{:hoai_nghi}Thử mấy lần thì đủ? {:nghiem_tuc}{a}Không có con số cố định. {b}Suốt Phase B, giá về gần đáy nhiều lần, mỗi lần là một lần ấn tay. {c}Lần sau bán ít hơn lần trước, thì niềm tin tích thêm một chút. {:than_thien}Trên cổ phiếu của ta, {d}đầu vùng khoảng 3,9 triệu một phiên, cuối vùng còn hơn 2 triệu. {:nghiem_tuc}{e}Sau ba mẩu bằng chứng cùng hướng, mức tin cậy có thể lên hơn 60 phần trăm.
+> tin cao=330 Mức tin cậy, ví dụ
+a | 35 | Bán tháo | den
+b | 50 | Nhịp hồi | den
+c | 65 | Lần thử lại | xanh
+> hang
+> cau d | Đầu vùng, cuối vùng | 3,9 triệu, còn hơn 2 triệu một phiên | den
+> cau e | Ba mẩu cùng một hướng | Tin cậy có thể lên hơn 60% | vang
+> /hang
+
+@canh 2 | Bạn ấn tay vào bốn chỗ
+Tới lượt bạn làm bác sĩ. Bốn cổ phiếu, đều quay lại đáy cũ là 50. {a}Cổ phiếu một: về 50,5, khối lượng bằng 30 phần trăm phiên bán tháo. {b}Cổ phiếu hai: về 50,2, khối lượng bằng 90 phần trăm. {c}Cổ phiếu ba: về 49,3, khối lượng bằng 25 phần trăm, hôm sau lên lại 50,8. {d}Cổ phiếu bốn: về 48, khối lượng bằng 110 phần trăm. {:hoai_nghi}{e}Bạn cho mã nào đậu, mã nào trượt, mã nào chờ? {:nghiem_tuc}Dừng video nhé.
+> bang cot=0.6fr,1.3fr,1.5fr dem=16 co=30 Cổ phiếu | Quay lại, đáy cũ 50 | Khối lượng, so với bán tháo
+a | Một | 50,5 | 30%
+b | Hai | 50,2 | 90%
+c | Ba | 49,3, hôm sau 50,8 | 25%
+d | Bốn | 48 | 110%
+||
+> ghi e | Kết luận | bacsi
+e | ? | Đậu, trượt, hay chờ?
+> nghi e | Chấm bốn mã
+
+@canh 2 | Hai mã khó nhất
+{a}Mã một đậu, dễ thấy. {b}Mã bốn trượt, cũng dễ thấy. {:nghiem_tuc}Khó là hai mã ở giữa. {c}Mã hai giữ được 50, nhưng người bán gần đông như hôm bán tháo. Chờ, và hạ tin cậy. {d}Mã ba thủng đáy, nhưng người bán rất ít, lại quay lên ngay. Đậu. {:than_thien}Nếu chỉ nhìn giá, {e}bạn sẽ chấm ngược đúng hai mã này.
+> bang cot=0.6fr,1fr,2fr dem=17 co=31 Cổ phiếu | Kết luận | Vì sao
+a | Một | +Đậu | Gần đáy, người bán ít hẳn
+c | Hai | *Chờ, hạ tin cậy | Giữ đáy, mà người bán vẫn đông
+d | Ba | +Đậu | Thủng nhẹ, người bán rất ít, quay lên ngay
+b | Bốn | -Trượt | Thủng, người bán đông hơn cả hôm trước
+> cau e co=36 | Nếu chỉ nhìn giá | Bạn sẽ chấm ngược mã hai và mã ba | vang
+
+@canh 2 | Ghi lại, để so lần sau
+Bác sĩ nào cũng có hồ sơ bệnh án. {a}Bạn làm một bảng nhỏ, mỗi lần giá về gần đáy, ghi một dòng. {b}Ngày, giá thấp nhất, khối lượng, và số phiên để bật lên lại. {:nghiem_tuc}{c}Sau ba, bốn dòng, bạn sẽ thấy một chiều hướng. {d}Khối lượng nhỏ dần, bật lên nhanh dần, là đang lành. {:than_thien}Một lần đo thì cãi nhau được, {e}bốn lần đo thì khó cãi.
+> bang cot=1fr,1fr,1fr,1.3fr dem=19 co=31 Ngày, ví dụ | Thấp nhất | Khối lượng | Bật lên sau
+a,b | 23 tháng 6 | 20,0 | -Rất lớn | Bảy phiên
+a,b | 14 tháng 7 | 20,4 | +Một phần tư | Vài phiên
+c | Lần sau | ? | ? | ?
+> hang
+> cau d | Đang lành | Khối lượng nhỏ dần, bật lên nhanh dần | vang
+> cau e | Một lần đo thì cãi được | Bốn lần đo thì khó cãi | den
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Secondary Test thật ra kiểm tra điều gì? {a}A, giá có giữ đúng đáy cũ từng đồng không. {b}B, cây nến có đẹp không. {c}C, ở vùng đáy, người bán còn nhiều hay ít. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Secondary Test thật ra kiểm tra điều gì? | C
+a | A | Giá có giữ đúng đáy cũ từng đồng không
+b | B | Cây nến có đẹp không
+c | C | Ở vùng đáy, người bán còn nhiều hay ít
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Giá là cái ấn tay, người bán mới là chỗ đau. {a}Đáp án A thì ta vừa thấy, thủng nhẹ vẫn có thể đậu, giữ được vẫn có thể trượt. {b}Còn đáp án B, {:than_thien}bác sĩ có bao giờ chấm điểm, bàn chân đẹp hay xấu đâu.
+> dap Secondary Test thật ra kiểm tra điều gì? | C | r
+a | A | Giá có giữ đúng đáy cũ từng đồng không | Thủng nhẹ vẫn có thể đậu
+b | B | Cây nến có đẹp không | Đẹp hay xấu không trả lời được gì
+c | C | Ở vùng đáy, người bán còn nhiều hay ít | Đó mới là chỗ đau
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về Secondary Test. {a}Hiểu nhầm thứ nhất: thử lại đạt, là mua được rồi. {b}Mới là mẩu bằng chứng thứ ba, tin hơn, chưa phải xong. {c}Hiểu nhầm thứ hai: thủng đáy cũ là hỏng. {d}Phải xem người bán có đông theo không. {e}Hiểu nhầm thứ ba: chỉ có một lần thử. {f}Trong một vùng tích lũy, có thể có rất nhiều lần.
+> nham
+a | b | Thử lại đạt là mua được rồi | Mới là mẩu bằng chứng thứ ba
+c | d | Thủng đáy cũ là hỏng | Xem người bán có đông theo không
+e | f | Chỉ có một lần thử | Có thể có rất nhiều lần
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tập ấn tay. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đang đi ngang, {c}bật lớp Khối lượng và lớp Sự kiện. {d}Tìm những lần giá về gần đáy vùng. {e}Đặt khối lượng của chúng cạnh nhau, theo thứ tự thời gian. {:nghiem_tuc}{f}Nhỏ dần, lớn dần, hay lúc to lúc nhỏ? {:than_thien}Câu trả lời đó, đáng giá hơn một nhãn dán có sẵn.
+> app
+a | Phương pháp Wyckoff
+b | Mã đang đi ngang
+c | Lớp Khối lượng, Sự kiện
+> hang
+> ghi d | Những lần về gần đáy vùng | soi | den
+d | 1 | Tìm từng lần một
+e | 2 | Xếp khối lượng theo thời gian
+> cau f | Tự hỏi | Nhỏ dần, lớn dần, hay lúc to lúc nhỏ? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ cái ấn tay của bác sĩ. {a}Thứ nhất, Secondary Test kiểm tra người bán, giá chỉ là công cụ. {b}Thứ hai, thủng nhẹ mà người bán ít, vẫn đạt. Giữ đáy mà người bán đông, vẫn lo. {c}Thứ ba, ghi lại nhiều lần thử, và nhìn chiều hướng của chúng.
+> cot
+a | nguoi | Kiểm tra người bán | Giá chỉ là công cụ
+b | can | Nhìn cả khối lượng | Thủng nhẹ vẫn có thể đạt
+c | but | Ghi lại nhiều lần | Rồi nhìn chiều hướng
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn lập một hồ sơ bệnh án. {a}Chọn một mã đang đi ngang, sau một đợt giảm. {b}Ghi ba lần gần nhất, giá về gần đáy. {c}Mỗi lần, ghi giá thấp nhất và khối lượng. {d}Viết kết luận: đang lành, chưa lành, hay chưa rõ? {e}Hai lớp ấy có trên app. Bài sau, tới sự kiện nổi tiếng nhất: {f}rung cây một cái, còn bao nhiêu trái rụng? {:vui}Hẹn gặp bạn ở bài 5.24.
+> viec Hồ sơ bệnh án
+a | Chọn một mã | Đang đi ngang, sau một đợt giảm
+b | Ghi ba lần | Gần nhất giá về gần đáy
+c | Mỗi lần | Giá thấp nhất và khối lượng
+d | Kết luận | Đang lành, chưa lành, hay chưa rõ?
+||
+> ghi e | Trên app Paper2Pro | bacsi | den
+e | → | Phương pháp Wyckoff, lớp Khối lượng
+> ghi f | Bài sau · 5.24 | sach
+f | ? | Rung cây một cái, còn bao nhiêu trái rụng?
+> luuy f

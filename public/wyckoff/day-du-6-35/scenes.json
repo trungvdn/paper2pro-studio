@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-35",
+ "title": "Tích lũy ngụy trang",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Hai quán, một tấm biển",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Vùng thứ nhất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Vùng thứ hai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Mở cửa vùng thứ nhất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Mở cửa vùng thứ hai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Vậy hỏi gì trước?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Năm khe cửa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Quán phở, hay quán bún?",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Nghiêng, chứ chưa kết luận",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu nói nguy hiểm: đi ngang là tích lũy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

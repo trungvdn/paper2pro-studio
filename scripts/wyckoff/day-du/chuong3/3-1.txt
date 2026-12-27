@@ -1,0 +1,185 @@
+@bai 3.1 | Thị trường có thật sự ngẫu nhiên?
+@canh 0 | Ngã tư lúc năm giờ chiều
+Bạn hãy tưởng tượng mình đứng trên tầng hai mươi, nhìn xuống một ngã tư lúc năm giờ chiều. {a}Xe máy tăng tốc, {b}ô tô dừng đèn đỏ, xe buýt rẽ trái, {c}người đi bộ len qua đường. {:lo_lang}Nhìn vài giây thôi, bạn sẽ nghĩ: hỗn loạn quá. {:nghiem_tuc}Nhưng nếu đứng đó một tiếng, {d}bạn bắt đầu thấy đèn tín hiệu, thấy làn đường, thấy giờ nào cũng có hướng đông hơn. {:hoai_nghi}Vậy ngã tư ấy {e}ngẫu nhiên, hay có quy luật? Câu hỏi này cũng là câu hỏi của cả chương ba.
+> hang
+> ghi a | Nhìn vài giây | mat | do
+a | • | Xe máy tăng tốc
+b | • | Ô tô dừng, xe buýt rẽ trái
+c | • | Người đi bộ len qua đường
+> ghi d | Đứng đó một tiếng | gio
+d | • | Có đèn tín hiệu, có làn đường
+d | • | Hướng nào cũng có giờ đông hơn
+> /hang
+> cau e co=38 | Câu hỏi của cả chương ba | Ngẫu nhiên, hay có quy luật? | vang
+
+@canh 0 | Bài này học gì
+Chào mừng bạn đến với chương ba: ba định luật của Wyckoff. Bài đầu tiên chỉ làm một việc, là trả lời câu hỏi vừa rồi cho thị trường chứng khoán. {a}Bạn sẽ biết phần nào của thị trường gần như ngẫu nhiên. {b}Bạn sẽ biết phần nào lặp lại đủ nhiều để ta học được. {c}Và bạn sẽ thấy Wyckoff thay câu hỏi cũ bằng câu hỏi nào. {:than_thien}Phần một của chương {d}có ba bài, và đây là viên gạch đầu tiên.
+> cot cao=310
+a | sai | Phần ngẫu nhiên | Từng giao dịch, từng cây nến
+b | lap | Phần có quy luật | Hành vi của rất nhiều người
+c | hoi | Câu hỏi thay thế | Không còn hỏi ngày mai tăng hay giảm
+> dai d
+
+@canh 1 | Nếu mọi thứ đều là may rủi
+Trước hết, hãy thử giả sử thị trường hoàn toàn ngẫu nhiên. {a}Khi đó, không có nguyên nhân nào để tìm. {b}Không có quy luật nào để học. {c}Mỗi cây nến hiện ra rồi biến mất, chẳng liên quan gì tới cây nến trước. {:lo_lang}Và việc phân tích trở nên vô nghĩa, {d}đầu tư chỉ còn là trò may rủi. {:hoai_nghi}Có người tin như vậy, và họ có lý một phần. {:nghiem_tuc}Bởi vì nếu bạn chỉ nhìn vài phút, {e}thị trường trông đúng là như thế.
+> hang
+> ghi a | Nếu thị trường hoàn toàn ngẫu nhiên | cam | do
+a | ✕ | Không có nguyên nhân để tìm
+b | ✕ | Không có quy luật để học
+c | ✕ | Các cây nến không liên quan tới nhau
+> cau d | Khi đó | Đầu tư chỉ còn là trò may rủi | do
+> /hang
+> cau e co=34 | Phần có lý | Nhìn trong vài phút, thị trường trông đúng là như thế | vang
+
+@canh 1 | Từng giao dịch thì khó đoán
+Ta công nhận phần đó trước. Với từng giao dịch riêng lẻ, {a}bạn không biết ai sẽ là người mua tiếp theo. {b}Không biết ai sẽ bán. {c}Cũng không biết lệnh kế tiếp khớp ở giá nào. {:nghiem_tuc}Từng cây nến cũng vậy. {d}Không ai khẳng định được cây nến ngày mai xanh hay đỏ. {:than_thien}Cho nên, {e}đoán từng phiên một thường không cho bạn lợi thế bền vững. Nói điều này ngay từ đầu, để ta khỏi mất công đi tìm thứ không có.
+> the cot=3 cao=170
+a | nguoi | Ai mua tiếp theo? | Không biết | do
+b | nhom | Ai bán tiếp theo? | Không biết | do
+c | tien | Khớp ở giá nào? | Không biết | do
+> hang
+> cau d | Cây nến ngày mai | Không ai khẳng định được xanh hay đỏ | den
+> cau e | Vì vậy | Đoán từng phiên không cho lợi thế bền vững | vang
+> /hang
+
+@canh 1 | Nhưng hành vi thì lặp lại
+Bây giờ, lùi ra xa hơn một chút. {a}Một người vào quán phở lúc mấy giờ, bạn chịu. {b}Nhưng một nghìn người thì chủ quán biết khá rõ: sáu rưỡi sáng bắt đầu đông. {:nghiem_tuc}Thị trường cũng vậy. {c}Một người bán hôm nay vì cần tiền mua xe, ta không đoán được. {d}Hàng chục nghìn người cùng sợ, cùng tham, cùng mệt mỏi, thì để lại dấu vết giống nhau. {:than_thien}{e}Ngẫu nhiên ở từng người, có quy luật ở đám đông.
+> bang cot=300,1fr,1fr dem=24 co=30 Nơi quan sát | Một người | Rất nhiều người
+a,b | Quán phở | -Không biết lúc nào tới | +Sáu rưỡi sáng bắt đầu đông
+c,d | Thị trường | -Bán vì cần tiền mua xe | +Cùng sợ, cùng tham, cùng mệt mỏi
+> cau e co=36 | Ghi lại câu này | Ngẫu nhiên ở từng người, có quy luật ở đám đông
+
+@canh 1 | Ba điều hay lặp lại
+Tài liệu gốc nêu ba ví dụ. {a}Một, sau một xu hướng giảm kéo dài, áp lực bán thường yếu dần. {b}Hai, khi phần lớn hàng bán ra đã có người mua hết, thì cũng với lượng mua ấy, giá phản ứng tốt hơn. {c}Ba, khi đa số quá lạc quan, thường bắt đầu có hoạt động phân phối, tức là người nắm nhiều hàng bán dần ra. {:nghiem_tuc}Bạn để ý chữ thường. {d}Không điều nào đúng một trăm phần trăm cả.
+> buoc co=31 cach=16
+a | giam | Sau xu hướng giảm dài | Áp lực bán thường yếu dần | do
+b | kho | Khi hàng bán ra đã được mua hết | Cùng lượng mua, giá phản ứng tốt hơn
+c | nhom | Khi đa số quá lạc quan | Người nắm nhiều hàng bắt đầu bán dần | do
+||
+> cau d | Để ý chữ thường | Không điều nào đúng 100%, nhưng lặp lại đủ nhiều để có ích | vang
+
+@canh 1 | Có ích dù không đúng tuyệt đối
+{:hoai_nghi}Không đúng tuyệt đối, thì có dùng được không? Dùng được. {a}Dự báo nói bảy mươi phần trăm có mưa, bạn vẫn mang ô. {b}Công ty bảo hiểm không biết nhà nào sẽ cháy, nhưng biết trong mười nghìn nhà, khoảng bao nhiêu nhà cần bồi thường. {:nghiem_tuc}Họ không đoán từng nhà, {c}họ hiểu cả một nhóm lớn. {:than_thien}Phương pháp Wyckoff cũng đứng trên nền đó. {d}Không cố đoán từng cây nến, chỉ tìm những hành vi hay lặp lại.
+> hang
+> ghi a | Dự báo thời tiết | nuoc | den
+a | • | 70% có mưa, bạn vẫn mang ô
+> ghi b | Công ty bảo hiểm | nha | den
+b | • | Không biết nhà nào sẽ cháy
+c | • | Nhưng hiểu cả một nhóm lớn
+> /hang
+> cau d co=36 | Phương pháp Wyckoff | Không đoán từng cây nến, chỉ tìm những hành vi hay lặp lại
+
+@canh 1 | Câu hỏi mà Wyckoff đặt ra
+Vì vậy, Wyckoff không hỏi câu mà ai cũng hỏi: {a}ngày mai giá tăng hay giảm? {b}Ông hỏi: điều gì đang diễn ra giữa lực cung và lực cầu? {:nghiem_tuc}Cung là phía muốn bán, cầu là phía muốn mua. {c}Câu thứ nhất buộc bạn phải đoán. {d}Câu thứ hai chỉ cần bạn quan sát: cán cân đang nghiêng về phía nào, và có đang đổi hướng không? {:than_thien}{e}Một bên là đoán giá, một bên là hiểu thị trường.
+> hang
+> cau a co=34 | Câu hỏi quen thuộc | Ngày mai giá tăng hay giảm? | do
+> cau b co=34 | Câu hỏi của Wyckoff | Điều gì đang diễn ra giữa cung và cầu?
+> /hang
+> hang
+> ghi c | Bắt bạn phải | sai | do
+c | ✕ | Đoán một điều chưa xảy ra
+> ghi d | Chỉ cần bạn | mat
+d | ✓ | Quan sát cán cân đang nghiêng về đâu
+> /hang
+> cau e | Khác nhau | Một bên là đoán giá, một bên là hiểu thị trường | vang
+
+@canh 2 | Ba đợt giảm trên biểu đồ
+Ta thử tìm quy luật đầu tiên trên một biểu đồ mô phỏng. {a}Cổ phiếu này giảm từ 40 nghìn, qua ba đợt. {b}Đợt một về quanh 34,5. {c}Đợt hai về quanh 31,5. {d}Đợt ba về gần 29. {:hoai_nghi}Nếu chỉ nhìn giá, bạn thấy một cổ phiếu cứ xấu dần. {e}Bây giờ hãy nhìn xuống hàng khối lượng, so ba đợt giảm với nhau. Bạn thấy điều gì đang đổi?
+> nen giamCan hien=dau
+b | chay | d1 | 1.4
+b | nhan | d1 | 33.5 | đợt 1 | do
+c | chay | d2 | 1.6
+c | nhan | d2 | 30.4 | đợt 2 | do
+d | chay | d3 | 1.6
+d | nhan | d3-1 | 28.5 | đợt 3 | do
+||
+> ghi a | Nhìn giá | mat | den
+a | • | Giảm từ 40 qua ba đợt
+b | • | Đợt 1 về quanh 34,5
+c | • | Đợt 2 về quanh 31,5
+d | • | Đợt 3 về gần 29
+> nghi e | So khối lượng của ba đợt giảm
+
+@canh 2 | Áp lực bán yếu dần
+Đợt một, {a}các cột khối lượng rất cao, nhiều người bán vội. {b}Đợt hai thấp hơn. {c}Đợt ba thấp hơn hẳn, dù giá vẫn xuống. {:nghiem_tuc}Giá thì xấu đi, mà lượng người muốn bán lại ít đi. {d}Cho chạy tiếp, giá thôi rơi, và đi ngang quanh 29 đến 31. {:than_thien}Đây chính là quy luật thứ nhất trong ba ví dụ lúc nãy: {e}áp lực bán yếu dần sau một xu hướng giảm dài. Bạn thấy nó bằng mắt, không cần chỉ báo nào.
+> nen giamCan hien=d3
+a | nhan | d1-4 | vol | nhiều | do
+b | nhan | d2-3 | vol | ít hơn | den
+c | nhan | d3-2 | vol | ít hẳn | xanh | | -30
+d | chay | cuoi | 1.8
+||
+> ghi a | Nhìn khối lượng | vol
+a | 1 | Đợt một: nhiều người bán vội
+b | 2 | Đợt hai: thấp hơn
+c | 3 | Đợt ba: thấp hơn hẳn
+> ghi d | Sau đó | nhip | den
+d | • | Giá thôi rơi, đi ngang 29 đến 31
+> cau e | Quy luật vừa thấy | Áp lực bán yếu dần sau xu hướng giảm dài
+
+@canh 2 | Điều ta không được nói
+Nhìn tới đây, rất nhiều người sẽ reo lên: vậy là sắp tăng rồi! {:nghiem_tuc}Khoan đã. {a}Người bán ít đi không có nghĩa là người mua đã tới. {b}Giá có thể nằm im thêm nhiều tháng. {c}Cũng có thể một tin xấu làm người bán quay lại. {d}Quy luật cho bạn biết điều gì hay xảy ra, {e}nó không cho bạn biết ngày mai. {:than_thien}Viết đúng phải là: áp lực bán đang yếu dần, tôi theo dõi tiếp xem có người mua mạnh lên không.
+> hang
+> ghi a | Vẫn có thể | hoi | den
+a | • | Người mua chưa tới
+b | • | Giá nằm im thêm nhiều tháng
+c | • | Tin xấu làm người bán quay lại
+> ghi d | Quy luật cho biết | den
+d | ✓ | Điều gì hay xảy ra
+e | ✕ | Không cho biết ngày mai
+> /hang
+> cau e | Câu viết đúng | Áp lực bán đang yếu dần. Tôi theo dõi xem có người mua mạnh lên không. | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh đầu tiên của chương ba đây. Theo phương pháp Wyckoff, thị trường ngẫu nhiên ở mức nào? {a}A, ngẫu nhiên hoàn toàn, nên phân tích là vô ích. {b}B, từng giao dịch thì khó đoán, nhưng hành vi của đám đông hay lặp lại. {c}C, không có gì ngẫu nhiên, học giỏi thì biết trước giá. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Thị trường ngẫu nhiên ở mức nào? | B
+a | A | Ngẫu nhiên hoàn toàn, phân tích là vô ích
+b | B | Từng giao dịch khó đoán, hành vi đám đông hay lặp lại
+c | C | Không có gì ngẫu nhiên, học giỏi thì biết trước giá
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án đúng cho câu mở chương {r}là B. {b}Giống như ngã tư lúc năm giờ chiều: từng chiếc xe thì khó đoán, cả dòng xe thì có quy luật. {a}Đáp án A bỏ qua những điều lặp lại mà mắt ta nhìn thấy được. {c}Đáp án C thì nguy hiểm hơn, vì nó làm bạn tin rằng mình biết trước, rồi quên phòng khi sai. {:than_thien}Nằm giữa hai đáp án đó, mới là chỗ đứng của người học Wyckoff.
+> dap Thị trường ngẫu nhiên ở mức nào? | B | r
+a | A | Ngẫu nhiên hoàn toàn, phân tích là vô ích | Bỏ qua những điều lặp lại nhìn thấy được
+b | B | Từng giao dịch khó đoán, hành vi đám đông hay lặp lại | Giống dòng xe ở ngã tư
+c | C | Không có gì ngẫu nhiên, học giỏi thì biết trước giá | Khiến bạn quên phòng khi sai
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm quanh chữ quy luật. {a}Hiểu nhầm thứ nhất: có quy luật thì phải đúng mọi lần. {b}Quy luật ở đây là xu hướng hành vi, đúng thường xuyên, không đúng luôn luôn. {c}Hiểu nhầm thứ hai: nhìn càng gần thì càng hiểu rõ. {d}Nhìn từng phút chỉ thấy hỗn loạn, phải lùi ra vài tháng. {e}Hiểu nhầm thứ ba: một lần sai là quy luật hỏng. {f}Trời không mưa một hôm, dự báo thời tiết vẫn có ích.
+> nham
+a | b | Có quy luật thì phải đúng mọi lần | Đúng thường xuyên, không đúng luôn luôn
+c | d | Nhìn càng gần càng hiểu rõ | Lùi ra vài tháng mới thấy quy luật
+e | f | Sai một lần là quy luật hỏng | Trời không mưa một hôm, dự báo vẫn có ích
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn hãy tập nhìn từ hai khoảng cách. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đang giảm lâu ngày. {c}Lần đầu, phóng to, chỉ xem hai tuần gần nhất. {d}Lần sau, kéo ra khoảng một năm. {:nghiem_tuc}Rồi so các đợt giảm với nhau: {e}đợt sau khối lượng lớn hơn, hay nhỏ hơn đợt trước? {:than_thien}Chỉ cần trả lời một câu đó thôi, chưa cần kết luận gì về giá.
+> app
+a | Phương pháp Wyckoff
+b | Mã giảm lâu ngày
+> hang
+> ghi c | Lần đầu | soi | do
+c | • | Phóng to, xem hai tuần gần nhất
+> ghi d | Lần sau | bando
+d | • | Kéo ra khoảng một năm
+> /hang
+> cau e | Một câu duy nhất | Đợt giảm sau có khối lượng lớn hơn, hay nhỏ hơn đợt trước? | vang
+
+@canh 5 | Ba điều cần nhớ
+Bạn mang theo ba điều từ bài mở chương. {a}Thứ nhất, hỗn loạn không có nghĩa là ngẫu nhiên. Có khi ta chỉ đang đứng quá gần. {b}Thứ hai, từng giao dịch thì khó đoán, còn hành vi của đám đông thì hay lặp lại. {c}Thứ ba, đổi câu hỏi. Thay vì ngày mai tăng hay giảm, hãy hỏi cán cân cung cầu đang nghiêng về đâu.
+> cot
+a | mat | Hỗn loạn chưa chắc ngẫu nhiên | Có khi ta đang đứng quá gần
+b | nhom | Đám đông hay lặp lại | Từng giao dịch thì khó đoán
+c | can | Đổi câu hỏi | Cán cân cung cầu đang nghiêng về đâu?
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành đầu chương rất ngắn. {a}Chọn một mã đã giảm ít nhất ba tháng. {b}Đánh dấu hai hoặc ba đợt giảm rõ nhất. {c}Ghi khối lượng của từng đợt: nhiều hơn, hay ít hơn đợt trước. {d}Viết một câu mô tả, không đoán giá. {e}Biểu đồ và khối lượng có sẵn trên app. Ở bài sau, ta gặp ba định luật, và trả lời câu hỏi: {f}vì sao Wyckoff chỉ cần đúng ba nguyên lý? {:vui}Hẹn gặp bạn ở bài 3.2.
+> viec Tìm một điều hay lặp lại
+a | Chọn mã | Đã giảm ít nhất ba tháng
+b | Đánh dấu | Hai hoặc ba đợt giảm rõ nhất
+c | Khối lượng | Nhiều hơn, hay ít hơn đợt trước
+d | Viết một câu | Mô tả, không đoán giá
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Trang Phương pháp Wyckoff
+> ghi f | Bài sau · 3.2 | sach
+f | ? | Vì sao chỉ cần đúng ba nguyên lý?
+> luuy f

@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "4-19",
+ "title": "Liên hệ với Decision Framework",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Tranh ghép một nghìn mảnh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Bốn mảnh đã có",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Những mảnh sắp tới",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Hình trên vỏ hộp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Chu kỳ không phải là đích đến",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Nhãn dán, hay trạng thái?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Ba từ để mang theo",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ghi lại một lần chuyển đổi",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Nhật ký trạng thái",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Từ một quan sát tới một quyết định",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

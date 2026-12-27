@@ -1,0 +1,188 @@
+@bai 3.3 | Từ biểu đồ đến quy luật
+@canh 0 | Vết chân trên bãi biển
+Sáng sớm, bạn ra biển và thấy một hàng vết chân trên cát. {a}Người thứ nhất cúi xuống, đo rất kỹ: dài 25 phân, sâu 2 phân. {b}Người thứ hai nhìn một lúc, rồi hỏi: ai vừa đi qua đây, họ đi nhanh hay chậm, và đang mang vác gì mà vết sâu thế? {:hoai_nghi}Cả hai cùng nhìn một thứ. {:nghiem_tuc}{c}Một người dừng ở vết chân, {d}một người đi tới người để lại nó. Cây nến trên biểu đồ {e}cũng là những vết chân như vậy.
+> hang
+> ghi a | Người thứ nhất | viet | den
+a | • | Dài 25 phân, sâu 2 phân
+c | • | Dừng lại ở vết chân
+> ghi b | Người thứ hai | soi
+b | • | Ai vừa đi qua, nhanh hay chậm?
+b | • | Mang vác gì mà vết sâu thế?
+d | • | Đi tới người để lại nó
+> /hang
+> cau e co=36 | Trên biểu đồ | Cây nến cũng là những vết chân như vậy | vang
+
+@canh 0 | Bài này học gì
+Ta khép lại phần một bằng bài học về cách nhìn. {a}Bạn sẽ thấy hai con đường học biểu đồ, và vì sao khóa học này đi ngược chiều với phần lớn mọi người. {b}Bạn sẽ mổ xẻ một phiên giảm 7 phần trăm bằng bốn câu hỏi. {c}Và bạn sẽ biết ba định luật nằm ở đâu trong quy trình bảy bước của chương hai. {:than_thien}Sau bài này, {d}ta vào thẳng định luật đầu tiên.
+> cot cao=310
+a | bando | Hai con đường | Từ mẫu hình, hay từ quy luật
+b | soi | Bốn câu hỏi | Cho một phiên giảm 7%
+c | lop | Vị trí của định luật | Trong quy trình bảy bước
+> dai d
+
+@canh 1 | Con đường quen thuộc
+Phần lớn chúng ta bắt đầu học biểu đồ thế này. {a}Mở phần mềm, {b}nhìn các cây nến, {c}rồi cố đặt tên cho hình vừa thấy: vai đầu vai, hai đáy, cờ đuôi nheo. {d}Có tên rồi, thì tra xem hình đó báo tăng hay báo giảm. {:nghiem_tuc}Vấn đề là gì? {e}Tên gọi cho bạn cảm giác đã hiểu, trong khi bạn mới chỉ mô tả hình dáng. {:than_thien}Giống như biết tên một loài chim, mà không biết vì sao nó bay về phương nam.
+> chuoi do
+a | Mở phần mềm
+b | Nhìn cây nến
+c | Đặt tên mẫu hình
+d | Tra xem tăng hay giảm
+> hang
+> cau e | Vấn đề | Có tên gọi nên tưởng đã hiểu, thật ra mới mô tả hình dáng | do
+> ghi c | Những cái tên quen | sach | den
+c | • | Vai đầu vai, hai đáy, cờ đuôi nheo
+> /hang
+
+@canh 1 | Đi ngược chiều
+Khóa học này đi theo chiều ngược lại. {a}Ta học quy luật trước: ai đang mạnh, đã chuẩn bị bao lâu, sức bỏ ra có tương xứng không. {b}Rồi mới quay lại nhìn biểu đồ, và hỏi: quy luật nào đang để lại dấu vết ở đây? {:nghiem_tuc}Khi làm vậy, {c}bạn không cần thuộc năm mươi mẫu hình. {:vui}{d}Bạn chỉ cần ba câu hỏi, và hỏi được cho bất kỳ biểu đồ nào, kể cả biểu đồ chưa có tên.
+> chuoi
+a | Quy luật
+b | Quay lại biểu đồ
+b | Tìm dấu vết
+> hang
+> cau c | Không cần | Thuộc năm mươi mẫu hình | do
+> cau d | Chỉ cần | Ba câu hỏi, hỏi được cho bất kỳ biểu đồ nào
+> /hang
+> ghi a | Ba câu hỏi | hoi | den
+a | 1 | Ai đang mạnh hơn?
+a | 2 | Đã chuẩn bị bao lâu?
+a | 3 | Sức bỏ ra có tương xứng không?
+
+@canh 1 | Một phiên giảm 7 phần trăm
+Ta thử ngay với một ví dụ. {a}Cổ phiếu này đang ở 30 nghìn, và hôm nay {b}giảm 7 phần trăm, còn 27,9. {c}Khối lượng gấp ba lần trung bình. {:lo_lang}Màn hình đỏ rực. {:hoai_nghi}Nếu là bạn, câu đầu tiên bật ra là gì? {d}Phần lớn người ta nói ngay: đây là tín hiệu giảm giá, phải bán! {:nghiem_tuc}Có thể đúng. Nhưng câu đó {e}chưa giải thích được gì cả.
+> nen giam7 hien=truoc
+a | nhan | truoc-9 | 29.6 | hôm trước: 30 | den
+b | chay | phien | 0.8
+b | nhan | phien-5 | 28.1 | −7% | do
+c | sang | phien
+c | nhan | phien-6 | vol | gấp 3 lần | den
+||
+> ghi b | Nhìn thấy | mat | den
+b | • | Giảm 7%, còn 27,9
+c | • | Khối lượng gấp ba lần trung bình
+> cau d | Phản ứng thường gặp | Tín hiệu giảm giá, phải bán! | do
+> cau e | Nhưng | Câu đó chưa giải thích được gì | vang
+
+@canh 1 | Bốn câu hỏi thay cho một kết luận
+Người học Wyckoff sẽ hỏi bốn câu. {a}Một, khối lượng lớn này đến từ đâu, ai đang bán nhiều như vậy? {b}Hai, có ai đang mua hết lượng bán đó không? {c}Ba, sau phiên giảm mạnh, giá có giảm tiếp không? {d}Bốn, đây là người lớn đang bán dần ra, hay là một cơn bán tháo cuối cùng? {:nghiem_tuc}Cơn bán tháo đó có tên là {e}Selling Climax, nghĩa là bán cao trào. Bạn sẽ gặp lại nó ở chương năm.
+> buoc co=30 cach=12
+a | vol | Khối lượng lớn đến từ đâu? | Ai đang bán nhiều như vậy?
+b | kho | Có ai mua hết lượng bán đó không? | Hay hàng rơi mà không ai đỡ
+c | giam | Giá có giảm tiếp không? | Những phiên sau trả lời
+d | hoi | Bán dần, hay bán tháo cuối cùng? | Hai chuyện rất khác nhau
+||
+> ghi e | Tên gọi mới | sach | den
+e | • | Selling Climax: bán cao trào
+e | • | Sẽ học kỹ ở chương năm
+
+@canh 1 | Bốn câu hỏi ấy từ đâu ra
+{:hoai_nghi}Vì sao lại là bốn câu này, mà không phải câu khác? Vì chúng sinh ra từ ba định luật. {a}Câu một và câu hai là cung và cầu. {b}Câu ba là nỗ lực và kết quả: bỏ ra khối lượng lớn, thì giá có đi tiếp được không. {c}Câu bốn cần cả nguyên nhân và kết quả: trước phiên này, cổ phiếu đã trải qua điều gì. {:nghiem_tuc}{d}Biểu đồ chỉ cung cấp dữ liệu. {e}Ba định luật cho bạn cách đọc dữ liệu đó.
+> bang cot=1fr,1fr dem=22 co=30 Câu hỏi | Đến từ định luật
+a | Ai đang bán? Có ai mua hết không? | +Cung và cầu
+b | Giá có đi tiếp được không? | +Nỗ lực và kết quả
+c | Bán dần, hay bán tháo cuối cùng? | +Nguyên nhân và kết quả, cùng hai luật kia
+> hang
+> cau d | Biểu đồ | Chỉ cung cấp dữ liệu | den
+> cau e | Ba định luật | Cho bạn cách đọc dữ liệu đó
+> /hang
+
+@canh 1 | Định luật nằm ở bước nào
+Ở chương hai, bạn đã có quy trình bảy bước. {a}Quan sát, {b}thu thập bằng chứng, {c}xây giả thuyết, đánh giá mức tin cậy, phân bổ vốn, theo dõi, rồi cập nhật. {:hoai_nghi}Ba định luật đứng ở đâu? {:nghiem_tuc}{d}Ngay ở bước thứ hai. Chúng đổi dữ liệu thô thành bằng chứng có nghĩa. {:than_thien}Khối lượng gấp ba là dữ liệu. {e}Lượng bán rất lớn mà giá không xuống thêm, đó mới là bằng chứng.
+> dong co=26 dem=8 Quy trình bảy bước | xanh
+a | 1 · Quan sát
+b | 2 · Thu thập bằng chứng
+c | 3 đến 7 · Giả thuyết, tin cậy, vốn, theo dõi, cập nhật
+||
+> cau d | Ba định luật đứng ở bước 2 | Đổi dữ liệu thô thành bằng chứng có nghĩa
+> ghi d | Dữ liệu | dulieu | den
+d | • | Khối lượng gấp ba lần
+> ghi e | Bằng chứng | dung
+e | • | Bán rất nhiều mà giá không xuống thêm
+
+@canh 2 | Chờ những phiên sau
+Quay lại cổ phiếu vừa giảm 7 phần trăm. {a}Đáy của phiên đó là 27,6. {:nghiem_tuc}Câu hỏi thứ ba cần thời gian, nên ta chờ thêm mười phiên. {b}Trong lúc biểu đồ chạy, bạn để ý hai thứ thôi: {c}giá có thủng 27,6 không, và {d}khối lượng có còn lớn không. {:hoai_nghi}Rồi thử trả lời: {e}lực bán đang mạnh lên, hay đang yếu đi?
+> nen giam7 hien=phien
+a | muc | 27.6 | đáy phiên 27,6 | do | duoi | 300
+b | chay | sau | 2.4
+||
+> ghi c | Để ý hai thứ | mat | den
+c | 1 | Giá có thủng 27,6 không?
+d | 2 | Khối lượng có còn lớn không?
+> nghi e | Lực bán mạnh lên, hay yếu đi?
+
+@canh 2 | Đọc bằng ba định luật
+Mười phiên sau, {a}giá không thủng 27,6, và khối lượng nhỏ đi rõ rệt. {b}Theo cung và cầu, lực bán đã không đẩy giá xuống thêm được. {c}Theo nỗ lực và kết quả, một nỗ lực bán rất lớn, mà kết quả sau đó gần như dừng lại. {d}Theo nguyên nhân và kết quả, ta chưa thấy quá trình chuẩn bị nào đủ dài cho một nhịp tăng. {:nghiem_tuc}Hai luật nghiêng về phía tích cực, một luật nói: {e}chưa đủ, chờ thêm.
+> bang cot=340,1fr,220 dem=20 Định luật | Đọc được gì | Nghiêng về
+b | Cung và cầu | Lực bán không đẩy giá xuống thêm được | +Tích cực
+c | Nỗ lực và kết quả | Nỗ lực bán lớn, kết quả sau đó dừng lại | +Tích cực
+d | Nguyên nhân và kết quả | Chưa có quá trình chuẩn bị đủ dài | ~Chưa đủ
+> hang
+> ghi a | Dữ kiện mười phiên sau | dulieu | den
+a | • | Không thủng 27,6, khối lượng nhỏ đi
+> cau e | Kết luận tạm | Chưa đủ, chờ thêm | vang
+> /hang
+
+@canh 2 | So hai cách làm
+Bây giờ đặt hai người cạnh nhau. {a}Người thứ nhất thấy màn hình đỏ, bán ngay ở 27,9, vì tín hiệu giảm giá. {b}Người thứ hai viết bốn câu hỏi, đặt mốc 27,6, rồi theo dõi. {:nghiem_tuc}Nói cho công bằng: {c}nếu giá thủng 27,6 với khối lượng lớn, thì người thứ hai cũng bán, chỉ là bán vì một lý do rõ ràng. {:than_thien}{d}Khác biệt không nằm ở việc bán hay giữ. Nó nằm ở chỗ biết vì sao.
+> hang
+> ghi a | Người thứ nhất | tim | do
+a | • | Thấy màn hình đỏ, bán ở 27,9
+a | • | Lý do: tín hiệu giảm giá
+> ghi b | Người thứ hai | viet
+b | • | Viết bốn câu hỏi
+b | • | Đặt mốc 27,6 rồi theo dõi
+> /hang
+> cau c | Cho công bằng | Thủng 27,6 với khối lượng lớn thì người thứ hai cũng bán, vì một lý do rõ ràng | den
+> cau d co=34 | Khác biệt | Không ở việc bán hay giữ, mà ở chỗ biết vì sao | vang
+
+@canh 3 | Câu hỏi nhanh
+Đây là câu hỏi nhanh khép lại phần một. Trong quy trình bảy bước, ba định luật giúp bạn làm việc gì? {a}A, đổi dữ liệu trên biểu đồ thành bằng chứng có nghĩa. {b}B, chọn ngày mua và ngày bán. {c}C, đặt tên đúng cho mẫu hình. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Ba định luật giúp bạn làm việc gì? | A
+a | A | Đổi dữ liệu thành bằng chứng có nghĩa
+b | B | Chọn ngày mua và ngày bán
+c | C | Đặt tên đúng cho mẫu hình
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án đúng để khép phần một {r}là A. {a}Khối lượng gấp ba chỉ là một con số, cho tới khi bạn hỏi nó làm được gì cho giá. {b}Đáp án B là việc của những bước sau, và còn cần mức tin cậy, cần giới hạn rủi ro. {c}Đáp án C quay về con đường cũ: có tên mà chưa có lời giải thích. {:than_thien}Nhớ hình ảnh bãi biển nhé: từ vết chân, đi tới người để lại vết chân.
+> dap Ba định luật giúp bạn làm việc gì? | A | r
+a | A | Đổi dữ liệu thành bằng chứng có nghĩa | Con số chỉ có nghĩa khi hỏi nó làm được gì
+b | B | Chọn ngày mua và ngày bán | Việc của những bước sau
+c | C | Đặt tên đúng cho mẫu hình | Có tên mà chưa có lời giải thích
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm khi chuyển sang cách học này. {a}Hiểu nhầm thứ nhất: mẫu hình là vô dụng. {b}Mẫu hình vẫn có ích để ghi nhớ, miễn là bạn biết lực nào tạo ra nó. {c}Hiểu nhầm thứ hai: hỏi nhiều thì sẽ chậm chân. {d}Bốn câu hỏi chỉ mất hai phút, và cứu bạn khỏi một quyết định hoảng loạn. {e}Hiểu nhầm thứ ba: giảm mạnh, khối lượng lớn, thì luôn là xấu. {f}Phải xem những phiên sau, rồi mới biết ai đã thắng.
+> nham
+a | b | Mẫu hình là vô dụng | Có ích, khi biết lực nào tạo ra nó
+c | d | Hỏi nhiều thì sẽ chậm chân | Bốn câu hỏi chỉ mất hai phút
+e | f | Giảm mạnh, khối lượng lớn luôn là xấu | Xem những phiên sau mới biết ai thắng
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, có một cách tập rất hay. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã bạn quan tâm. {c}Tắt lớp Sự kiện trên biểu đồ, để không thấy các nhãn tên gọi. {d}Tìm phiên giảm mạnh nhất, tự trả lời bốn câu hỏi. {e}Sau đó mới bật lại lớp Sự kiện, xem hệ thống đọc thế nào. {:than_thien}Trả lời trước rồi mới xem đáp án, thì bạn học được nhiều hơn hẳn.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Tắt lớp Sự kiện
+> buoc co=32
+d | viet | Tìm phiên giảm mạnh nhất | Tự trả lời bốn câu hỏi trước
+e | mat | Bật lại lớp Sự kiện | Xem hệ thống đọc thế nào
+
+@canh 5 | Ba điều cần nhớ
+Ba điều để mang sang phần hai. {a}Thứ nhất, biểu đồ là vết chân, quy luật là người để lại vết chân. {b}Thứ hai, thay một kết luận vội bằng bốn câu hỏi: ai bán, ai mua hết, giá có đi tiếp không, và chuyện gì đã xảy ra trước đó. {c}Thứ ba, ba định luật đứng ở bước thu thập bằng chứng, chưa phải bước quyết định.
+> cot
+a | mat | Vết chân và người | Biểu đồ chỉ là dấu vết của quy luật
+b | hoi | Bốn câu hỏi | Thay cho một kết luận vội
+c | lop | Đứng ở bước hai | Thu thập bằng chứng, chưa quyết định
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành khép lại phần một. {a}Tìm một phiên giảm từ 4 phần trăm trở lên, khối lượng lớn. {b}Viết bốn câu hỏi, trả lời câu nào được thì trả lời. {c}Ghi lại đáy của phiên đó làm mốc. {d}Mười phiên sau quay lại, xem mốc còn giữ được không. {e}Bạn làm được hết trên app. Bài sau mở phần hai, với một câu hỏi tưởng dễ: {f}cung và cầu thật ra là gì? {:vui}Hẹn gặp bạn ở bài 3.4.
+> viec Bốn câu hỏi cho một phiên giảm
+a | Tìm phiên | Giảm từ 4% trở lên, khối lượng lớn
+b | Viết | Bốn câu hỏi và phần trả lời được
+c | Mốc | Đáy của phiên đó
+d | Hẹn lại | Mười phiên sau, mốc còn giữ không?
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Trang Phương pháp Wyckoff
+> ghi f | Bài sau · 3.4 | sach
+f | ? | Cung và cầu thật ra là gì?
+> luuy f

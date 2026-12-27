@@ -1,0 +1,173 @@
+@bai 6.26 | SOW, dấu hiệu yếu
+
+@canh 0 | Chiếc võng đứt một sợi dây
+Trưa hè, bạn nằm võng. {a}Phựt, một sợi dây ở đầu võng đứt. {:hoai_nghi}Bạn có rơi xuống đất không? {:nghiem_tuc}{b}Chưa. Võng chỉ xệ xuống một chút, rồi vẫn đung đưa. {c}Nhưng bạn thôi ngủ được rồi. {d}Vì bạn vừa biết một điều, mà năm phút trước chưa biết: dây này, đứt được. {:than_thien}{e}Sign of Weakness, viết tắt SOW, là tiếng phựt đầu tiên ấy.
+> buoc co=32 cach=13
+a | bat | Phựt, một sợi dây đứt | Trưa hè, đang nằm võng
+b | giam | Chưa rơi, chỉ xệ xuống một chút | Vẫn đung đưa | den
+c | mat | Nhưng thôi ngủ được rồi | Mắt mở to | do
+> hang
+> cau d | Vừa biết thêm một điều | Dây này, đứt được | den
+> cau e | Sign of Weakness, SOW | Tiếng phựt đầu tiên | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+SOW, ta đã gặp ở bài 6.10. Hôm nay, ta đo xem tiếng phựt ấy, nặng hay nhẹ. {a}Bạn sẽ đo một chữ rất đáng giá: chữ dễ. {b}Bạn sẽ so lần này, với những lần về mép dưới trước đó. {c}Và phân biệt một cú thủng thật, với một phiên hoảng hốt. {:than_thien}Đây là {d}bài sáu của phần năm.
+> cot cao=310
+a | can | Đo chữ dễ | Giá giảm dễ hơn trước
+b | soi | So với chính nó | Những lần về mép dưới | den
+c | hoi | Thủng thật | Hay một phiên hoảng hốt?
+> dai d
+
+@canh 1 | Lần đầu tiên không ai đỡ
+Nhìn lại cả vùng của cổ phiếu ta. {a}Lần một, về gần 45, có người đỡ, giá bật lên. {b}Suốt mấy tháng, lần nào chạm gần đó, cũng có người đỡ. {c}Tới lần này, giá đi thẳng qua, đóng cửa 43,9. {:nghiem_tuc}{d}Con số 43,9, không quan trọng bằng hai chữ: lần đầu. {:than_thien}{e}Chiếc võng này, trước giờ chưa đứt sợi nào.
+> nen phanPhoi tu=bc hien=st den=sow+4
+a | muc | 45 | mép dưới 45 | den | duoi
+a | nhan | ar+1 | 42.4 | có người đỡ | xanh
+b | chay | hetC | 2
+c | chay | sow | 0.5
+c | nhan | sow | 41.4 | 43,9 | do | -26
+||
+> cau b | Suốt mấy tháng | Lần nào chạm gần đó, cũng có người đỡ | den
+> cau d | Quan trọng hơn con số | Hai chữ: lần đầu | den
+> cau e co=34 | Chiếc võng này | Trước giờ chưa đứt sợi nào | vang
+
+@canh 1 | Đo chữ dễ
+{:hoai_nghi}Giá giảm dễ, thì đo thế nào? {:nghiem_tuc}Ta lấy khối lượng, và quãng đường giá đi. {a}Hồi tháng Chín, một tuần bán ra 25 triệu cổ phiếu, giá giảm 1 nghìn 6. {b}Tuần thủng sàn, cũng khoảng 25 triệu, giá giảm 2 nghìn 4. {c}Cùng một sức đẩy, mà đi xa gấp rưỡi. {:than_thien}{d}Đẩy cái tủ hôm qua ì ạch, hôm nay nhẹ tênh. {e}Không phải bạn khỏe lên. Là người đứng chắn phía sau tủ, đi rồi.
+> thanh nhan=330 cao=58 Giá giảm, nghìn đồng, con số minh họa | 2.8 | a | Quãng đường
+a | Tháng Chín, 25 triệu cổ phiếu | 1.6 | 1,6 | den
+b | Tuần thủng sàn, 25 triệu | 2.4 | 2,4 | do
+> hang
+> cau c | Cùng một sức đẩy | Mà đi xa gấp rưỡi | den
+> cau d | Đẩy cái tủ | Hôm qua ì ạch, hôm nay nhẹ tênh | den
+> /hang
+> cau e | Không phải bạn khỏe lên | Là người đứng chắn sau tủ, đi rồi | vang
+
+@canh 1 | Ba dấu của một cú thủng thật
+Vậy một SOW đáng tin, có gì? {a}Dấu một, đóng cửa hẳn dưới mép, chứ không chỉ chạm rồi về. {b}Dấu hai, khối lượng lớn, tức là nhiều người cùng quyết định. {c}Dấu ba, vài phiên sau, không quay lại được trong vùng. {:nghiem_tuc}{d}Dấu ba, chỉ có sau vài ngày. {:than_thien}Nên hôm nghe tiếng phựt, {e}cứ ngồi dậy đã, chưa cần chạy ra khỏi nhà.
+> buoc so=1 co=33 cach=14
+a | giam | Đóng cửa hẳn dưới mép | Không chỉ chạm rồi về
+b | vol | Khối lượng lớn | Nhiều người cùng quyết định
+c | gio | Vài phiên sau, không quay lại được | Dấu này tới muộn nhất | vang
+||
+> cau d | Dấu ba | Chỉ có sau vài ngày | den
+> cau e co=32 | Nghe tiếng phựt | Ngồi dậy đã, chưa cần chạy ra khỏi nhà | vang
+
+@canh 1 | Đường dốc trước tiếng phựt
+Sợi dây, thường không đứt bất ngờ. {a}Trước đó hai tuần, nó đã sờn. {b}Cổ phiếu của ta, sau UTAD, đỉnh sau thấp hơn đỉnh trước: 52, {c}rồi 48,9, {d}rồi 45,8. {:nghiem_tuc}{e}Mỗi lần lên, đều đuối hơn lần trước. SOW, chỉ là lúc sợi dây lên tiếng. {:than_thien}Người hay kiểm tra võng, thì đã thấy từ hôm nó sờn.
+> nen phanPhoi tu=hetB-14 hien=utad den=dayD+4
+b | nhan | utad+2 | 53.6 | 52 | do
+c | chay | test | 0.8
+c | nhan | test | 50.6 | 48,9 | do
+d | chay | hetC | 0.7
+d | nhan | hetC | 47.6 | 45,8 | do
+e | chay | dayD | 0.7
+||
+> cau a | Trước đó hai tuần | Dây đã sờn | den
+> cau e | Mỗi lần lên | Đều đuối hơn lần trước | den
+> cau e co=32 | SOW | Chỉ là lúc sợi dây lên tiếng | vang
+
+@canh 1 | Thủng thật, thủng giật mình
+Cùng một tiếng phựt, có hai kết cục. {a}Kiểu một, thủng, rồi hồi yếu dưới mép. Như cổ phiếu của ta. {b}Kiểu hai, thủng, rồi hai phiên sau đã trở lại, khối lượng còn lớn hơn. {c}Đó là cổ phiếu ở bài 6.10, sau này lên tới 88. {:nghiem_tuc}{d}Ngày thủng, hai kiểu này trông y như nhau. {:than_thien}{e}Nên SOW, là lời gọi ta nhìn kỹ hơn, trong năm phiên tới. Chưa phải là bản án.
+> bang cot=1fr,1.3fr,1.3fr dem=20 co=31 So sánh | Thủng thật | Thủng giật mình
+d | Ngày thủng | Khối lượng lớn | Khối lượng lớn
+a,b | Hai, ba phiên sau | -Hồi yếu, dưới mép | +Trở lại, khối lượng lớn hơn
+a,c | Về sau | -Đi tiếp xuống | +Vượt đỉnh, lên 88
+> cau e co=36 | SOW là lời gọi nhìn kỹ năm phiên tới | Chưa phải là bản án | vang
+
+@canh 1 | Người lớn, và bảng ghi
+Trong phòng họp, bảng ghi hôm ấy khá ngắn. {a}Đã thấy: lần đầu về mép dưới mà không có người đỡ. {b}Nghĩa là: người bán đang mạnh hơn. {c}Mức tin cậy: từ 90 lên khoảng 95. {d}Việc làm: phần nhỏ còn lại, chờ cú hồi rồi bán nốt. {:hoai_nghi}Sao không bán luôn? {:than_thien}{e}Vì bán lúc võng vừa đứt, ai cũng đang la. Đợi yên một chút, vẫn có người hỏi mua.
+> bang cot=0.9fr,2fr dem=20 co=32 Bảng ghi | Hôm sợi dây đứt
+a | Đã thấy | Lần đầu về mép dưới mà không có người đỡ
+b | Nghĩa là | Người bán đang mạnh hơn
+c | Tin cậy | *Từ 90 lên khoảng 95
+d | Việc làm | Chờ cú hồi, rồi bán nốt phần nhỏ
+> cau e co=36 | Bán lúc võng vừa đứt, ai cũng đang la | Đợi yên một chút, vẫn có người hỏi mua | vang
+
+@canh 2 | Ba phiên giảm mạnh
+Bài tập. Ba cổ phiếu, hôm qua đều giảm 5 phần trăm. {a}Cổ phiếu A: đang ở giữa một vùng đi ngang, vẫn cách mép dưới khá xa. {b}Cổ phiếu B: đóng cửa dưới mép dưới, khối lượng gấp đôi, sau ba đỉnh thấp dần. {c}Cổ phiếu C: thủng mép dưới lúc sáng, cuối ngày kéo về lại trong vùng. {:hoai_nghi}{d}Phiên nào giống SOW nhất, {e}và cần nhìn gì, trong năm phiên tới? {:nghiem_tuc}Dừng video nhé.
+> bang cot=0.5fr,1.2fr,1.5fr dem=19 co=30 Mã | Giảm | Chuyện xảy ra
+a | A | 5% | Giữa vùng, còn xa mép dưới
+b | B | 5% | Đóng dưới mép, gấp đôi, ba đỉnh thấp dần
+c | C | 5% | Thủng buổi sáng, cuối ngày về lại vùng
+||
+> ghi d | Cần trả lời | hoi
+d | 1 | Phiên nào giống SOW nhất?
+e | 2 | Cần nhìn gì trong năm phiên tới?
+> nghi e | Viết ra giấy
+
+@canh 2 | B giống nhất, và một việc phải làm
+{a}Mã B giống nhất: đóng cửa dưới mép, đông người, dây đã sờn từ trước. {b}Mã A, chỉ là một ngày xấu, trong một cái võng còn nguyên. {c}Mã C, có tiếng phựt, mà dây được buộc lại ngay trong ngày. {:nghiem_tuc}{d}Cả ba, đều giảm 5 phần trăm. Phần trăm giống nhau, vị trí khác nhau. {:than_thien}Năm phiên tới, với mã B, {e}nhìn cú hồi: có trở lại được trên mép không.
+> bang cot=0.5fr,1.1fr,1.8fr dem=20 co=31 Mã | Đọc là | Vì
+a | B | *Giống SOW nhất | Đóng dưới mép, đông người, dây đã sờn
+b | A | Một ngày xấu | Võng còn nguyên
+c | C | Chưa đứt hẳn | Dây được buộc lại trong ngày
+> hang
+> cau d | Cùng giảm 5% | Phần trăm giống nhau, vị trí khác nhau | den
+> cau e | Năm phiên tới | Cú hồi có trở lại trên mép không? | vang
+> /hang
+
+@canh 2 | Nếu bạn đang nằm trên võng
+Còn nếu, bạn đang giữ mã B thì sao? {a}Một, mở tờ giấy cũ, xem mức sai mình đã viết ở đâu. {b}Hai, nếu mức ấy là mép dưới, thì hôm nay chính là ngày làm theo nó. {c}Ba, nếu chưa từng viết, thì viết ngay hôm nay: hồi không qua mép, thì mình bớt. {:nghiem_tuc}{d}Điều tệ nhất, là nằm im, nhắm mắt, và mong dây tự nối lại. {:than_thien}{e}Dây võng, tôi chưa thấy sợi nào biết làm chuyện đó.
+> buoc so=1 co=31 cach=13
+a | sach | Mở tờ giấy cũ | Mức sai mình đã viết ở đâu?
+b | khien | Mức ấy là mép dưới? | Hôm nay là ngày làm theo nó
+c | viet | Chưa từng viết? | Viết ngay: hồi không qua mép, thì bớt | vang
+||
+> cau d | Tệ nhất | Nằm im, nhắm mắt, mong dây tự nối lại | den
+> cau e co=34 | Dây võng | Chưa thấy sợi nào biết làm chuyện đó | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Điều gì ở SOW đáng chú ý nhất? {a}A, lần đầu giá qua mép dưới, mà không ai đỡ. {b}B, cây nến hôm đó rất đỏ. {c}C, giá đã giảm đủ rẻ để mua. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Điều gì ở SOW đáng chú ý nhất? | A
+a | A | Lần đầu qua mép dưới, mà không ai đỡ
+b | B | Cây nến hôm đó rất đỏ
+c | C | Giá đã giảm đủ rẻ để mua
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Chuyện chưa từng xảy ra, vừa mới xảy ra. {b}Đáp án B, nến nào giảm mà chẳng đỏ, đỏ đậm hay nhạt là do cài màn hình. {c}Còn đáp án C, {:than_thien}thấy võng đứt dây, mà nghĩ: chỗ này thấp hơn rồi, nằm chắc êm. Thì tôi xin đứng ngoài xem.
+> dap Điều gì ở SOW đáng chú ý nhất? | A | r
+a | A | Lần đầu qua mép dưới, mà không ai đỡ | Chưa từng xảy ra, vừa mới xảy ra
+b | B | Cây nến hôm đó rất đỏ | Nến giảm nào chẳng đỏ
+c | C | Giá đã giảm đủ rẻ để mua | Võng đứt dây, mà nghĩ nằm chắc êm
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về tiếng phựt. {a}Hiểu nhầm thứ nhất: giảm mạnh ở đâu cũng là SOW. {b}Phải ở mép dưới, và phải đóng cửa bên dưới. {c}Hiểu nhầm thứ hai: có SOW là xong, khỏi nhìn nữa. {d}Còn cú hồi, nó mới xác nhận. {e}Hiểu nhầm thứ ba: SOW làm giá giảm. {f}Không, nó chỉ cho thấy, người đỡ đã đi rồi.
+> nham
+a | b | Giảm mạnh ở đâu cũng là SOW | Phải ở mép dưới, đóng cửa bên dưới
+c | d | Có SOW là xong, khỏi nhìn nữa | Còn cú hồi, nó mới xác nhận
+e | f | SOW làm giá giảm | Nó cho thấy người đỡ đã đi rồi
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi kiểm tra dây võng. {a}Mở trang Phương pháp Wyckoff, {b}chọn bộ lọc Pha D, lấy một mã phân phối. {c}Bật lớp Sự kiện, tìm nhãn SOW. {d}Đếm xem trước đó, giá đã về mép dưới mấy lần, lần nào cũng bật lên không. {e}Bật thêm lớp VSA, xem có chấm Áp lực bán ở phiên ấy không. {:nghiem_tuc}{f}Hai lớp nói cùng một ý, thì ghi hai gạch.
+> app
+a | Phương pháp Wyckoff
+b | Bộ lọc Pha D
+c | Lớp Sự kiện
+> hang
+> ghi d | Kiểm tra dây | soi | den
+d | 1 | Trước đó về mép dưới mấy lần?
+e | 2 | Có chấm Áp lực bán không?
+> cau f | Hai lớp cùng một ý | Thì ghi hai gạch | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ chiếc võng. {a}Thứ nhất, SOW là lần đầu giá qua mép dưới, mà không có người đỡ. {b}Thứ hai, đo chữ dễ: cùng sức đẩy, giá đi xa hơn. {c}Thứ ba, đợi cú hồi, rồi hãy kết luận.
+> cot
+a | bat | Lần đầu không ai đỡ | Ở mép dưới
+b | can | Đo chữ dễ | Cùng sức, đi xa hơn
+c | gio | Đợi cú hồi | Rồi hãy kết luận
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi kiểm tra dây. {a}Chọn một mã đang giữ, và đang đi ngang. {b}Đánh dấu mọi lần giá về mép dưới. {c}Ghi mỗi lần bật lên được bao xa. {d}Bật mỗi lần một thấp, là dây đang sờn. {e}Lớp Sự kiện trên app giúp bạn đánh dấu nhanh. Bài sau, quả bóng rơi xuống sàn: {f}nó nảy lên được bao cao? {:vui}Hẹn gặp bạn ở bài 6.27.
+> viec Kiểm tra dây võng
+a | Một mã | Đang giữ, và đang đi ngang
+b | Đánh dấu | Mọi lần giá về mép dưới
+c | Ghi | Mỗi lần bật lên được bao xa?
+d | Đọc | Mỗi lần một thấp, là dây đang sờn
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, lớp Sự kiện
+> ghi f | Bài sau · 6.27 | sach
+f | ? | Quả bóng nảy lên được bao cao?
+> luuy f

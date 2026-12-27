@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "4-5",
+ "title": "Giai đoạn 1: Inventory Acquisition (Accumulation)",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Năm trăm chiếc ghế cũ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Xây một vị thế, không phải mua cổ phiếu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Nếu mua thật nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Hai mục tiêu đầu tiên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Hai mục tiêu còn lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Cùng một đoạn, hai cảm giác",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Nhìn trên biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Cần bao nhiêu phiên",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Tám mươi phiên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Khi giá chạy trước kế hoạch",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

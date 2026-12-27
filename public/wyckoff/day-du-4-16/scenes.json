@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "4-16",
+ "title": "Chu kỳ trong xu hướng lớn",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Xe khách dừng giữa đường",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Vì sao đang tăng lại phải nghỉ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Tích lũy lại trên biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Phân phối lại trên biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Vì sao nhiều người nhầm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Bốn chỗ để tìm bằng chứng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Phải chấp nhận chờ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Hai cổ phiếu giống hệt nhau",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Khối lượng kể phần còn lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Kế hoạch cho cả hai hướng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+@bai 4.8 | Giai đoạn 4: Price Discovery (Markdown)
+
+@canh 0 | Xô nước đổ ra sân
+Bạn đổ một xô nước ra sân gạch. {a}Nước chảy, {b}lúc nhanh, lúc chậm, {c}gặp chỗ trũng thì dừng lại một chút, {d}đầy rồi lại chảy tiếp. {:nghiem_tuc}Không ai đẩy nước cả. {e}Nó chỉ đi tìm chỗ phẳng. {:hoai_nghi}Bao giờ thì dừng? {:than_thien}Khi tới đúng chỗ mà không còn lý do để chảy nữa. {f}Giá, sau khi người đỡ rời đi, cũng đi tìm một chỗ như vậy.
+> buoc co=31 cach=13
+a | nuoc | Nước chảy
+b | nhip | Lúc nhanh, lúc chậm
+c | cho | Gặp chỗ trũng thì dừng một chút
+d | toi | Đầy rồi lại chảy tiếp
+||
+> cau e | Không ai đẩy | Nước chỉ đi tìm chỗ phẳng | den
+> cau f | Giá cũng vậy | Người đỡ rời đi, giá đi tìm mức cân bằng mới | vang
+
+@canh 0 | Bài này học gì
+Giai đoạn bốn, tên tiếng Anh là Price Discovery, cũng chính là Markdown, giảm giá. {a}Bạn sẽ hiểu nó là quá trình tìm mức cân bằng mới, không nhất thiết là sụp đổ. {b}Bạn sẽ biết bốn thứ quyết định giá giảm nông hay sâu. {c}Và bạn xem Composite Man làm gì trong lúc đó, câu trả lời hơi bất ngờ. {:than_thien}Đây là {d}bài cuối của phần hai, ta gom bốn giai đoạn vào một bảng.
+> cot cao=310
+a | can | Tìm mức cân bằng mới | Không nhất thiết là sụp đổ
+b | nui | Nông hay sâu? | Bốn thứ quyết định | den
+c | nguoi | Ông làm gì lúc đó? | Câu trả lời hơi bất ngờ
+> dai d
+
+@canh 1 | Khi người đỡ đã xong việc
+Quỹ của ta đã bán xong phần lớn hàng. {a}Họ không còn lý do để giữ giá. {b}Người muốn mua thì phần lớn đã mua rồi, nên lực mua yếu đi. {c}Trong khi đó, có rất nhiều người đang giữ cổ phiếu, và có thể bán bất cứ lúc nào. {:nghiem_tuc}{d}Ba điều ấy cộng lại, cung bắt đầu thắng cầu. {:than_thien}Bạn để ý, {e}không cần ai ra tay đánh xuống.
+> chuoi do
+a | Không ai còn lý do giữ giá
+b | Người muốn mua, phần lớn đã mua
+c | Rất nhiều người đang giữ, có thể bán
+> cau d co=38 | Cộng lại | Cung bắt đầu thắng cầu | do
+> cau e co=38 | Để ý | Không cần ai ra tay đánh xuống | vang
+
+@canh 1 | Nước chảy trên biểu đồ
+Đoạn cuối của cổ phiếu mô phỏng. {a}Giá rời vùng 43, xuống 38. {b}Dừng một chút, hồi lên gần 40, đó là một chỗ trũng nhỏ. {c}Rồi chảy tiếp về quanh 31. {d}Ở đó, giá đi ngang từ 30 đến 33, khối lượng nhỏ dần. {:nghiem_tuc}Có vẻ nước đã tìm được chỗ phẳng. {:hoai_nghi}{e}Có vẻ thôi, vì biểu đồ mới cho ta hơn một tháng để nhìn.
+> nen chienDich hien=het3 tu=dinh+28
+a | chay | g1 | 1
+b | chay | g2 | 0.7
+c | chay | day | 1.1
+d | chay | cuoi | 1.4
+a | nhan | g1-6 | 37 | xuống 38 | do | -50
+b | nhan | g2 | 42 | hồi gần 40 | den | 40
+d | nhan | cuoi-12 | 35.4 | 30 đến 33 | xanh
+d | nhan | cuoi-9 | vol | nhỏ dần | den | 0 | -14
+||
+> ghi a | Ba chặng | giam | do
+a | 1 | Rời vùng 43, xuống 38
+b | 2 | Hồi lên gần 40, chỗ trũng nhỏ
+c | 3 | Chảy tiếp về quanh 31
+> cau e | Có vẻ đã tìm được chỗ phẳng | Có vẻ thôi, mới có hơn một tháng để nhìn | vang
+
+@canh 1 | Không phải lúc nào cũng sụp đổ
+Nhiều người nghe chữ giảm giá là nghĩ ngay tới sụp đổ. {:nghiem_tuc}Thật ra có ba kiểu. {a}Giảm nhẹ: giá lùi một đoạn ngắn, rồi tìm được cân bằng. {b}Giảm sâu: mất một nửa, hoặc hơn, và rất lâu mới ổn định. {c}Hoặc chỉ là điều chỉnh, trong một xu hướng tăng lớn hơn. {:hoai_nghi}Lúc mới bắt đầu, ba kiểu này trông thế nào? {d}Giống hệt nhau. {e}Đó là lý do bạn cần mức vô hiệu, chứ không cần tài đoán.
+> phac cao=380
+a | 1 | Giảm nhẹ | Lùi ngắn, rồi cân bằng | vang | ngang
+b | 2 | Giảm sâu | Mất một nửa, rất lâu mới ổn định | do | giam
+c | 3 | Điều chỉnh | Trong một xu hướng tăng lớn hơn | xanh | tang
+> hang
+> cau d | Lúc mới bắt đầu | Ba kiểu trông giống hệt nhau | den
+> cau e | Vì thế | Cần mức vô hiệu, không cần tài đoán | vang
+> /hang
+
+@canh 1 | Bốn thứ quyết định nông hay sâu
+{:hoai_nghi}Vậy điều gì làm giá dừng sớm, hay rơi sâu? {a}Thứ nhất, lượng hàng còn chờ bán: còn nhiều thì còn đi xuống. {b}Thứ hai, người mua mới: có ai thấy giá này đáng mua chưa? {c}Thứ ba, bối cảnh chung: lãi suất, tín dụng, kinh tế. {d}Thứ tư, kỳ vọng: mọi người đang chờ tin tốt lên, hay xấu đi? {:nghiem_tuc}Không có con số cố định nào, {e}kiểu như cứ giảm 30 phần trăm là hết.
+> the cot=2 cao=150
+a | kho | Hàng còn chờ bán | Còn nhiều thì còn đi xuống
+b | mua | Người mua mới | Có ai thấy giá này đáng mua chưa?
+c | vu | Bối cảnh chung | Lãi suất, tín dụng, kinh tế
+d | noi | Kỳ vọng | Đang chờ tốt lên, hay xấu đi?
+> cau e | Không có con số cố định | Kiểu "cứ giảm 30% là hết" | do
+
+@canh 1 | Ông ấy đang làm gì
+{:hoai_nghi}Vậy trong lúc giá giảm, Composite Man làm gì? Bán khống? Đánh xuống? {:nghiem_tuc}Phần lớn thời gian, {a}ông gần như không làm gì cả. {b}Chiến dịch đã xong. {c}Quỹ của ta giờ có 900 tỷ tiền mặt. {d}Họ ngồi đọc báo cáo, đánh giá doanh nghiệp khác, xem bối cảnh chung. {:than_thien}Trong khi nhiều người ngồi nhìn bảng điện mà lo, {e}họ đang chuẩn bị cho chiến dịch tiếp theo.
+> hang
+> ghi b | Đã xong | dung
+b | ✓ | Chiến dịch kết thúc
+c | ✓ | 900 tỷ đồng tiền mặt
+> ghi d | Đang làm | sach | den
+d | • | Đọc báo cáo, đánh giá doanh nghiệp khác
+d | • | Xem bối cảnh chung
+> /hang
+> cau a co=36 | Trong lúc giá giảm | Ông gần như không làm gì cả với cổ phiếu này
+> cau e co=36 | Thật ra | Đang chuẩn bị cho chiến dịch tiếp theo | vang
+
+@canh 1 | Chuẩn bị cho chu kỳ mới
+Giảm giá không phải là hết chuyện. Khi {a}giá đã đủ hấp dẫn, {b}người bán cạn dần, {c}doanh nghiệp vẫn còn giá trị, {d}và bối cảnh chung bớt xấu, {:nghiem_tuc}thì một chiến dịch mới có thể bắt đầu. {e}Chú ý điều kiện thứ ba. {:lo_lang}Nếu doanh nghiệp không còn giá trị, thì ba điều kiện kia có đủ, {f}cũng không ai quay lại gom.
+> buoc so=1 co=32 cach=14
+a | xu | Giá đủ hấp dẫn | So với giá trị, không phải so với đỉnh cũ
+b | nuoc | Người bán cạn dần | Giảm mà khối lượng nhỏ đi
+c | nha | Doanh nghiệp còn giá trị | Điều kiện quan trọng nhất
+d | vu | Bối cảnh chung bớt xấu | Chưa cần tốt, chỉ cần bớt xấu
+||
+> cau e | Chú ý điều kiện thứ ba | Doanh nghiệp phải còn giá trị | den
+> cau f | Nếu không | Không ai quay lại gom | do
+
+@canh 2 | Hai cổ phiếu cùng giảm 20 phần trăm
+Ta tập phân biệt. {a}Cổ phiếu X và Y đều đã giảm 20 phần trăm từ đỉnh. {b}X: ba tuần gần đây giá đi ngang, khối lượng nhỏ dần, lợi nhuận quý vừa rồi vẫn tăng. {c}Y: tuần nào cũng có đáy thấp hơn, khối lượng mỗi lần giảm lại lớn hơn, và công ty vừa hoãn nộp báo cáo. {:hoai_nghi}{d}Cổ phiếu nào có vẻ gần mức cân bằng mới hơn? Dựa vào đâu?
+> bang cot=230,1fr,1fr dem=20 co=29 Sau khi giảm 20% | Cổ phiếu X | Cổ phiếu Y
+b,c | Giá gần đây | Đi ngang ba tuần | Tuần nào cũng có đáy thấp hơn
+b,c | Khối lượng | Nhỏ dần | Mỗi lần giảm lại lớn hơn
+b,c | Doanh nghiệp | Lợi nhuận quý vẫn tăng | Vừa hoãn nộp báo cáo
+||
+> cau a | Giống nhau | Cả hai đều giảm 20% từ đỉnh | den
+> nghi d | Cái nào gần cân bằng hơn?
+
+@canh 2 | Cùng mức giảm, khác chặng đường
+Nghiêng về X. {a}Giá X ngừng tạo đáy mới, tức là lực bán không đi thêm được. {b}Khối lượng nhỏ dần, người chờ bán có vẻ ít đi. {c}Doanh nghiệp vẫn có lãi. {:nghiem_tuc}Còn Y, {d}cả ba dòng đều nói: nước vẫn đang chảy. {:than_thien}Bài học ở đây là, {e}mức giảm không cho bạn biết đã đủ hay chưa. {f}Cách giá, khối lượng và doanh nghiệp phản ứng, mới cho bạn biết.
+> bang cot=300,1fr,1fr dem=18 co=29 Bằng chứng | Cổ phiếu X | Cổ phiếu Y
+a,d | Đáy mới | +Đã ngừng | -Vẫn tiếp tục
+b,d | Người chờ bán | +Có vẻ ít đi | -Vẫn đông
+c,d | Doanh nghiệp | +Vẫn có lãi | -Có điều chưa rõ
+> hang
+> cau e | Mức giảm | Không cho biết đã đủ hay chưa | do
+> cau f | Phản ứng | Của giá, khối lượng và doanh nghiệp mới cho biết | vang
+> /hang
+
+@canh 2 | Bốn giai đoạn trên một bảng
+Giờ gom cả phần hai vào một bảng. {a}Mua gom: xây vị thế với giá vốn thấp, trạng thái chính là hấp thụ nguồn cung. {b}Tăng giá: tăng giá trị danh mục, cầu thắng cung. {c}Phân phối: biến lãi thành tiền, hàng được chuyển tay. {d}Giảm giá: thị trường tìm cân bằng mới, cung thắng cầu. {:nghiem_tuc}{e}Không ai giao dịch để vẽ ra biểu đồ. Họ giải bốn bài toán, và biểu đồ là vết mực để lại.
+> bang cot=300,1fr,1fr dem=20 co=30 Giai đoạn | Mục tiêu | Trạng thái chính
+a | 1. Mua gom | Xây vị thế, giá vốn thấp | +Hấp thụ nguồn cung
+b | 2. Tăng giá | Tăng giá trị danh mục | +Cầu thắng cung
+c | 3. Phân phối | Biến lãi thành tiền | *Hàng được chuyển tay
+d | 4. Giảm giá | Tìm mức cân bằng mới | -Cung thắng cầu
+> cau e co=34 | Không ai giao dịch để vẽ ra biểu đồ | Họ giải bốn bài toán, biểu đồ là vết mực để lại | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh khép lại phần hai. Giai đoạn giảm giá, Markdown, là gì? {a}A, luôn là một cú sụp đổ. {b}B, là lúc dòng vốn lớn bận rộn nhất. {c}C, là quá trình thị trường đi tìm mức cân bằng mới. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Giai đoạn giảm giá, Markdown, là gì? | C
+a | A | Luôn là một cú sụp đổ
+b | B | Lúc dòng vốn lớn bận rộn nhất
+c | C | Quá trình thị trường đi tìm mức cân bằng mới
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Có thể nông, có thể sâu, có thể chỉ là điều chỉnh. {a}Đáp án A sai ở chữ luôn. {b}Đáp án B thì ngược lại: họ thường đã đứng ngoài, và đang chuẩn bị việc khác. {:nghiem_tuc}Nhớ rằng, tìm cân bằng không có nghĩa là an toàn. {:than_thien}Nước đi tìm chỗ phẳng, mà vẫn có thể cuốn trôi đôi dép của bạn.
+> dap Giai đoạn giảm giá, Markdown, là gì? | C | r
+a | A | Luôn là một cú sụp đổ | Sai ở chữ "luôn"
+b | B | Lúc dòng vốn lớn bận rộn nhất | Họ thường đã đứng ngoài
+c | C | Quá trình thị trường đi tìm mức cân bằng mới | Có thể nông, sâu, hoặc chỉ là điều chỉnh
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về giai đoạn giảm. {a}Hiểu nhầm thứ nhất: giảm nhiều là rẻ. {b}Rẻ hay không phải so với giá trị, không so với đỉnh cũ. {c}Hiểu nhầm thứ hai: có tổ chức đang cố đánh xuống. {d}Phần lớn chỉ là không ai đỡ nữa. {e}Hiểu nhầm thứ ba: hồi mạnh một phiên là hết giảm. {f}Trong nhịp giảm vẫn có những phiên hồi rất mạnh, đó có thể chỉ là chỗ trũng nhỏ.
+> nham
+a | b | Giảm nhiều là rẻ | So với giá trị, không so với đỉnh cũ
+c | d | Có tổ chức đang cố đánh xuống | Phần lớn chỉ là không ai đỡ nữa
+e | f | Hồi mạnh một phiên là hết giảm | Có thể chỉ là chỗ trũng nhỏ
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tìm một mã đang trôi, và quan sát. {a}Mở trang Toàn cảnh Wyckoff, {b}chọn vùng Markdown, {c}lấy một mã. {d}Xem ba tuần gần đây: còn tạo đáy mới không, khối lượng thế nào? {e}Rồi mở phần cơ bản của doanh nghiệp, xem lợi nhuận các quý. {:nghiem_tuc}Hôm nay chỉ quan sát thôi, {:than_thien}chưa cần quyết định gì cả.
+> app
+a | Toàn cảnh Wyckoff
+b | Vùng Markdown
+c | Mở một mã
+> hang
+> ghi d | Trên biểu đồ | nen | den
+d | • | Còn tạo đáy mới không?
+d | • | Khối lượng lớn lên, hay nhỏ đi?
+> ghi e | Phân tích cơ bản | nha
+e | • | Lợi nhuận các quý gần đây
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ xô nước trên sân. {a}Thứ nhất, giảm giá là quá trình tìm mức cân bằng mới, sau khi mất người đỡ. {b}Thứ hai, nông hay sâu tùy vào hàng còn chờ bán, người mua mới, bối cảnh, và kỳ vọng. {c}Thứ ba, đó là lúc dòng vốn lớn cầm tiền mặt, và chuẩn bị. Bạn cũng có thể làm như vậy.
+> cot
+a | can | Tìm cân bằng mới | Sau khi mất người đỡ
+b | nui | Nông hay sâu | Tùy bốn yếu tố, không có con số cố định
+c | tien | Cầm tiền, và chuẩn bị | Bạn cũng có thể làm như vậy
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tìm chỗ phẳng của dòng nước. {a}Chọn hai mã đều đã giảm khoảng 20 đến 30 phần trăm từ đỉnh. {b}So ba dòng: đáy mới, khối lượng, doanh nghiệp. {c}Mã nào có vẻ gần cân bằng hơn? {d}Ghi thêm điều gì sẽ khiến bạn đổi ý. {e}Trên app có vùng Markdown để chọn. Sang phần ba, {f}ta vào trong đầu Composite Man, ở từng giai đoạn. {:vui}Hẹn gặp bạn ở bài 4.9.
+> viec Tìm chỗ phẳng của dòng nước
+a | Chọn hai mã | Cùng giảm 20 đến 30% từ đỉnh
+b | So ba dòng | Đáy mới, khối lượng, doanh nghiệp
+c | Mã nào gần hơn? | Kèm lý do
+d | Điều kiện đổi ý | Một dòng
+||
+> ghi e | Trên app Paper2Pro | bando | den
+e | → | Toàn cảnh Wyckoff, vùng Markdown
+> ghi f | Bài sau · 4.9 | sach
+f | ? | Ông ấy nghĩ gì ở từng giai đoạn?
+> luuy f

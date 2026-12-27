@@ -1,0 +1,175 @@
+@bai 4.6 | Giai đoạn 2: Value Expansion (Markup)
+
+@canh 0 | Thả diều trên đê
+Chiều hè, một cậu bé mang diều ra đê. {a}Diều phải làm xong, khung chắc, dây đủ dài. {b}Chỗ thả phải thoáng, ít cành cây. {c}Và phải có gió. {:nghiem_tuc}Thiếu một trong ba, {d}cậu bé có chạy khản hơi, diều cũng rơi. {:vui}Đủ cả ba, {e}cậu chỉ cần nâng nhẹ, rồi gió làm phần còn lại. {:than_thien}Một nhịp tăng giá khỏe cũng cần đúng ba thứ như thế.
+> cot cao=290 so=khong
+a | xay | Diều đã xong | Khung chắc, dây đủ dài
+b | nui | Chỗ thả thoáng | Ít cành cây
+c | tang | Có gió | Gió làm phần còn lại
+> hang
+> cau d | Thiếu một trong ba | Chạy khản hơi, diều cũng rơi | do
+> cau e | Đủ cả ba | Chỉ cần nâng nhẹ | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Ta sang giai đoạn hai, tên tiếng Anh là Value Expansion, cũng chính là Markup, tăng giá. {a}Bạn sẽ thấy, với dòng vốn lớn, giá tăng là công cụ, không phải mục tiêu. {b}Bạn sẽ học ba điều kiện để một nhịp tăng đi được xa. {c}Và bạn nhận ra lúc một người đi mua, chuyển thành người trông coi xu hướng. {:than_thien}Đây là {d}bài thứ hai của phần hai, tiếp tục với cổ phiếu ở bài trước.
+> cot cao=310
+a | bua | Công cụ, không phải mục tiêu | Vì sao cần giá tăng
+b | so | Ba điều kiện | Để nhịp tăng đi được xa
+c | khien | Đổi vai | Từ người mua, thành người trông coi | den
+> dai d
+
+@canh 1 | Mục tiêu đổi hẳn
+Quỹ của bài trước đã có đủ {a}20 triệu cổ phiếu, giá vốn 26 nghìn. {b}Từ ngày đó, mong muốn của họ quay ngược một trăm tám mươi độ. {:nghiem_tuc}Hôm qua, giá tăng là tin xấu. {c}Hôm nay, mỗi một nghìn đồng giá tăng, danh mục thêm 20 tỷ. {:hoai_nghi}Cùng một người, cùng một cổ phiếu, {d}cái gì đã đổi? {:than_thien}Không phải tính cách. Chỉ là {e}công việc đã sang bước khác.
+> hang
+> ghi a | Khi đang mua gom | kho | den
+b | • | Mong giá đứng yên
+b | • | Giá tăng sớm là tin xấu
+> ghi c | Khi đã đủ hàng | tang
+c | • | 20 triệu cổ phiếu, giá vốn 26.000
+c | • | Giá thêm 1.000 đồng, thêm 20 tỷ
+> /hang
+> cau d co=36 | Cái gì đã đổi? | Không phải con người
+> cau e co=36 | Mà là | Công việc đã sang bước khác | vang
+
+@canh 1 | Giá tăng là công cụ
+Vậy giá tăng để làm gì? {a}Để giá trị của quỹ tăng lên, người góp vốn hài lòng. {b}Để cổ phiếu được nhiều người biết tới. {c}Và để chuẩn bị cho bước sau, vì muốn bán ở giá tốt, thì trước hết phải có giá tốt. {:nghiem_tuc}Bạn thấy không, {d}giá tăng nằm ở giữa con đường, không nằm ở cuối. {:hoai_nghi}Người dừng lại ở đây và ăn mừng, {e}là người quên mất mình chưa có đồng tiền mặt nào.
+> buoc co=32 cach=14
+a | banh | Giá trị của quỹ tăng lên | Người góp vốn hài lòng
+b | noi | Được nhiều người biết tới | Lực mua mới bắt đầu tìm đến
+c | toi | Chuẩn bị cho bước sau | Muốn bán ở giá tốt, phải có giá tốt
+> hang
+> cau d | Giá tăng | Nằm ở giữa con đường, không nằm ở cuối | vang
+> cau e | Ăn mừng quá sớm | Là quên mất mình chưa có đồng tiền mặt nào | do
+> /hang
+
+@canh 1 | Diều chắc, và chỗ thả thoáng
+Điều kiện thứ nhất, {a}đủ hàng. {b}Nếu mới mua được rất ít, thì họ không có nhiều lý do để muốn giá lên. {:nghiem_tuc}Điều kiện thứ hai, {c}người bán đã ít. {d}Nếu còn nhiều người chờ bán, thì mỗi bước đi lên đều đụng cành cây. {:than_thien}Hai điều kiện này được chuẩn bị ở giai đoạn một. {e}Đó là lý do mua gom luôn đứng trước tăng giá, chứ không phải ngược lại.
+> hang
+> ghi a | Điều kiện 1: đủ hàng | kho
+b | • | Hàng ít thì ít lý do muốn giá lên
+b | • | Như con diều đã làm xong
+> ghi c | Điều kiện 2: người bán đã ít | nuoc
+d | • | Còn nhiều người bán thì đi lên rất nặng
+d | • | Như chỗ thả ít cành cây
+> /hang
+> cau e co=34 | Cả hai được chuẩn bị ở giai đoạn một | Nên mua gom luôn đứng trước tăng giá | vang
+
+@canh 1 | Gió là người mua mới
+Điều kiện thứ ba, {a}có người mua mới. {:nghiem_tuc}Quỹ không tự mua mãi để đẩy giá, vì như vậy là tự mua đắt hàng của chính mình. {b}Họ cần người khác tham gia: {c}nhà đầu tư cá nhân thấy giá lên, {d}người giao dịch theo đà, {e}các quỹ chỉ số như ETF, và những quỹ khác tới muộn hơn. {:than_thien}Đó là gió. {f}Gió đủ mạnh, thì xu hướng tự đi, không cần ai nâng.
+> cau a | Điều kiện 3 | Có người mua mới
+> the cot=2 cao=140
+b | cam | Không tự mua mãi | Tự mua đắt hàng của chính mình | do
+c | nguoi | Nhà đầu tư cá nhân | Thấy giá lên thì chú ý
+d | nhip | Người giao dịch theo đà | Mua khi xu hướng rõ
+e | bank | ETF và các quỹ khác | Tới muộn hơn, tiền nhiều hơn
+> cau f | Gió đủ mạnh | Xu hướng tự đi, không cần ai nâng | vang
+
+@canh 1 | Nhìn trên biểu đồ
+Tiếp tục cổ phiếu mô phỏng. {a}Giá rời vùng, từ 27 đi lên. {b}Lên 34 thì nghỉ, khối lượng nhỏ hẳn. {c}Lên hơn 40 lại nghỉ, khối lượng cũng nhỏ. {d}Rồi lên 45. {:nghiem_tuc}Hai lần nghỉ ấy chính là lúc kiểm tra gió. {e}Giá lùi mà ít người bán theo, tức là phần lớn người giữ vẫn muốn giữ. {:than_thien}Nhịp tăng khỏe không phải là nhịp tăng không nghỉ, mà là nhịp tăng nghỉ rất nhẹ.
+> nen chienDich hien=het1 tu=het1-14 den=dinh+2
+a | chay | d1 | 1.4
+b | chay | h1 | 0.7
+c | chay | h2 | 1.4
+d | chay | dinh | 1
+b | nhan | h1-2 | 36.2 | nghỉ lần một | den | -50
+b | nhan | h1-2 | vol | nhỏ hẳn | den | 0 | -14
+c | nhan | h2-2 | 42.6 | nghỉ lần hai | den | -60
+c | nhan | h2-2 | vol | nhỏ hẳn | den | 0 | -14
+||
+> ghi e | Đọc hai lần nghỉ | mat
+e | • | Giá lùi, ít người bán theo
+e | • | Người giữ phần lớn vẫn muốn giữ
+> cau e | Nhịp tăng khỏe | Không phải là không nghỉ, mà là nghỉ rất nhẹ | vang
+
+@canh 1 | Từ người mua thành người trông coi
+Ở giai đoạn này, Composite Man hỏi những câu khác hẳn. {a}Xu hướng có đang khỏe không? {b}Vùng giá quan trọng có cần được bảo vệ không? {c}Có nên để giá lùi sâu một chút không? {d}Người mua mới đã đủ đông để tự kéo giá chưa? {:nghiem_tuc}{e}Ông không còn là người đi mua. Ông là người trông coi. {:than_thien}Và nhiều hôm, công việc của người trông coi, là không làm gì cả.
+> the cot=2 cao=150
+a | nhip | Xu hướng có khỏe không? | Lùi nông, hay lùi sâu?
+b | khien | Có cần bảo vệ vùng giá nào? | Nơi nhiều người đang nhìn
+c | giam | Có nên để giá lùi một chút? | Lùi cũng là một phép thử
+d | nhom | Người mua mới đủ đông chưa? | Đã có thể tự kéo giá?
+> cau e | Đổi vai | Từ người đi mua, thành người trông coi xu hướng | vang
+
+@canh 2 | Chấm ba điều kiện
+Tới lượt bạn chấm điểm. {a}Cổ phiếu C đi ngang năm tháng, có ba lần bán mạnh đều được đỡ. {b}Gần đây, giá lùi thì khối lượng rất nhỏ. {c}Nhưng mỗi lần nhích lên, khối lượng cũng nhỏ, và chưa lần nào ra khỏi vùng. {:hoai_nghi}{d}Ba điều kiện, cổ phiếu C có mấy? Và nếu là bạn, bạn làm gì lúc này? {:nghiem_tuc}Dừng lại và chấm từng dòng nhé.
+> bang cot=1fr,300 dem=22 co=29 Dữ kiện | Điều kiện nào?
+a | Đi ngang năm tháng, ba lần bán mạnh đều được đỡ | ~?
+b | Giá lùi thì khối lượng rất nhỏ | ~?
+c | Nhích lên cũng nhỏ, chưa ra khỏi vùng | ~?
+||
+> nghi d | Có mấy trên ba điều kiện?
+
+@canh 2 | Hai trên ba
+Dữ kiện đầu, {a}bán mạnh mà được đỡ, cho thấy có thể ai đó đã gom khá nhiều: điều kiện một, có vẻ đạt. {b}Lùi mà khối lượng nhỏ: người bán đã ít, điều kiện hai, có vẻ đạt. {c}Nhích lên với khối lượng nhỏ: chưa có gió, điều kiện ba, chưa đạt. {:nghiem_tuc}Hai trên ba. {d}Diều đã xong, chỗ thả đã thoáng, nhưng trời lặng gió. {e}Việc hợp lý là đưa vào danh sách theo dõi, và ghi: gió sẽ trông như thế nào.
+> bang cot=1.2fr,1fr dem=20 co=29 Điều kiện | Cổ phiếu C
+a | 1. Đủ hàng | +Có vẻ đạt
+b | 2. Người bán đã ít | +Có vẻ đạt
+c | 3. Có người mua mới | -Chưa đạt
+> hang
+> cau d | Hai trên ba | Diều đã xong, chỗ thả thoáng, nhưng trời lặng gió | den
+> cau e | Việc hợp lý | Theo dõi, và ghi trước: gió sẽ trông như thế nào | vang
+> /hang
+
+@canh 2 | Tính giá trị danh mục
+Quay lại quỹ của ta, tính thử vài mốc. {a}Lúc mua xong, 20 triệu nhân 26 nghìn, là 520 tỷ. {b}Khi giá 34, danh mục là 680 tỷ. {c}Khi giá 45, là 900 tỷ. {:vui}{d}Lãi 380 tỷ, bằng 73 phần trăm giá vốn. {:nghiem_tuc}Rất đẹp, trên giấy. {:hoai_nghi}{e}Có bao nhiêu trong số đó là tiền mặt? Chưa một đồng nào. {:than_thien}Vì vậy mới có giai đoạn ba.
+> thanh nhan=330 cao=54 20 triệu cổ phiếu trị giá bao nhiêu? | 1000 | a | Tỷ đồng, ví dụ minh họa
+a | Giá 26.000, mua xong | 520 | 520 tỷ | den
+b | Giá 34.000 | 680 | 680 tỷ
+c | Giá 45.000 | 900 | 900 tỷ
+> hang
+> cau d | Lãi trên giấy | 380 tỷ, bằng 73% giá vốn
+> cau e | Tiền mặt thu về | Chưa một đồng nào | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Với dòng vốn lớn, giá tăng ở giai đoạn hai là gì? {a}A, là mục tiêu cuối cùng của cả chiến dịch. {b}B, là công cụ, để tăng giá trị danh mục và chuẩn bị cho lối ra. {c}C, là phần thưởng cho người mua ở đáy. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Với dòng vốn lớn, giá tăng ở giai đoạn hai là gì? | B
+a | A | Mục tiêu cuối cùng của cả chiến dịch
+b | B | Công cụ để tăng giá trị, và chuẩn bị lối ra
+c | C | Phần thưởng cho người mua ở đáy
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Không có giá tăng thì không có lãi để hiện thực hóa, nhưng tăng xong thì việc vẫn chưa xong. {a}Đáp án A là chỗ nhiều người dừng lại quá sớm. {c}Đáp án C nghe vui tai, nhưng thị trường không trao thưởng cho ai, {:than_thien}và cũng ít ai mua được đúng đáy.
+> dap Với dòng vốn lớn, giá tăng ở giai đoạn hai là gì? | B | r
+a | A | Mục tiêu cuối cùng của cả chiến dịch | Tăng xong, việc vẫn chưa xong
+b | B | Công cụ để tăng giá trị, và chuẩn bị lối ra | Chưa bán thì lãi còn trên giấy
+c | C | Phần thưởng cho người mua ở đáy | Thị trường không trao thưởng cho ai
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về giai đoạn tăng giá. {a}Hiểu nhầm thứ nhất: họ mua liên tục để kéo giá lên. {b}Phần lớn lực kéo tới từ người mua mới, họ chủ yếu là không bán. {c}Hiểu nhầm thứ hai: tăng khỏe thì không có phiên giảm. {d}Tăng khỏe vẫn nghỉ, chỉ là nghỉ nhẹ. {e}Hiểu nhầm thứ ba: đã tăng 30 phần trăm thì quá muộn. {f}Muộn hay không, tùy vào bằng chứng và mức vô hiệu, không tùy vào con số đã tăng.
+> nham
+a | b | Họ mua liên tục để kéo giá | Lực kéo chủ yếu từ người mua mới
+c | d | Tăng khỏe thì không có phiên giảm | Vẫn nghỉ, chỉ là nghỉ nhẹ
+e | f | Đã tăng 30% thì quá muộn | Tùy bằng chứng và mức vô hiệu
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn xem một nhịp tăng đang nghỉ thế nào. {a}Mở trang Toàn cảnh Wyckoff, {b}chọn vùng Markup, {c}lấy một mã. {d}Trên biểu đồ, tìm hai lần giá lùi gần nhất. {e}So khối lượng lúc lùi với khối lượng lúc tăng. {:nghiem_tuc}Nhỏ hơn hẳn, là nghỉ nhẹ. {f}Lớn bằng hoặc lớn hơn, là một câu hỏi cần ghi lại. {:than_thien}Bạn vừa làm công việc của người trông coi đấy.
+> app
+a | Toàn cảnh Wyckoff
+b | Vùng Markup
+c | Mở một mã
+> bang cot=1fr,1fr dem=22 co=30 Khối lượng lúc lùi | Đọc là
+d,e | Nhỏ hơn hẳn lúc tăng | +Nghỉ nhẹ
+f | Bằng hoặc lớn hơn | -Một câu hỏi cần ghi lại
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ con diều trên đê. {a}Thứ nhất, giá tăng là công cụ để tăng giá trị danh mục, không phải đích đến. {b}Thứ hai, ba điều kiện: đủ hàng, người bán đã ít, và có người mua mới. {c}Thứ ba, nhịp tăng khỏe vẫn nghỉ, nhưng nghỉ với khối lượng nhỏ. Và lãi trên giấy, vẫn chỉ là trên giấy.
+> cot
+a | bua | Giá tăng là công cụ | Không phải đích đến
+b | so | Ba điều kiện | Đủ hàng, ít người bán, có người mua mới
+c | nhip | Nghỉ nhẹ | Lùi với khối lượng nhỏ
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi kiểm tra ba điều kiện. {a}Chọn một mã đang tăng, và một mã đang đi ngang. {b}Chấm từng điều kiện: đạt, chưa đạt, hoặc chưa rõ. {c}Với mã đang tăng, ghi khối lượng của hai lần nghỉ gần nhất. {d}Viết một câu: gió đang mạnh lên, hay yếu đi? {e}Trên app có vùng Markup để bạn chọn mã. Bài sau, tới bài toán của người thành công: {f}bán cho ai? {:vui}Hẹn gặp bạn ở bài 4.7.
+> viec Kiểm tra ba điều kiện
+a | Chọn hai mã | Đang tăng, và đang đi ngang
+b | Chấm điểm | Đạt, chưa đạt, hoặc chưa rõ
+c | Hai lần nghỉ | Khối lượng từng lần
+d | Viết một câu | Gió mạnh lên, hay yếu đi?
+||
+> ghi e | Trên app Paper2Pro | bando | den
+e | → | Toàn cảnh Wyckoff, vùng Markup
+> ghi f | Bài sau · 4.7 | sach
+f | ? | Lãi lớn trên giấy, bán cho ai?
+> luuy f

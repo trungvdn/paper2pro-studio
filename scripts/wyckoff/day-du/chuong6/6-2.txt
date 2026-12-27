@@ -1,0 +1,182 @@
+@bai 6.2 | Composite Man không thể bán trong một ngày
+
+@canh 0 | Nghìn trái sầu riêng, một phiên chợ làng
+Chủ vườn hôm qua, sáng nay ra chợ. {a}Mang theo một nghìn trái sầu riêng, đổ hết xuống một góc chợ làng. {b}Trái thứ mười bán được giá cao. {c}Trái thứ năm mươi, người ta bắt đầu trả giá. {d}Trái thứ hai trăm, {:lo_lang}cả chợ đi vòng qua chỗ khác. {:nghiem_tuc}Sầu riêng vẫn ngon như hôm qua. {e}Chỉ là chợ làng, không ăn hết một nghìn trái trong một buổi sáng.
+> bang cot=1fr,1.7fr dem=20 co=32 Trái thứ | Chuyện gì xảy ra
+b | 10 | +Bán được giá cao
+c | 50 | Người ta bắt đầu trả giá
+d | 200 | -Cả chợ đi vòng qua chỗ khác
+> hang
+> cau a | Một nghìn trái | Đổ hết xuống một góc chợ làng | den
+> cau e | Chợ làng | Không ăn hết trong một buổi sáng | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Bài 5.2, bạn đã thấy con voi khó vào cửa hàng gốm. {:than_thien}Vào khó, thì ra cũng khó. {a}Bạn sẽ tính xem, một quỹ lớn cần bao nhiêu phiên để bán hết. {b}Bạn sẽ thấy ba điều họ muốn cùng một lúc, mà ba điều lại chống nhau. {c}Và vì sao, lúc đang bán, họ lại không muốn giá giảm. {:nghiem_tuc}Đây là {d}bài hai của phần một.
+> cot cao=310
+a | so | Bao nhiêu phiên | Để bán hết một kho lớn
+b | can | Ba điều muốn cùng lúc | Mà lại chống nhau | den
+c | hoi | Đang bán | Mà không muốn giá giảm?
+> dai d
+
+@canh 1 | Phép chia đầu tiên
+Bắt đầu bằng một phép chia. {a}Quỹ giữ một trăm năm mươi triệu cổ phiếu. {b}Cả thị trường, mỗi phiên giao dịch năm triệu. {:hoai_nghi}Bán hết trong một ngày thì sao? {:nghiem_tuc}{c}Hàng đưa ra, gấp ba mươi lần lượng người ta vẫn mua. {d}Không cần nhìn biểu đồ, cũng đoán được giá sẽ đi đâu. {e}Đây là bài toán về lượng người mua, chưa động tới chuyện cổ phiếu đắt hay rẻ.
+> thanh nhan=330 cao=62 Triệu cổ phiếu | 160 | b
+b | Thị trường mua mỗi phiên | 5 | 5 triệu | den
+a | Quỹ đang giữ | 150 | 150 triệu | do
+> hang
+> cau c | Hàng đưa ra | Gấp 30 lần lượng người ta vẫn mua | vang
+> cau d | Giá sẽ đi đâu? | Không cần biểu đồ cũng đoán được | den
+> /hang
+> cau e | Đây là bài toán về lượng người mua | Chưa động tới chuyện đắt hay rẻ | den
+
+@canh 1 | Nếu cứ bán cho nhanh
+Thử xem trên biểu đồ mô phỏng. {a}Giá đang quanh 50, đi ngang yên ả. {b}Có người quyết định: bán cho xong. {c}Phiên đầu, đóng cửa 47. {d}Phiên hai, 44. {e}Phiên ba, chưa tới 42. {:bat_ngo}{f}Ba phiên, mất gần một phần năm giá, mà kho hàng mới vơi được một ít. {:nghiem_tuc}{g}Người chịu thiệt nặng nhất, là chính người đang bán.
+> nen xaMotLan tu=vung-8 hien=het den=cuoi+2
+a | nhan | het-8 | 46.6 | quanh 50 | den
+c | chay | x1 | 0.5
+d | chay | x2 | 0.5
+e | chay | x3 | 0.5
+e | nhan | x3-10 | 42 | chưa tới 42 | do
+f | chay | cuoi | 0.9
+||
+> cau b | Quyết định | Bán cho xong | den
+> cau f | Ba phiên | Mất gần một phần năm giá, kho mới vơi một ít | den
+> cau g | Người thiệt nặng nhất | Là chính người đang bán | vang
+
+@canh 1 | Dấu chân lúc đi ra
+Chuyện này, bạn đã gặp ở bài 5.2: {a}Market Impact, tác động lên giá, của chính lệnh mình đặt. {b}Lúc mua, lệnh lớn đẩy giá lên, mình phải mua đắt hơn. {c}Lúc bán, lệnh lớn đẩy giá xuống, mình phải bán rẻ hơn. {:nghiem_tuc}{d}Chiều nào, người đi cũng tự giẫm lên chân mình. {:than_thien}Nên câu họ hỏi mỗi sáng, không phải giá hôm nay bao nhiêu, {e}mà là: hôm nay, chợ ăn được bao nhiêu trái?
+> cau a | Market Impact | Tác động lên giá, của chính lệnh mình đặt | den
+> hang
+> ghi b | Lúc mua | tang
+b | ✕ | Đẩy giá lên, phải mua đắt hơn
+> ghi c | Lúc bán | giam | do
+c | ✕ | Đẩy giá xuống, phải bán rẻ hơn
+> /hang
+> hang
+> cau d | Chiều nào cũng vậy | Tự giẫm lên chân mình | den
+> cau e | Câu hỏi mỗi sáng | Hôm nay, chợ ăn được bao nhiêu trái? | vang
+> /hang
+
+@canh 1 | Ba điều, chống nhau
+Người bán lớn, muốn ba điều cùng một lúc. {a}Một, bán được giá cao nhất. {b}Hai, làm giá động ít nhất. {c}Ba, giao xong toàn bộ hàng. {:nghiem_tuc}Khổ nỗi, {d}bán nhanh thì xong sớm, nhưng giá sập. {e}Bán chậm thì giá đẹp, nhưng lỡ mưa xuống, chợ tan. {:than_thien}Họ không tìm một câu trả lời đúng. {f}Họ tìm một nhịp vừa đủ.
+> buoc so=1 co=32 cach=13
+a | tien | Giá cao nhất | Từng đồng đều nhân với cả kho
+b | nuoc | Động ít nhất | Đừng để ai thấy sóng
+c | kho | Giao hết hàng | Còn một nửa thì chưa gọi là xong
+||
+> ghi d | Nhanh quá | gio | do
+d | ✕ | Xong sớm, nhưng giá sập
+> ghi e | Chậm quá | gio | den
+e | ✕ | Giá đẹp, nhưng chợ có thể tan
+> cau f | Họ tìm | Một nhịp vừa đủ | vang
+
+@canh 1 | Đang bán, mà mong giá đừng giảm
+{:hoai_nghi}Đây là chỗ nhiều người thấy lạ. {a}Ta hay nghĩ, người lớn bán, thì giá phải giảm. {:nghiem_tuc}{b}Thật ra, lúc đang bán, họ là người ít muốn giá giảm nhất. {c}Trong kho còn một trăm triệu cổ phiếu, giá giảm một nghìn đồng, là mất một trăm tỷ. {d}Nên họ thích một thị trường đi ngang, hoặc nhích lên chầm chậm. {:than_thien}{e}Đó là lý do, vùng phân phối nhìn từ ngoài, lại rất bình yên.
+> cau a | Ta hay nghĩ | Người lớn bán, thì giá phải giảm | den
+> cau b | Thật ra | Họ ít muốn giá giảm nhất | vang
+> bang cot=1fr,1fr dem=20 co=32 Còn trong kho | Giá giảm 1.000 đồng
+c | 100 triệu cổ phiếu | -Mất 100 tỷ đồng
+> hang
+> cau d | Họ thích | Đi ngang, hoặc nhích lên chầm chậm | den
+> cau e | Nhìn từ ngoài | Vùng phân phối lại rất bình yên | vang
+> /hang
+
+@canh 1 | Cần người mua, nên cần tin vui
+{m}Lúc gom hàng, họ cần người bán, mà người ta bán nhiều nhất khi sợ. {a}Lúc phân phối, họ cần người mua, {b}mà người ta mua nhiều nhất khi vui. {c}Nên phân phối thường diễn ra giữa tin tốt, báo khen, và bạn bè khoe lãi. {:nghiem_tuc}Không phải họ viết ra những tin ấy. {d}Đơn giản là chợ đông, thì mới bán được sầu riêng. {:than_thien}{e}Chẳng ai chở cả vườn ra chợ, vào ngày mưa bão.
+> bang cot=1fr,1fr,1.3fr dem=20 co=31 Giai đoạn | Họ cần | Người ta đông nhất khi
+m | Tích lũy | Người bán | Sợ
+a,b | Phân phối | *Người mua | *Vui
+> hang
+> ghi c | Khung cảnh thường gặp | tin
+c | • | Tin tốt, báo khen
+c | • | Bạn bè khoe lãi
+> cau d | Chợ đông | Thì mới bán được sầu riêng | vang
+> /hang
+> cau e | Chẳng ai chở cả vườn ra chợ | Vào ngày mưa bão | den
+
+@canh 2 | Lập lịch bán
+Giờ bạn lập lịch cho quỹ. {a}Quỹ giữ một trăm triệu cổ phiếu, mã này mỗi phiên giao dịch năm triệu. {b}Luật tự đặt: mỗi phiên, chỉ bán tối đa một phần năm lượng giao dịch. {c}Vùng đi ngang kéo dài một trăm phiên. {:hoai_nghi}{d}Có kịp bán hết không? {e}Và nếu lượng giao dịch tụt còn ba triệu, thì sao? {:nghiem_tuc}Dừng video, tính hai con số nhé.
+> bang cot=1.3fr,1fr dem=20 co=32 Dữ kiện | Con số
+a | Quỹ đang giữ | 100 triệu cổ phiếu
+a | Giao dịch mỗi phiên | 5 triệu
+b | Tự đặt luật | Tối đa một phần năm
+c | Vùng đi ngang | 100 phiên
+||
+> ghi d | Cần tính | hoi
+d | 1 | Có kịp bán hết không?
+e | 2 | Nếu chỉ còn 3 triệu mỗi phiên?
+> nghi d | Hai con số
+
+@canh 2 | Vừa khít, rồi thành không kịp
+{a}Một phần năm của năm triệu, là một triệu. {b}Một trăm triệu, cần một trăm phiên. Vừa khít, không dư ngày nào. {c}Nếu giao dịch còn ba triệu, mỗi phiên chỉ bán được sáu trăm nghìn. {:bat_ngo}{d}Sau một trăm phiên, vẫn còn bốn mươi triệu trong kho. {:nghiem_tuc}{e}Hàng không đổi, giá không đổi. Chỉ vắng khách đi một chút, là cả kế hoạch đổ. {:than_thien}Bạn thấy vì sao, họ để ý lượng người mua hơn để ý giá chưa?
+> bang cot=1fr,1fr,1.1fr dem=20 co=31 Giao dịch mỗi phiên | Bán được | Sau 100 phiên
+a,b | 5 triệu | 1 triệu mỗi phiên | +Vừa hết
+c,d | 3 triệu | 600 nghìn mỗi phiên | -Còn 40 triệu trong kho
+> cau e co=36 | Hàng không đổi, giá không đổi | Chỉ vắng khách một chút, là cả kế hoạch đổ | vang
+
+@canh 2 | Bốn câu hỏi của người bán lớn
+Vì thế, trước khi bán, người quản lý quỹ ngồi xuống với bốn câu hỏi. {a}Chợ ăn được bao nhiêu mỗi ngày? {b}Bán trong bao lâu? {c}Chia thành mấy đợt? {d}Làm sao để giá đừng sập giữa chừng? {:than_thien}Bạn để ý không, {e}không có câu nào hỏi, đỉnh ở đâu. {:nghiem_tuc}{f}Phân phối là một quá trình, chưa bao giờ là một cú bấm.
+> buoc so=1 co=32 cach=12
+a | nuoc | Chợ ăn được bao nhiêu? | Mỗi ngày
+b | gio | Bán trong bao lâu? | Tuần, tháng, hay quý
+c | lop | Chia mấy đợt? | Đợt nào nhiều, đợt nào ít
+d | khien | Làm sao để giá đừng sập? | Khi hàng vẫn còn
+||
+> cau e | Không có câu nào hỏi | Đỉnh ở đâu | den
+> cau f co=36 | Phân phối là một quá trình | Chưa bao giờ là một cú bấm | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Trong lúc đang bán dần, người bán lớn thích giá thế nào nhất? {a}A, giảm thật nhanh. {b}B, đi ngang, hoặc nhích lên chầm chậm. {c}C, thế nào cũng được, vì đằng nào cũng bán. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trong lúc đang bán dần, người bán lớn thích giá thế nào nhất? | B
+a | A | Giảm thật nhanh
+b | B | Đi ngang, hoặc nhích lên chầm chậm
+c | C | Thế nào cũng được
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Phần hàng còn trong kho, vẫn đang tính theo giá ấy. {a}Đáp án A, giá giảm nhanh thì người mua bỏ chạy, hàng còn lại mất giá. {c}Còn đáp án C, {:than_thien}thử nói câu ấy với chủ vườn, lúc còn tám trăm trái chưa bán, xem sao nhé.
+> dap Trong lúc đang bán dần, người bán lớn thích giá thế nào nhất? | B | r
+a | A | Giảm thật nhanh | Người mua bỏ chạy, hàng còn lại mất giá
+b | B | Đi ngang, hoặc nhích lên chầm chậm | Phần hàng còn lại vẫn tính theo giá ấy
+c | C | Thế nào cũng được | Thử nói với chủ vườn còn 800 trái
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về người bán lớn. {a}Hiểu nhầm thứ nhất: giá chưa giảm, tức là chưa ai bán. {b}Bán khéo, thì giá gần như đứng yên. {c}Hiểu nhầm thứ hai: họ chờ đúng đỉnh, rồi bán một lần. {d}Không ai biết đỉnh, và chợ cũng không ăn hết trong một lần. {e}Hiểu nhầm thứ ba: tin tốt ra dồn dập, là do họ dựng lên. {f}Họ chỉ cần chợ đông, và chọn bán vào lúc đông.
+> nham
+a | b | Giá chưa giảm là chưa ai bán | Bán khéo thì giá gần như đứng yên
+c | d | Họ chờ đúng đỉnh rồi bán một lần | Không ai biết đỉnh, chợ cũng không ăn hết
+e | f | Tin tốt là do họ dựng lên | Họ chỉ chọn bán lúc chợ đông
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đếm thử xem chợ ăn được bao nhiêu. {a}Mở trang Phương pháp Wyckoff, nhập một mã bạn quan tâm. {b}Bật lớp Khối lượng, xem trung bình mỗi phiên. {c}Lấy một phần năm con số đó. {d}Rồi giả sử có người giữ một trăm triệu cổ phiếu, {:hoai_nghi}{e}họ cần bao nhiêu phiên để bán hết? {:nghiem_tuc}{f}Con số ấy, cho bạn hình dung một vùng đi ngang có thể dài tới đâu.
+> app
+a | Phương pháp Wyckoff
+b | Lớp Khối lượng
+> hang
+> ghi c | Phép tính nhỏ | so | den
+c | 1 | Một phần năm lượng mỗi phiên
+d | 2 | Giả sử giữ 100 triệu cổ phiếu
+e | ? | Cần bao nhiêu phiên?
+> cau f | Bạn hình dung được | Một vùng đi ngang có thể dài tới đâu | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ góc chợ làng. {a}Thứ nhất, bán khối lượng lớn, là bài toán về số người mua, trước khi là bài toán về giá. {b}Thứ hai, người đang bán, là người ít muốn giá giảm nhất. {c}Thứ ba, vì thế phân phối là một quá trình dài, bình yên, và thường nằm giữa tin vui.
+> cot
+a | nhom | Số người mua | Đứng trước cả giá
+b | can | Đang bán | Mà không muốn giá giảm
+c | gio | Một quá trình dài | Bình yên, giữa tin vui
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn làm chủ vườn một buổi. {a}Chọn một mã giao dịch ít, và một mã giao dịch nhiều. {b}Giả sử bạn giữ mười triệu cổ phiếu mỗi mã. {c}Tính số phiên cần để bán hết. {d}Viết một câu: mã nào khó thoát ra hơn? {e}Số liệu có sẵn trên app. Bài sau, ta hỏi một câu rất đơn giản: {f}cổ phiếu bán ra rồi, thì đi đâu? {:vui}Hẹn gặp bạn ở bài 6.3.
+> viec Làm chủ vườn một buổi
+a | Hai mã | Một ít, một nhiều
+b | Giả sử | Giữ 10 triệu cổ phiếu mỗi mã
+c | Tính | Số phiên cần để bán hết
+d | Một câu | Mã nào khó thoát ra hơn?
+||
+> ghi e | Trên app Paper2Pro | vol | den
+e | → | Phương pháp Wyckoff, lớp Khối lượng
+> ghi f | Bài sau · 6.3 | sach
+f | ? | Cổ phiếu bán ra rồi, thì đi đâu?
+> luuy f

@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-1",
+ "title": "Lợi nhuận chỉ tồn tại khi bán",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Vườn sầu riêng trĩu quả",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Từ 20 lên 40, rồi về lại 20",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Hai loại lợi nhuận",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Vốn đi một vòng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Kho xe chưa bán",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Bán không có nghĩa là hết tốt",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Lãi luôn cần một người mua",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ai thật sự có lãi?",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Người bán sớm nhất lại lãi nhiều nhất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Hai con số trên một tờ giấy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

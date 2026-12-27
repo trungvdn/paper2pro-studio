@@ -1,0 +1,193 @@
+@bai 5.27 | LPS (Last Point of Support)
+
+@canh 0 | Buông tay khỏi yên xe
+Bạn tập cho con đi xe đạp. {a}Tay bạn giữ yên xe, con đạp rất nhanh. {:vui}Giỏi quá. {:hoai_nghi}Nhưng con đã biết đi chưa? {:nghiem_tuc}{b}Chưa biết được, vì bạn vẫn đang giữ. {c}Rồi bạn buông tay. Xe loạng choạng một chút, {d}rồi tự chạy tiếp. {:than_thien}Khoảnh khắc loạng choạng ấy, {e}mới cho bạn biết sự thật. Đó chính là LPS.
+> chuoi
+a | Có tay giữ: chạy rất nhanh
+c | Buông tay: loạng choạng
+d | Tự chạy tiếp
+> cau b | Đã biết đi chưa? | Chưa biết được, vì bạn vẫn đang giữ | den
+> cau e co=38 | Khoảnh khắc loạng choạng | Mới cho bạn biết sự thật: đó là LPS | vang
+
+@canh 0 | Bài này học gì
+Last Point of Support, viết tắt là LPS, điểm đỡ cuối cùng. {a}Bạn sẽ thấy, nó không phải điểm mua cuối cùng. {b}Bạn sẽ đo một lần lùi, bằng ba con số. {c}Và bạn sẽ gặp một chiếc xe, buông tay ra là đổ. {:than_thien}Đây là {d}sự kiện cuối cùng của phần năm, sau đó ta ghép cả bảy sự kiện lại.
+> cot cao=310
+a | sai | Không phải điểm mua cuối | Vậy nó là gì?
+b | tinh | Đo một lần lùi | Bằng ba con số | den
+c | canh | Buông tay là đổ | Một ví dụ hỏng
+> dai d
+
+@canh 1 | Cái tên gây hiểu nhầm
+Chữ cuối cùng, làm nhiều người giật mình. {a}Họ nghĩ: phải mua ngay, không là hết cơ hội. {:nghiem_tuc}{b}Không phải vậy. {c}Cuối cùng ở đây, là lần đỡ cuối của vùng tích lũy, trước khi giá rời đi. {d}Mà ngay cả điều đó, cũng chỉ biết khi nhìn lại. {:than_thien}Trong lúc nó diễn ra, {e}bạn chỉ thấy một lần lùi, và một câu hỏi: người mua, có tự đứng được không?
+> hang
+> cau a | Hay nghĩ | Phải mua ngay, không là hết cơ hội | den
+> cau b | Thực ra | Không phải vậy | vang
+> /hang
+> ghi c co=26 | Chữ cuối cùng, nghĩa là gì? | sach
+c | • | Lần đỡ cuối của vùng, trước khi giá rời đi
+d | • | Chỉ biết khi nhìn lại
+> cau e co=36 | Trong lúc nó diễn ra | Chỉ có một câu hỏi: người mua có tự đứng được không? | vang
+
+@canh 1 | Một lần lùi đẹp
+Trên cổ phiếu của ta. {a}Sau phiên mạnh, giá lên tới 25,55. {b}Rồi lùi năm phiên, về 24,45. {:nghiem_tuc}Đo ba con số nhé. {c}Một, lùi hơn 4 phần trăm, vẫn đứng trên mép vùng 24. {d}Hai, khối lượng lúc lùi, chỉ bằng khoảng một phần ba lúc tăng. {e}Ba, sáu phiên sau, giá đã lên hơn 26. {:than_thien}Buông tay, loạng choạng, rồi tự chạy tiếp.
+> nen tichLuy tu=hetC-12 hien=dinhD den=hetD+4
+a | nhan | dinhD | 26.7 | 25,55 | den | -20
+b | chay | lps | 0.8
+b | nhan | lps | 23.2 | 24,45 | xanh
+c | muc | 24 | mép vùng
+d | nhan | lps | vol | một phần ba | xanh | 10 | -14
+e | chay | hetD | 0.7
+e | nhan | hetD | 27.2 | hơn 26 | xanh | -30
+||
+> ghi c | Ba con số | tinh
+c | 1 | Lùi hơn 4%, vẫn trên mép vùng
+d | 2 | Khối lượng lùi khoảng một phần ba
+e | 3 | Sáu phiên sau, lên hơn 26
+> cau e | Buông tay, loạng choạng | Rồi tự chạy tiếp | vang
+
+@canh 1 | Biết tấn công, và biết đứng vững
+Đặt hai sự kiện cạnh nhau. {a}Phiên mạnh SOS cho thấy, người mua biết đẩy giá lên. {b}Lần lùi LPS cho thấy, khi không ai đẩy, giá vẫn không rơi. {:nghiem_tuc}{c}Đẩy lên được, mới là một nửa. {d}Người chốt lời bán ra, người mua ở đáy cũ bán ra, mà giá vẫn đứng, là nửa còn lại. {:than_thien}Đội bóng nào cũng vậy, {e}ghi bàn hay, mà thủng lưới liên tục, thì khó vô địch.
+> hang
+> ghi a | SOS | tang
+a | • | Người mua biết đẩy giá lên
+> ghi b | LPS | khien
+b | • | Không ai đẩy, giá vẫn không rơi
+> /hang
+> hang
+> cau c | Đẩy lên được | Mới là một nửa | den
+> cau d | Nhiều người bán ra, giá vẫn đứng | Là nửa còn lại | den
+> /hang
+> cau e co=36 | Ghi bàn hay, mà thủng lưới liên tục | Thì khó vô địch | vang
+
+@canh 1 | Vì sao ai đó lại không mua đuổi
+Người mua lớn, sao không đẩy tiếp cho nhanh? {a}Vì họ có hàng rồi, và họ cần biết một điều. {b}Đà tăng này, là do mình đẩy, hay do nhiều người cùng muốn mua? {:nghiem_tuc}{c}Nếu chỉ do mình, thì buông ra là giá rơi, càng đẩy càng tốn. {d}Nếu do nhiều người, thì mình đứng yên, giá vẫn lên. {:than_thien}{e}Xu hướng tốt nhất, là xu hướng không cần ai giữ yên xe.
+> cau b co=36 | Điều họ cần biết | Đà tăng là do mình đẩy, hay do nhiều người cùng mua? | vang
+> hang
+> ghi c | Chỉ do mình | giam | do
+c | • | Buông ra là giá rơi
+c | • | Càng đẩy, càng tốn
+> ghi d | Do nhiều người | nhom
+d | • | Mình đứng yên, giá vẫn lên
+> /hang
+> hang
+> cau a | Họ có hàng rồi | Nên không vội | den
+> cau e | Xu hướng tốt nhất | Không cần ai giữ yên xe | den
+> /hang
+
+@canh 1 | Buông tay là đổ
+Giờ xem một chiếc xe khác, vùng từ 24 tới 28. {a}Phiên mạnh đóng cửa 28,9, khối lượng gấp 2,2, đủ cả bốn con số. {:vui}Đẹp lắm. {:nghiem_tuc}{b}Rồi giá lùi. Mà khối lượng lúc lùi, lại lớn dần lên. {c}Năm phiên sau, giá rơi về 27,2, vào lại trong vùng. {d}Rồi xuống gần 24,8. {:lo_lang}{e}Phiên mạnh ấy là thật, nhưng sức mạnh thì không ở lại.
+> nen lpsHong tu=het-24 hien=het den=cuoi+2
+a | chay | dinh | 0.6
+a | nhan | sos | 30.4 | 28,9 | xanh | -20
+b | nhan | lui | vol | lớn dần | do | -10 | -4
+c | chay | lui | 0.7
+c | nhan | lui | 26.2 | 27,2 | do | -30
+d | chay | cuoi | 0.8
+d | nhan | cuoi | 23.6 | 24,8 | do | -20
+||
+> ghi a | Đo bằng ba con số | tinh | do
+c | ✕ | Rơi về dưới mép vùng 28
+b | ✕ | Khối lượng lúc lùi, lớn dần
+d | ✕ | Không lên lại, mà xuống tiếp
+> cau e | Phiên mạnh là thật | Nhưng sức mạnh không ở lại | vang
+
+@canh 1 | Ghép cả bảy sự kiện
+Giờ xếp cả bảy sự kiện thành một hàng. {a}Bán tháo: người bán buông tay. {b}Nhịp hồi: họ không còn áp đảo. {c}Thử lại: họ ít đi thật. {d}Spring, rồi Test: gần như hết. {e}SOS: người mua ra mặt. {f}LPS: họ đứng vững được. {:nghiem_tuc}Không sự kiện nào tự nó đủ cả. {:than_thien}Mà cả bảy đứng cạnh nhau, {g}thì kể được một câu chuyện trọn vẹn.
+> bang cot=1fr,1.6fr,0.8fr dem=12 co=28 Sự kiện | Nói gì | Về ai
+a | Selling Climax | Người bán buông tay | -Người bán
+b | Automatic Rally | Không còn áp đảo | -Người bán
+c | Secondary Test | Ít đi thật | -Người bán
+d | Spring, Test | Gần như hết | -Người bán
+e | SOS | Người mua ra mặt | +Người mua
+f | LPS | Người mua đứng vững | +Người mua
+> cau g co=34 | Không sự kiện nào tự nó đủ | Đứng cạnh nhau, mới thành câu chuyện | vang
+
+@canh 2 | Ba lần lùi, sau ba phiên mạnh
+Tới lượt bạn. Ba cổ phiếu, cùng vượt mép 50, lên 54, rồi lùi. {a}Cổ phiếu X: lùi về 51, khối lượng bằng 40 phần trăm lúc tăng. {b}Cổ phiếu Y: lùi về 49,6, khối lượng bằng 45 phần trăm, hôm sau lên lại 51. {c}Cổ phiếu Z: lùi về 51,5, khối lượng bằng 120 phần trăm. {:hoai_nghi}{d}Xe nào tự chạy được? {e}Và xe nào trông ổn, mà đáng lo? {:nghiem_tuc}Dừng video và nghĩ nhé.
+> bang cot=0.6fr,1.3fr,1.4fr dem=17 co=31 Cổ phiếu | Lùi về, mép vùng 50 | Khối lượng, so với lúc tăng
+a | X | 51 | 40%
+b | Y | 49,6, hôm sau 51 | 45%
+c | Z | 51,5 | 120%
+||
+> ghi d | Ba chiếc xe | xe
+d | 1 | Xe nào tự chạy được?
+e | 2 | Xe nào trông ổn, mà đáng lo?
+> nghi e | Nhìn cả giá, lẫn khối lượng
+
+@canh 2 | Xe đứng cao nhất, lại đáng lo nhất
+{a}X đẹp nhất. Lùi nhẹ, ít người bán. {b}Y thụt vào vùng một chút, nhưng người bán ít, và lên lại ngay. Vẫn chấp nhận được, chờ thêm vài phiên. {c}Z đứng cao nhất, mà khối lượng lúc lùi, lớn hơn cả lúc tăng. {:lo_lang}Người bán đang ra rất đông. {:nghiem_tuc}{d}Giá chưa rơi, chỉ vì còn người đỡ. {:than_thien}Lại một lần nữa, {e}nhìn mỗi giá, thì chọn nhầm xe.
+> bang cot=0.6fr,0.9fr,2.2fr dem=17 co=31 Cổ phiếu | Đọc | Vì sao
+a | X | +Đẹp nhất | Lùi nhẹ, ít người bán
+b | Y | *Được, chờ thêm | Thụt vào vùng, ít người bán, lên lại ngay
+c | Z | -Đáng lo | Người bán ra đông hơn cả lúc tăng
+> hang
+> cau d | Giá của Z chưa rơi | Chỉ vì còn người đỡ | den
+> cau e | Nhìn mỗi giá | Thì chọn nhầm xe | vang
+> /hang
+
+@canh 2 | Nếu giá không lùi thì sao
+{:hoai_nghi}Có khi nào giá vượt vùng, rồi đi thẳng, không cho lùi không? {:nghiem_tuc}{a}Có, và không hiếm. {b}Khi đó, đừng chạy theo chỉ vì sợ lỡ. {c}Hãy đợi nhịp nghỉ đầu tiên trên cao, và đo nó, bằng đúng ba con số này. {:than_thien}Mức vô hiệu lúc ấy, cũng dời lên theo. {d}Còn nếu nó không bao giờ nghỉ, {:vui}thì tiếc thật, {:nghiem_tuc}nhưng tiền của bạn vẫn còn nguyên.
+> hang
+> cau a | Giá đi thẳng, không cho lùi | Có, và không hiếm | den
+> cau b | Đừng chạy theo | Chỉ vì sợ lỡ | den
+> /hang
+> ghi c co=26 | Việc nên làm | viet
+c | 1 | Đợi nhịp nghỉ đầu tiên trên cao
+c | 2 | Đo bằng đúng ba con số
+c | 3 | Dời mức vô hiệu lên theo
+> cau d co=36 | Nếu nó không bao giờ nghỉ | Tiếc thật, nhưng tiền của bạn vẫn còn nguyên | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. LPS trả lời câu hỏi nào? {a}A, khi bớt người đẩy, giá có tự đứng vững không. {b}B, đây có phải cơ hội mua cuối cùng không. {c}C, giá sẽ tăng thêm bao nhiêu phần trăm. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi LPS trả lời câu hỏi nào? | A
+a | A | Khi bớt người đẩy, giá có tự đứng vững không?
+b | B | Đây có phải cơ hội mua cuối cùng không?
+c | C | Giá sẽ tăng thêm bao nhiêu phần trăm?
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Buông tay khỏi yên xe, mới biết con đã biết đi chưa. {b}Đáp án B là do cái tên gây ra, sau LPS, giá vẫn còn nhiều nhịp nghỉ khác. {c}Còn đáp án C, {:than_thien}thì chiếc xe đạp cũng không cho bạn biết, chiều nay con đạp được mấy cây số.
+> dap LPS trả lời câu hỏi nào? | A | r
+a | A | Khi bớt người đẩy, giá có tự đứng vững không? | Buông tay, mới biết
+b | B | Đây có phải cơ hội mua cuối cùng không? | Vẫn còn nhiều nhịp nghỉ khác
+c | C | Giá sẽ tăng thêm bao nhiêu phần trăm? | Không câu nào ở đây trả lời được
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về LPS. {a}Hiểu nhầm thứ nhất: LPS là cơ hội cuối, phải mua ngay. {b}Chữ cuối, là của vùng tích lũy, không phải của bạn. {c}Hiểu nhầm thứ hai: giá lùi sau SOS, là đà tăng hỏng. {d}Lùi mà ít người bán, thì đó là tin tốt. {e}Hiểu nhầm thứ ba: phải lùi đúng mép vùng, từng đồng một. {f}Lệch một chút vẫn được, quan trọng là ai đang bán.
+> nham
+a | b | Cơ hội cuối, phải mua ngay | Chữ cuối là của vùng tích lũy
+c | d | Giá lùi là đà tăng hỏng | Lùi mà ít người bán, là tin tốt
+e | f | Phải lùi đúng mép vùng | Lệch một chút vẫn được
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn xem một chiếc xe vừa được buông tay. {a}Mở trang Phương pháp Wyckoff, {b}chọn bộ lọc Pha D, {c}vào tab Tiến trình, xem bước SOS, LPS. {d}Rồi sang tab Mức giá, ghi lại Mức vô hiệu. {e}Tự hỏi: lần lùi này, khối lượng nhỏ đi hay lớn lên? {:nghiem_tuc}{f}Nếu bước LPS chưa có, thì chưa ai buông tay cả, {:than_thien}bạn cứ thong thả.
+> app
+a | Phương pháp Wyckoff
+b | Bộ lọc Pha D
+c | Tab Tiến trình
+> hang
+> ghi d | Ghi lại | viet | den
+d | 1 | Mức vô hiệu, ở tab Mức giá
+e | 2 | Khối lượng lúc lùi, nhỏ đi hay lớn lên?
+> cau f | Bước LPS chưa có | Chưa ai buông tay, cứ thong thả | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ chiếc xe đạp. {a}Thứ nhất, LPS là lúc thử xem, người mua có tự đứng được không. {b}Thứ hai, đo bằng ba số: lùi bao sâu, khối lượng lúc lùi, và mấy phiên thì lên lại. {c}Thứ ba, bảy sự kiện ghép lại, mới thành một câu chuyện.
+> cot
+a | xe | Có tự đứng được không? | Buông tay, mới biết
+b | tinh | Đo ba số | Độ sâu, khối lượng, số phiên lên lại
+c | lop | Ghép bảy sự kiện | Mới thành câu chuyện
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn kể một câu chuyện bảy sự kiện. {a}Chọn một mã đã tăng xong. {b}Tìm từng sự kiện, ghi ngày và giá. {c}Sự kiện nào không có, thì viết rõ là không có. {d}Kể lại cho một người bạn, trong một phút. {e}Tab Tiến trình có trên app. Bài sau mở phần sáu, {f}ta học cách nhìn, mà chưa vội đặt tên. {:vui}Hẹn gặp bạn ở bài 5.28.
+> viec Kể chuyện bảy sự kiện
+a | Chọn một mã | Đã tăng xong
+b | Mỗi sự kiện | Ghi ngày và giá
+c | Không có | Viết rõ là không có
+d | Kể lại | Cho một người bạn, trong một phút
+||
+> ghi e | Trên app Paper2Pro | xe | den
+e | → | Phương pháp Wyckoff, tab Tiến trình
+> ghi f | Bài sau · 5.28 | sach
+f | ? | Nhìn, mà chưa vội đặt tên?
+> luuy f

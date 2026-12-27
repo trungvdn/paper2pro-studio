@@ -1,0 +1,184 @@
+@bai 3.10 | Kết quả là gì?
+@canh 0 | Nồi nước trên bếp
+Bạn đặt một nồi nước lên bếp, rồi đi làm việc khác. {a}Phút đầu tiên, nhìn vào, nước vẫn y như cũ. {b}Phút thứ ba, vẫn vậy. {c}Phút thứ bảy, nước bỗng sôi sùng sục. {:hoai_nghi}Có phải phút thứ bảy là phút quan trọng nhất không? {:nghiem_tuc}Nếu có một người vừa bước vào bếp, họ sẽ nói: {d}ồ, tự nhiên nước sôi. {:than_thien}Còn bạn thì biết, {e}ngọn lửa đã làm việc từ phút đầu tiên.
+> thanh nhan=180 cao=62 Nhiệt đã tích lũy trong nồi nước | 135 | a | Số minh họa
+a | Phút 1 | 15 | vẫn y như cũ | den
+b | Phút 3 | 45 | vẫn vậy | den
+c | Phút 7 | 100 | sôi sùng sục | do
+> hang
+> cau d | Người vừa bước vào bếp | Ồ, tự nhiên nước sôi! | do
+> cau e | Bạn thì biết | Ngọn lửa đã làm việc từ phút đầu tiên
+> /hang
+
+@canh 0 | Bài này học gì
+Bài trước nói về ngọn lửa, bài này nói về lúc nước sôi. {a}Bạn sẽ hiểu kết quả, tiếng Anh là Effect, là gì trong tích lũy và trong phân phối. {b}Bạn sẽ thấy vì sao hai nhóm người mua cùng một cổ phiếu, ở hai thời điểm khác hẳn nhau. {c}Và bạn sẽ tập đánh dấu đâu là nguyên nhân, đâu là kết quả trên một chu kỳ đầy đủ. {:than_thien}Đây là {d}bài ngắn và dễ nhớ nhất của phần ba.
+> cot cao=310
+a | tang | Kết quả là gì | Trong tích lũy, và trong phân phối
+b | nhom | Hai nhóm người mua | Hai thời điểm khác nhau
+c | but | Tập đánh dấu | Nguyên nhân và kết quả
+> dai d
+
+@canh 1 | Kết quả không tự xuất hiện
+Nếu nguyên nhân là quá trình chuẩn bị, thì kết quả là điều xảy ra ở cuối quá trình đó. {a}Sau tích lũy, kết quả thường là một nhịp tăng dài, gọi là Markup. {b}Sau phân phối, kết quả thường là một nhịp giảm dài, gọi là Markdown. {:nghiem_tuc}Điều cần nhớ chỉ có một. {c}Kết quả không tự xuất hiện. {d}Nó là hệ quả của điều đã xảy ra trước đó, {:than_thien}giống như {e}tiếng sấm luôn đi sau tia chớp.
+> chuoi
+a | Tích lũy
+a | Kết quả: Markup, tăng dài
+> chuoi do
+b | Phân phối
+b | Kết quả: Markdown, giảm dài
+> hang
+> cau c | Kết quả | Không tự xuất hiện | den
+> cau d | Nó là | Hệ quả của điều đã xảy ra trước đó
+> /hang
+> cau e | Hình ảnh để nhớ | Tiếng sấm luôn đi sau tia chớp | vang
+
+@canh 1 | Hai chữ kết quả
+Có một chỗ dễ lẫn, ta gỡ luôn. {a}Trong chương này, chữ kết quả xuất hiện ở hai định luật. {b}Ở định luật thứ hai, kết quả là Effect: cả một xu hướng, kéo dài nhiều tuần, nhiều tháng. {c}Ở định luật thứ ba, kết quả là Result: phản ứng của giá trong một phiên, hoặc vài phiên. {:nghiem_tuc}{d}Một bên là mùa gặt, một bên là bước chân trong ngày. {:than_thien}Khi cần, tôi sẽ nhắc bạn đang nói về cái nào.
+> bang cot=250,1fr,1fr dem=24 co=30 Chữ kết quả | Effect, định luật hai | Result, định luật ba
+b,c | Là gì | Cả một xu hướng | Phản ứng của giá
+b,c | Dài bao lâu | Nhiều tuần, nhiều tháng | Một phiên, vài phiên
+d,d | Hình ảnh | +Mùa gặt | +Bước chân trong ngày
+> cau a | Dễ lẫn | Cùng một chữ, xuất hiện ở hai định luật | vang
+
+@canh 1 | Khi giá tăng thì chuyện đã gần xong
+Trở lại cổ phiếu đi ngang 18 đến 20 nghìn. {a}Bốn tháng đầu không ai để ý. {b}Rồi giá vượt 20, đi lên trên 24. {:vui}Lúc này mọi người mới gọi tên nó. {:nghiem_tuc}Nhưng nhìn lại cả biểu đồ, {c}phần đáng chú ý nhất đã xong trước khi giá vượt 20. {d}Điều mọi người nhìn thấy là kết quả. {e}Còn nguyên nhân đã hoàn thành từ nhiều tuần trước, trong lúc chẳng ai nhìn.
+> nen gom hien=vung+3
+a | vung | 18 | 20
+a | chay | ba | 1.6
+b | chay | vuot+22 | 1.8
+c | nhan | mot+8 | 21.2 | nguyên nhân | xanh
+d | nhan | vuot+12 | 24.9 | kết quả | den
+||
+> ghi a | Bốn tháng đầu | gio | den
+a | • | Không ai để ý
+> ghi b | Sau đó | mat
+b | • | Vượt 20, lên trên 24
+b | • | Mọi người bắt đầu gọi tên nó
+> cau e | Để ý | Nguyên nhân đã xong từ nhiều tuần trước, lúc chẳng ai nhìn | vang
+
+@canh 1 | Hai nhóm, hai thời điểm
+Vậy trong cùng một chiến dịch, có hai nhóm người mua. {a}Composite Man, tức là dòng vốn lớn, mua khi thị trường đi ngang. {b}Nhà đầu tư cá nhân thường mua khi giá đã tăng mạnh. {c}Một bên trả 18 đến 20, một bên trả 23, 24. {:hoai_nghi}Có phải vì một bên thông minh hơn? {:nghiem_tuc}{d}Không hẳn. Một bên mua vì nguyên nhân, một bên mua vì kết quả. {:than_thien}Mà {e}kết quả thì bao giờ cũng dễ nhìn thấy hơn.
+> bang cot=280,1fr,1fr dem=22 co=30 So sánh | Dòng vốn lớn | Phần lớn cá nhân
+a,b | Mua lúc | Giá đi ngang | Giá đã tăng mạnh
+c,c | Giá mua | +18 đến 20 | -23, 24
+d,d | Mua vì thấy | +Nguyên nhân | -Kết quả
+> cau e | Vì sao dễ rơi vào cột bên phải | Kết quả bao giờ cũng dễ nhìn thấy hơn | vang
+
+@canh 1 | Mua lúc kết quả có sai không
+{:hoai_nghi}Nói vậy, mua khi giá đã tăng là sai? {:nghiem_tuc}Không phải lúc nào cũng sai. {a}Nếu nguyên nhân lớn, mà kết quả mới đi được một đoạn, thì phía trước vẫn còn đường. {b}Nếu nguyên nhân nhỏ, mà giá đã đi rất xa, thì bạn đang trả tiền cho phần đã qua. {c}Vậy câu hỏi không phải là đã tăng chưa. {d}Câu hỏi là: đã đi được bao nhiêu, so với sự chuẩn bị ban đầu? {:than_thien}Bài sau, ta sẽ học cách ước lượng.
+> binh cao=190
+a | 30 | Nguyên nhân lớn, mới đi một đoạn | Phía trước vẫn còn đường
+b | 92 | Nguyên nhân nhỏ, đã đi rất xa | Trả tiền cho phần đã qua | do
+> hang
+> cau c | Không hỏi | Đã tăng chưa? | do
+> cau d | Hãy hỏi | Đã đi được bao nhiêu, so với sự chuẩn bị ban đầu?
+> /hang
+
+@canh 1 | Chiều đi của sự chú ý
+Có một hệ quả rất thực tế. {a}Khi nguyên nhân đang hình thành, tin tức ít, diễn đàn im lặng. {b}Khi kết quả hiện ra, tin tức nhiều, nhóm chat sôi nổi. {:nghiem_tuc}Vậy nên, nếu bạn chỉ chọn cổ phiếu từ những mã đang được nhắc tới, {c}bạn gần như luôn gặp nó ở giai đoạn kết quả. {:than_thien}Cách sửa rất đơn giản. {d}Mỗi tuần, dành hai mươi phút xem vài mã đang im lìm. {e}Phần lớn sẽ chẳng có gì, và như vậy là bình thường.
+> hang
+> ghi a | Lúc nguyên nhân hình thành | mam
+a | • | Tin tức ít, diễn đàn im lặng
+> ghi b | Lúc kết quả hiện ra | tin | do
+b | • | Tin tức nhiều, nhóm chat sôi nổi
+> /hang
+> cau c | Nếu chỉ xem mã đang được nhắc tới | Gần như luôn gặp nó ở giai đoạn kết quả | do
+> hang
+> cau d | Cách sửa | Mỗi tuần, hai mươi phút xem vài mã đang im lìm
+> cau e | Yên tâm | Phần lớn chẳng có gì, và như vậy là bình thường | vang
+> /hang
+
+@canh 2 | Đánh dấu trên một chu kỳ
+Tới bài tập. Đây là một chu kỳ mô phỏng đầy đủ. {a}Giá đi ngang ở vùng 18 đến 20, {b}tăng lên quanh 30, {c}đi ngang ở vùng cao, {d}rồi giảm về quanh 21. {:hoai_nghi}Trên biểu đồ này có hai nguyên nhân, và hai kết quả. {e}Bạn hãy chỉ ra chúng nằm ở bốn đoạn nào. Dừng lại vài giây, dùng ngón tay chỉ lên màn hình cũng được.
+> nen chuKy hien=ngang1
+a | chay | het1 | 1
+b | chay | dinh | 1.2
+c | chay | het2 | 1.2
+d | chay | cuoi | 1.2
+||
+> ghi a | Bốn đoạn | so | den
+a | 1 | Đi ngang vùng 18 đến 20
+b | 2 | Tăng lên quanh 30
+c | 3 | Đi ngang vùng cao
+d | 4 | Giảm về quanh 21
+> nghi e | Đâu là nguyên nhân, đâu là kết quả?
+
+@canh 2 | Hai cặp nhân quả
+Cặp thứ nhất: {a}đoạn đi ngang vùng thấp là nguyên nhân, {b}đoạn tăng là kết quả. Cặp thứ hai: {c}đoạn đi ngang vùng cao là nguyên nhân, {d}đoạn giảm là kết quả. {:nghiem_tuc}Bạn để ý, hai đoạn đi ngang trông khá giống nhau, {e}mà kết quả thì trái ngược. {:hoai_nghi}Vì sao? Vì trong đoạn thứ nhất, hàng đi vào tay người muốn giữ. {:than_thien}Trong đoạn thứ ba, hàng đi ra khỏi tay họ.
+> nen chuKy hien=cuoi nhan=21
+a | nhan | ngang1+14 | 21.6 | nguyên nhân 1 | xanh
+b | nhan | dinh-14 | 28.6 | kết quả 1 | den
+c | nhan | dinh+14 | 32 | nguyên nhân 2 | do
+d | nhan | het2+9 | 27.4 | kết quả 2 | den | 14
+||
+> ghi a | Cặp thứ nhất | tang
+a | • | Đi ngang vùng thấp: nguyên nhân
+b | • | Tăng: kết quả
+> ghi c | Cặp thứ hai | giam | do
+c | • | Đi ngang vùng cao: nguyên nhân
+d | • | Giảm: kết quả
+> cau e | Hai đoạn đi ngang giống nhau | Khác ở chỗ hàng đang đi vào tay ai | vang
+
+@canh 2 | Hỏi ngược từ kết quả
+Một cách tập rất tốt là đi ngược từ kết quả. {a}Lấy một cổ phiếu vừa tăng mạnh. {b}Lùi về bên trái biểu đồ, tìm đoạn đi ngang gần nhất. {c}Hỏi: đoạn này dài bao lâu, có dấu vết hấp thụ không? {d}Nếu không tìm thấy đoạn nào cả, {:nghiem_tuc}thì nhịp tăng ấy không có nền. {e}Nó vẫn có thể đi tiếp, nhưng bạn đang đứng trên một thứ mà mình không giải thích được. {:than_thien}Biết như vậy cũng đã là thông tin.
+> buoc co=31 cach=14
+a | tang | Lấy một cổ phiếu vừa tăng mạnh | Bắt đầu từ kết quả
+b | xua | Lùi về bên trái biểu đồ | Tìm đoạn đi ngang gần nhất
+c | soi | Đoạn đó có dấu vết hấp thụ không? | Dài bao lâu, khối lượng ra sao
+d | hoi | Không tìm thấy đoạn nào? | Nhịp tăng ấy không có nền | do
+||
+> cau e | Khi không có nền | Vẫn có thể đi tiếp, nhưng bạn đứng trên thứ mình không giải thích được | vang
+
+@canh 3 | Câu hỏi nhanh
+Tới câu hỏi nhanh về nồi nước sôi. Khi một cổ phiếu tăng mạnh, và lên trang nhất báo tài chính, điều gì thường đúng nhất? {a}A, nguyên nhân chỉ vừa mới bắt đầu. {b}B, phần lớn nguyên nhân đã hoàn thành từ trước. {c}C, tin tức chính là nguyên nhân. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Cổ phiếu tăng mạnh và lên trang nhất. Điều gì thường đúng nhất? | B
+a | A | Nguyên nhân chỉ vừa mới bắt đầu
+b | B | Phần lớn nguyên nhân đã hoàn thành từ trước
+c | C | Tin tức chính là nguyên nhân
+
+@canh 3 | Đáp án câu hỏi nhanh
+Điều thường đúng nhất {r}là B. {b}Lúc ai cũng thấy hơi nước, thì ngọn lửa đã cháy được một lúc lâu rồi. {a}Đáp án A nhầm thời điểm mình nhìn thấy, với thời điểm câu chuyện bắt đầu. {c}Đáp án C nhầm người thổi còi với người chạy. {:nghiem_tuc}Tin tức có thể giúp giá đi nhanh hơn, nhưng không thay được những tháng chuẩn bị.
+> dap Cổ phiếu tăng mạnh và lên trang nhất. Điều gì thường đúng nhất? | B | r
+a | A | Nguyên nhân chỉ vừa mới bắt đầu | Nhầm lúc mình nhìn thấy với lúc bắt đầu
+b | B | Phần lớn nguyên nhân đã hoàn thành từ trước | Lửa đã cháy một lúc lâu rồi
+c | C | Tin tức chính là nguyên nhân | Nhầm người thổi còi với người chạy
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về kết quả. {a}Hiểu nhầm thứ nhất: kết quả luôn tới ngay khi chuẩn bị xong. {b}Có khi còn chờ thêm, có khi còn một cú rũ trước khi đi. {c}Hiểu nhầm thứ hai: kết quả lớn thì chắc chắn nguyên nhân lớn. {d}Có lúc một tin bất ngờ đẩy giá đi xa, bài 3.13 sẽ nói. {e}Hiểu nhầm thứ ba: thấy kết quả rồi thì không cần tìm nguyên nhân nữa. {f}Tìm lại, để biết phía trước còn bao nhiêu đường.
+> nham
+a | b | Kết quả tới ngay khi chuẩn bị xong | Có khi còn chờ, hoặc còn một cú rũ
+c | d | Kết quả lớn thì chắc chắn nguyên nhân lớn | Có lúc là một tin bất ngờ
+e | f | Thấy kết quả thì khỏi tìm nguyên nhân | Tìm lại để biết còn bao nhiêu đường
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, cột Chẩn đoán có tab Tiến trình, giúp bạn biết mình đang ở đoạn nào. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã vừa tăng mạnh, {c}xem tab Tiến trình. {d}Rồi kéo biểu đồ về bên trái, tìm đoạn đi ngang trước đó. {:nghiem_tuc}{e}Tự hỏi: mình đang nhìn nguyên nhân, hay đang nhìn kết quả? {:than_thien}Chỉ một câu hỏi, mà nó đổi hẳn cách bạn đọc một mã đang nóng.
+> app
+a | Phương pháp Wyckoff
+b | Mã vừa tăng mạnh
+c | Tab Tiến trình
+> hang
+> ghi d | Kéo về bên trái | xua | den
+d | • | Tìm đoạn đi ngang trước đó
+> cau e | Tự hỏi | Mình đang nhìn nguyên nhân, hay đang nhìn kết quả? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều gọn gàng từ nồi nước sôi. {a}Thứ nhất, kết quả là hệ quả: tăng dài sau tích lũy, giảm dài sau phân phối. {b}Thứ hai, lúc kết quả hiện ra, phần lớn nguyên nhân đã xong. {c}Thứ ba, đừng hỏi giá đã tăng chưa, hãy hỏi giá đã đi được bao nhiêu, so với sự chuẩn bị ban đầu.
+> cot
+a | toi | Kết quả là hệ quả | Tăng sau tích lũy, giảm sau phân phối
+b | gio | Thấy kết quả thì đã muộn hơn | Phần lớn nguyên nhân đã xong
+c | do | Đã đi được bao nhiêu? | So với sự chuẩn bị ban đầu
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi ngược dòng thời gian. {a}Chọn ba mã tăng mạnh nhất tháng qua. {b}Với mỗi mã, lùi lại tìm đoạn đi ngang gần nhất. {c}Ghi: có nền, hay không có nền. {d}Ghi thêm ngày bạn nghe tin về mã đó lần đầu. {e}Biểu đồ và tab Tiến trình có trên app. Bài sau, ta gặp câu nói nổi tiếng nhất, và cũng bị hiểu sai nhiều nhất: {f}tích lũy càng lâu, tăng càng mạnh, có đúng không? {:vui}Hẹn gặp bạn ở bài 3.11.
+> viec Đi ngược từ kết quả
+a | Chọn ba mã | Tăng mạnh nhất tháng qua
+b | Lùi lại | Tìm đoạn đi ngang gần nhất
+c | Ghi | Có nền, hay không có nền
+d | Ghi thêm | Ngày bạn nghe tin lần đầu
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, tab Tiến trình
+> ghi f | Bài sau · 3.11 | sach
+f | ? | Tích lũy càng lâu, tăng càng mạnh?
+> luuy f

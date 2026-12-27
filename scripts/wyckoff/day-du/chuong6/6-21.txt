@@ -1,0 +1,187 @@
+@bai 6.21 | Buying Climax, cao trào mua
+
+@canh 0 | Đợt pháo hoa cuối
+Đêm giao thừa, pháo hoa bắn mười lăm phút. {a}Bạn có để ý không, đợt cuối, bao giờ cũng to nhất. {b}Sáng cả trời, ai cũng ồ lên, điện thoại giơ kín. {:hoai_nghi}Rồi sao nữa? {:nghiem_tuc}{c}Rồi tối, và khói. {d}Đợt to nhất, không báo là sắp có thêm. Nó báo là, kho pháo gần hết. {:than_thien}{e}Buying Climax, viết tắt BC, là đợt pháo ấy, của một đà tăng.
+> buoc co=32 cach=13
+a | den | Đợt cuối, bao giờ cũng to nhất | Mười lăm phút pháo hoa
+b | nhom | Ai cũng ồ lên | Điện thoại giơ kín | den
+c | dung | Rồi tối, và khói | Hết
+> hang
+> cau d | Đợt to nhất | Báo là kho pháo gần hết | den
+> cau e | Buying Climax, BC | Đợt pháo ấy, của một đà tăng | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Phần năm, ta mổ từng dấu chân trên biểu đồ, bằng giá và khối lượng. {a}Hôm nay, bạn học ba điều cần đo ở một phiên BC. {b}Bạn sẽ thấy, vì sao khối lượng lớn, chưa nói được ai đang thắng. {c}Và có những phiên trông y hệt, mà giá vẫn đi tiếp. {:than_thien}Phần năm có bảy bài, {d}mỗi bài một dấu chân.
+> cot cao=310
+a | can | Ba điều cần đo | Ở một phiên BC
+b | vol | Khối lượng lớn | Chưa nói ai đang thắng | den
+c | mat | Trông y hệt | Mà giá vẫn đi tiếp
+> dai d
+
+@canh 1 | Hình trong gương
+Chương năm, ta mở đầu bằng cao trào bán. {a}Mọi người cùng muốn bán, trong một buổi sáng. {b}Bây giờ, là hình trong gương: mọi người cùng muốn mua. {:nghiem_tuc}{c}Bên kia là sợ mất hết, bên này là sợ lỡ hết. {d}Bên kia hỏi: còn ai chưa bán không? Bên này hỏi: còn ai chưa mua không? {:than_thien}{e}Cảm xúc thì ngược nhau, mà câu hỏi thì y như nhau.
+> bang cot=0.9fr,1.2fr,1.2fr dem=20 co=32 So sánh | Cao trào bán, SC | Cao trào mua, BC
+a,b | Mọi người cùng | Muốn bán | Muốn mua
+c | Vì sợ | Mất hết | Lỡ hết
+d | Câu hỏi | Còn ai chưa bán không? | *Còn ai chưa mua không?
+> cau e co=36 | Cảm xúc ngược nhau | Mà câu hỏi thì y như nhau | vang
+
+@canh 1 | Ba điều cần đo
+Ta đo trên cổ phiếu của chương. {a}Điều một, trước đó đã tăng một đoạn dài: từ 30 lên gần 47. {b}Điều hai, phiên ấy lên tới 50, bước dài hơn hẳn những phiên trước. {c}Điều ba, khối lượng 17 triệu, gấp ba lần trung bình. {:nghiem_tuc}Thiếu điều một, thì đừng gọi tên vội. {:than_thien}{d}Pháo hoa mà bắn ngay phút đầu tiên, thì đó là pháo mở màn, chứ đâu phải pháo kết.
+> nen phanPhoi hien=truoc-1 den=bc+8
+a | nhan | 14 | 40 | từ 30 lên gần 47 | den
+b | chay | bc | 0.6
+b | nhan | bc-9 | 51.8 | lên tới 50 | xanh
+c | nhan | bc | vol | gấp 3 | do | -20 | -6
+||
+> ghi a | Ba điều cần đo | can
+a | 1 | Trước đó đã tăng một đoạn dài
+b | 2 | Bước giá dài hơn hẳn
+c | 3 | Khối lượng lớn nhất nhiều tháng
+> cau d co=32 | Pháo bắn ngay phút đầu | Là pháo mở màn, đâu phải pháo kết | vang
+
+@canh 1 | Khối lượng lớn, ai đang thắng?
+{:hoai_nghi}Khối lượng 17 triệu, nghĩa là gì? {:nghiem_tuc}{a}Nghĩa là 17 triệu cổ phiếu được mua, {b}và cũng đúng 17 triệu ấy, được bán. {c}Khối lượng nói là đông, chứ không nói ai đang thắng. {d}Muốn biết, thì hỏi thêm: đông như vậy, mà giá đi được bao xa? {:than_thien}{e}Hai đội kéo co, bụi mù cả sân. Muốn biết ai thắng, phải nhìn sợi dây, đừng nhìn bụi.
+> hang
+> cau a | Mua vào | 17 triệu cổ phiếu | den
+> cau b | Bán ra | Cũng đúng 17 triệu ấy | den
+> /hang
+> hang
+> ghi c | Khối lượng nói | vol
+c | ✓ | Hôm nay rất đông
+c | ✕ | Không nói ai đang thắng
+> ghi d | Phải hỏi thêm | hoi | den
+d | ? | Đông như vậy, giá đi được bao xa?
+> /hang
+> cau e co=36 | Muốn biết đội nào thắng | Nhìn sợi dây, đừng nhìn bụi | vang
+
+@canh 1 | Nhìn sợi dây
+Vậy ta nhìn sợi dây. {a}Phiên BC, mở đầu rất mạnh, chạm 50. {b}Nhưng tới cuối ngày, đóng cửa ở 48,8. {c}Và những phiên sau, khối lượng vẫn cao, mà giá không đi thêm được. {:nghiem_tuc}{d}Đông người mua như thế, mà giá đứng lại, thì phải có rất nhiều hàng, được đưa ra ở đó. {:than_thien}{e}Ta không biết ai đưa. Ta chỉ biết, sợi dây đã thôi chạy về phía người mua.
+> nen phanPhoi tu=truoc-10 hien=truoc den=bc+7
+a | chay | bc | 0.6
+a | sang | bc
+a | nhan | bc-4 | 49 | chạm 50 | xanh
+b | nhan | bc+3 | 50.6 | đóng cửa 48,8 | den
+c | chay | bc+4 | 0.8
+||
+> cau d | Rất đông người mua, mà giá đứng lại | Phải có rất nhiều hàng được đưa ra | den
+> ghi e | Ta biết, và chưa biết | hoi
+e | ✕ | Chưa biết ai đưa hàng ra
+e | ✓ | Dây thôi chạy về phía người mua
+
+@canh 1 | Pháo to, mà chưa phải pháo cuối
+Đừng vội. Đây là một cổ phiếu khác. {a}Tăng dài, rồi một phiên khối lượng khổng lồ, tới 38. {:hoai_nghi}Pháo cuối rồi chăng? {b}Giá lùi một nhịp, rất nông, khối lượng nhỏ. {c}Rồi vượt lại 38, {d}và đi tới 47. {:nghiem_tuc}{e}Phiên khổng lồ ấy, trông giống hệt phiên của ta. {:than_thien}{f}Ban tổ chức còn một kho pháo nữa, mà quên báo cho khán giả.
+> nen bcTiep hien=truoc den=cuoi+2
+a | chay | bc | 0.5
+a | nhan | bc-3 | 40.6 | khối lượng khổng lồ | do
+b | chay | ar | 0.6
+b | nhan | ar+2 | 31.6 | lùi rất nông | den
+c | chay | vuot | 0.8
+d | chay | cuoi | 1
+d | nhan | cuoi | 49 | tới 47 | xanh | -30
+||
+> cau e | Phiên khổng lồ ấy | Trông giống hệt phiên của ta | den
+> cau f co=32 | Ban tổ chức còn một kho pháo nữa | Mà quên báo cho khán giả | vang
+
+@canh 1 | Có khi kéo dài nhiều ngày
+Và cũng đừng tìm một cây nến duy nhất. {a}Có khi, cao trào gói trong một ngày. {b}Có khi, trải ra vài tuần, mỗi ngày đều đông hơn bình thường. {:nghiem_tuc}{c}Cái cần nhìn, là mức độ thèm mua đã lên tới tột cùng, không phải là hình dáng. {d}Mức tin cậy vào giả thuyết phân phối, lúc này, mới khoảng 30. {:than_thien}{e}Nó đủ để ta ngồi thẳng dậy. Chưa đủ, để ta đứng lên ra về.
+> hang
+> ghi a | Có khi một ngày | lich | den
+a | • | Một phiên lớn hẳn
+> ghi b | Có khi vài tuần | lich
+b | • | Ngày nào cũng đông hơn thường
+> /hang
+> cau c co=36 | Cái cần nhìn | Mức độ thèm mua, đã lên tới tột cùng | den
+> hang
+> cau d | Mức tin cậy vào phân phối | Mới khoảng 30% | den
+> cau e | Đủ để ngồi thẳng dậy | Chưa đủ để đứng lên ra về | vang
+> /hang
+
+@canh 2 | Ba phiên khối lượng khổng lồ
+Bài tập. Ba cổ phiếu, hôm qua khối lượng đều gấp ba. {a}Cổ phiếu một: đã tăng 80 phần trăm trong nửa năm, chạm đỉnh mới, đóng cửa giữa cây nến. {b}Cổ phiếu hai: đi ngang một năm, vừa vượt lên, đóng cửa sát mức cao nhất. {c}Cổ phiếu ba: đã giảm 40 phần trăm, hôm qua rơi mạnh, rồi kéo lại. {:hoai_nghi}{d}Phiên nào có thể là BC, {e}hai phiên kia, giống chuyện gì hơn? {:nghiem_tuc}Dừng video nhé.
+> bang cot=0.5fr,1.4fr,1.3fr dem=18 co=29 Mã | Trước đó | Hôm qua, khối lượng gấp ba
+a | Một | Tăng 80% trong nửa năm | Đỉnh mới, đóng giữa cây nến
+b | Hai | Đi ngang một năm | Vượt lên, đóng sát mức cao
+c | Ba | Giảm 40% | Rơi mạnh, rồi kéo lại
+||
+> ghi d | Cần trả lời | hoi
+d | 1 | Phiên nào có thể là BC?
+e | 2 | Hai phiên kia giống gì hơn?
+> nghi e | Ghi ra giấy
+
+@canh 2 | Cùng một cột, ba câu chuyện
+{a}Cổ phiếu một, có thể là BC. Đường dài đã đi, đông kỷ lục, mà không giữ được chỗ cao. {b}Cổ phiếu hai, giống một phiên mạnh rời vùng tích lũy, SOS ở bài 5.26. {c}Cổ phiếu ba, giống cao trào bán, SC ở bài 5.21. {:nghiem_tuc}{d}Ba cột khối lượng, cao bằng nhau. {e}Ý nghĩa nằm ở con đường, đã đi trước đó. {:than_thien}Cùng một tiếng nổ, đêm giao thừa là pháo, giữa trưa thì là xe nổ lốp.
+> bang cot=0.5fr,1.2fr,1.7fr dem=20 co=31 Mã | Giống | Vì
+a | Một | *Có thể là BC | Đường dài đã đi, không giữ được chỗ cao
+b | Hai | +SOS, bài 5.26 | Vừa rời vùng tích lũy
+c | Ba | SC, bài 5.21 | Đã giảm sâu, rồi có người đỡ
+> hang
+> cau d | Ba cột khối lượng | Cao bằng nhau | den
+> cau e | Ý nghĩa | Nằm ở con đường đã đi trước đó | vang
+> /hang
+
+@canh 2 | Ghi vào sổ thế nào?
+{:hoai_nghi}Gặp một phiên như vậy, bạn viết gì vào sổ? {:nghiem_tuc}{a}Đừng viết: đã có đỉnh. {b}Hãy viết: hôm nay, khối lượng gấp ba, sau nửa năm tăng, đóng cửa không giữ được chỗ cao. {c}Dòng hai: có thể là BC, tin cậy 30. {d}Dòng ba: chờ xem cú lùi tới, sâu hay nông. {:than_thien}{e}Dòng ba là dòng quan trọng nhất, vì nó bắt bạn quay lại.
+> ghi b co=30 | Ba dòng vào sổ | viet
+b | 1 | Gấp ba, sau nửa năm tăng, không giữ chỗ cao
+c | 2 | Có thể là BC, tin cậy 30
+d | 3 | Chờ xem cú lùi tới, sâu hay nông
+||
+> cau a | Đừng viết | Đã có đỉnh | den
+> cau e co=34 | Dòng ba quan trọng nhất | Vì nó bắt bạn quay lại | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Buying Climax cho ta biết điều gì? {a}A, giá chắc chắn sắp giảm. {b}B, sự thèm mua có thể đã lên tới tột cùng. {c}C, công ty vừa phát lì xì. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Buying Climax cho ta biết điều gì? | B
+a | A | Giá chắc chắn sắp giảm
+b | B | Sự thèm mua có thể đã lên tới tột cùng
+c | C | Công ty vừa phát lì xì
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Có thể thôi, nên ta mới phải chờ hai dấu chân kế tiếp. {a}Đáp án A, cổ phiếu 38 lên 47 lúc nãy, sẽ không đồng ý. {c}Còn đáp án C, {:than_thien}công ty nào lì xì cổ đông, thì nhắn tôi. Tôi ghi vào sổ, tin cậy 100.
+> dap Buying Climax cho ta biết điều gì? | B | r
+a | A | Giá chắc chắn sắp giảm | Có mã từ 38 vẫn lên 47
+b | B | Sự thèm mua có thể đã lên tới tột cùng | Chờ hai dấu chân kế tiếp
+c | C | Công ty vừa phát lì xì | Có thật thì nhắn tôi
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về đợt pháo to. {a}Hiểu nhầm thứ nhất: BC chính là đỉnh. {b}Trên cổ phiếu của ta, đỉnh là 52, tới sau BC bốn tháng. {c}Hiểu nhầm thứ hai: khối lượng lớn, là người lớn đang mua. {d}Có mua thì có bán, phải nhìn giá đi được bao xa. {e}Hiểu nhầm thứ ba: thấy BC là bán hết. {f}Ghi vào sổ, và chờ cú lùi.
+> nham
+a | b | BC chính là đỉnh | Của ta, đỉnh 52 tới sau bốn tháng
+c | d | Khối lượng lớn là người lớn đang mua | Có mua thì có bán, nhìn giá đi bao xa
+e | f | Thấy BC là bán hết | Ghi vào sổ, và chờ cú lùi
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi tìm đợt pháo to. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đã tăng dài trong năm. {c}Bật lớp Khối lượng, tìm cột cao nhất ở đoạn cuối. {d}Xem phiên ấy, đóng cửa ở khúc trên, hay khúc giữa cây nến. {e}Bật thêm lớp Sự kiện, xem hệ thống có ghi BC không. {:nghiem_tuc}{f}Khác nhau, thì đọc lý do, đừng vội sửa bài mình.
+> app
+a | Phương pháp Wyckoff
+b | Mã đã tăng dài
+c | Lớp Khối lượng
+> hang
+> ghi d | Kiểm lại | soi | den
+d | 1 | Đóng cửa ở khúc nào của cây nến?
+e | 2 | Hệ thống có ghi BC không?
+> cau f | Khác nhau | Thì đọc lý do, đừng vội sửa bài mình | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ đêm pháo hoa. {a}Thứ nhất, BC là lúc sự thèm mua lên tột cùng, không nhất thiết là đỉnh giá. {b}Thứ hai, khối lượng nói đông, còn giá mới nói ai thắng. {c}Thứ ba, ghi lại, và chờ cú lùi.
+> cot
+a | den | Thèm mua tột cùng | Chưa chắc là đỉnh giá
+b | vol | Khối lượng nói đông | Giá mới nói ai thắng
+c | viet | Ghi lại | Và chờ cú lùi
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn sưu tầm pháo. {a}Tìm ba phiên khối lượng gấp ba, sau một đà tăng dài. {b}Ghi chỗ đóng cửa của mỗi phiên. {c}Ghi giá sau một tháng. {d}Đếm xem mấy phiên đi tiếp, mấy phiên dừng. {e}Lớp Khối lượng trên app giúp bạn tìm nhanh. Bài sau, khói tan rồi: {f}cú lùi đầu tiên, nói với ta điều gì? {:vui}Hẹn gặp bạn ở bài 6.22.
+> viec Sưu tầm ba phiên pháo to
+a | Ba phiên | Khối lượng gấp ba, sau đà tăng dài
+b | Đóng cửa | Ở khúc nào của cây nến?
+c | Một tháng sau | Giá ở đâu?
+d | Đếm | Mấy phiên đi tiếp, mấy phiên dừng?
+||
+> ghi e | Trên app Paper2Pro | vol | den
+e | → | Phương pháp Wyckoff, lớp Khối lượng
+> ghi f | Bài sau · 6.22 | sach
+f | ? | Cú lùi đầu tiên, nói điều gì?
+> luuy f

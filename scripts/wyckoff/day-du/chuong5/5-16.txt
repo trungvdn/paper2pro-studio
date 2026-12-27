@@ -1,0 +1,172 @@
+@bai 5.16 | Tư duy trong Phase E
+
+@canh 0 | Giờ quay đầu
+Một đoàn leo núi xuất phát lúc hai giờ sáng. {a}Người dẫn đoàn dặn: đúng mười một giờ trưa, dù ở đâu, tất cả quay xuống. {:hoai_nghi}Mới bắt đầu leo, sao đã nói chuyện quay xuống? {:nghiem_tuc}{b}Vì lúc lên gần đỉnh, ai cũng hăng, không ai muốn quay đầu nữa. {c}Nên giờ quay đầu, phải định từ dưới chân núi, {:than_thien}khi đầu óc còn tỉnh táo. {d}Lên được đỉnh mới là một nửa. Về được nhà, mới là đủ.
+> chuoi
+a | 2 giờ sáng: xuất phát
+a | Leo lên
+a | 11 giờ trưa: quay xuống
+> cau c co=36 | Giờ quay đầu | Phải định từ dưới chân núi, khi còn tỉnh táo | vang
+> hang
+> cau b | Lúc gần đỉnh | Ai cũng hăng, không ai muốn quay đầu | den
+> cau d | Lên được đỉnh mới là một nửa | Về được nhà, mới là đủ | den
+> /hang
+
+@canh 0 | Bài này học gì
+Phase E, giá rời vùng cũ, đi lên. Cuộc họp cuối của phần ba. {a}Bạn sẽ thấy danh sách theo dõi, thay gần như toàn bộ. {b}Bạn sẽ biết vì sao khi lời nhiều, họ lại lo nhiều hơn. {c}Và bạn định giờ quay đầu của mình, ngay từ lúc giá vừa đi lên. {:than_thien}Sau bài này, bạn đã {d}ngồi đủ năm cuộc họp.
+> cot cao=310
+a | mat | Danh sách theo dõi mới | Thay gần như toàn bộ
+b | rui | Lời nhiều, lo nhiều hơn | Vì sao vậy? | den
+c | gio | Giờ quay đầu | Định từ lúc vừa đi lên
+> dai d
+
+@canh 1 | Cuộc họp thứ năm
+Giá đã rời vùng, kho đã đầy, và đang có lời. {:hoai_nghi}Chắc cuộc họp này vui lắm? {:nghiem_tuc}{a}Vui, mà ngắn. Vì ngay sau đó là bốn câu hỏi. {b}Xu hướng còn khỏe không? {c}Danh mục có tăng đúng như dự tính? {d}Có rủi ro nào mới xuất hiện? {e}Và khi nào, thì bắt đầu bớt hàng? {f}Không ai hỏi: có nên mua không. {:than_thien}Chuyện đó, đã bàn xong từ bốn cuộc họp trước.
+> ghi a | Bốn câu hỏi của cuộc họp thứ năm | hoi
+b | 1 | Xu hướng còn khỏe không?
+c | 2 | Danh mục có tăng đúng như dự tính?
+d | 3 | Có rủi ro nào mới xuất hiện?
+e | 4 | Khi nào thì bắt đầu bớt hàng?
+> cau f co=36 | Không ai hỏi | Có nên mua không, vì đã bàn xong từ trước | vang
+
+@canh 1 | Danh sách theo dõi mới
+Những thứ họ nhìn hằng ngày, cũng thay. {a}Trước đây là giá vốn, bây giờ là phần lời trên vốn. {b}Trước đây là người bán ở đáy vùng, bây giờ là người mua mới, tới từ đâu. {c}Trước đây chỉ nhìn một cổ phiếu, bây giờ nhìn cả thị trường, xem có nhiều mã cùng khỏe lên không. {d}Và kinh tế chung, có gì đổi không. {:nghiem_tuc}{e}Chỉ một thứ giữ nguyên từ ngày đầu: lý do mua, còn đúng không?
+> bang cot=1fr,1.3fr dem=18 co=31 Trước đây nhìn | Bây giờ nhìn
+a | ~Giá vốn | Phần lời trên vốn
+b | ~Người bán ở đáy vùng | Người mua mới, tới từ đâu
+c | ~Một cổ phiếu | Cả thị trường, bao nhiêu mã cùng khỏe
+d | ~Trong vùng giá | Kinh tế chung, có gì đổi không
+> cau e co=36 | Giữ nguyên từ ngày đầu | Lý do mua, còn đúng không? | vang
+
+@canh 1 | Kho càng đáng tiền, càng dễ đau
+{:hoai_nghi}Vì sao lời rồi, mà lo hơn? Tính thử nhé. {:nghiem_tuc}{a}Kho 100 triệu cổ phiếu, giá vốn 22 nghìn, là 2.200 tỷ. {b}Giá lên 27,5, tức là tăng 25 phần trăm. Kho bây giờ đáng 2.750 tỷ. {c}Chỉ cần giá giảm 4 phần trăm, là bay mất 110 tỷ. {:lo_lang}{d}Bằng một phần năm số lời, dành dụm suốt nhiều tháng. {:nghiem_tuc}{e}Kho càng lớn, thì một bước lùi nhỏ, cũng là một số tiền lớn.
+> so
+a | 2.200 tỷ | Vốn bỏ ra | giá vốn 22 nghìn
+b | 2.750 tỷ | Kho bây giờ | giá 27,5, tăng 25%
+c | 110 tỷ | Mất đi | nếu giá giảm 4%
+> hang
+> cau d | 110 tỷ ấy | Bằng một phần năm số lời | den
+> cau e | Kho càng lớn | Một bước lùi nhỏ, cũng là số tiền lớn | vang
+> /hang
+
+@canh 1 | Không yêu xu hướng
+Có một thứ rất dễ yêu lúc này: đường giá đang đi lên. {a}Càng lời, ta càng tin nó sẽ đi mãi. {b}Người mua lớn thì mỗi ngày hỏi lại một câu: bằng chứng hôm nay, còn ủng hộ mình không? {c}Còn, thì giữ. {d}Bớt đi, thì giảm bớt hàng. {:nghiem_tuc}Mức tin cậy lúc này khoảng 95 phần trăm. {:than_thien}{e}Nhưng đó là 95 của hôm nay, sáng mai phải tính lại.
+> hang
+> cau a | Càng lời | Ta càng tin nó sẽ đi mãi | den
+> cau b | Mỗi ngày họ hỏi | Bằng chứng hôm nay, còn ủng hộ mình không? | vang
+> /hang
+> hang
+> ghi c | Còn | dung
+c | ✓ | Thì giữ
+> ghi d | Bớt đi | giam | do
+d | • | Thì giảm bớt hàng
+> /hang
+> cau e | Tin cậy 95% | Là của hôm nay, sáng mai phải tính lại | den
+
+@canh 1 | Nghĩ lối ra, khi vừa mới vào đà
+Giờ tới chuyện quay đầu. {a}Ngay khi giá vừa rời vùng, họ đã phác kế hoạch ra. {:hoai_nghi}Vậy là họ sắp bán à? {:nghiem_tuc}{b}Chưa. Trên cổ phiếu này, từ lúc rời vùng, giá còn đi thêm một đoạn dài. {c}Họ chỉ viết sẵn: thấy điều gì, thì bắt đầu bớt hàng. {d}Bán một kho lớn cũng cần thời gian và người mua, y như lúc gom. {:than_thien}{e}Phần bán ra ấy có tên là phân phối, và có hẳn một chương sau.
+> nen tichLuy tu=hetC-20 hien=hetD den=cuoi+4
+a | vung | 20 | 24
+a | nhan | hetD | 28 | phác kế hoạch ra | den | -40
+b | chay | cuoi | 1.6
+b | nhan | cuoi | 33.2 | còn đi thêm | xanh | -90
+||
+> ghi c | Viết sẵn kế hoạch ra | but
+c | ? | Thấy gì, thì bắt đầu bớt hàng?
+d | • | Bán kho lớn cũng cần thời gian và người mua
+> cau e | Phần bán ra | Gọi là phân phối, học ở chương sau | den
+
+@canh 1 | Ba việc của người giữ đà
+Nên vốn không còn tăng nữa. {a}Công việc bây giờ gọi là: bảo vệ nhiều hơn, thay vì mua nhiều hơn. {b}Một, dời mức vô hiệu lên theo giá, để phần lời không trôi hết. {c}Hai, coi chừng một cổ phiếu phình quá to trong danh mục. {d}Ba, giữ sẵn kế hoạch ra, đọc lại mỗi tuần. {:than_thien}Nghe buồn tẻ quá phải không? {e}Leo núi cũng vậy, đoạn xuống chẳng ai chụp ảnh, mà tai nạn hay nằm ở đó.
+> cau a co=36 | Công việc bây giờ | Bảo vệ nhiều hơn, thay vì mua nhiều hơn | vang
+> cot cao=270
+b | khien | Dời mức vô hiệu lên | Phần lời không trôi hết
+c | phantram | Coi chừng phình quá to | Một cổ phiếu trong danh mục | den
+d | lich | Đọc lại kế hoạch ra | Mỗi tuần một lần
+> cau e | Đoạn xuống núi | Chẳng ai chụp ảnh, mà tai nạn hay nằm ở đó | den
+
+@canh 2 | Cổ phiếu ấy bây giờ nặng bao nhiêu
+Giờ tính cho danh mục của bạn. {a}Bạn có 100 triệu đồng, để 20 triệu vào cổ phiếu P, tức là 20 phần trăm. {b}Sau vài tháng, P tăng gấp đôi. Phần còn lại, đứng yên. {:hoai_nghi}{c}Bây giờ P chiếm bao nhiêu phần trăm danh mục? {d}Nếu P giảm 30 phần trăm, cả danh mục mất bao nhiêu? {:nghiem_tuc}Dừng video và tính, bạn sẽ thấy vì sao họ lo.
+> bang cot=1fr,1fr,1fr dem=22 co=31 Danh mục | Lúc đầu | Bây giờ
+a,b | Cổ phiếu P | 20 triệu | Tăng gấp đôi
+a,b | Phần còn lại | 80 triệu | Đứng yên
+||
+> ghi c | Tính thử | tinh
+c | 1 | P chiếm bao nhiêu phần trăm?
+d | 2 | P giảm 30%, danh mục mất bao nhiêu?
+> nghi d | Tính hai con số
+
+@canh 2 | Không mua thêm, mà nặng thêm
+{a}P từ 20, thành 40 triệu. Cả danh mục là 120 triệu. {b}Vậy P chiếm một phần ba, tức 33 phần trăm. {:bat_ngo}Bạn không mua thêm cổ phiếu nào, mà P nặng lên gần gấp đôi. {:nghiem_tuc}{c}P giảm 30 phần trăm, là mất 12 triệu, bằng 10 phần trăm cả danh mục. {d}Lúc đầu, cũng cú giảm ấy, chỉ mất 6 phần trăm. {:than_thien}{e}Rủi ro lớn lên trong im lặng, đúng lúc ta đang vui nhất.
+> bang cot=1.5fr,1fr,1fr dem=17 co=31 So sánh | Lúc đầu | Bây giờ
+a | Cổ phiếu P | 20 triệu | 40 triệu
+a | Cả danh mục | 100 triệu | 120 triệu
+b | P chiếm | 20% | *33%
+c,d | P giảm 30% thì mất | 6% danh mục | -10% danh mục
+> cau e co=36 | Rủi ro lớn lên trong im lặng | Đúng lúc ta đang vui nhất | vang
+
+@canh 2 | Viết giờ quay đầu của bạn
+Vậy bạn viết giờ quay đầu thế nào? {a}Dùng ba câu, bắt đầu bằng chữ nếu. {b}Nếu đáy sau thấp hơn đáy trước, thì bớt một phần. {c}Nếu lý do mua không còn đúng, thì bán, không cần chờ biểu đồ. {d}Nếu một mã vượt quá 30 phần trăm danh mục, thì đưa về mức cũ. {:nghiem_tuc}Các con số là ví dụ, bạn chọn số của mình. {:than_thien}{e}Quan trọng là viết hôm nay, khi chưa ai lên tới đỉnh.
+> buoc so=1 co=32 cach=14
+b | giam | Nếu đáy sau thấp hơn đáy trước | Thì bớt một phần
+c | hoi | Nếu lý do mua không còn đúng | Thì bán, không chờ biểu đồ
+d | phantram | Nếu một mã vượt 30% danh mục | Thì đưa về mức cũ
+||
+> ghi a | Ba câu, bắt đầu bằng chữ nếu | but | den
+a | • | Con số là ví dụ, bạn chọn số của mình
+> cau e | Viết hôm nay | Khi chưa ai lên tới đỉnh | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Danh mục vừa tăng 25 phần trăm. Người mua lớn nghĩ gì đầu tiên? {a}A, xu hướng còn khỏe không, và bảo vệ phần này thế nào. {b}B, mua thêm thật nhiều, vì đang thắng. {c}C, xong việc rồi, nghỉ thôi. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Danh mục vừa tăng 25%. Người mua lớn nghĩ gì đầu tiên? | A
+a | A | Xu hướng còn khỏe không, bảo vệ thế nào?
+b | B | Mua thêm thật nhiều, vì đang thắng
+c | C | Xong việc rồi, nghỉ thôi
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Kho lớn hơn, thì việc bảo vệ cũng lớn hơn. {b}Đáp án B làm rủi ro tăng thêm lần nữa, đúng lúc nó vừa tự tăng. {c}Còn đáp án C, {:than_thien}thì đoàn leo núi chưa về tới chân núi, mà đã tháo giày.
+> dap Danh mục vừa tăng 25%. Người mua lớn nghĩ gì đầu tiên? | A | r
+a | A | Xu hướng còn khỏe không, bảo vệ thế nào? | Kho lớn hơn, việc bảo vệ cũng lớn hơn
+b | B | Mua thêm thật nhiều, vì đang thắng | Rủi ro vừa tự tăng, lại tăng thêm
+c | C | Xong việc rồi, nghỉ thôi | Chưa về tới chân núi
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về cách nghĩ ở Phase E. {a}Hiểu nhầm thứ nhất: nghĩ tới lối ra là không tin vào cổ phiếu. {b}Tin, và vẫn có kế hoạch, là hai chuyện đi cùng nhau. {c}Hiểu nhầm thứ hai: đang lời thì không có rủi ro. {d}Rủi ro lớn lên cùng với phần lời. {e}Hiểu nhầm thứ ba: học Wyckoff là nhớ tên Spring, SOS, LPS. {f}Đó chỉ là phần nhỏ, phần lớn là cách ra quyết định.
+> nham
+a | b | Nghĩ tới lối ra là không tin | Tin, và vẫn có kế hoạch
+c | d | Đang lời thì không có rủi ro | Rủi ro lớn lên cùng phần lời
+e | f | Học Wyckoff là nhớ tên sự kiện | Phần lớn là cách ra quyết định
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn cân lại danh mục của mình. {a}Mở trang Đầu tư giả lập, {b}vào tab Danh mục, {c}xem mỗi mã đang chiếm bao nhiêu phần. {d}Mã nào nặng nhất? Nó nặng vì bạn chọn vậy, hay vì nó tự phình ra? {:nghiem_tuc}Chưa có mã nào, thì đặt một lệnh giả lập nhỏ. {e}Rồi viết ngay ba câu nếu, cho mã đó. {:than_thien}{f}Tiền giả, mà thói quen thì thật.
+> app
+a | Đầu tư giả lập
+b | Tab Danh mục
+c | Tỷ trọng từng mã
+> hang
+> ghi d | Với mã nặng nhất | can | den
+d | ? | Nặng vì bạn chọn, hay vì nó tự phình ra?
+e | → | Viết ba câu nếu, cho mã đó
+> cau f | Tiền giả | Mà thói quen thì thật | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ đoàn leo núi. {a}Thứ nhất, Phase E là lúc quản lý kết quả, không còn là lúc đi gom hàng. {b}Thứ hai, phần lời lớn lên, thì rủi ro lớn theo, dù bạn không mua thêm. {c}Thứ ba, giờ quay đầu phải viết sớm, khi đầu óc còn tỉnh táo.
+> cot
+a | kho | Quản lý kết quả | Không còn đi gom hàng
+b | rui | Lời lớn, rủi ro lớn theo | Dù bạn không mua thêm
+c | gio | Viết giờ quay đầu | Khi còn tỉnh táo
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn viết giờ quay đầu. {a}Chọn một mã đang có lời, hoặc một mã giả lập. {b}Viết ba câu, bắt đầu bằng chữ nếu. {c}Ghi ngày viết, và dán chỗ dễ thấy. {d}Mỗi tuần, đọc lại một lần. {e}Danh mục có trên app. Vậy là xong phần ba. Phần bốn, ta rời phòng họp, về lại ghế của mình: {f}trong lúc ấy, chúng ta đang nghĩ gì? {:vui}Hẹn gặp bạn ở bài 5.17.
+> viec Viết giờ quay đầu
+a | Chọn một mã | Đang có lời, hoặc giả lập
+b | Viết ba câu | Bắt đầu bằng chữ nếu
+c | Ghi ngày viết | Dán chỗ dễ thấy
+d | Mỗi tuần | Đọc lại một lần
+||
+> ghi e | Trên app Paper2Pro | can | den
+e | → | Đầu tư giả lập, tab Danh mục
+> ghi f | Bài sau · 5.17 | sach
+f | ? | Trong lúc ấy, chúng ta đang nghĩ gì?
+> luuy f

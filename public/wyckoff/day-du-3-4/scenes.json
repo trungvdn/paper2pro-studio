@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-4",
+ "title": "Bản chất của cung và cầu",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Hai xe dưa hấu ở chợ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Câu đúng nhưng chưa đủ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Cung là áp lực bán",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Cầu là khả năng hấp thụ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Cầu mạnh, cầu yếu trông ra sao",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Khi hai bên cân nhau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Lực cũng thay đổi theo ngày",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Hai phiên bán trên cùng biểu đồ",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Phiên bán nhiều lại là phiên cầu mạnh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Viết lại cho đúng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

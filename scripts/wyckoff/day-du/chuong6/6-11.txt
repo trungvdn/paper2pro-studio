@@ -1,0 +1,188 @@
+@bai 6.11 | Phase E, rời khỏi vùng
+
+@canh 0 | Đoàn xiếc đã lên xe
+Đêm diễn cuối cùng vừa hết. {a}Đèn vẫn sáng, nhạc vẫn còn, khán giả vẫn ngồi vỗ tay. {b}Phía sau tấm rèm, đoàn xiếc đã lên xe, đi sang thị trấn khác. {:hoai_nghi}Có người hỏi: còn màn nào nữa không nhỉ? {:nghiem_tuc}{c}Không còn. {d}Phase E, là lúc người ta nhận ra sân khấu trống. {e}Chỉ có điều, nó đã trống từ trước đó một lúc rồi.
+> hang
+> ghi a | Trước tấm rèm | nhom | den
+a | • | Đèn vẫn sáng, nhạc vẫn còn
+a | • | Khán giả vẫn ngồi vỗ tay
+> ghi b | Phía sau tấm rèm | xe
+b | • | Đoàn xiếc đã lên xe
+c | ✕ | Không còn màn nào nữa
+> /hang
+> hang
+> cau d | Phase E | Người ta nhận ra sân khấu trống | den
+> cau e | Thật ra | Nó đã trống từ trước đó một lúc | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Bài cuối của phần hai, ta đi tới tận cùng tấm bản đồ. {a}Bạn sẽ hiểu, Phase E là lúc đã bán xong, chứ không phải lúc đang bán. {b}Bạn sẽ thấy, vì sao giá giảm trước, còn tin xấu tới sau. {c}Và người bán lớn, lúc này đang bận việc gì. {:than_thien}Đây là {d}bài sáu, bài khép lại phần hai.
+> cot cao=310
+a | dung | Đã bán xong | Chứ không phải đang bán
+b | tin | Tin xấu tới sau | Giá thì giảm trước | den
+c | laban | Người bán lớn | Lúc này đang bận gì?
+> dai d
+
+@canh 1 | Rời vùng
+{a}Phase E có tên đầy đủ là Leave Trading Range, rời khỏi vùng. {b}Vẫn trên cổ phiếu ấy, sau cú hồi không nổi, giá trượt khỏi mép dưới, {c}xuống 37, {d}hồi nhẹ một chút, {e}rồi xuống dưới 33. {:nghiem_tuc}Đoạn này gọi là Markdown, đoạn giảm giá. {:than_thien}{f}Nhìn rất rõ ràng, đúng không? Rõ, vì nó đã xảy ra rồi.
+> nen phanPhoi tu=utad-10 hien=hetD den=cuoi+3
+b | muc | 45 | mép dưới 45 | den | duoi
+c | chay | e1 | 1
+c | nhan | e1 | 34.6 | xuống 37 | do | -20
+d | chay | e2 | 0.7
+e | chay | cuoi | 1
+e | nhan | cuoi | 30.4 | dưới 33 | do | -30
+||
+> cau a | Leave Trading Range | Rời khỏi vùng | den
+> cau f co=32 | Nhìn rất rõ ràng | Vì nó đã xảy ra rồi | vang
+
+@canh 1 | Hết hàng, hết việc
+Ai cũng hỏi: người lớn, đang bán ở đoạn này phải không? {:nghiem_tuc}{a}Phần lớn hàng, đã được giao trên kia, từ 45 tới 50. {b}Ở đoạn giảm này, người bán phần đông là những người vừa mua ở trên. {:lo_lang}{c}Họ bán cho nhau, và mỗi lần bán, lại chấp nhận thấp hơn một chút. {:nghiem_tuc}{d}Vì thế, câu này đáng dán lên tường: {e}người lớn bán xong, nên giá mới giảm. Không phải giá giảm, nên người lớn mới bán.
+> hang
+> ghi a | Trên vùng 45 tới 50 | kho | den
+a | • | Phần lớn hàng đã giao ở đây
+> ghi b | Trong đoạn giảm | giam | do
+b | • | Người bán, phần đông vừa mua ở trên
+c | • | Bán cho nhau, mỗi lần thấp hơn một chút
+> /hang
+> hang
+> cau d | Dễ nhầm | Giá giảm, nên người lớn mới bán | den
+> cau e | Đúng hơn | Người lớn bán xong, nên giá mới giảm | vang
+> /hang
+
+@canh 1 | Tin xấu tới sau
+{:hoai_nghi}Bạn nhìn lại đoạn giảm này, và đoán xem, tin xấu ra ở chỗ nào? {:nghiem_tuc}{a}Nhiều người đoán, ở đây, lúc thủng sàn. {b}Trong câu chuyện mô phỏng này, tin lợi nhuận giảm, mãi tới đây mới ra. {c}Lúc đó, giá đã mất hơn một phần tư từ đỉnh. {:than_thien}{d}Giá thì đi bằng xe máy, tin tức thì đi bộ. {:nghiem_tuc}{e}Nên chờ tin xấu mới hành động, là chờ người đi bộ.
+> nen phanPhoi tu=b1 hien=cuoi den=cuoi+3
+a | sang | sow
+a | nhan | sow | 40.6 | tin xấu ở đây? | den | -50
+b | sang | e2
+b | nhan | e2 | 42.4 | tin ra ở đây | do | -6
+c | nhan | utad+12 | 52.6 | đỉnh 52 | den
+||
+> cau c | Lúc tin ra | Giá đã mất hơn một phần tư từ đỉnh | den
+> cau d | Giá đi xe máy | Tin tức đi bộ | vang
+> cau e | Chờ tin xấu mới hành động | Là chờ người đi bộ | den
+
+@canh 1 | Người ở lại nghĩ gì
+Còn khán giả trong rạp, nghĩ gì? {a}Mới thủng: chắc thủng giả, hồi ngay thôi. {b}Giảm thêm: rẻ quá, mua thêm cho giá vốn thấp xuống. {c}Giảm nữa: thôi thì, đầu tư dài hạn vậy. {:than_thien}Câu thứ ba này, nổi tiếng lắm. {:nghiem_tuc}{d}Để ý xem, kế hoạch không đổi vì có bằng chứng mới. {e}Nó đổi, để khỏi phải nhận là mình sai.
+> buoc so=1 co=32 cach=13
+a | noi | Chắc thủng giả | Hồi ngay thôi
+b | mua | Rẻ quá, mua thêm | Cho giá vốn thấp xuống | vang
+c | gio | Thôi thì, đầu tư dài hạn vậy | Câu nổi tiếng nhất | do
+||
+> cau d | Kế hoạch | Không đổi vì có bằng chứng mới | den
+> cau e co=34 | Nó đổi | Để khỏi phải nhận là mình sai | vang
+
+@canh 1 | Đoàn xiếc đang ở thị trấn khác
+Người bán lớn thì sao? {a}Nếu bạn hỏi: cổ phiếu ấy sẽ giảm tới đâu? {b}Câu trả lời có thể là: không biết, và cũng không theo dõi nữa. {:nghiem_tuc}{c}Tiền đã về. {d}Việc của họ lúc này, là đi tìm vùng gom hàng tiếp theo. {:than_thien}{e}Vốn thành hàng, hàng thành tiền, tiền lại đi tìm hàng. {f}Cuối chương sáu, hóa ra lại là đầu chương năm.
+> hang
+> ghi a | Hỏi họ: sẽ giảm tới đâu? | hoi | den
+b | • | Không biết
+b | • | Cũng không theo dõi nữa
+> ghi c | Việc của họ lúc này | laban
+c | ✓ | Tiền đã về
+d | → | Tìm vùng gom hàng tiếp theo
+> /hang
+> hang
+> cau e | Vòng của vốn | Vốn, hàng, tiền, rồi lại hàng | den
+> cau f | Cuối chương sáu | Lại là đầu chương năm | vang
+> /hang
+
+@canh 1 | Vậy ta làm gì ở Phase E?
+{:hoai_nghi}Nếu lỡ còn đang cầm hàng ở đoạn này, thì sao? {:nghiem_tuc}{a}Đầu tiên, thôi trách người đã đi. {b}Thứ hai, mở lại tờ giấy cũ: mức nào mình đã viết là sai? {c}Thứ ba, đã quá mức ấy, thì làm theo tờ giấy, đừng viết lại nó. {d}Thứ tư, nếu chưa từng viết, thì đây là bài học đắt nhất, và cũng nhớ lâu nhất. {:than_thien}{e}Rời rạp muộn, vẫn hơn là ngồi lại tới sáng.
+> buoc so=1 co=31 cach=12
+a | tim | Thôi trách người đã đi | Không giúp được gì
+b | viet | Mở lại tờ giấy cũ | Mức nào mình đã viết là sai?
+c | khien | Làm theo tờ giấy | Đừng viết lại nó | vang
+d | sach | Chưa từng viết? | Bài học đắt nhất, nhớ lâu nhất
+||
+> cau e co=36 | Rời rạp muộn | Vẫn hơn ngồi lại tới sáng | vang
+
+@canh 2 | Ai còn đang trong rạp?
+Bài tập, bạn đọc ba câu nói. {a}Người thứ nhất: mình đã bán xong từ tháng trước, đang xem ngành khác. {b}Người thứ hai: mình mua ở 49, giờ 41, mua thêm cho rẻ. {c}Người thứ ba: mình ghi mức sai là 45, thủng rồi, nên mình đã bán. {:hoai_nghi}{d}Ai đang ở ngoài, ai còn trong rạp, ai vừa bước ra cửa? {e}Và ai có kế hoạch? {:nghiem_tuc}Dừng video, trả lời cả hai câu.
+> ghi a co=28 | Ba câu nói | noi | den
+a | 1 | Đã bán từ tháng trước, đang xem ngành khác
+b | 2 | Mua ở 49, giờ 41, mua thêm cho rẻ
+c | 3 | Ghi mức sai là 45, thủng rồi nên đã bán
+||
+> ghi d | Cần trả lời | hoi
+d | 1 | Ai ngoài, ai trong, ai vừa ra cửa?
+e | 2 | Ai có kế hoạch?
+> nghi e | Trả lời cả hai câu
+
+@canh 2 | Hai người có kế hoạch
+{a}Người thứ nhất ở ngoài, đã đi từ lâu. {b}Người thứ hai còn trong rạp, và vừa mua thêm vé. {c}Người thứ ba vừa bước ra cửa, có lỗ, nhưng lỗ đúng như đã viết. {:nghiem_tuc}{d}Người thứ nhất, và người thứ ba, đều có kế hoạch. {e}Bạn để ý không, người thứ ba bị lỗ, mà vẫn là người làm đúng. {:than_thien}Lãi hay lỗ, là kết quả của một lần. {f}Kế hoạch, là kết quả của mọi lần.
+> bang cot=0.8fr,1.3fr,1.4fr dem=19 co=31 Người | Đang ở đâu | Có kế hoạch không?
+a | Thứ nhất | Ở ngoài, đi từ lâu | +Có
+b | Thứ hai | Trong rạp, mua thêm vé | -Không thấy
+c | Thứ ba | Vừa bước ra cửa | +Có, lỗ đúng như đã viết
+> hang
+> cau d | Người thứ nhất và thứ ba | Đều có kế hoạch | den
+> cau e | Người thứ ba bị lỗ | Mà vẫn là người làm đúng | vang
+> /hang
+> cau f | Lãi lỗ là kết quả của một lần | Kế hoạch là kết quả của mọi lần | den
+
+@canh 2 | Cả tấm bản đồ, một lần cuối
+Trước khi rời phần hai, ta trải cả tấm bản đồ ra. {a}Phase A, ly nước nghiêng. {b}Phase B, quầy bánh vơi kho. {c}Phase C, búa hỏi lần cuối. {d}Phase D, nhà phao tắt quạt. {e}Phase E, đoàn xiếc lên xe. {:nghiem_tuc}{f}Phần lớn câu chuyện, xảy ra trong lúc giá còn đứng yên. {:than_thien}Đoạn giảm ồn ào nhất, lại là đoạn ít việc nhất.
+> bang cot=0.5fr,1.4fr,1.6fr dem=16 co=29 Phase | Hình ảnh | Điều đang xảy ra
+a | A | Ly nước nghiêng | Đà tăng dừng lại
+b | B | Quầy bánh vơi kho | Hàng giao từng lớp
+c | C | Búa hỏi lần cuối | Thử người mua
+d | D | Nhà phao tắt quạt | Không ai đỡ giá nữa
+e | E | Đoàn xiếc lên xe | Rời khỏi vùng
+> cau f | Phần lớn câu chuyện | Xảy ra trong lúc giá còn đứng yên | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Ở Phase E, người bán lớn trong mô hình này đang làm gì? {a}A, đã bán xong, và tìm cơ hội khác. {b}B, bắt đầu bán mạnh nhất. {c}C, mua vào để đỡ giá. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Ở Phase E, người bán lớn đang làm gì? | A
+a | A | Đã bán xong, và tìm cơ hội khác
+b | B | Bắt đầu bán mạnh nhất
+c | C | Mua vào để đỡ giá
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Sân khấu trống, từ trước khi khán giả biết. {b}Đáp án B, lúc họ bán nhiều nhất, là lúc rạp đang đông nhất. {c}Còn đáp án C, {:than_thien}đoàn xiếc đã lên xe rồi, mà còn quay lại ngồi ghế khán giả vỗ tay, thì phải yêu nghề lắm.
+> dap Ở Phase E, người bán lớn đang làm gì? | A | r
+a | A | Đã bán xong, và tìm cơ hội khác | Sân khấu trống trước khi khán giả biết
+b | B | Bắt đầu bán mạnh nhất | Bán nhiều nhất là lúc rạp đông nhất
+c | C | Mua vào để đỡ giá | Lên xe rồi còn quay lại vỗ tay?
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về đoạn rời vùng. {a}Hiểu nhầm thứ nhất: phải có tin xấu, giá mới giảm. {b}Hết người mua, là đủ để giá giảm rồi. {c}Hiểu nhầm thứ hai: giảm nhiều vậy, chắc sắp hết. {d}Chưa thấy ai gom lại, thì chưa có gì để đo. {e}Hiểu nhầm thứ ba: giữ tới cùng mới là bản lĩnh. {f}Bản lĩnh, là làm đúng tờ giấy mình đã viết.
+> nham
+a | b | Phải có tin xấu, giá mới giảm | Hết người mua là đủ rồi
+c | d | Giảm nhiều vậy, chắc sắp hết | Chưa thấy ai gom, thì chưa có gì để đo
+e | f | Giữ tới cùng mới là bản lĩnh | Làm đúng tờ giấy đã viết mới là bản lĩnh
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi xem một sân khấu đã trống. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đã giảm sâu so với đỉnh năm ngoái. {c}Tìm vùng đi ngang phía trên, nơi có thể đã giao hàng. {d}Rồi xem lại tin tức của mã ấy, tin xấu đầu tiên ra ngày nào. {:hoai_nghi}{e}Trước, hay sau khi giá rời vùng? {:nghiem_tuc}{f}Làm với ba mã, bạn sẽ tự có câu trả lời, không cần tin tôi.
+> app
+a | Phương pháp Wyckoff
+b | Mã đã giảm sâu
+c | Vùng đi ngang phía trên
+> hang
+> ghi d | So hai ngày | lich | den
+d | 1 | Ngày tin xấu đầu tiên
+e | 2 | Ngày giá rời vùng
+> cau f | Làm với ba mã | Bạn sẽ tự có câu trả lời | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ rạp xiếc. {a}Thứ nhất, Phase E là lúc người bán lớn đã bán xong. {b}Thứ hai, giá thường đi trước tin tức. {c}Thứ ba, tiền đã về, và một vòng mới lại bắt đầu.
+> cot
+a | dung | Đã bán xong | Nên giá mới giảm
+b | tin | Giá đi trước | Tin tức đi sau
+c | lap | Vòng mới bắt đầu | Tiền lại đi tìm hàng
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành khép lại phần hai. {a}Vẽ lại năm giai đoạn, bằng năm hình ảnh của bạn. {b}Tìm một mã đã đi hết vòng, từ lên tới xuống. {c}Đánh dấu chỗ bạn nghĩ, là Phase A tới E. {d}Ghi mức tin cậy cho từng chỗ. {e}Mở app mà dò lại. Phần ba, ta vào phòng họp: {f}lúc mọi thứ đang đẹp nhất, người quản lý quỹ nghĩ gì? {:vui}Hẹn gặp bạn ở bài 6.12.
+> viec Năm hình ảnh của riêng bạn
+a | Vẽ | Năm giai đoạn, năm hình ảnh
+b | Một mã | Đã đi hết vòng, lên rồi xuống
+c | Đánh dấu | Phase A tới Phase E
+d | Tin cậy | Ghi một con số cho mỗi chỗ
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, lớp Sự kiện
+> ghi f | Bài sau · 6.12 | sach
+f | ? | Lúc đẹp nhất, người quản lý quỹ nghĩ gì?
+> luuy f

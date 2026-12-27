@@ -1,0 +1,322 @@
+[
+ {
+  "text": "Trên",
+  "startMs": 0,
+  "endMs": 275
+ },
+ {
+  "text": "app",
+  "startMs": 275,
+  "endMs": 550
+ },
+ {
+  "text": "Paper2Pro,",
+  "startMs": 550,
+  "endMs": 825
+ },
+ {
+  "text": "bạn",
+  "startMs": 825,
+  "endMs": 1100
+ },
+ {
+  "text": "thử",
+  "startMs": 1100,
+  "endMs": 1375
+ },
+ {
+  "text": "hỏi",
+  "startMs": 1724,
+  "endMs": 2051
+ },
+ {
+  "text": "máy",
+  "startMs": 2051,
+  "endMs": 2379
+ },
+ {
+  "text": "đúng",
+  "startMs": 2379,
+  "endMs": 2706
+ },
+ {
+  "text": "năm",
+  "startMs": 2706,
+  "endMs": 3033
+ },
+ {
+  "text": "câu.",
+  "startMs": 3033,
+  "endMs": 3361
+ },
+ {
+  "text": "Mở",
+  "startMs": 3975,
+  "endMs": 4241
+ },
+ {
+  "text": "trang",
+  "startMs": 4241,
+  "endMs": 4507
+ },
+ {
+  "text": "Phương",
+  "startMs": 4507,
+  "endMs": 4772
+ },
+ {
+  "text": "pháp",
+  "startMs": 4772,
+  "endMs": 5038
+ },
+ {
+  "text": "Wyckoff,",
+  "startMs": 5038,
+  "endMs": 5304
+ },
+ {
+  "text": "nhập",
+  "startMs": 5739,
+  "endMs": 5976
+ },
+ {
+  "text": "một",
+  "startMs": 5976,
+  "endMs": 6214
+ },
+ {
+  "text": "mã,",
+  "startMs": 6214,
+  "endMs": 6451
+ },
+ {
+  "text": "mở",
+  "startMs": 6948,
+  "endMs": 7288
+ },
+ {
+  "text": "phần",
+  "startMs": 7288,
+  "endMs": 7628
+ },
+ {
+  "text": "Hỏi",
+  "startMs": 7628,
+  "endMs": 7968
+ },
+ {
+  "text": "Agent.",
+  "startMs": 7968,
+  "endMs": 8308
+ },
+ {
+  "text": "Gõ",
+  "startMs": 8939,
+  "endMs": 9121
+ },
+ {
+  "text": "lần",
+  "startMs": 9121,
+  "endMs": 9304
+ },
+ {
+  "text": "lượt",
+  "startMs": 9304,
+  "endMs": 9486
+ },
+ {
+  "text": "năm",
+  "startMs": 9486,
+  "endMs": 9668
+ },
+ {
+  "text": "câu",
+  "startMs": 9668,
+  "endMs": 9851
+ },
+ {
+  "text": "hỏi",
+  "startMs": 9851,
+  "endMs": 10033
+ },
+ {
+  "text": "của",
+  "startMs": 10033,
+  "endMs": 10216
+ },
+ {
+  "text": "bài",
+  "startMs": 10216,
+  "endMs": 10398
+ },
+ {
+  "text": "hôm",
+  "startMs": 10398,
+  "endMs": 10581
+ },
+ {
+  "text": "nay.",
+  "startMs": 10581,
+  "endMs": 10763
+ },
+ {
+  "text": "Để",
+  "startMs": 11493,
+  "endMs": 11681
+ },
+ {
+  "text": "ý",
+  "startMs": 11681,
+  "endMs": 11869
+ },
+ {
+  "text": "xem,",
+  "startMs": 11869,
+  "endMs": 12056
+ },
+ {
+  "text": "câu",
+  "startMs": 12372,
+  "endMs": 12572
+ },
+ {
+  "text": "trả",
+  "startMs": 12572,
+  "endMs": 12772
+ },
+ {
+  "text": "lời",
+  "startMs": 12772,
+  "endMs": 12972
+ },
+ {
+  "text": "có",
+  "startMs": 12972,
+  "endMs": 13172
+ },
+ {
+  "text": "tách",
+  "startMs": 13172,
+  "endMs": 13372
+ },
+ {
+  "text": "điều",
+  "startMs": 13372,
+  "endMs": 13572
+ },
+ {
+  "text": "nhìn",
+  "startMs": 13572,
+  "endMs": 13772
+ },
+ {
+  "text": "thấy,",
+  "startMs": 13772,
+  "endMs": 13972
+ },
+ {
+  "text": "với",
+  "startMs": 14201,
+  "endMs": 14379
+ },
+ {
+  "text": "điều",
+  "startMs": 14379,
+  "endMs": 14556
+ },
+ {
+  "text": "suy",
+  "startMs": 14556,
+  "endMs": 14734
+ },
+ {
+  "text": "ra",
+  "startMs": 14734,
+  "endMs": 14912
+ },
+ {
+  "text": "không.",
+  "startMs": 14912,
+  "endMs": 15089
+ },
+ {
+  "text": "Và",
+  "startMs": 15910,
+  "endMs": 16103
+ },
+ {
+  "text": "nhớ,",
+  "startMs": 16103,
+  "endMs": 16297
+ },
+ {
+  "text": "câu",
+  "startMs": 16585,
+  "endMs": 16745
+ },
+ {
+  "text": "thứ",
+  "startMs": 16745,
+  "endMs": 16905
+ },
+ {
+  "text": "năm,",
+  "startMs": 16905,
+  "endMs": 17065
+ },
+ {
+  "text": "thì",
+  "startMs": 17372,
+  "endMs": 17581
+ },
+ {
+  "text": "máy",
+  "startMs": 17581,
+  "endMs": 17789
+ },
+ {
+  "text": "gợi",
+  "startMs": 17789,
+  "endMs": 17998
+ },
+ {
+  "text": "ý,",
+  "startMs": 17998,
+  "endMs": 18207
+ },
+ {
+  "text": "còn",
+  "startMs": 18574,
+  "endMs": 18771
+ },
+ {
+  "text": "bạn",
+  "startMs": 18771,
+  "endMs": 18968
+ },
+ {
+  "text": "mới",
+  "startMs": 18968,
+  "endMs": 19165
+ },
+ {
+  "text": "là",
+  "startMs": 19165,
+  "endMs": 19362
+ },
+ {
+  "text": "người",
+  "startMs": 19362,
+  "endMs": 19559
+ },
+ {
+  "text": "đóng",
+  "startMs": 19559,
+  "endMs": 19756
+ },
+ {
+  "text": "dấu.",
+  "startMs": 19756,
+  "endMs": 19953
+ }
+]

@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-19",
+ "title": "Không có định luật nào hoạt động độc lập",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Ba người thầy mù và con voi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Hôm nay dùng định luật nào?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Một phiên vượt vùng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Định luật hai hỏi về quãng đường",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Định luật ba soi phiên vượt",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Ba câu hỏi khác nhau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Bỏ đi một định luật thì sao",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ba định luật không đồng ý",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Không bỏ phiếu theo số đông",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Khi cả ba cùng một phía",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

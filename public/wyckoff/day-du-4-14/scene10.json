@@ -1,0 +1,317 @@
+[
+ {
+  "text": "Hai",
+  "startMs": 0,
+  "endMs": 213
+ },
+ {
+  "text": "câu",
+  "startMs": 213,
+  "endMs": 426
+ },
+ {
+  "text": "nên",
+  "startMs": 426,
+  "endMs": 640
+ },
+ {
+  "text": "hỏi.",
+  "startMs": 640,
+  "endMs": 853
+ },
+ {
+  "text": "Một:",
+  "startMs": 1580,
+  "endMs": 1767
+ },
+ {
+  "text": "bạn",
+  "startMs": 2336,
+  "endMs": 2542
+ },
+ {
+  "text": "đang",
+  "startMs": 2542,
+  "endMs": 2747
+ },
+ {
+  "text": "nhìn",
+  "startMs": 2747,
+  "endMs": 2953
+ },
+ {
+  "text": "khung",
+  "startMs": 2953,
+  "endMs": 3159
+ },
+ {
+  "text": "nào?",
+  "startMs": 3159,
+  "endMs": 3364
+ },
+ {
+  "text": "Hai:",
+  "startMs": 4013,
+  "endMs": 4276
+ },
+ {
+  "text": "bạn",
+  "startMs": 4741,
+  "endMs": 4941
+ },
+ {
+  "text": "định",
+  "startMs": 4941,
+  "endMs": 5141
+ },
+ {
+  "text": "giữ",
+  "startMs": 5141,
+  "endMs": 5340
+ },
+ {
+  "text": "bao",
+  "startMs": 5340,
+  "endMs": 5540
+ },
+ {
+  "text": "lâu?",
+  "startMs": 5540,
+  "endMs": 5740
+ },
+ {
+  "text": "Người",
+  "startMs": 6667,
+  "endMs": 6865
+ },
+ {
+  "text": "thứ",
+  "startMs": 6865,
+  "endMs": 7064
+ },
+ {
+  "text": "nhất",
+  "startMs": 7064,
+  "endMs": 7262
+ },
+ {
+  "text": "trả",
+  "startMs": 7262,
+  "endMs": 7460
+ },
+ {
+  "text": "lời:",
+  "startMs": 7460,
+  "endMs": 7658
+ },
+ {
+  "text": "khung",
+  "startMs": 8296,
+  "endMs": 8516
+ },
+ {
+  "text": "ngày,",
+  "startMs": 8516,
+  "endMs": 8736
+ },
+ {
+  "text": "giữ",
+  "startMs": 9077,
+  "endMs": 9299
+ },
+ {
+  "text": "một",
+  "startMs": 9299,
+  "endMs": 9520
+ },
+ {
+  "text": "tháng.",
+  "startMs": 9520,
+  "endMs": 9742
+ },
+ {
+  "text": "Người",
+  "startMs": 10524,
+  "endMs": 10714
+ },
+ {
+  "text": "thứ",
+  "startMs": 10714,
+  "endMs": 10904
+ },
+ {
+  "text": "hai:",
+  "startMs": 10904,
+  "endMs": 11094
+ },
+ {
+  "text": "khung",
+  "startMs": 11511,
+  "endMs": 11757
+ },
+ {
+  "text": "tuần,",
+  "startMs": 11757,
+  "endMs": 12003
+ },
+ {
+  "text": "giữ",
+  "startMs": 12359,
+  "endMs": 12545
+ },
+ {
+  "text": "hai",
+  "startMs": 12545,
+  "endMs": 12732
+ },
+ {
+  "text": "năm.",
+  "startMs": 12732,
+  "endMs": 12918
+ },
+ {
+  "text": "Vậy",
+  "startMs": 13799,
+  "endMs": 13987
+ },
+ {
+  "text": "là",
+  "startMs": 13987,
+  "endMs": 14175
+ },
+ {
+  "text": "họ",
+  "startMs": 14175,
+  "endMs": 14364
+ },
+ {
+  "text": "không",
+  "startMs": 14364,
+  "endMs": 14552
+ },
+ {
+  "text": "hề",
+  "startMs": 14552,
+  "endMs": 14740
+ },
+ {
+  "text": "cãi",
+  "startMs": 14740,
+  "endMs": 14928
+ },
+ {
+  "text": "nhau.",
+  "startMs": 14928,
+  "endMs": 15117
+ },
+ {
+  "text": "Họ",
+  "startMs": 15552,
+  "endMs": 15739
+ },
+ {
+  "text": "đang",
+  "startMs": 15739,
+  "endMs": 15926
+ },
+ {
+  "text": "tả",
+  "startMs": 15926,
+  "endMs": 16113
+ },
+ {
+  "text": "hai",
+  "startMs": 16113,
+  "endMs": 16300
+ },
+ {
+  "text": "con",
+  "startMs": 16300,
+  "endMs": 16487
+ },
+ {
+  "text": "búp",
+  "startMs": 16487,
+  "endMs": 16673
+ },
+ {
+  "text": "bê",
+  "startMs": 16673,
+  "endMs": 16860
+ },
+ {
+  "text": "khác",
+  "startMs": 16860,
+  "endMs": 17047
+ },
+ {
+  "text": "nhau.",
+  "startMs": 17047,
+  "endMs": 17234
+ },
+ {
+  "text": "Và",
+  "startMs": 17691,
+  "endMs": 17869
+ },
+ {
+  "text": "lời",
+  "startMs": 17869,
+  "endMs": 18047
+ },
+ {
+  "text": "khuyên",
+  "startMs": 18047,
+  "endMs": 18225
+ },
+ {
+  "text": "của",
+  "startMs": 18225,
+  "endMs": 18403
+ },
+ {
+  "text": "người",
+  "startMs": 18403,
+  "endMs": 18580
+ },
+ {
+  "text": "này,",
+  "startMs": 18580,
+  "endMs": 18758
+ },
+ {
+  "text": "có",
+  "startMs": 19008,
+  "endMs": 19195
+ },
+ {
+  "text": "thể",
+  "startMs": 19195,
+  "endMs": 19382
+ },
+ {
+  "text": "rất",
+  "startMs": 19382,
+  "endMs": 19569
+ },
+ {
+  "text": "hại",
+  "startMs": 19569,
+  "endMs": 19755
+ },
+ {
+  "text": "cho",
+  "startMs": 19755,
+  "endMs": 19942
+ },
+ {
+  "text": "người",
+  "startMs": 19942,
+  "endMs": 20129
+ },
+ {
+  "text": "kia.",
+  "startMs": 20129,
+  "endMs": 20316
+ }
+]

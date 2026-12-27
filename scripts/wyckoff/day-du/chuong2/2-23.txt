@@ -1,0 +1,201 @@
+@bai 2.23 | Khung tư duy bảy bước
+@canh 0 | Từ hai mươi hai bài thành một trang giấy
+Bạn đã đi qua hai mươi hai bài của chương này, một chặng đường dài đấy. {:vui}Có thể đầu bạn đang có rất nhiều mảnh ghép: {a}lượng hàng, thanh khoản, giả thuyết, mức tin cậy, nhật ký. {:hoai_nghi}Khi mở một biểu đồ mới, bạn sẽ bắt đầu từ mảnh nào? {:nghiem_tuc}Hôm nay ta làm một việc rất gọn: {b}xếp tất cả vào bảy bước, {c}vừa đúng một trang giấy. {:than_thien}Sau bài này, bạn có thể gấp trang giấy đó lại, và mang theo bên mình.
+> hang
+> ghi a | Những mảnh ghép bạn đang có | lop | den
+a | • | Lượng hàng, thanh khoản, rủi ro
+a | • | Giả thuyết, mức tin cậy
+a | • | Theo dõi, nhật ký
+> cau b co=36 | Hôm nay | Xếp tất cả vào bảy bước
+> /hang
+> cau c | Kết quả | Một trang giấy, gấp lại và mang theo bên mình | vang
+
+@canh 0 | Bài này học gì
+Bài này là bài tổng hợp, nên có một nhịp hơi khác. {a}Bạn sẽ đi lần lượt qua bảy bước, mỗi bước một câu hỏi. {b}Bạn sẽ áp dụng cả bảy bước vào một biểu đồ, từ đầu tới cuối. {c}Và bạn sẽ có một phiếu mẫu, để dùng cho bất kỳ mã nào. {:than_thien}Đây là {d}bài áp chót của chương hai. Phần lớn là điều bạn đã biết, giờ ta chỉ nối chúng lại cho liền mạch.
+> cot cao=310
+a | toi | Bảy bước | Mỗi bước một câu hỏi
+b | nen | Một biểu đồ | Áp dụng từ đầu tới cuối
+c | giay | Một phiếu mẫu | Dùng cho bất kỳ mã nào
+> dai d
+
+@canh 1 | Bước một: quan sát
+Bước đầu tiên là quan sát, tiếng Anh là {a}Observation. {b}Không bắt đầu bằng ý kiến. {:nghiem_tuc}Bạn chỉ nhìn: {c}giá, {d}khối lượng, {e}tin tức, kinh tế vĩ mô, kết quả kinh doanh. {:hoai_nghi}Nghe dễ, nhưng đây lại là bước khó giữ nhất. {f}Mắt ta vừa nhìn, thì miệng đã muốn kết luận. {:than_thien}Mẹo nhỏ: hãy viết những câu không có tính từ. Không viết giá đẹp, {g}mà viết giá tăng từ 25 lên 27.
+> hang
+> ghi b | Bước 1: Quan sát | mat
+b | ✕ | Không bắt đầu bằng ý kiến
+c | • | Giá
+d | • | Khối lượng
+e | • | Tin tức, vĩ mô, kết quả kinh doanh
+> cau f | Vì sao khó | Mắt vừa nhìn, miệng đã muốn kết luận | do
+> /hang
+> bang cot=1fr,1fr dem=18 Đừng viết | Hãy viết
+g | -Giá đẹp | +Giá tăng từ 25 lên 27
+> cau a | Tên tiếng Anh | Observation | den
+
+@canh 1 | Bước hai: gom bằng chứng
+Bước hai là bằng chứng. {:hoai_nghi}Khác gì với quan sát? {:nghiem_tuc}Quan sát là nhìn thấy mọi thứ. Bằng chứng là chọn ra những gì {a}trả lời được các câu hỏi của ta. {b}Lực bán thế nào? {c}Lực mua thế nào? {d}Cấu trúc giá ra sao? {e}Thanh khoản đủ không? {f}Và chu kỳ thị trường đang ở đâu? {:than_thien}Giống như đi chợ. Quan sát là đi một vòng. {g}Bằng chứng là những thứ bạn bỏ vào giỏ, vì hôm nay nấu canh chua.
+> hang
+> ghi a | Bước 2: Bằng chứng | loc
+b | ? | Lực bán thế nào?
+c | ? | Lực mua thế nào?
+d | ? | Cấu trúc giá ra sao?
+e | ? | Thanh khoản đủ không?
+f | ? | Chu kỳ thị trường ở đâu?
+> cau g | Giống như đi chợ | Quan sát là đi một vòng. Bằng chứng là những thứ bạn bỏ vào giỏ. | vang
+> /hang
+
+@canh 1 | Bước ba: dựng giả thuyết
+Bước ba là giả thuyết, và quy tắc chỉ có một: {a}không bao giờ chỉ có một kịch bản. {b}Giả thuyết A, tích lũy. {c}Giả thuyết B, đi ngang. {d}Giả thuyết C, phân phối. {:nghiem_tuc}Cả ba đều có thể đúng, cho tới khi bằng chứng nói khác. {:hoai_nghi}Nếu bạn chỉ nghĩ ra được một? {e}Hãy thử hỏi: người đang bán cho tôi, họ nghĩ gì? {:than_thien}Thường thì giả thuyết thứ hai sẽ hiện ra ngay.
+> phac cao=400
+b | A | Tích lũy | Người bán ít dần | xanh | vuot
+c | B | Đi ngang | Chưa có lý do để đi đâu | den | ngang
+d | C | Phân phối | Người mua ít dần | do | bay
+> hang
+> cau a | Quy tắc duy nhất | Không bao giờ chỉ có một kịch bản
+> cau e | Nếu chỉ nghĩ ra được một | Người đang bán cho tôi, họ nghĩ gì? | vang
+> /hang
+
+@canh 1 | Bước bốn: mức tin cậy
+Bước bốn là mức tin cậy. {a}Bằng chứng mới ủng hộ, thì con số tăng. {b}Bằng chứng mâu thuẫn, thì con số giảm. {:nghiem_tuc}Nó luôn động, {c}không bao giờ đứng yên chỉ vì bạn đã lỡ nói ra. {d}Ở bước này, nhớ viết cả ngày tháng bên cạnh con số. {:hoai_nghi}Để làm gì? {e}Để ba tháng sau, bạn thấy được mình đã đổi ý vì bằng chứng, hay vì giá.
+> hang
+> dong Bằng chứng ủng hộ | xanh
+a | Bằng chứng mới
+a | Con số tăng
+> dong Bằng chứng mâu thuẫn | do
+b | Bằng chứng mới
+b | Con số giảm
+> /hang
+> hang
+> cau c | Bước 4: Mức tin cậy | Không đứng yên chỉ vì bạn đã lỡ nói ra | den
+> ghi d | Viết kèm ngày tháng | lich
+e | • | Ba tháng sau, bạn thấy mình đổi ý vì bằng chứng, hay vì giá
+> /hang
+
+@canh 1 | Bước năm: phân bổ vốn
+Bước năm là phân bổ vốn. {a}Không hỏi mua hay bán, {b}mà hỏi bao nhiêu. {:nghiem_tuc}Hai người gác cổng của bài 2.14 đứng ở đây. {c}Mức tin cậy cho biết bạn muốn bỏ bao nhiêu. {d}Rủi ro cho biết bạn được bỏ bao nhiêu. {e}Lấy con số nhỏ hơn. {:than_thien}Và nếu cả hai con số đều nhỏ, thì {f}câu trả lời không mua lần này cũng là một phân bổ. Rất nhiều lần, đó là câu trả lời tốt nhất.
+> bang cot=1fr,1fr dem=19 Không hỏi | Mà hỏi
+a,b | -Mua hay bán? | +Bao nhiêu?
+> hang
+> ghi c | Hai người gác cổng | khien
+c | 1 | Mức tin cậy: bạn muốn bỏ bao nhiêu
+d | 2 | Rủi ro: bạn được bỏ bao nhiêu
+e | → | Lấy con số nhỏ hơn
+> cau f | Cũng là một phân bổ | Không mua lần này | vang
+> /hang
+
+@canh 1 | Bước sáu và bước bảy
+Bước sáu là theo dõi. {a}Bằng chứng đổi, giả thuyết đổi, mức tin cậy đổi, rồi số tiền đổi. {:nghiem_tuc}Đúng thứ tự đó, đừng nhảy cóc. {b}Bước bảy là học hỏi. {c}Chiến dịch kết thúc, ta xem lại, rút ra bài học, {d}và lần sau, quá trình quyết định tốt hơn một chút. {:hoai_nghi}Bạn có thấy bước bảy nối về đâu không? {:vui}{e}Về bước một. Bảy bước này là một vòng, không phải một đường thẳng.
+> chuoi
+a | Bằng chứng đổi
+a | Giả thuyết đổi
+a | Mức tin cậy đổi
+a | Số tiền đổi
+> chuoi den
+b | Chiến dịch kết thúc
+c | Xem lại
+c | Rút ra bài học
+d | Lần sau tốt hơn
+> cau e | Bước bảy nối về bước một | Đây là một vòng, không phải một đường thẳng | vang
+
+@canh 1 | Cả khung trên một hình
+Đây là toàn bộ khung tư duy trên một hình. {a}Quan sát. {b}Bằng chứng. {c}Giả thuyết. {d}Mức tin cậy. {e}Phân bổ vốn. {f}Theo dõi. {g}Học hỏi. {:nghiem_tuc}Tài liệu gốc nói đây sẽ là khung xuyên suốt toàn bộ phần còn lại. {h}Từ chương sau, khi ta học về cung cầu, về chu kỳ, về từng giai đoạn, {:than_thien}thì mỗi kiến thức mới sẽ có chỗ của nó trong vòng tròn này.
+> vong ve=h quay lại bước một | Khung tư duy bảy bước
+a | Quan sát
+b | Bằng chứng
+c | Giả thuyết
+d | Mức tin cậy
+e | Phân bổ vốn
+f | Theo dõi
+g | Học hỏi
+||
+> ghi h | Từ chương sau | sach
+h | • | Cung cầu, chu kỳ, từng giai đoạn
+h | • | Mỗi kiến thức mới có chỗ của nó
+
+@canh 2 | Làm mẫu: bước một tới bước ba
+Ta áp dụng trọn bảy bước vào biểu đồ mô phỏng này. {a}Quan sát: giá đi ngang trong vùng 18 đến 20 nghìn, khoảng bốn tháng, khối lượng nhỏ dần. {b}Bằng chứng: người bán ít đi, đáy gần đây cao hơn một chút, chưa có phiên vượt vùng. {:hoai_nghi}Bây giờ tới lượt bạn. {c}Dừng lại, dựng ba giả thuyết, và chia 100 phần trăm. Bạn đã từng làm việc này ở bài 2.12 rồi đấy.
+> nen gom hien=ba
+a | vung | 18 | 20
+a | nhan | hai+10 | vol | nhỏ dần | den
+b | nhan | hai+13 | 17.75 | đáy cao hơn một chút | xanh
+||
+> ghi a | 1. Quan sát | mat | den
+a | • | Vùng 18 đến 20, khoảng bốn tháng
+> ghi b | 2. Bằng chứng | loc
+b | • | Người bán ít đi
+b | • | Chưa có phiên vượt vùng
+> nghi c | Ba giả thuyết, chia 100%
+
+@canh 2 | Làm mẫu: bước ba tới bước năm
+Một cách điền tiếp như sau. {a}Giả thuyết: tích lũy 50, đi ngang 35, giảm tiếp 15. {b}Mức tin cậy cho giả thuyết chính là 50 phần trăm, ghi kèm ngày hôm nay. {c}Phân bổ: giả sử với mức 50, bạn chỉ muốn bỏ tối đa 20 phần trăm. {d}Rủi ro: mua ở 19,2, vô hiệu ở 17,8, tức là mất khoảng 7 phần trăm. Chỉ cho phép mất 1 phần trăm tài khoản, {e}thì được bỏ khoảng 14 phần trăm. {:nghiem_tuc}Vậy lấy 14.
+> bang cot=330,1fr dem=19 Bước | Điền vào phiếu
+a | 3. Giả thuyết | Tích lũy 50%, đi ngang 35%, giảm tiếp 15%
+b | 4. Mức tin cậy | 50%, kèm ngày hôm nay
+c | 5. Muốn bỏ | *Tối đa 20%
+d | 5. Rủi ro | Mua 19,2, vô hiệu 17,8: mất khoảng 7,3%
+e | 5. Được bỏ | +1% : 7,3% = khoảng 14%, lấy số này
+
+@canh 2 | Làm mẫu: bước sáu và bảy
+Rồi thời gian trôi. {a}Giá vượt 20 nghìn với khối lượng lớn. {b}Bằng chứng đổi, mức tin cậy vào giả thuyết tích lũy tăng, ví dụ lên 70. Phân bổ được xem lại, chứ không tự động mua thêm. {c}Khi chiến dịch kết thúc, bạn mở phiếu ra, chấm từng bước. {:nghiem_tuc}Nếu giá đã đi xuống thay vì đi lên, {d}bạn vẫn làm đúng những việc đó. {:than_thien}Đấy là điểm hay nhất của khung này: kết quả nào cũng có việc để làm.
+> nen gom hien=ba
+- | vung | 18 | 20
+a | chay | vuot+22 | 1.6
+a | sang | vuot
+||
+> ghi b | 6. Theo dõi | vong
+b | • | Mức tin cậy: từ 50 lên 70
+b | • | Xem lại phân bổ, không tự động mua thêm
+> ghi c | 7. Học hỏi | viet | den
+c | • | Mở phiếu ra, chấm từng bước
+> cau d | Nếu giá đi xuống | Vẫn làm đúng những việc đó | vang
+
+@canh 3 | Câu hỏi nhanh
+Thử một câu hỏi nhanh về bảy bước nhé. Bạn vừa nhìn thấy khối lượng tăng mạnh, và nghĩ ngay: bỏ 30 phần trăm vốn. Bạn đã nhảy qua những bước nào? {a}A, bằng chứng, giả thuyết, và mức tin cậy. {b}B, chỉ nhảy qua bước theo dõi. {c}C, không nhảy bước nào, vì đã quan sát rồi. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Thấy khối lượng tăng mạnh, nghĩ ngay: bỏ 30% vốn. Bạn đã nhảy qua bước nào? | A
+a | A | Bằng chứng, giả thuyết, mức tin cậy
+b | B | Chỉ bước theo dõi
+c | C | Không nhảy bước nào, vì đã quan sát rồi
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án đúng của câu hỏi bảy bước {r}là A. {a}Bạn đi thẳng từ bước một sang bước năm. {b}Theo dõi là bước sau khi đã bỏ vốn, nên lúc này chưa tới. {c}Còn quan sát thì mới chỉ là khởi đầu. {:nghiem_tuc}Nhảy cóc từ một sang năm là lỗi phổ biến nhất. {:than_thien}Cách chữa rất đơn giản: để phiếu trước mặt, và không điền ô số năm khi ba ô phía trên còn trống.
+> dap Thấy khối lượng tăng mạnh, nghĩ ngay: bỏ 30% vốn. Bạn đã nhảy qua bước nào? | A | r
+a | A | Bằng chứng, giả thuyết, mức tin cậy | Đi thẳng từ bước một sang bước năm
+b | B | Chỉ bước theo dõi | Theo dõi là bước sau khi đã bỏ vốn
+c | C | Không nhảy bước nào, vì đã quan sát rồi | Quan sát mới chỉ là khởi đầu
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về khung bảy bước. {a}Hiểu nhầm thứ nhất: làm đủ bảy bước thì sẽ lãi. {b}Khung giúp quyết định tốt hơn, chứ không bảo đảm kết quả của từng lần. {c}Hiểu nhầm thứ hai: mỗi lần làm mất cả buổi. {d}Quen tay thì mười lăm phút cho một mã. {e}Hiểu nhầm thứ ba: có kinh nghiệm rồi thì bỏ phiếu được. {f}Phi công bay hai mươi năm vẫn đọc bảng kiểm trước khi cất cánh.
+> nham
+a | b | Làm đủ bảy bước thì sẽ lãi | Quyết định tốt hơn, không bảo đảm từng lần
+c | d | Mỗi lần làm mất cả buổi | Quen tay thì mười lăm phút một mã
+e | f | Có kinh nghiệm thì bỏ phiếu được | Phi công 20 năm vẫn đọc bảng kiểm
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, mỗi bước đều có chỗ của nó. {a}Bước một tới bước bốn, bạn làm ở trang Phương pháp Wyckoff: tab Tổng quan cho bằng chứng, tab Kịch bản cho giả thuyết. {b}Bước năm, phiếu lệnh ở trang Đầu tư giả lập, có tỷ trọng trước và sau. {c}Bước sáu, tab Danh mục. {d}Bước bảy, ô ghi chú ở tab Lịch sử. {:than_thien}App lo phần dữ liệu. {e}Còn phần suy nghĩ, thì vẫn là của bạn.
+> bang cot=360,1fr dem=20 Bước | Chỗ trên app
+a | 1 đến 4 | Phương pháp Wyckoff: tab Tổng quan, tab Kịch bản
+b | 5. Phân bổ vốn | Đầu tư giả lập: phiếu lệnh, tỷ trọng trước và sau
+c | 6. Theo dõi | Đầu tư giả lập: tab Danh mục
+d | 7. Học hỏi | Đầu tư giả lập: ô ghi chú ở tab Lịch sử
+> cau e | Còn phần suy nghĩ | Vẫn là của bạn | vang
+
+@canh 5 | Ba điều cần nhớ
+Ta gấp trang giấy bảy bước lại, kèm ba điều. {a}Thứ nhất, đi đúng thứ tự: quan sát, bằng chứng, giả thuyết, mức tin cậy, phân bổ, theo dõi, học hỏi. {b}Thứ hai, không nhảy từ bước một sang bước năm. {c}Thứ ba, đây là một vòng, nên lần nào kết thúc cũng là lần bắt đầu tốt hơn.
+> cot
+a | toi | Đúng thứ tự | Bảy bước, từ quan sát tới học hỏi
+b | cam | Không nhảy cóc | Từ bước một sang bước năm
+c | vong | Một vòng | Kết thúc là bắt đầu tốt hơn
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành là phiếu bảy bước đầu tiên của bạn. {a}Lấy một tờ giấy, kẻ bảy dòng, ghi tên bảy bước. {b}Chọn mã DEMO, điền từ dòng một tới dòng năm. {c}Để trống dòng sáu và bảy, {d}ghi ngày bạn sẽ quay lại điền. {e}Dữ liệu có sẵn trên trang Phương pháp Wyckoff. Bài sau là bài cuối của chương: {f}ta nhìn lại cả chặng đường, và xem Composite Man thật ra là ai. {:vui}Hẹn gặp bạn ở bài 2.24.
+> viec Phiếu bảy bước đầu tiên
+a | Kẻ phiếu | Bảy dòng, bảy bước
+b | Mã DEMO | Điền dòng một tới dòng năm
+c | Dòng sáu, bảy | Để trống
+d | Ngày quay lại | Ghi ngay hôm nay
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, mã DEMO
+> ghi f | Bài sau · 2.24 | sach
+f | ? | Composite Man thật ra là ai?
+> luuy f

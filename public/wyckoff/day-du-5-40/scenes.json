@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-40",
+ "title": "Ví dụ thực chiến",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Rời sân tập, ra đường thật",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Chỗ dừng một: sau cú rơi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Chỗ dừng hai: lần thử lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Chỗ dừng ba: cú thủng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Chỗ dừng bốn: phiên vượt vùng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Viết trước điều khiến mình đổi ý",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Kết cục thứ nhất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Kết cục thứ hai: bạn cầm lái",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Hai điều cùng lúc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Quyết định đúng, kết quả có thể khác",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

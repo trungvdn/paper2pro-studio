@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-3",
+ "title": "Composite Man là một mô hình tư duy",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Ba người nhìn một căn nhà",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Mô hình tư duy là gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Nhìn nguyên nhân, không dừng ở hiện tượng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Ba câu hỏi quen thuộc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Năm câu hỏi của Composite Man",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Bắt đầu từ giá",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Bắt đầu từ danh mục",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Cùng một tin nhắn lúc mười giờ",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Hai con đường, hai kết quả",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Khuôn mẫu cũng có giới hạn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

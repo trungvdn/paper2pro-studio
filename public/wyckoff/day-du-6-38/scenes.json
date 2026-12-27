@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-38",
+ "title": "Checklist nhận diện phân phối",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Trước khi khóa cửa đi xa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Bước một: đang ở đâu?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Bước hai, bước ba: giá và khối lượng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bước bốn: thị trường trả lời",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Bước năm, sáu, bảy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Cả bảng, trên một tờ giấy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Dùng bảng kiểm, sao cho đừng hại mình",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Chạy thử bảng kiểm",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một cách viết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Mười phút, mỗi tháng một lần",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

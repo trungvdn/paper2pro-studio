@@ -1,0 +1,186 @@
+@bai 3.5 | Cung và cầu không phải số lượng lệnh
+@canh 0 | Mười giây trên bảng điện
+Mười giờ sáng, bạn mở bảng điện. {a}Bên mua đang chờ ba triệu cổ phiếu. {b}Bên bán chỉ có năm trăm nghìn. {:vui}Gấp sáu lần! Bạn nghĩ: cầu mạnh thế này, mua thôi. {:nghiem_tuc}Bạn vừa cúi xuống nhập lệnh, ngẩng lên, {c}bên mua chỉ còn tám trăm nghìn. {:bat_ngo}Hơn hai triệu cổ phiếu chờ mua đã biến mất, mà không có giao dịch nào. {:hoai_nghi}{d}Vậy cầu mạnh lúc nãy, có thật không?
+> thanh nhan=330 cao=54 Lệnh đang chờ trên bảng điện | 3.2 | a | Đơn vị: triệu cổ phiếu
+a | Chờ mua lúc đầu | 3 | 3 triệu
+b | Chờ bán | 0.5 | 500 nghìn | do
+c | Chờ mua, mười giây sau | 0.8 | 800 nghìn | den
+> cau d co=38 | Câu hỏi | Cầu mạnh lúc nãy, có thật không? | vang
+
+@canh 0 | Bài này học gì
+Đây là một trong những hiểu lầm phổ biến nhất của người mới, nên nó được dành hẳn một bài. {a}Bạn sẽ biết vì sao lệnh chờ chỉ là lời hứa. {b}Bạn sẽ so hai phiên, cùng hai mươi triệu cổ phiếu, mà ý nghĩa ngược nhau. {c}Và bạn sẽ học câu hỏi mà giám đốc quỹ đặt ra, thay vì đếm lệnh. {:than_thien}Bài trước cho bạn định nghĩa, {d}bài này cho bạn cách khỏi bị bảng điện đánh lừa.
+> cot cao=310
+a | cho | Lệnh chờ | Chỉ là lời hứa, có thể rút lại
+b | can | Cùng 20 triệu cổ phiếu | Hai ý nghĩa ngược nhau
+c | hoi | Câu hỏi của giám đốc quỹ | Thay cho việc đếm lệnh
+> dai d
+
+@canh 1 | Lệnh chờ là lời hứa
+Hãy nghĩ tới một nhà hàng. {a}Tối thứ bảy có hai trăm người gọi điện hỏi bàn. {b}Tới giờ, chỉ bảy mươi người bước vào. {:hoai_nghi}Ông chủ tính tiền theo con số nào? {:nghiem_tuc}Theo số người đã ăn. {c}Lệnh chờ cũng giống cuộc gọi hỏi bàn. Nó cho biết ai đó có ý định, vào lúc đó. {d}Giao dịch đã khớp mới giống hóa đơn đã trả tiền. {:than_thien}Muốn biết quán đông hay vắng, {e}hãy đếm hóa đơn.
+> hang
+> ghi a | Gọi điện hỏi bàn | noi | den
+a | • | 200 người gọi
+c | • | Giống lệnh chờ: mới là ý định
+> ghi b | Hóa đơn đã trả tiền | tien
+b | • | 70 người vào ăn
+d | • | Giống giao dịch đã khớp
+> /hang
+> cau e co=38 | Muốn biết quán đông hay vắng | Hãy đếm hóa đơn | vang
+
+@canh 1 | Ba lý do lệnh chờ dễ đánh lừa
+Vì sao không nên tin số lệnh chờ? Có ba lý do. {a}Một, lệnh mua có thể bị hủy, như bạn vừa thấy. {b}Hai, lệnh bán cũng có thể bị rút lại, khi người bán đổi ý, muốn chờ giá cao hơn. {c}Ba, có lệnh lớn được đặt ra chỉ để tạo tâm lý. {:nghiem_tuc}Đặt rồi hủy để tạo cung cầu giả là hành vi bị cấm, {d}nhưng bạn không thể nhìn một con số mà biết lệnh nào là thật.
+> cot cao=300
+a | sai | Lệnh mua bị hủy | Ý định đổi rất nhanh
+b | vong | Lệnh bán bị rút | Người bán chờ giá cao hơn
+c | nhom | Lệnh tạo tâm lý | Đặt ra để người khác nhìn thấy | do
+> cau d | Điều bạn không làm được | Nhìn một con số mà biết lệnh nào là thật | vang
+
+@canh 1 | Điều làm giá thay đổi
+Vậy điều gì thật sự làm giá thay đổi? {a}Giao dịch đã khớp. {b}Một người chịu trả giá cao hơn để mua ngay, thì giá nhích lên. {c}Một người chịu bán thấp hơn để thoát ngay, thì giá nhích xuống. {:nghiem_tuc}Vì thế Wyckoff gần như không quan tâm tới lệnh chờ. {d}Ông nhìn ba thứ đã xảy ra rồi: giá phản ứng thế nào, khối lượng khớp bao nhiêu, và {e}sau khi khớp, bên nào đang kiểm soát?
+> hang
+> cau a | Điều làm giá thay đổi | Giao dịch đã khớp
+> ghi b | Ví dụ | toi | den
+b | ↑ | Chịu mua cao hơn để có ngay
+c | ↓ | Chịu bán thấp hơn để thoát ngay
+> /hang
+> cot cao=230
+d | nen | Giá | Phản ứng thế nào?
+d | vol | Khối lượng khớp | Bao nhiêu?
+e | can | Bên kiểm soát | Sau khi khớp, ai đang mạnh hơn?
+
+@canh 1 | Hai mươi triệu, kịch bản một
+Giờ ta xem điều đã xảy ra, bằng ví dụ của tài liệu gốc. {a}Một cổ phiếu ở 32 nghìn, hôm nay bị bán ra hai mươi triệu cổ phiếu. {b}Kịch bản một: gần như toàn bộ lượng bán được mua hết. Giá chỉ lùi nhẹ, còn 31,7. {c}Hôm sau, giá hồi lên 32,5. {:than_thien}Hai mươi triệu cổ phiếu đổ ra, mà giá coi như không có chuyện gì. {d}Vậy cầu ở đây rất mạnh.
+> nen banHapThu hien=truoc | Kịch bản một: được mua hết
+b | chay | phien | 0.7
+b | sang | phien
+b | nhan | phien-6 | vol | 20 triệu | den
+c | chay | mai | 0.6
+c | nhan | mai-5 | 33.9 | hôm sau hồi | xanh
+d | chay | cuoi | 1.4
+||
+> ghi a | Trước phiên bán | dulieu | den
+a | • | Giá 32 nghìn
+> ghi b | Phiên bán 20 triệu | nuoc
+b | • | Gần như được mua hết
+b | • | Giá lùi nhẹ, còn 31,7
+c | • | Hôm sau lên 32,5
+> cau d | Đọc là | Cầu ở đây rất mạnh
+
+@canh 1 | Hai mươi triệu, kịch bản hai
+Tua lại đúng buổi sáng đó. {a}Vẫn 32 nghìn, vẫn hai mươi triệu cổ phiếu bán ra. {b}Nhưng lần này chỉ một phần nhỏ có người chờ mua, phần còn lại phải hạ giá mới bán được. Giá đóng cửa 30,7. {c}Hôm sau 30. {d}Rồi giảm nhiều phiên nữa, về dưới 28. {:nghiem_tuc}Phần bán chưa hết hôm nay {e}trở thành áp lực của ngày mai. Đó là cung đang thắng.
+> nen banTiep hien=truoc | Kịch bản hai: không mua hết
+b | chay | phien | 0.7
+b | sang | phien
+b | nhan | phien-6 | vol | 20 triệu | den
+c | chay | mai | 0.6
+d | chay | cuoi | 1.4
+||
+> ghi a | Trước phiên bán | dulieu | den
+a | • | Vẫn 32 nghìn, vẫn 20 triệu
+> ghi b | Phiên bán 20 triệu | giam | do
+b | • | Chỉ một phần nhỏ được mua ngay
+b | • | Giá đóng cửa 30,7
+c | • | Hôm sau 30, rồi về dưới 28
+> cau e | Đọc là | Phần bán chưa hết hôm nay thành áp lực của ngày mai | do
+
+@canh 1 | Cùng khối lượng, khác ý nghĩa
+Đặt hai kịch bản cạnh nhau. {a}Trong bảng tổng kết cuối ngày, khối lượng của chúng giống hệt nhau. {b}Kịch bản một, giảm chưa tới 1 phần trăm. {c}Kịch bản hai, giảm khoảng 4 phần trăm, và còn giảm tiếp. {:hoai_nghi}Khác nhau ở đâu? {:nghiem_tuc}{d}Không ở số lượng giao dịch, mà ở khả năng hấp thụ. {:than_thien}Vì vậy, câu khối lượng hôm nay rất lớn {e}mới chỉ là một nửa câu. Nửa còn lại là: và giá đã làm gì?
+> bang cot=300,1fr,1fr dem=20 co=30 So sánh | Kịch bản một | Kịch bản hai
+a | Khối lượng | 20 triệu | 20 triệu
+b,c | Phiên đó | +32 xuống 31,7 | -32 xuống 30,7
+b,c | Sau đó | +Hồi lên 32,5 | -Xuống 30, rồi dưới 28
+> hang
+> cau d | Khác biệt nằm ở | Khả năng hấp thụ, không phải số lượng giao dịch
+> cau e | Câu còn thiếu một nửa | Khối lượng rất lớn, và giá đã làm gì? | vang
+> /hang
+
+@canh 2 | Câu hỏi của giám đốc quỹ
+Giờ bạn ngồi vào ghế giám đốc quỹ. Bạn không hỏi hôm nay có bao nhiêu người mua. {a}Bạn hỏi: nếu ngày mai có thêm ba mươi triệu cổ phiếu bán ra, thị trường còn nuốt nổi không? {:nghiem_tuc}Có hai mã, cùng bị bán hai mươi triệu hôm nay. {b}Mã thứ nhất giảm 1 phần trăm, đóng cửa gần giá cao nhất. {c}Mã thứ hai giảm 4 phần trăm, đóng cửa ở giá thấp nhất. {:hoai_nghi}{d}Mã nào chịu nổi ba mươi triệu ngày mai? Và bạn dựa vào đâu?
+> cau a co=34 | Câu hỏi của giám đốc quỹ | Nếu mai có thêm 30 triệu cổ phiếu bán ra, còn nuốt nổi không?
+> bang cot=220,1fr,1fr,1fr dem=22 co=30 Hôm nay | Bị bán ra | Mức giảm | Đóng cửa
+b | Mã 1 | 20 triệu | +−1% | +Gần giá cao nhất
+c | Mã 2 | 20 triệu | -−4% | -Ở giá thấp nhất
+> nghi d | Mã nào chịu nổi 30 triệu ngày mai?
+
+@canh 2 | Cách trả lời
+Mã thứ nhất có cơ hội cao hơn. {a}Nó vừa nuốt hai mươi triệu, mà giá gần như không suy chuyển, nên có thể còn sức. {b}Mã thứ hai đóng cửa ở giá thấp nhất, tức là tới phút cuối vẫn còn người muốn bán, mà chưa bán xong. {:lo_lang}Thêm ba mươi triệu nữa thì rất khó. {:nghiem_tuc}Nhưng nhớ rằng, {c}đây là ước đoán có lý do, không phải lời hứa. {d}Ngày mai chính là phép thử, và bạn đã biết trước phải nhìn vào đâu.
+> hang
+> ghi a | Mã 1 | nuoc
+a | ✓ | Vừa nuốt 20 triệu, giá ít suy chuyển
+a | ✓ | Có thể còn sức
+> ghi b | Mã 2 | canh | do
+b | ✕ | Tới phút cuối vẫn còn người muốn bán
+b | ✕ | Thêm 30 triệu nữa thì rất khó
+> /hang
+> hang
+> cau c | Nói cho đúng | Ước đoán có lý do, không phải lời hứa | den
+> cau d | Ngày mai là phép thử | Bạn đã biết trước phải nhìn vào đâu | vang
+> /hang
+
+@canh 2 | Vậy bảng điện dùng để làm gì
+Nói vậy, có phải nên bỏ luôn bảng điện? Không cần. {a}Bảng điện rất có ích khi bạn đã quyết định xong, và muốn đặt lệnh. {b}Nó cho biết giá đang khớp ở đâu, chênh lệch mua bán rộng hay hẹp. {c}Nó cũng cho biết lệnh của bạn có dễ khớp không. {:nghiem_tuc}Còn để biết cầu mạnh hay yếu, {d}hãy dùng biểu đồ đã khớp. {:than_thien}Mỗi công cụ một việc. {e}Cái búa tốt, nhưng đừng dùng nó để vặn ốc.
+> hang
+> ghi a | Bảng điện dùng khi đặt lệnh | mua | den
+b | • | Giá đang khớp ở đâu
+b | • | Chênh lệch mua bán rộng hay hẹp
+c | • | Lệnh của bạn có dễ khớp không
+> ghi d | Biểu đồ dùng khi đọc cung cầu | nen
+d | • | Giá đã khớp
+d | • | Khối lượng đã khớp
+> /hang
+> cau e co=34 | Mỗi công cụ một việc | Cái búa tốt, nhưng đừng dùng nó để vặn ốc | vang
+
+@canh 3 | Câu hỏi nhanh
+Bạn thử câu hỏi nhanh về lệnh chờ và lệnh khớp. Bên mua đang chờ gấp năm lần bên bán, nhưng cả phiên giá cứ giảm dần. Bạn tin vào điều gì? {a}A, tin vào lệnh chờ mua, vì con số rất lớn. {b}B, tin vào giá và khối lượng đã khớp. {c}C, chờ tới khi lệnh mua gấp mười lần. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Bên mua chờ gấp năm lần, nhưng giá cứ giảm dần. Bạn tin vào điều gì? | B
+a | A | Lệnh chờ mua, vì con số rất lớn
+b | B | Giá và khối lượng đã khớp
+c | C | Chờ lệnh mua gấp mười lần
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án nên tin {r}là B. {b}Lời hứa rất nhiều, mà hóa đơn thì cho thấy người ta đang chịu bán rẻ dần. {a}Đáp án A dựa vào những lệnh có thể biến mất trong vài giây. {c}Đáp án C chỉ chờ một lời hứa to hơn. {:nghiem_tuc}Thậm chí, lệnh mua chờ rất dày mà giá vẫn đi xuống, thì đó là một câu hỏi: vì sao họ chờ, mà không chịu mua?
+> dap Bên mua chờ gấp năm lần, nhưng giá cứ giảm dần. Bạn tin vào điều gì? | B | r
+a | A | Lệnh chờ mua, vì con số rất lớn | Có thể biến mất trong vài giây
+b | B | Giá và khối lượng đã khớp | Hóa đơn đã trả tiền
+c | C | Chờ lệnh mua gấp mười lần | Chỉ là chờ một lời hứa to hơn
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm quanh bảng điện. {a}Hiểu nhầm thứ nhất: chặn mua dày nghĩa là giá không thể giảm. {b}Bức tường đó có thể được gỡ đi, đúng lúc bạn cần nó nhất. {c}Hiểu nhầm thứ hai: khối lượng khớp lớn nghĩa là cầu lớn. {d}Người mua và người bán khớp số lượng bằng nhau, phải nhìn giá mới biết ai chủ động. {e}Hiểu nhầm thứ ba: phải ngồi canh bảng điện cả ngày. {f}Dữ liệu cuối ngày đủ cho phần lớn quyết định theo Wyckoff.
+> nham
+a | b | Chặn mua dày thì giá không thể giảm | Bức tường đó có thể được gỡ bất cứ lúc nào
+c | d | Khối lượng khớp lớn là cầu lớn | Nhìn giá mới biết ai đang chủ động
+e | f | Phải canh bảng điện cả ngày | Dữ liệu cuối ngày là đủ cho phần lớn quyết định
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn có thể tập đếm hóa đơn, thay vì đếm lời hứa. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, {c}và bật lớp VSA trên biểu đồ. {d}Trên các cột khối lượng sẽ có những chấm nhỏ, rê chuột vào để đọc. {:nghiem_tuc}Chấm nào ghi {e}Hấp thụ cung, nghĩa là khối lượng lớn, mà giá không giảm sâu. {:than_thien}Đúng là kịch bản một của bài hôm nay.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Bật lớp VSA
+> hang
+> ghi d | Trên cột khối lượng | vol | den
+d | • | Có những chấm nhỏ
+d | • | Rê chuột vào để đọc
+> cau e | Hấp thụ cung | Khối lượng lớn mà giá không giảm sâu
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều để lần sau mở bảng điện, bạn bình tĩnh hơn. {a}Thứ nhất, lệnh chờ là lời hứa, giao dịch đã khớp mới là sự thật. {b}Thứ hai, cùng một khối lượng, ý nghĩa nằm ở chỗ giá đã phản ứng ra sao. {c}Thứ ba, hãy hỏi như giám đốc quỹ: nếu mai bán ra nhiều hơn nữa, thị trường còn nuốt nổi không?
+> cot
+a | cho | Lời hứa và sự thật | Lệnh chờ, và giao dịch đã khớp
+b | can | Khối lượng đi cùng giá | Nói một nửa câu là chưa đủ
+c | hoi | Còn nuốt nổi không? | Câu hỏi của giám đốc quỹ
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành này làm trong một phiên. {a}Mở bảng điện một mã, ghi số chờ mua và chờ bán lúc mười giờ. {b}Ghi lại lần nữa lúc hai giờ chiều. {c}Cuối ngày, xem giá đã đi đâu. {d}So lời hứa buổi sáng với kết quả buổi chiều. {e}Phần giá và khối lượng đã khớp, bạn xem trên app. Bài sau đi vào phần thú vị nhất: {f}làm sao nhận ra cầu đang thắng cung? {:vui}Hẹn gặp bạn ở bài 3.6.
+> viec Lời hứa và kết quả
+a | 10 giờ sáng | Ghi số chờ mua, chờ bán
+b | 2 giờ chiều | Ghi lại lần nữa
+c | Cuối ngày | Giá đã đi đâu?
+d | So sánh | Lời hứa có khớp với kết quả không?
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, lớp VSA
+> ghi f | Bài sau · 3.6 | sach
+f | ? | Làm sao nhận ra cầu đang thắng cung?
+> luuy f

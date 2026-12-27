@@ -1,0 +1,87 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-41",
+ "title": "Tổng kết chương",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Trở lại phiên chợ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Bốn phần đầu, bốn câu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Bốn phần sau, bốn câu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Cả chương, trên một biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Không phải một mẫu hình",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Bốn câu hỏi mới",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Bài tập cuối chương",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene9",
+   "title": "Một cách viết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene10",
+   "title": "Cây cầu sang chương sáu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene12",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "Ba hiểu nhầm lúc học xong",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

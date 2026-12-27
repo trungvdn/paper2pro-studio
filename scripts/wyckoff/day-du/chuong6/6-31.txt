@@ -1,0 +1,178 @@
+@bai 6.31 | Confidence, tin bao nhiêu
+
+@canh 0 | Đi trên mặt băng
+Ở xứ lạnh, người ta dám đi bộ trên mặt hồ. {:hoai_nghi}Sao họ biết, băng đủ dày? {:nghiem_tuc}{a}Họ gõ một cái, nghe tiếng. Bước một bước. {b}Gõ tiếp, bước tiếp. {c}Mỗi lần gõ, họ tin thêm một chút, hoặc bớt đi một chút. {:than_thien}{d}Không ai đứng trên bờ, nhắm mắt nói: tôi có niềm tin. {e}Mức tin sau mỗi lần gõ, là Confidence, mức tin cậy.
+> buoc so=1 co=32 cach=13
+a | noi | Gõ một cái, nghe tiếng | Rồi bước một bước
+b | nhip | Gõ tiếp, bước tiếp | Cứ thế
+c | can | Tin thêm, hoặc bớt đi | Sau mỗi lần gõ | vang
+> hang
+> cau d | Không ai nhắm mắt nói | Tôi có niềm tin | den
+> cau e | Mức tin sau mỗi lần gõ | Là Confidence, mức tin cậy | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Bậc bốn của cầu thang. {a}Bạn sẽ thôi trả lời có hoặc không, mà trả lời bằng một con số. {b}Bạn sẽ thấy, con số ấy lên và xuống ra sao, trong cả vùng phân phối. {c}Và vì sao, đợi đủ một trăm, thì mặt hồ đã tan. {:than_thien}Đây là {d}bài bốn của phần sáu.
+> cot cao=310
+a | phantram | Một con số | Thay cho có, hoặc không
+b | nhip | Lên, và xuống | Trong cả vùng phân phối | den
+c | gio | Đợi đủ một trăm | Thì mặt hồ đã tan
+> dai d
+
+@canh 1 | Có, không, hay bao nhiêu?
+Có hai cách trả lời câu hỏi: có phải phân phối không? {a}Cách một: có, hoặc không. {b}Cách hai: khoảng 60 phần trăm. {:nghiem_tuc}{c}Cách một, khi có thêm bằng chứng, bạn chỉ có thể cãi, hoặc lật mặt. {d}Cách hai, bạn chỉ việc sửa con số. {:than_thien}Từ 60 xuống 45, {e}nghe nhẹ nhàng hơn nhiều so với câu: tôi đã sai.
+> hang
+> ghi a | Có, hoặc không | dung | do
+c | • | Có bằng chứng mới
+c | ✕ | Chỉ có thể cãi, hoặc lật mặt
+> ghi b | Khoảng 60% | phantram
+d | • | Có bằng chứng mới
+d | ✓ | Chỉ việc sửa con số
+> /hang
+> cau e co=36 | Từ 60 xuống 45 | Nghe nhẹ hơn nhiều so với: tôi đã sai | vang
+
+@canh 1 | Bảy lần gõ, bảy con số
+Ta gõ lại bảy lần, trên cổ phiếu của ta. {a}Cao trào mua: 30. {b}Phản ứng đầu tiên: 40. {c}Thử lại đỉnh, vắng người: 60. {d}Vượt đỉnh lần một, quay về: 65. {e}Vượt lần hai, rồi hồi yếu: 90. {f}Thủng mép dưới: 95. {g}Hồi không nổi: 98. {:nghiem_tuc}Bảy con số, trải ra gần sáu tháng. {:than_thien}Không có hôm nào, từ 0 nhảy lên 100.
+> thanh nhan=330 cao=28 Mức tin vào phân phối, con số minh họa | 100 | a | %
+a | Cao trào mua | 30 | 30 | den
+b | Phản ứng đầu tiên | 40 | 40 | den
+c | Thử lại đỉnh, vắng người | 60 | 60 | den
+d | Vượt đỉnh lần một | 65 | 65 | vang
+e | Vượt lần hai, hồi yếu | 90 | 90 | vang
+f | Thủng mép dưới | 95 | 95 | do
+g | Hồi không nổi | 98 | 98 | do
+
+@canh 1 | Vì sao bước dài, bước ngắn?
+{:hoai_nghi}Vì sao có lúc chỉ lên 5, có lúc lên 25? {:nghiem_tuc}{a}Bằng chứng càng khó giải thích bằng chuyện khác, thì bước càng dài. {b}Vượt đỉnh lần một rồi quay về, giả thuyết nào cũng kể được. Nên chỉ thêm 5. {c}Vượt lần hai, rồi hồi yếu, sau bốn tháng đi ngang, {d}thì chỉ còn phân phối kể xuôi tai. Nên thêm 25. {:than_thien}{e}Con đi học về, nói bụng đói: chuyện thường. Con về, tự giác rửa chén: phải có chuyện gì rồi.
+> hang
+> ghi b | Vượt đỉnh lần một | tang | den
+b | • | Giả thuyết nào cũng kể được
+b | → | Chỉ thêm 5
+> ghi c | Vượt lần hai, rồi hồi yếu | giam | do
+d | • | Chỉ phân phối kể xuôi tai
+d | → | Thêm 25
+> /hang
+> hang
+> cau a | Càng khó giải thích bằng chuyện khác | Thì bước càng dài | den
+> cau e | Con về, tự giác rửa chén | Phải có chuyện gì rồi | vang
+> /hang
+
+@canh 1 | Có lúc phải lùi
+Gõ mà nghe tiếng rỗng, thì lùi lại. {a}Trên cổ phiếu này, sau cao trào và cú lùi, ta đang ở 40. {b}Rồi giá vượt đỉnh, đứng vững, đông người. {c}Con số phải xuống, về khoảng 20. {:nghiem_tuc}{d}Xuống, chứ không phải giữ nguyên, rồi giả vờ chưa thấy. {:than_thien}{e}Người đi trên băng mà ngại lùi, thì năm sau, không thấy đi nữa.
+> nen stVuot hien=truoc den=cuoi+2
+a | chay | ar | 1
+a | nhan | ar | 49.5 | đang ở 40% | den
+b | chay | cuoi | 1.6
+c | nhan | qua-3 | 66 | xuống còn 20% | xanh
+||
+> cau d | Phải xuống | Đừng giữ nguyên, rồi giả vờ chưa thấy | den
+> cau e co=32 | Đi trên băng mà ngại lùi | Năm sau, không thấy đi nữa | vang
+
+@canh 1 | Vì sao không đợi 100?
+Có người nói: tôi đợi chắc chắn mới làm. {a}Trên cổ phiếu của ta, ở mức 60, giá là 49. {b}Ở mức 90, giá khoảng 48. {c}Ở mức 95, giá 43. {d}Còn ai cũng gật đầu, không ai cãi nữa, thì giá 33. {:nghiem_tuc}{e}Càng chắc, thì càng ít việc còn làm được. {:than_thien}Khi cả làng đều chắc là băng dày, thường là vì, ngoài kia đã có người đang trượt.
+> thanh nhan=330 cao=52 Giá, khi bạn tin tới mức ấy, nghìn đồng | 52 | a | Giá
+a | Tin 60% | 49 | 49 | xanh
+b | Tin 90% | 48 | 48 | xanh
+c | Tin 95% | 43 | 43 | vang
+d | Ai cũng gật đầu | 33 | 33 | do
+> cau e co=36 | Càng chắc | Thì càng ít việc còn làm được | vang
+
+@canh 1 | Con số của bạn, có đáng tin không?
+Còn một câu hỏi khó. {:hoai_nghi}Tôi ghi 80, thì có thật là 80 không? {:nghiem_tuc}{a}Có cách đo. Ghi lại mười lần, bạn từng tin 80 phần trăm. {b}Nếu đúng khoảng tám lần, con số của bạn đáng tin. {c}Nếu chỉ đúng năm lần, thì khi bạn nói 80, hãy đọc là 50. {:than_thien}{d}Ai cũng có sai số ấy, kể cả tôi. {e}Khác nhau ở chỗ, có người chịu đếm, có người thì chỉ nhớ những lần đúng.
+> hang
+> ghi a | Mười lần bạn từng tin 80% | lich | den
+b | ✓ | Đúng tám lần: con số đáng tin
+c | ✕ | Đúng năm lần: hãy đọc là 50
+> ghi d | Ai cũng có sai số ấy | nguoi
+d | • | Kể cả người giảng bài này
+> /hang
+> cau e co=36 | Khác nhau ở chỗ | Có người chịu đếm, có người chỉ nhớ những lần đúng | vang
+
+@canh 2 | Gõ và ghi số
+Bài tập. Cổ phiếu N, vùng 90 tới 100, sau một đà tăng dài. Bạn bắt đầu ở 50 phần trăm. {a}Tuần một: chạm 100, khối lượng lớn, đóng cửa lùi xuống. {b}Tuần hai: về 90, khối lượng rất nhỏ, bật lên. {c}Tuần ba: vượt 100, lên 104, hai ngày sau về 97. {d}Tuần bốn: hồi chỉ tới 98, rất vắng. {:hoai_nghi}{e}Sau mỗi tuần, con số của bạn là bao nhiêu? {:nghiem_tuc}Dừng video, ghi bốn con số nhé.
+> bang cot=0.6fr,2fr dem=20 co=30 Tuần | Chuyện xảy ra
+a | Một | Chạm 100, đông, đóng cửa lùi xuống
+b | Hai | Về 90, rất vắng, bật lên
+c | Ba | Vượt lên 104, hai ngày sau về 97
+d | Bốn | Hồi chỉ tới 98, rất vắng
+||
+> cau e | Bắt đầu từ 50% | Sau mỗi tuần, con số của bạn là bao nhiêu? | vang
+> nghi e | Bốn con số
+
+@canh 2 | Lên, xuống, rồi lên
+Một cách ghi, để bạn so. {a}Tuần một: 55, có dấu bán ở mép trên. {b}Tuần hai: xuống 45, vì người bán lại vắng. {c}Tuần ba: lên 60, vượt mà không ở lại. {d}Tuần bốn: lên 75, hồi yếu, người mua mỏng. {:nghiem_tuc}{e}Con số của bạn khác tôi vài chục, không sao. {:than_thien}Quan trọng là hướng đi. Nếu tuần hai mà bạn cũng cho lên, thì xem lại {f}cặp kính nhé.
+> thanh nhan=330 cao=46 Một cách ghi, bắt đầu từ 50 | 100 | a | %
+a | Tuần một, dấu bán ở mép trên | 55 | 55 | den
+b | Tuần hai, người bán lại vắng | 45 | 45 | xanh
+c | Tuần ba, vượt mà không ở lại | 60 | 60 | vang
+d | Tuần bốn, hồi yếu, vắng | 75 | 75 | do
+> hang
+> cau e | Khác vài chục, không sao | Quan trọng là hướng đi | den
+> cau f | Tuần hai mà cũng cho lên | Thì xem lại cặp kính nhé | vang
+> /hang
+
+@canh 2 | Hai con số, một câu hỏi
+Hai người, cùng cầm cổ phiếu N. {a}Người một nói: tôi tin 75. {b}Người hai cũng nói: tôi tin 75. {:hoai_nghi}Giống nhau sao? {:nghiem_tuc}Hỏi tiếp: điều gì làm bạn xuống 50? {d}Người một đáp: giá trở lại trên 100, và ở đó năm phiên. {e}Người hai đáp: không gì cả, tôi chắc rồi. {:than_thien}{f}Vậy thì người hai đang tin 100, chỉ là nói 75 cho lịch sự.
+> bang cot=1.3fr,1.6fr,1fr dem=19 co=32 Câu hỏi | Người một | Người hai
+a,b | Tin bao nhiêu? | 75 | 75
+d,e | Gì làm bạn xuống 50? | +Giá ở trên 100, năm phiên | -Không gì cả
+> hang
+> cau d | Con số có điều kiện | Là con số thật | den
+> cau e | Con số không điều kiện | Là lời thề | den
+> /hang
+> cau f co=36 | Người hai đang tin 100 | Chỉ là nói 75 cho lịch sự | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Mức tin cậy, nên thay đổi vì cái gì? {a}A, vì hôm nay tâm trạng tốt. {b}B, vì số tiền đang lãi. {c}C, vì có thêm bằng chứng. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Mức tin cậy, nên thay đổi vì cái gì? | C
+a | A | Vì hôm nay tâm trạng tốt
+b | B | Vì số tiền đang lãi
+c | C | Vì có thêm bằng chứng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Gõ thêm một cái, thì sửa một chút. {b}Đáp án B, thị trường không biết bạn lãi bao nhiêu. {a}Còn đáp án A, {:than_thien}sáng uống ly cà phê ngon, là tin tăng 20 phần trăm. Vậy thì phải hỏi, quán nào pha.
+> dap Mức tin cậy, nên thay đổi vì cái gì? | C | r
+a | A | Vì hôm nay tâm trạng tốt | Phải hỏi quán nào pha cà phê
+b | B | Vì số tiền đang lãi | Thị trường không biết bạn lãi
+c | C | Vì có thêm bằng chứng | Gõ thêm một cái, sửa một chút
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm trên mặt băng. {a}Hiểu nhầm thứ nhất: con số phải thật chính xác. {b}Hướng đi, quan trọng hơn con số lẻ. {c}Hiểu nhầm thứ hai: tin cậy chỉ có tăng. {d}Con số chưa từng giảm, thì chưa từng được kiểm tra. {e}Hiểu nhầm thứ ba: 90 phần trăm là chắc rồi. {f}Mười lần, vẫn có một lần băng vỡ.
+> nham
+a | b | Con số phải thật chính xác | Hướng đi quan trọng hơn con số lẻ
+c | d | Tin cậy chỉ có tăng | Chưa từng giảm là chưa từng kiểm tra
+e | f | 90% là chắc rồi | Mười lần, vẫn có một lần băng vỡ
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi gõ mặt băng. {a}Mở trang Phương pháp Wyckoff, {b}nhập mã bạn đang theo. {c}Vào tab Tiến trình, xem hệ thống đã ghi nhận những gì, theo thứ tự nào. {d}Che màn hình, tự ghi con số của bạn sau từng sự kiện. {e}Với phân phối, app chỉ ghi nhận Phase, chưa chấm điểm riêng. {:nghiem_tuc}{f}Nên con số này, bạn phải tự chịu trách nhiệm.
+> app
+a | Phương pháp Wyckoff
+b | Mã bạn đang theo
+c | Tab Tiến trình
+> hang
+> ghi d | Tự ghi | but | den
+d | 1 | Một con số sau từng sự kiện
+e | • | App ghi nhận Phase, chưa chấm điểm riêng
+> cau f | Con số này | Bạn phải tự chịu trách nhiệm | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ mặt hồ. {a}Thứ nhất, trả lời bằng con số, đừng trả lời có hay không. {b}Thứ hai, có bằng chứng thì sửa, lên hoặc xuống. {c}Thứ ba, đừng đợi 100, lúc ấy băng đã tan.
+> cot
+a | phantram | Một con số | Đừng chỉ có, hay không
+b | nhip | Lên, hoặc xuống | Theo bằng chứng
+c | gio | Đừng đợi 100 | Lúc ấy băng đã tan
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn gõ băng trong bốn tuần. {a}Chọn một mã, viết con số đầu tiên. {b}Mỗi cuối tuần, sửa một lần. {c}Bên cạnh con số, ghi lý do. {d}Và ghi: điều gì sẽ làm nó giảm một nửa. {e}Tab Tiến trình trên app giúp bạn nhìn lại. Bài sau, bậc cuối của cầu thang: {f}tin 80, thì bếp vặn lửa tới đâu? {:vui}Hẹn gặp bạn ở bài 6.32.
+> viec Bốn tuần gõ băng
+a | Tuần đầu | Một mã, một con số
+b | Mỗi tuần | Sửa một lần
+c | Bên cạnh | Ghi lý do
+d | Và ghi | Điều gì làm nó giảm một nửa
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, tab Tiến trình
+> ghi f | Bài sau · 6.32 | sach
+f | ? | Tin 80, thì bếp vặn lửa tới đâu?
+> luuy f

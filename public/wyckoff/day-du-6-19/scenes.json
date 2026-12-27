@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-19",
+ "title": "Vì sao Retail không bán được Phase C?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Thêm một tập phim nữa thôi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Ngày giá vượt 50",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Cái đích tự chạy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Yêu của mình",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Sợ tiếc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Hai câu hỏi, hai số phận",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Lấy phần giữa của cái bánh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ai đang nói vậy?",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Hai cảm xúc, một quyết định",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Viết lúc còn tỉnh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

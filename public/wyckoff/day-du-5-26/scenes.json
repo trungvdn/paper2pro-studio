@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-26",
+ "title": "SOS (Sign of Strength)",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Xe nổ máy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Từ người bán, sang người mua",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Đo bằng bốn con số",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Kết quả lớn, có sức đỡ phía sau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Vượt vùng, mà không mạnh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Mạnh từ từ, trong bốn phiên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Người mua lớn hỏi gì lúc này",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ba phiên vượt vùng",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một phiên mạnh, hai phiên thiếu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "SOS ở chỗ nào thì đáng tin",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

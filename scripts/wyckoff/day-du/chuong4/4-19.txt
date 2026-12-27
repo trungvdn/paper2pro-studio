@@ -1,0 +1,177 @@
+@bai 4.19 | Liên hệ với Decision Framework
+
+@canh 0 | Tranh ghép một nghìn mảnh
+Bạn đổ một nghìn mảnh tranh ghép ra bàn. {a}Mảnh xanh, mảnh nâu, mảnh có nửa cái cửa sổ. {:hoai_nghi}Bắt đầu từ đâu? {:than_thien}Người chơi lâu năm làm một việc rất đơn giản. {b}Họ dựng cái vỏ hộp lên trước mặt, vì trên đó có {c}hình của cả bức tranh. {:nghiem_tuc}{d}Bốn chương vừa rồi, bạn đã có rất nhiều mảnh. {e}Hôm nay, ta dựng cái vỏ hộp lên.
+> hang
+> ghi a | Đổ ra bàn | lop | den
+a | • | Mảnh xanh, mảnh nâu
+a | • | Mảnh có nửa cái cửa sổ
+> ghi b | Người chơi lâu năm | mat
+b | • | Dựng vỏ hộp lên trước mặt
+c | • | Trên đó có hình cả bức tranh
+> /hang
+> hang
+> cau d | Bốn chương vừa rồi | Bạn đã có rất nhiều mảnh | den
+> cau e | Hôm nay | Ta dựng cái vỏ hộp lên | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Bài này ngắn về kiến thức mới, nhưng rất đáng giá. {a}Bạn sẽ thấy mỗi chương trong khóa học trả lời một câu hỏi, và chúng nối với nhau thế nào. {b}Bạn sẽ thấy chu kỳ thị trường nằm ở đâu trong cả bức tranh. {c}Và bạn học một cách nghĩ khác: giai đoạn không phải cái nhãn, mà là một trạng thái đang thay đổi. {:than_thien}Đây là {d}bài thứ ba của phần năm.
+> cot cao=310
+a | sach | Mỗi chương một câu hỏi | Nối với nhau thế nào?
+b | bando | Chỗ đứng của chu kỳ | Trong cả bức tranh | den
+c | vong | Trạng thái, không phải nhãn | Luôn có thể thay đổi
+> dai d
+
+@canh 1 | Bốn mảnh đã có
+Kiểm lại những gì đã có trên bàn. {a}Chương một cho ta lý do phải học. {b}Chương hai cho ta một nhân vật, Composite Man, để đặt câu hỏi. {c}Chương ba, ba quy luật, trả lời câu: điều gì đang xảy ra? {d}Chương bốn, chu kỳ, trả lời câu: ông ấy đang ở đâu trong chiến dịch? {:nghiem_tuc}{e}Có quy luật mà thiếu chu kỳ, thì giống như thấy trời mưa, mà không biết đang là mùa nào.
+> bang cot=300,1fr,1.2fr dem=20 co=30 Chương | Cho ta | Trả lời câu
+a | Chương 1 | Lý do để học | ~Vì sao cần một phương pháp?
+b | Chương 2 | Composite Man | Ai đang mua, ai đang bán?
+c | Chương 3 | Ba quy luật | +Điều gì đang xảy ra?
+d | Chương 4 | Chu kỳ thị trường | *Ông ấy đang ở đâu trong chiến dịch?
+> cau e co=34 | Có quy luật mà thiếu chu kỳ | Thấy trời mưa, mà không biết đang là mùa nào | vang
+
+@canh 1 | Những mảnh sắp tới
+Còn đây là những mảnh sắp tới. {a}Chương năm đi sâu vào mua gom. {b}Chương sáu đi sâu vào phân phối. {c}Chương bảy dạy ta biến giá và khối lượng thành bằng chứng, từng cây nến một. {d}Chương tám là tâm lý, của thị trường, và của chính mình. {:nghiem_tuc}{e}Và chương chín ghép tất cả lại, thành khung ra quyết định. {:vui}Đó chính là hình trên vỏ hộp.
+> the cot=2 cao=150
+a | kho | Chương 5 | Đi sâu vào mua gom
+b | tien | Chương 6 | Đi sâu vào phân phối | do
+c | nen | Chương 7 | Biến giá và khối lượng thành bằng chứng | den
+d | tim | Chương 8 | Tâm lý thị trường, và của chính mình | vang
+> cau e co=36 | Chương 9 | Ghép tất cả thành khung ra quyết định, hình trên vỏ hộp | vang
+
+@canh 1 | Hình trên vỏ hộp
+Khung ra quyết định có năm bước, nối đuôi nhau. {a}Bằng chứng. {b}Giả thuyết. {c}Mức tin cậy. {d}Phân bổ vốn. {e}Theo dõi, rồi quay lại bước một. {:nghiem_tuc}Bạn đã gặp nó nhiều lần từ chương hai. {:hoai_nghi}Vậy chu kỳ thị trường nằm ở đâu? {f}Nó giúp nhiều nhất ở bước hai: {:than_thien}từ bằng chứng, dựng ra những giả thuyết có lý, thay vì đoán lung tung.
+> vong ve=e Bằng chứng mới thì quay lại | Khung ra quyết định
+a | Bằng chứng
+b | Giả thuyết
+c | Mức tin cậy
+d | Phân bổ vốn
+e | Theo dõi
+||
+> cau f co=36 | Chu kỳ thị trường nằm ở đâu? | Giúp nhiều nhất ở bước hai: dựng những giả thuyết có lý | vang
+
+@canh 1 | Chu kỳ không phải là đích đến
+{:nghiem_tuc}Một câu ngắn, mà rất dễ quên: {a}chu kỳ thị trường không phải là đích đến. {b}Nó chỉ là một phần trong cả hệ thống suy luận. {:hoai_nghi}Vì sao phải nói điều này? {c}Vì có người học xong bốn giai đoạn, thì dừng lại ở đó. Gọi tên rất giỏi, {d}mà tài khoản không khá hơn. {:than_thien}{e}Gọi đúng tên mà không đổi cách quyết định, thì cái tên ấy chưa giúp được gì.
+> hang
+> cau a | Chu kỳ thị trường | Không phải là đích đến | do
+> cau b | Mà là | Một phần trong cả hệ thống suy luận
+> /hang
+> ghi c | Dừng lại ở chỗ gọi tên | noi | den
+c | ✓ | Gọi tên rất giỏi
+d | ✕ | Tài khoản không khá hơn
+> cau e co=36 | Gọi đúng tên mà không đổi cách quyết định | Cái tên ấy chưa giúp được gì | vang
+
+@canh 1 | Nhãn dán, hay trạng thái?
+Bây giờ là cách nghĩ mới. {a}Nhãn dán thì dán một lần, rồi quên. {b}Trạng thái thì luôn có thể đổi. {:hoai_nghi}Ví dụ dễ nhất là đèn giao thông. {c}Bạn không dán lên nó chữ đèn xanh. Bạn nói: đang xanh, còn mười lăm giây. {:nghiem_tuc}{d}Với cổ phiếu cũng vậy. Thay vì: đây là mã tích lũy, {e}hãy nói: đang có vẻ tích lũy, tin cậy 60, và có thể đổi nếu thủng 74.
+> hang
+> ghi a | Nhãn dán | giay | den
+a | • | Dán một lần, rồi quên
+> ghi b | Trạng thái | den
+b | • | Luôn có thể đổi
+c | • | "Đang xanh, còn mười lăm giây"
+> /hang
+> bang cot=1fr,1.5fr dem=24 co=31 Nói kiểu nhãn dán | Nói kiểu trạng thái
+d,e | -Đây là mã tích lũy | +Đang có vẻ tích lũy, tin cậy 60%, đổi nếu thủng 74
+
+@canh 1 | Ba từ để mang theo
+Cách nghĩ này gói trong ba từ. {a}Trạng thái: bây giờ đang ở đâu? {b}Chuyển đổi: điều gì đưa nó sang trạng thái khác? {c}Bằng chứng: mình đã thấy gì để nói như vậy? {:nghiem_tuc}Khi một hệ thống trí tuệ nhân tạo đọc thị trường, {d}nó cũng làm việc với ba thứ này, chứ không học thuộc tên các giai đoạn. {:than_thien}{e}Máy cần kỷ luật đó. Người, còn cần hơn.
+> cot cao=280
+a | dich | Trạng thái | Bây giờ đang ở đâu?
+b | vong | Chuyển đổi | Điều gì đưa nó sang trạng thái khác? | den
+c | soi | Bằng chứng | Mình đã thấy gì để nói vậy?
+> hang
+> cau d | Hệ thống trí tuệ nhân tạo | Cũng làm việc với ba thứ này, không học thuộc tên giai đoạn | den
+> cau e | Máy cần kỷ luật đó | Người, còn cần hơn | vang
+> /hang
+
+@canh 2 | Ghi lại một lần chuyển đổi
+Ta thử ghi theo kiểu trạng thái, với cổ phiếu ở hai bài trước. {a}Đây là lúc giá đang ở 80, trong vùng. {b}Đây là phiên vượt lên 85. {c}Và đây là mười phiên sau, ở 86. {:hoai_nghi}{d}Ở mỗi mốc, bạn ghi ba thứ: trạng thái, bằng chứng mới, và mức tin cậy. {:nghiem_tuc}Dừng lại, viết ba dòng. Nhớ là không dùng chữ chắc chắn.
+> nen nhanDien hien=nay tu=ht-8
+a | vung | 74 | 82
+a | nhan | nay-6 | 85.4 | mốc một: 80 | den | -60
+b | chay | vuot | 0.9
+b | nhan | vuot | 88.6 | mốc hai: 85 | xanh | -90
+c | chay | giu | 1.1
+c | nhan | giu | 92.4 | mốc ba: 86 | xanh | -50
+||
+> ghi d | Mỗi mốc ghi ba thứ | viet | den
+d | 1 | Trạng thái
+d | 2 | Bằng chứng mới
+d | 3 | Mức tin cậy
+> nghi d | Ba dòng, không dùng chữ "chắc chắn"
+
+@canh 2 | Nhật ký trạng thái
+Một cách ghi. {a}Mốc một: có vẻ tích lũy, bằng chứng là nhịp giảm nhẹ dần, tin cậy 60. {b}Mốc hai: có vẻ đang chuyển sang tăng giá, bằng chứng là vượt vùng với khối lượng lớn, tin cậy 60. {c}Mốc ba: tăng giá, bằng chứng là mười phiên giữ trên 82, tin cậy 85. {:nghiem_tuc}Bạn để ý, {d}ở mốc hai, trạng thái đổi, mà mức tin cậy chưa tăng. {:than_thien}{e}Vì trạng thái mới, thì cần bằng chứng mới.
+> bang cot=170,1.1fr,1.4fr,150 dem=20 co=28 Mốc | Trạng thái | Bằng chứng mới | Tin cậy
+a | Giá 80 | Có vẻ tích lũy | Nhịp giảm nhẹ dần | 60%
+b | Giá 85 | *Chuyển sang tăng giá? | Vượt vùng, khối lượng lớn | *60%
+c | Giá 86 | +Tăng giá | Mười phiên giữ trên 82 | +85%
+> hang
+> cau d | Ở mốc hai | Trạng thái đổi, mà mức tin cậy chưa tăng | den
+> cau e | Vì | Trạng thái mới thì cần bằng chứng mới | vang
+> /hang
+
+@canh 2 | Từ một quan sát tới một quyết định
+Cuối cùng, ta đi trọn một vòng bằng một ví dụ. {a}Bằng chứng: vượt vùng, giữ được mười phiên. {b}Giả thuyết: đang tăng giá, hoặc chỉ là vượt giả. {c}Mức tin cậy: 85 và 15. {d}Phân bổ: nấc ba, tổng 80 triệu. {e}Theo dõi: mức 82, và mức thoát ra 78. {:nghiem_tuc}Năm dòng, đọc hết chưa tới một phút. {:than_thien}{f}Người khác đọc năm dòng này, cũng hiểu vì sao bạn mua.
+> bang cot=230,1fr dem=20 co=31 Bước | Ví dụ trọn một vòng
+a | Bằng chứng | Vượt vùng, mười phiên giữ trên 82
+b | Giả thuyết | Đang tăng giá, hoặc chỉ là vượt giả
+c | Mức tin cậy | 85% và 15%
+d | Phân bổ | Nấc ba, tổng 80 triệu
+e | Theo dõi | Mức 82, và mức thoát ra 78
+||
+> cau f | Một bài kiểm tra nhỏ | Người khác đọc năm dòng này, cũng hiểu vì sao bạn mua | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Trong khung ra quyết định, chu kỳ thị trường giúp ta nhiều nhất ở việc gì? {a}A, thay thế toàn bộ các bước còn lại. {b}B, dựng ra những giả thuyết có lý từ bằng chứng. {c}C, cho biết chính xác ngày mua, ngày bán. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Chu kỳ thị trường giúp ta nhiều nhất ở việc gì? | B
+a | A | Thay thế toàn bộ các bước còn lại
+b | B | Dựng ra những giả thuyết có lý từ bằng chứng
+c | C | Cho biết chính xác ngày mua, ngày bán
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Biết chiến dịch thường có những bước nào, ta dựng giả thuyết nhanh và có lý hơn. {a}Đáp án A thì còn thiếu mức tin cậy, phân bổ và theo dõi. {c}Đáp án C thì cả chương này không có chỗ nào hứa như vậy. {:vui}Nếu ai hứa với bạn điều đó, bạn biết phải làm gì rồi.
+> dap Chu kỳ thị trường giúp ta nhiều nhất ở việc gì? | B | r
+a | A | Thay thế toàn bộ các bước còn lại | Còn thiếu mức tin cậy, phân bổ, theo dõi
+b | B | Dựng ra những giả thuyết có lý từ bằng chứng | Biết chiến dịch thường có những bước nào
+c | C | Cho biết chính xác ngày mua, ngày bán | Không phương pháp nào làm được
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm khi ghép các mảnh. {a}Hiểu nhầm thứ nhất: học hết chín chương rồi mới dùng được. {b}Bốn chương đầu đã đủ để ghi nhật ký, và tập bằng tiền ảo. {c}Hiểu nhầm thứ hai: càng thêm nhiều công cụ, càng ra quyết định tốt. {d}Thêm một mảnh, phải biết nó nằm ở đâu trong bức tranh. {e}Hiểu nhầm thứ ba: có máy phân tích thì không cần hiểu. {f}Máy đưa gợi ý, còn người bấm nút vẫn là bạn.
+> nham
+a | b | Học hết chín chương rồi mới dùng được | Bốn chương đã đủ để tập ghi nhật ký
+c | d | Càng thêm nhiều công cụ càng tốt | Phải biết nó nằm ở đâu trong bức tranh
+e | f | Có máy phân tích thì không cần hiểu | Người bấm nút vẫn là bạn
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn có thể đi trọn một vòng năm bước. {a}Bằng chứng, xem biểu đồ và tab 3 Quy luật. {b}Giả thuyết và mức tin cậy, xem tab Kịch bản. {c}Phân bổ, đặt lệnh ở trang Đầu tư giả lập. {d}Theo dõi, xem tab Danh mục, rồi quay lại từ đầu. {:nghiem_tuc}{e}Lần tới mở app, bạn thử gọi tên bước mình đang đứng. {:than_thien}Chỉ vậy thôi, đã khác rất nhiều.
+> buoc so=1 co=29 cach=12
+a | soi | Bằng chứng | Biểu đồ, tab 3 Quy luật
+b | can | Giả thuyết, mức tin cậy | Tab Kịch bản
+c | tien | Phân bổ | Trang Đầu tư giả lập
+d | vong | Theo dõi | Tab Danh mục, rồi quay lại từ đầu
+||
+> cau e | Lần tới mở app | Thử gọi tên bước mình đang đứng | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ bộ tranh ghép. {a}Thứ nhất, mỗi chương là một mảnh, khung ra quyết định là hình trên vỏ hộp. {b}Thứ hai, chu kỳ thị trường không phải đích đến, nó giúp ta dựng giả thuyết. {c}Thứ ba, hãy nói về trạng thái, chuyển đổi, và bằng chứng, thay vì dán nhãn.
+> cot
+a | bando | Hình trên vỏ hộp | Khung ra quyết định
+b | hoi | Chu kỳ giúp dựng giả thuyết | Không phải là đích đến
+c | vong | Trạng thái, không phải nhãn | Trạng thái, chuyển đổi, bằng chứng
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đổi cách ghi nhật ký. {a}Lấy một mã đã ghi ở các bài trước. {b}Viết lại thành ba phần: trạng thái, bằng chứng, mức tin cậy. {c}Thêm một dòng chuyển đổi: điều gì sẽ đưa nó sang trạng thái khác. {d}Đưa cho một người bạn đọc, xem họ có hiểu không. {e}Trên app, đi thử trọn một vòng. Bài sau, {f}ta tổng kết chương, bằng một bài tập lớn. {:vui}Hẹn gặp bạn ở bài 4.20.
+> viec Đổi cách ghi nhật ký
+a | Một mã đã ghi | Ở các bài trước
+b | Viết lại ba phần | Trạng thái, bằng chứng, mức tin cậy
+c | Dòng chuyển đổi | Điều gì đưa nó sang trạng thái khác?
+d | Nhờ một người bạn đọc | Họ có hiểu không?
+||
+> ghi e | Trên app Paper2Pro | vong | den
+e | → | Đi trọn một vòng năm bước
+> ghi f | Bài sau · 4.20 | sach
+f | ? | Tổng kết chương, và một bài tập lớn
+> luuy f

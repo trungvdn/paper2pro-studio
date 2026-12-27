@@ -1,0 +1,191 @@
+@bai 5.39 | Framework phân tích
+
+@canh 0 | Năm ô cửa
+Bạn đi làm giấy tờ. Có năm ô cửa, đánh số từ một tới năm. {a}Ô một nhận hồ sơ, ô hai xem xét, rồi tới ô ba, ô bốn. {b}Ô năm, đóng dấu. {:hoai_nghi}Chạy thẳng tới ô năm, được không? {:than_thien}{c}Được, người ta sẽ cười, và chỉ bạn về ô một. {:nghiem_tuc}{d}Phân tích cổ phiếu cũng có năm ô cửa. {e}Và phần lớn chúng ta, đứng xếp hàng ngay ở ô năm.
+> chuoi
+a | Ô một
+a | Ô hai
+a | Ô ba
+a | Ô bốn
+b | Ô năm: đóng dấu
+> hang
+> cau c | Chạy thẳng tới ô năm | Người ta chỉ bạn về ô một | den
+> cau d | Phân tích cổ phiếu | Cũng có năm ô cửa | den
+> /hang
+> cau e co=36 | Phần lớn chúng ta | Đứng xếp hàng ngay ở ô năm | vang
+
+@canh 0 | Bài này học gì
+Bài trước, bạn có tờ giấy bảy dòng, để không quên. {a}Bài này, bạn có năm câu hỏi, để đi từ biểu đồ tới một quyết định. {b}Bạn sẽ thấy vì sao phân tích hay, mà không có câu thứ năm, thì chưa xong. {c}Và ta đi thử cả năm ô, với một cổ phiếu. {:than_thien}Năm câu này, {d}bạn thuộc trong một phút là được.
+> cot cao=310
+a | hoi | Năm câu hỏi | Từ biểu đồ, tới quyết định
+b | but | Câu thứ năm | Vì sao không được bỏ? | den
+c | xe | Đi thử cả năm ô | Với một cổ phiếu
+> dai d
+
+@canh 1 | Ô một: điều gì đang xảy ra
+Câu hỏi một. Điều gì đang xảy ra? {a}Chỉ kể lại, chưa giải thích. {b}Giá đi ngang từ 20 tới 24, hơn bốn tháng. {c}Hai lần về gần đáy, khối lượng đều nhỏ. {d}Một phiên thủng xuống 19,3, rồi đóng cửa 20,4. {:nghiem_tuc}Hết. Ô một chỉ nhận hồ sơ, {:than_thien}{e}chưa ai được phép nói chữ tích lũy.
+> nen tichLuy tu=sc-6 hien=st den=spring+12
+b | chay | hetB | 1
+b | vung | 20 | 24
+c | nhan | hetB-6 | vol | khối lượng nhỏ | xanh | -190 | -14
+d | chay | spring+1 | 0.5
+d | nhan | spring | 18.6 | 19,3 | do | -20
+||
+> ghi a | Ô một: kể lại | mat
+b | 1 | Đi ngang từ 20 tới 24, hơn bốn tháng
+c | 2 | Hai lần gần đáy, khối lượng đều nhỏ
+d | 3 | Thủng xuống 19,3, đóng cửa 20,4
+> cau e | Chưa ai được phép nói | Chữ tích lũy | vang
+
+@canh 1 | Ô hai: điều đó nghĩa là gì
+Câu hỏi hai. Những điều đó, có thể nghĩa là gì? {a}Khối lượng nhỏ ở gần đáy, có vẻ người bán đang ít dần. {b}Thủng rồi quay về ngay, có vẻ có người mua đón ở dưới. {:nghiem_tuc}{c}Mỗi dòng ở ô một, dịch thành một dòng ở ô hai. {:than_thien}{d}Dòng nào dịch không ra, thì để trống. Để trống không xấu, {e}bịa ra mới xấu.
+> bang cot=1.3fr,1.5fr dem=18 co=31 Ô một: kể lại | Ô hai: có vẻ nghĩa là
+a | Khối lượng nhỏ ở gần đáy | Người bán đang ít dần
+b | Thủng, rồi quay về ngay | Có người mua đón ở dưới
+d | Dòng dịch không ra | *Để trống
+> hang
+> cau c | Mỗi dòng ở ô một | Dịch thành một dòng ở ô hai | den
+> cau e | Để trống không xấu | Bịa ra mới xấu | vang
+> /hang
+
+@canh 1 | Ô ba: câu chuyện nào hợp nhất
+Câu hỏi ba. Câu chuyện nào, giải thích được nhiều dòng nhất? {a}Câu chuyện A, tích lũy: giải thích được cả ba. {b}Câu chuyện B, nghỉ giữa đà giảm: giải thích được dòng đi ngang, nhưng khó giải thích cú quay về. {:nghiem_tuc}{c}Chia điểm: A 75, B 25. {:than_thien}Bạn thấy không, tới tận ô ba, {d}chữ tích lũy mới được bước vào.
+> hang
+> ghi a | A: tích lũy | mam
+a | ✓ | Giải thích được cả ba dòng
+> ghi b | B: nghỉ giữa đà giảm | giam | do
+b | ✓ | Giải thích được dòng đi ngang
+b | ✕ | Khó giải thích cú quay về
+> /hang
+> so
+c | 75 | Câu chuyện A | điểm
+c | 25 | Câu chuyện B | điểm
+> cau d | Tới tận ô ba | Chữ tích lũy mới được bước vào | vang
+
+@canh 1 | Ô bốn: tin bao nhiêu
+Câu hỏi bốn. Tôi tin câu chuyện A bao nhiêu? {a}Nghe giống câu ba, mà khác. {b}Câu ba so các câu chuyện với nhau. {c}Câu bốn hỏi: bằng chứng đã đủ dày chưa? {:nghiem_tuc}Ví dụ, A hơn hẳn B, nhưng mới có ba dòng, {d}thì tin khoảng 72 phần trăm. {:than_thien}Con số lẻ cho vui thôi. {e}Quan trọng là lần sau, nó lên hay xuống, và vì sao.
+> hang
+> ghi b | Ô ba | can | den
+b | • | So các câu chuyện với nhau
+> ghi c | Ô bốn | nhiet
+c | • | Bằng chứng đã đủ dày chưa?
+> /hang
+> cau a | Nghe giống nhau | Mà khác | den
+> hang
+> cau d | Tin câu chuyện A | Khoảng 72% | vang
+> cau e | Quan trọng là lần sau | Lên hay xuống, và vì sao | den
+> /hang
+
+@canh 1 | Ô năm: vậy nên làm gì
+Câu hỏi năm. Vậy, nên làm gì? {a}Chỉ có ba câu trả lời: chờ thêm, tăng lên, hoặc giảm bớt. {:nghiem_tuc}{b}Nhiều bài phân tích rất dài, rất hay, mà dừng ở ô bốn. {:hoai_nghi}Đọc xong, ta hỏi: rồi sao? {:nghiem_tuc}{c}Phân tích mà không ra quyết định, thì mới là đọc truyện. {d}Kể cả khi quyết định là chờ thêm, {:than_thien}thì cũng phải viết ra: chờ cái gì, và chờ tới bao giờ.
+> cot cao=250
+a | gio | Chờ thêm | Chưa đủ bằng chứng
+a | tang | Tăng lên | Bằng chứng dày thêm | den
+a | giam | Giảm bớt | Bằng chứng mỏng đi
+> hang
+> cau b | Phân tích dừng ở ô bốn | Rất dài, rất hay, rồi sao? | den
+> cau c | Không ra quyết định | Mới là đọc truyện | den
+> /hang
+> cau d | Quyết định chờ cũng phải viết | Chờ cái gì, chờ tới bao giờ | vang
+
+@canh 1 | Rồi quay về ô một
+Đóng dấu xong, bạn chưa về nhà được đâu. {a}Tuần sau, có dữ kiện mới, bạn lại đứng ở ô một. {b}Đi lại đủ năm ô. {:than_thien}Lần thứ hai nhanh hơn nhiều, vì hồ sơ đã có sẵn, {c}chỉ thêm một dòng mới, và xem dòng ấy làm đổi những gì. {:nghiem_tuc}{d}Người giỏi không trả lời năm câu này hay hơn ta. Họ chỉ trả lời nhiều lần hơn.
+> chuoi
+b | Đang xảy ra gì?
+b | Nghĩa là gì?
+b | Câu chuyện nào?
+b | Tin bao nhiêu?
+b | Làm gì?
+> hang
+> cau a | Tuần sau | Lại đứng ở ô một | den
+> cau c | Hồ sơ đã có sẵn | Chỉ thêm một dòng mới | den
+> /hang
+> cau d co=34 | Người giỏi không trả lời hay hơn | Họ trả lời nhiều lần hơn | vang
+
+@canh 2 | Hồ sơ này đang ở ô mấy
+Tới lượt bạn. Bốn câu, của bốn người. {a}Câu một: khối lượng hôm qua, thấp nhất hai tháng. {b}Câu hai: tôi nghiêng về tích lũy, 70 trên 30. {c}Câu ba: có vẻ không còn ai muốn bán. {d}Câu bốn: tôi giữ nguyên, chờ phiên vượt 24, trong một tháng. {:hoai_nghi}{e}Mỗi câu, đang đứng ở ô cửa số mấy? {:nghiem_tuc}Dừng video và xếp nhé.
+> bang cot=0.4fr,2.8fr dem=17 co=30 Câu | Ai đó nói
+a | 1 | Khối lượng hôm qua, thấp nhất hai tháng
+b | 2 | Tôi nghiêng về tích lũy, 70 trên 30
+c | 3 | Có vẻ không còn ai muốn bán
+d | 4 | Tôi giữ nguyên, chờ phiên vượt 24, trong một tháng
+||
+> ghi e | Xếp vào ô cửa | so
+e | ? | Mỗi câu, ở ô số mấy?
+> nghi e | Bốn câu, năm ô cửa
+
+@canh 2 | Một, ba, hai, năm
+{a}Câu một, ô một: chỉ kể lại. {b}Câu hai, ô ba: so các câu chuyện. {c}Câu ba, ô hai: dịch nghĩa, có chữ có vẻ. {d}Câu bốn, ô năm: một quyết định rất gọn, có điều đang chờ, có hạn. {:hoai_nghi}Vậy ô nào trống? {:nghiem_tuc}{e}Ô bốn. Bốn người nói chuyện, mà chưa ai nói mình tin bao nhiêu. {:than_thien}Ngoài đời cũng vậy, {f}ô bốn thường vắng nhất.
+> bang cot=0.6fr,2fr,0.9fr dem=16 co=29 Câu | Ý chính | Ô cửa
+a | 1 | Chỉ kể lại | Ô một
+b | 2 | So các câu chuyện | Ô ba
+c | 3 | Dịch nghĩa, có chữ có vẻ | Ô hai
+d | 4 | Điều đang chờ, và thời hạn | +Ô năm
+e | Trống | Mình tin bao nhiêu? | -Ô bốn
+||
+> cau f | Ngoài đời cũng vậy | Ô bốn thường vắng nhất | vang
+
+@canh 2 | Dùng năm câu với lời khuyên của người khác
+Năm ô cửa này, còn dùng được khi có người khuyên bạn mua. {a}Đừng cãi. Hỏi nhẹ nhàng năm câu. {b}Bạn thấy gì? {c}Nó nghĩa là gì? {d}Còn cách giải thích nào khác không? {e}Bạn tin bao nhiêu phần trăm? {f}Nếu sai, thì bạn làm gì? {:than_thien}Người có nghề, sẽ trả lời rất vui. {:nghiem_tuc}{g}Người không trả lời được câu nào, thì cảm ơn, và thôi.
+> ghi a co=28 | Có người khuyên bạn mua, hỏi | noi
+b | 1 | Bạn thấy gì?
+c | 2 | Nó nghĩa là gì?
+d | 3 | Còn cách giải thích nào khác không?
+e | 4 | Bạn tin bao nhiêu phần trăm?
+f | 5 | Nếu sai, thì bạn làm gì?
+> cau g co=34 | Không trả lời được câu nào | Cảm ơn, và thôi | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Một bài phân tích được coi là xong, khi nào? {a}A, khi có một quyết định, kể cả là chờ thêm. {b}B, khi vẽ đủ mọi đường trên biểu đồ. {c}C, khi dài hơn mười trang. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Một bài phân tích được coi là xong, khi nào? | A
+a | A | Khi có một quyết định, kể cả là chờ thêm
+b | B | Khi vẽ đủ mọi đường trên biểu đồ
+c | C | Khi dài hơn mười trang
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Đóng dấu ở ô năm, thì hồ sơ mới xong. Chờ thêm, cũng là một con dấu. {b}Đáp án B thì mới loanh quanh ở ô một. {c}Còn đáp án C, {:than_thien}hồ sơ dày, mà thiếu con dấu, thì vẫn phải mang về nhà.
+> dap Một bài phân tích được coi là xong, khi nào? | A | r
+a | A | Khi có một quyết định, kể cả là chờ thêm | Chờ thêm cũng là một con dấu
+b | B | Khi vẽ đủ mọi đường trên biểu đồ | Mới loanh quanh ở ô một
+c | C | Khi dài hơn mười trang | Dày, mà thiếu con dấu
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về khung phân tích. {a}Hiểu nhầm thứ nhất: có khung, thì ai cũng ra cùng đáp án. {b}Cùng câu hỏi, đáp án vẫn có thể khác. {c}Hiểu nhầm thứ hai: phải trả lời hoàn hảo từng câu, rồi mới đi tiếp. {d}Đi hết năm ô đã, vòng sau sửa. {e}Hiểu nhầm thứ ba: trả lời rồi, thì giữ nguyên tới cùng. {f}Trả lời là để hôm sau sửa.
+> nham
+a | b | Có khung thì ai cũng ra cùng đáp án | Cùng câu hỏi, đáp án có thể khác
+c | d | Phải hoàn hảo từng câu, rồi mới đi tiếp | Đi hết năm ô, vòng sau sửa
+e | f | Trả lời rồi thì giữ tới cùng | Trả lời là để hôm sau sửa
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn thử hỏi máy đúng năm câu. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã, {c}mở phần Hỏi Agent. {d}Gõ lần lượt năm câu hỏi của bài hôm nay. {:nghiem_tuc}{e}Để ý xem, câu trả lời có tách điều nhìn thấy, với điều suy ra không. {:than_thien}Và nhớ, câu thứ năm, {f}thì máy gợi ý, còn bạn mới là người đóng dấu.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Hỏi Agent
+> hang
+> ghi d | Gõ lần lượt năm câu | noi | den
+d | → | Từ ô một, tới ô năm
+e | ? | Có tách điều nhìn thấy, với điều suy ra?
+> cau f | Câu thứ năm | Máy gợi ý, bạn đóng dấu | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ năm ô cửa. {a}Thứ nhất, bắt đầu ở ô một, đừng xếp hàng ngay ở ô năm. {b}Thứ hai, phân tích kết thúc ở một quyết định, kể cả là chờ thêm. {c}Thứ ba, có dữ kiện mới, thì quay về ô một, đi lại cả năm.
+> cot
+a | mat | Bắt đầu ở ô một | Đừng xếp hàng ở ô năm
+b | but | Kết thúc ở quyết định | Chờ thêm cũng tính
+c | lap | Có dữ kiện mới | Đi lại cả năm ô
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi đủ năm ô cửa. {a}Chọn một mã, kẻ một tờ giấy thành năm ô. {b}Ô một, ba dòng chỉ kể lại. {c}Ô hai tới ô bốn, mỗi ô một dòng. {d}Ô năm, một quyết định, có hạn. {e}Phần Hỏi Agent có trên app. Bài sau, rời sân tập, lái ra đường thật: {f}một cổ phiếu, từ đầu tới cuối. {:vui}Hẹn gặp bạn ở bài 5.40.
+> viec Đi đủ năm ô cửa
+a | Chọn một mã | Kẻ tờ giấy thành năm ô
+b | Ô một | Ba dòng, chỉ kể lại
+c | Ô hai tới ô bốn | Mỗi ô một dòng
+d | Ô năm | Một quyết định, có hạn
+||
+> ghi e | Trên app Paper2Pro | noi | den
+e | → | Phương pháp Wyckoff, Hỏi Agent
+> ghi f | Bài sau · 5.40 | sach
+f | ? | Một cổ phiếu, từ đầu tới cuối?
+> luuy f

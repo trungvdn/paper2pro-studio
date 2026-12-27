@@ -1,0 +1,197 @@
+@bai 5.26 | SOS (Sign of Strength)
+
+@canh 0 | Xe nổ máy
+Chiếc xe máy nằm trong sân cả mùa đông. {a}Bạn đạp mấy cái, xe chỉ khục khặc. {b}Rồi một sáng, đạp phát, máy nổ giòn, khói bay mù. {:vui}Mừng không? {:nghiem_tuc}Mừng chứ. {c}Nhưng thợ sửa xe chưa vội cất đồ nghề. {d}Họ đứng nghe: máy có nổ đều không, hay vài giây nữa lại tắt? {:than_thien}{e}Tiếng nổ là một dấu hiệu, chưa phải là một chuyến đi.
+> chuoi
+a | Khục khặc mấy lần
+b | Máy nổ giòn
+> hang
+> cau c | Thợ sửa xe | Chưa vội cất đồ nghề | den
+> cau d | Đứng nghe | Nổ đều không, hay sắp tắt? | den
+> /hang
+> cau e co=38 | Tiếng nổ là một dấu hiệu | Chưa phải là một chuyến đi | vang
+
+@canh 0 | Bài này học gì
+Sign of Strength, viết tắt là SOS, nghĩa là dấu hiệu của sức mạnh. {a}Bạn sẽ học cách đo một phiên mạnh, bằng bốn con số. {b}Bạn sẽ gặp một phiên vượt vùng, mà không mạnh. {c}Và bạn sẽ thấy, sức mạnh có khi tới từ từ, trong bốn phiên liền. {:than_thien}Đây là {d}sự kiện thứ sáu, lần đầu tiên người mua ra mặt.
+> cot cao=310
+a | tinh | Bốn con số | Để đo một phiên mạnh
+b | canh | Vượt vùng, mà không mạnh | Vì sao? | den
+c | nhip | Mạnh từ từ | Bốn phiên liền
+> dai d
+
+@canh 1 | Từ người bán, sang người mua
+Nhìn lại cả hành trình, ta đã hỏi gì? {a}Bán tháo, nhịp hồi, lần thử lại, Spring. {b}Cả bốn sự kiện ấy, đều nói về người bán: họ đang ít đi. {:nghiem_tuc}{c}Nhưng người bán ít đi, thì giá mới chỉ đứng yên được thôi. {d}Muốn đi lên, phải có người chịu mua ở giá cao hơn. {:than_thien}{e}SOS, là mẩu bằng chứng đầu tiên cho điều đó.
+> chuoi
+a | Bán tháo
+a | Nhịp hồi
+a | Thử lại
+a | Spring
+e | SOS
+> hang
+> ghi b | Bốn sự kiện đầu | nguoi | den
+b | • | Nói về người bán: họ đang ít đi
+c | • | Giá mới chỉ đứng yên được thôi
+> ghi d | SOS | tang
+d | • | Có người chịu mua ở giá cao hơn
+> /hang
+> cau e co=36 | Mẩu bằng chứng đầu tiên | Về sức của người mua | vang
+
+@canh 1 | Đo bằng bốn con số
+Đo thử trên cổ phiếu của ta, ngày vượt vùng. {a}Số một, đóng cửa: 24,9, trên mép vùng 24. {b}Số hai, biên độ: rộng hơn hẳn những phiên quanh nó. {c}Số ba, chỗ đóng cửa: gần mức cao nhất trong ngày. {d}Số bốn, khối lượng: gấp 2,3 lần trung bình. {:nghiem_tuc}Bốn con số cùng nói một chuyện: {e}người mua chịu trả giá cao, từ sáng tới tận phút cuối.
+> nen tichLuy tu=hetC-22 hien=hetC den=dinhD+6
+a | chay | sos | 0.5
+a | muc | 24 | mép trên của vùng
+a | nhan | sos | 26.4 | 24,9 | xanh | -30
+d | nhan | sos | vol | gấp 2,3 | xanh | -30 | -4
+e | chay | dinhD | 0.6
+||
+> ghi a | Bốn con số | tinh
+a | 1 | Đóng cửa trên mép vùng
+b | 2 | Biên độ rộng hơn hẳn
+c | 3 | Đóng cửa gần cao nhất ngày
+d | 4 | Khối lượng gấp 2,3 lần
+> cau e | Người mua chịu trả giá cao | Từ sáng tới tận phút cuối | vang
+
+@canh 1 | Kết quả lớn, có sức đỡ phía sau
+Vì sao phải có khối lượng? {a}Vì giá tăng mạnh, mà không ai giao dịch, thì chỉ cần vài người bán là tụt. {b}Giống căn nhà xây nhanh, mà móng mỏng. {:nghiem_tuc}{c}Còn giá tăng mạnh, cùng khối lượng lớn, là đã có rất nhiều người bán ở đó, và người mua nhận hết. {:than_thien}Đây lại là nỗ lực và kết quả. {d}Sức bỏ ra lớn, đi được xa: hai thứ khớp nhau.
+> hang
+> ghi a | Tăng mạnh, khối lượng nhỏ | canh | do
+a | • | Vài người bán là tụt
+b | • | Nhà xây nhanh, móng mỏng
+> ghi c | Tăng mạnh, khối lượng lớn | dung
+c | • | Rất nhiều người bán ở đó
+c | • | Người mua nhận hết
+> /hang
+> cau d co=36 | Nỗ lực và kết quả | Sức bỏ ra lớn, đi được xa: khớp nhau | vang
+
+@canh 1 | Vượt vùng, mà không mạnh
+Xem cổ phiếu này, vùng từ 30 tới 34. {a}Một phiên vượt lên 34,6. {:vui}Nhiều người gọi ngay: SOS rồi. {:nghiem_tuc}{b}Đo lại nhé: khối lượng, chỉ bằng 0,8 lần trung bình. {c}Bốn phiên sau, giá rơi lại vào vùng. {d}Rồi xuống tới 31. {:than_thien}Nó vượt được mép, vì phía trên tạm vắng người bán. {e}Chứ chưa có ai thật sự đẩy.
+> nen capHong tu=het-26 hien=het den=cuoi+2
+a | chay | vuot | 0.4
+a | nhan | vuot | 34.9 | vượt lên 34,6 | den | -100
+b | nhan | vuot | vol | chỉ 0,8 lần | do | -30 | -14
+c | chay | ve | 0.6
+d | chay | cuoi | 0.8
+d | nhan | cuoi | 29.4 | về 31 | do | -20
+||
+> ghi a | Đo lại bốn con số | tinh | do
+a | ✓ | Đóng cửa trên mép vùng
+b | ✕ | Khối lượng dưới trung bình
+c | ✕ | Bốn phiên sau, rơi lại vào vùng
+> cau e | Phía trên tạm vắng người bán | Chưa có ai thật sự đẩy | vang
+
+@canh 1 | Mạnh từ từ, trong bốn phiên
+SOS có nhất thiết là một cây nến khổng lồ không? {a}Không. Xem vùng từ 44 tới 50 này. {b}Bốn phiên tăng liền, mỗi phiên chỉ khoảng 2 phần trăm, {c}mà phiên nào khối lượng cũng gấp rưỡi tới gấp đôi. {d}Giá vượt 50, lùi nhẹ, vẫn đứng trên mép, {e}rồi lên hơn 55. {:than_thien}Không có tiếng nổ nào lớn, mà máy thì chạy rất đều. {:nghiem_tuc}{f}Hãy nhìn cả đoạn, đừng chỉ tìm một cây nến.
+> nen sosDan tu=het-22 hien=het den=cuoi+2
+b | chay | s4 | 1.4
+b | nhan | s4 | 53.4 | bốn phiên liền | xanh | -50
+c | nhan | s3 | vol | gấp rưỡi tới gấp đôi | xanh | -50 | -4
+d | chay | lui | 0.5
+d | nhan | lui | 48.4 | trên mép 50 | den | 20
+e | chay | cuoi | 0.8
+e | nhan | cuoi | 55.2 | hơn 55 | xanh | -90
+||
+> ghi a | Một đoạn, thay vì một cây nến | nhip
+b | ✓ | Mỗi phiên chỉ khoảng 2%
+c | ✓ | Phiên nào khối lượng cũng lớn
+d | ✓ | Lùi nhẹ, vẫn trên mép vùng
+> cau f | Hãy nhìn cả đoạn | Đừng chỉ tìm một cây nến | vang
+
+@canh 1 | Người mua lớn hỏi gì lúc này
+Thấy máy nổ giòn, họ có reo lên không? {a}Họ hỏi: sức mua này, là của một ngày, hay sẽ còn ở lại? {b}Có thể là một tin tốt, mai người ta quên. {c}Có thể là vài người mua đuổi, rồi thôi. {:nghiem_tuc}{d}Một phiên mạnh, chưa trả lời được. {:than_thien}Nên mức tin cậy lên khoảng 85, 90, và mắt họ đã nhìn sang bước kế: {e}lần lùi đầu tiên.
+> cau a co=36 | Câu hỏi của họ | Sức mua này của một ngày, hay sẽ còn ở lại? | vang
+> hang
+> ghi b | Có khi chỉ là một ngày | gio | den
+b | • | Một tin tốt, mai người ta quên
+c | • | Vài người mua đuổi, rồi thôi
+> ghi d | Vì vậy | noi
+d | • | Một phiên mạnh chưa trả lời được
+e | → | Chờ lần lùi đầu tiên
+> /hang
+
+@canh 2 | Ba phiên vượt vùng
+Tới lượt bạn. Ba cổ phiếu, đều vượt mép trên 40. {a}Cổ phiếu M: đóng cửa 41,8, cao nhất ngày 42, khối lượng gấp 2,4. {b}Cổ phiếu N: cao nhất ngày 42, nhưng đóng cửa 40,2, khối lượng gấp ba. {c}Cổ phiếu P: đóng cửa 41,5, cao nhất 41,6, khối lượng gấp 0,7. {:hoai_nghi}{d}Phiên nào là dấu hiệu sức mạnh tốt nhất? {e}Hai phiên kia, thiếu gì? {:nghiem_tuc}Dừng video và đo nhé.
+> bang cot=0.6fr,0.9fr,0.9fr,0.9fr dem=17 co=31 Cổ phiếu | Đóng cửa | Cao nhất | Khối lượng
+a | M | 41,8 | 42 | Gấp 2,4
+b | N | 40,2 | 42 | Gấp 3
+c | P | 41,5 | 41,6 | Gấp 0,7
+||
+> ghi d | Đo bằng bốn con số | tinh
+d | 1 | Phiên nào mạnh nhất?
+e | 2 | Hai phiên kia thiếu gì?
+> nghi e | Ba phiên, cùng mép 40
+
+@canh 2 | Một phiên mạnh, hai phiên thiếu
+{a}M đạt cả bốn: vượt mép, đóng cửa gần cao nhất, có sức đỡ. {b}N đáng ngại nhất. Khối lượng gấp ba, mà giá bị đẩy từ 42 xuống 40,2, tức là có người bán ra rất nhiều, đúng lúc mọi người vui. {c}P thì đẹp về giá, mà thiếu người. {:nghiem_tuc}{d}M cũng chưa phải lệnh mua, mới là lý do để theo dõi kỹ. {:than_thien}Bốn con số, {e}đo mất chưa tới một phút.
+> bang cot=0.5fr,0.8fr,1fr,0.9fr,1.5fr dem=17 co=29 Mã | Vượt mép | Đóng cửa cao | Khối lượng | Đọc thế nào
+a | M | +Có | +Có | +Có | +Dấu hiệu sức mạnh
+b | N | *Sát mép | -Không | Rất lớn | -Có người bán ra rất nhiều
+c | P | +Có | +Có | -Không | *Đẹp về giá, thiếu người
+> hang
+> cau d | M chưa phải lệnh mua | Mới là lý do để theo dõi kỹ | vang
+> cau e | Bốn con số | Đo mất chưa tới một phút | den
+> /hang
+
+@canh 2 | SOS ở chỗ nào thì đáng tin
+Cùng một phiên mạnh, mà đứng khác chỗ, nghĩa cũng khác. {a}Sau nhiều tháng tích lũy, có đủ bằng chứng, phiên mạnh là chương tiếp theo của câu chuyện. {b}Sau khi giá đã tăng gấp đôi, một phiên mạnh có khi là hơi thở cuối. {c}Giữa một đà giảm, nó có thể chỉ là một nhịp hồi. {:nghiem_tuc}{d}Nên trước khi đo bốn con số, hãy hỏi: xe này, nằm trong sân bao lâu rồi?
+> dong Cùng một phiên mạnh, ba chỗ đứng | xanh
+a | Sau nhiều tháng tích lũy: chương tiếp theo
+b | Sau khi giá gấp đôi: có khi là hơi thở cuối
+c | Giữa đà giảm: có thể chỉ là nhịp hồi
+||
+> cau d co=36 | Hỏi trước khi đo | Xe này nằm trong sân bao lâu rồi? | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Phiên nào giống SOS nhất, sau năm tháng đi ngang? {a}A, vượt mép trên, khối lượng nhỏ hơn trung bình. {b}B, chạm mép trên, rồi đóng cửa thấp nhất ngày, khối lượng rất lớn. {c}C, vượt mép trên, đóng cửa gần cao nhất ngày, khối lượng gấp đôi. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Phiên nào giống SOS nhất, sau năm tháng đi ngang? | C
+a | A | Vượt mép trên, khối lượng nhỏ hơn trung bình
+b | B | Chạm mép trên, đóng cửa thấp nhất ngày, khối lượng rất lớn
+c | C | Vượt mép trên, đóng cửa gần cao nhất ngày, khối lượng gấp đôi
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Đi được xa, có sức đỡ, và giữ được tới cuối ngày. {a}Đáp án A thiếu người đẩy. {b}Còn đáp án B, {:than_thien}thì máy nổ rất to, mà xe lại chạy lùi. {:nghiem_tuc}Khối lượng lớn như thế, mà giá không giữ được, là chuyện phải để ý.
+> dap Phiên nào giống SOS nhất, sau năm tháng đi ngang? | C | r
+a | A | Vượt mép trên, khối lượng nhỏ hơn trung bình | Thiếu người đẩy
+b | B | Chạm mép trên, đóng cửa thấp nhất ngày, khối lượng rất lớn | Có người bán ra rất nhiều
+c | C | Vượt mép trên, đóng cửa gần cao nhất ngày, khối lượng gấp đôi | Đi xa, có sức đỡ, giữ tới cuối ngày
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về SOS. {a}Hiểu nhầm thứ nhất: SOS làm ra xu hướng tăng. {b}Nó chỉ cho thấy, xu hướng có thể đã bắt đầu. {c}Hiểu nhầm thứ hai: SOS phải là một cây nến rất dài. {d}Có khi là vài phiên vừa phải, đi liền nhau. {e}Hiểu nhầm thứ ba: thấy SOS thì mua hết tiền. {f}Còn phải xem lần lùi đầu tiên.
+> nham
+a | b | SOS làm ra xu hướng tăng | Cho thấy xu hướng có thể đã bắt đầu
+c | d | Phải là một cây nến rất dài | Có khi là vài phiên đi liền nhau
+e | f | Thấy SOS thì mua hết tiền | Còn phải xem lần lùi đầu tiên
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đo thử một phiên. {a}Mở trang Phương pháp Wyckoff, {b}chọn bộ lọc Pha D, {c}mở một mã, bật lớp Sự kiện. {d}Tìm phiên vượt vùng, rồi đo đủ bốn con số. {e}Sau đó mới đọc tab Tổng quan, xem hệ thống nói gì. {:nghiem_tuc}{f}Bạn đo trước, máy nói sau. {:than_thien}Làm ngược lại, thì bạn chỉ đang gật đầu theo.
+> app
+a | Phương pháp Wyckoff
+b | Bộ lọc Pha D
+c | Lớp Sự kiện
+> hang
+> ghi d | Theo thứ tự này | viet | den
+d | 1 | Tự đo bốn con số
+e | 2 | Rồi mới đọc tab Tổng quan
+> cau f | Bạn đo trước, máy nói sau | Làm ngược lại, là gật đầu theo | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ chiếc xe nổ máy. {a}Thứ nhất, SOS là mẩu bằng chứng đầu tiên, về sức của người mua. {b}Thứ hai, đo bằng bốn số: vượt mép, biên độ, chỗ đóng cửa, khối lượng. {c}Thứ ba, máy nổ rồi, còn phải nghe xem có nổ đều không.
+> cot
+a | tang | Người mua ra mặt | Mẩu bằng chứng đầu tiên
+b | tinh | Đo bốn số | Mép vùng, biên độ, đóng cửa, khối lượng
+c | xe | Nổ máy, chưa phải chuyến đi | Nghe xem có đều không
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đo năm phiên vượt vùng. {a}Tìm năm mã, từng vượt khỏi vùng đi ngang. {b}Đo bốn con số cho mỗi phiên. {c}Xếp hạng, từ mạnh nhất tới yếu nhất. {d}Rồi xem một tháng sau, thứ hạng ấy có khớp không? {e}Bộ lọc Pha D có trên app. Bài sau, máy đã nổ, giờ thử buông tay ga: {f}xe có tự đứng vững không? {:vui}Hẹn gặp bạn ở bài 5.27.
+> viec Đo năm phiên vượt vùng
+a | Tìm năm mã | Từng vượt khỏi vùng đi ngang
+b | Đo | Bốn con số mỗi phiên
+c | Xếp hạng | Từ mạnh nhất tới yếu nhất
+d | Một tháng sau | Thứ hạng ấy có khớp không?
+||
+> ghi e | Trên app Paper2Pro | xe | den
+e | → | Phương pháp Wyckoff, bộ lọc Pha D
+> ghi f | Bài sau · 5.27 | sach
+f | ? | Buông tay ra, có tự đứng vững không?
+> luuy f

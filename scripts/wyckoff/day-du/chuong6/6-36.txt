@@ -1,0 +1,178 @@
+@bai 6.36 | Re-Distribution, phân phối lại
+
+@canh 0 | Dừng chân giữa đèo
+Bạn chạy xe xuống đèo, dốc quá, phanh nóng lên. {a}Tới một quán nước bên đường, bạn dừng lại nghỉ. {b}Mặt đất chỗ này bằng phẳng, gió mát. {:hoai_nghi}Tới chân đèo chưa? {:nghiem_tuc}{c}Chưa. Nhìn ra phía trước, dốc vẫn còn. {:than_thien}{d}Chỗ bằng giữa đèo, và chân đèo, đứng lên thì phẳng như nhau. {e}Re-Distribution, phân phối lại, là cái quán nước giữa đèo ấy.
+> buoc co=32 cach=13
+a | cap | Dừng lại ở quán nước | Dốc quá, phanh nóng
+b | canh | Mặt đất bằng, gió mát | Tới chân đèo chưa? | den
+c | giam | Dốc vẫn còn phía trước | Chưa tới | do
+> hang
+> cau d | Chỗ bằng giữa đèo, và chân đèo | Đứng lên thì phẳng như nhau | den
+> cau e | Re-Distribution, phân phối lại | Là quán nước giữa đèo | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Ở chương năm, có tích lũy lại, là nghỉ chân giữa đường lên. {a}Hôm nay là bản ngược lại: nghỉ chân giữa đường xuống. {b}Bạn sẽ biết, vì sao một đoạn giảm cũng cần nghỉ. {c}Và ba câu hỏi, để khỏi nhầm quán nước với chân đèo. {:than_thien}Đây là {d}bài bốn của phần bảy.
+> cot cao=310
+a | lap | Nghỉ giữa đường xuống | Ngược với tích lũy lại
+b | gio | Vì sao cần nghỉ? | Giảm cũng phải thở | den
+c | hoi | Ba câu hỏi | Khỏi nhầm với chân đèo
+> dai d
+
+@canh 1 | Vì sao đoạn giảm cũng cần nghỉ?
+{:hoai_nghi}Đang giảm mà, sao không giảm một mạch? {:nghiem_tuc}{a}Vì người muốn bán gấp, đã bán rồi. {b}Người bán khống, mua lại để chốt lãi. {c}Người thấy rẻ, bắt đầu nhảy vào. {d}Mấy tuần như vậy, giá đứng yên. {:nghiem_tuc}{e}Rồi người mua ấy cạn dần, trong khi phía trên, vẫn còn cả đám đông chờ hòa vốn để bán. {:than_thien}Phanh nguội rồi, {f}xe lại lăn bánh.
+> buoc so=1 co=31 cach=12
+a | giam | Người muốn bán gấp | Đã bán rồi
+b | lap | Người bán khống | Mua lại để chốt lãi
+c | mua | Người thấy rẻ | Bắt đầu nhảy vào
+d | canh | Mấy tuần, giá đứng yên | Phanh đang nguội | vang
+||
+> cau e | Phía trên vẫn còn | Cả đám đông chờ hòa vốn để bán | den
+> cau f co=34 | Phanh nguội rồi | Xe lại lăn bánh | vang
+
+@canh 1 | Quán nước, trên biểu đồ
+Đây là một mã, đã giảm từ 60 về 40. {a}Nó dừng lại, đi ngang giữa 40 và 45, gần hai tháng. {:hoai_nghi}Đáy rồi chăng? {:nghiem_tuc}{b}Có hôm vượt lên 46, rồi rơi về trong vùng. {c}Và nó thủng 40, khối lượng gấp hơn hai lần. {d}Hồi yếu, chỉ tới gần 40, {e}rồi đi xuống 31. {:than_thien}Ai trải chiếu ngủ ở quán nước, thì sáng ra, xe vẫn đang ở giữa đèo.
+> nen phanPhoiLai hien=vung den=cuoi+2
+a | vung | 40 | 45 | vung
+a | chay | het | 1.6
+b | chay | ut+3 | 0.5
+b | nhan | ut | 48 | lên 46, rồi về | do
+c | chay | vo | 0.7
+c | nhan | vo-10 | 37.6 | thủng 40 | do
+d | chay | hoi | 0.5
+e | chay | cuoi | 1
+e | nhan | cuoi-5 | 30.2 | xuống 31 | do
+||
+> cau a | Từ 60 về 40, rồi đi ngang | Đáy rồi chăng? | den
+> cau d | Cú hồi sau đó | Chỉ tới gần 40, rất vắng | den
+> cau e co=34 | Ngủ lại ở quán nước | Sáng ra, xe vẫn ở giữa đèo | vang
+
+@canh 1 | Ba câu hỏi ở quán nước
+Vậy làm sao biết, đây là quán nước, hay chân đèo? {a}Câu một: mỗi lần hồi lên mép trên, đỉnh sau có thấp hơn đỉnh trước không? {b}Câu hai: khối lượng lớn, nằm ở những phiên giảm, hay phiên tăng? {c}Câu ba: so với thị trường chung, nó khỏe hay yếu? {:nghiem_tuc}{d}Ở chân đèo, người mua lớn để lại dấu: rung xuống, rồi kéo về rất nhanh, như bài Spring ở chương năm. {:than_thien}{e}Không thấy dấu ấy, thì cứ nổ máy, đừng trải chiếu.
+> buoc so=1 co=32 cach=13
+a | nhip | Đỉnh sau thấp hơn đỉnh trước? | Mỗi lần hồi lên mép trên
+b | vol | Khối lượng lớn ở phiên nào? | Phiên giảm, hay phiên tăng
+c | nhom | Khỏe, hay yếu hơn chợ? | So với thị trường chung
+||
+> cau d co=32 | Chân đèo có dấu | Rung xuống, rồi kéo về rất nhanh | den
+> cau e co=34 | Không thấy dấu ấy | Cứ nổ máy, đừng trải chiếu | vang
+
+@canh 1 | Bốn vùng đi ngang
+Giờ, xếp bốn vùng đi ngang cạnh nhau. {a}Sau đoạn giảm dài, có thể là tích lũy, {b}cũng có thể là phân phối lại. {c}Sau đoạn tăng dài, có thể là phân phối, {d}cũng có thể là tích lũy lại. {:nghiem_tuc}{e}Hoàn cảnh cho biết hai khả năng, chứ chưa chọn giùm. {:than_thien}{f}Nên người làm nghề, đi vào vùng nào cũng cầm hai tờ giấy.
+> bang cot=1.2fr,1.3fr,1.3fr dem=24 co=34 Trước đó | Có thể là | Cũng có thể là
+a,b | Đoạn giảm dài | +Tích lũy | -Phân phối lại
+c,d | Đoạn tăng dài | -Phân phối | +Tích lũy lại
+> hang
+> cau e | Hoàn cảnh cho hai khả năng | Chứ chưa chọn giùm | den
+> cau f | Đi vào vùng nào | Cũng cầm hai tờ giấy | vang
+> /hang
+
+@canh 1 | Vì sao nhầm chỗ này đắt nhất?
+Nhầm ở đây, đau hơn nhầm ở đỉnh. {a}Ở đỉnh, ta còn hơi sợ. {b}Còn sau khi giảm một phần ba, ta thấy yên tâm: rẻ rồi mà. {c}Nên thường bỏ vào nhiều tiền hơn. {:nghiem_tuc}{d}Từ 60 về 40, là giảm một phần ba. Từ 40 về 31, lại giảm thêm gần một phần tư nữa. {:than_thien}{e}Con dốc thứ hai, đâu có biết là bạn vừa mới lên xe.
+> thanh nhan=330 cao=58 Giá, nghìn đồng | 64 | d | Giá
+d | Trước đoạn giảm | 60 | 60 | den
+d | Ở quán nước | 40 | 40, giảm một phần ba | vang
+d | Sau con dốc thứ hai | 31 | 31, giảm thêm gần một phần tư | do
+> hang
+> cau a | Ở đỉnh | Ta còn hơi sợ | den
+> cau b | Sau khi giảm | Rẻ rồi mà, thấy yên tâm | den
+> cau c | Nên thường | Bỏ vào nhiều tiền hơn | den
+> /hang
+> cau e | Con dốc thứ hai | Đâu biết bạn vừa mới lên xe | vang
+
+@canh 1 | Người lớn nhìn gì ở đây?
+Trong phòng họp, câu hỏi chỉ có một. {a}Đoạn giảm này, đã thật sự kết thúc chưa? {b}Nếu chưa có bằng chứng mới, thì câu trả lời mặc định là: chưa. {:hoai_nghi}Sao mặc định lại là chưa? {:nghiem_tuc}{c}Vì đà đang có, thì cứ coi là còn, cho tới khi có thứ chặn nó lại. {d}Đó là luật cung cầu, chứ không phải bi quan. {:than_thien}{e}Quả bóng đang lăn xuống dốc, người ta đi tìm bức tường, chứ không đi tìm lý do để tin là nó sẽ dừng.
+> cau a co=36 | Câu hỏi duy nhất | Đoạn giảm này, đã thật sự kết thúc chưa? | den
+> hang
+> ghi b | Trả lời mặc định | dung | do
+b | → | Chưa, nếu chưa có bằng chứng mới
+> ghi c | Vì sao? | sach
+c | • | Đà đang có, cứ coi là còn
+d | • | Tới khi có thứ chặn nó lại
+> /hang
+> cau e co=36 | Bóng đang lăn xuống dốc | Người ta đi tìm bức tường | vang
+
+@canh 2 | Quán nước, hay chân đèo?
+Bài tập. Hai cổ phiếu, cùng giảm một nửa, cùng đi ngang ba tháng. {a}Cổ phiếu S: ba lần hồi, đỉnh sau đều thấp hơn. Phiên giảm đông hơn phiên tăng. Yếu hơn thị trường. {b}Cổ phiếu T: rung thủng đáy một phiên, về lại ngay. Phiên tăng đông hơn phiên giảm. Bắt đầu khỏe hơn thị trường. {:hoai_nghi}{c}Đâu là quán nước, {d}đâu có thể là chân đèo? {:nghiem_tuc}Dừng video nhé.
+> bang cot=1.1fr,1.2fr,1.2fr dem=19 co=30 Câu hỏi | Cổ phiếu S | Cổ phiếu T
+a,b | Các đỉnh | -Thấp dần | Chưa rõ
+a,b | Rung thủng đáy | Không có | +Một phiên, về lại ngay
+a,b | Khối lượng lớn | -Ở phiên giảm | +Ở phiên tăng
+a,b | So với chợ | -Yếu hơn | +Bắt đầu khỏe hơn
+||
+> ghi c | Cùng giảm một nửa | hoi
+c | 1 | Đâu là quán nước?
+d | 2 | Đâu có thể là chân đèo?
+> nghi d | Ba câu hỏi
+
+@canh 2 | S còn dốc, T có bức tường
+{a}Cổ phiếu S, giống quán nước. Ba câu, đều trả lời: dốc còn. {b}Cổ phiếu T, có thể là chân đèo. Đã có người chặn bóng lại. {:nghiem_tuc}{c}Với S, ghi: phân phối lại, 70. Việc làm: đứng ngoài, xem. {d}Với T, ghi: tích lũy, 60. Việc làm: theo dõi, theo từng giai đoạn ở chương năm. {:than_thien}{e}Hai mã cùng giảm một nửa. Cái giảm một nửa ấy, chưa nói gì về mã nào đáng mua.
+> bang cot=0.6fr,1.4fr,1.6fr dem=20 co=32 Mã | Đọc là | Việc làm
+a,c | S | -Giống phân phối lại, 70% | Đứng ngoài, xem
+b,d | T | +Có thể là tích lũy, 60% | Theo dõi như chương năm
+> cau e co=36 | Cùng giảm một nửa | Chưa nói gì về mã nào đáng mua | vang
+
+@canh 2 | Nếu đã lỡ trải chiếu
+Lỡ mua ở quán nước rồi, thì sao? {a}Một, xem lại lý do mua. Nếu chỉ có hai chữ, rẻ rồi, thì chưa phải lý do. {b}Hai, mức sai nằm ngay dưới mép vùng, chứ không nằm ở trong tim. {c}Ba, thủng mép mà hồi yếu, thì cuốn chiếu, đừng mua thêm để kéo giá vốn. {:nghiem_tuc}{d}Mua thêm ở giữa đèo, là đổ thêm hàng lên một cái xe đang xuống dốc. {:than_thien}{e}Phanh cũ, mà hàng mới, thì ai cũng biết chuyện gì xảy ra.
+> buoc so=1 co=31 cach=13
+a | sach | Xem lại lý do mua | Rẻ rồi, chưa phải lý do
+b | khien | Mức sai nằm dưới mép vùng | Không nằm ở trong tim
+c | xua | Thủng mà hồi yếu | Cuốn chiếu, đừng mua thêm | do
+||
+> cau d | Mua thêm ở giữa đèo | Là chất thêm hàng lên xe xuống dốc | den
+> cau e co=34 | Phanh cũ, mà hàng mới | Ai cũng biết chuyện gì xảy ra | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Re-Distribution là gì? {a}A, một cái đáy, đã được xác nhận. {b}B, một vùng nghỉ, giữa đoạn giảm. {c}C, một chương trình tặng quà lần hai. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Re-Distribution là gì? | B
+a | A | Một cái đáy, đã được xác nhận
+b | B | Một vùng nghỉ, giữa đoạn giảm
+c | C | Một chương trình tặng quà lần hai
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Nghỉ xong, rồi có thể đi tiếp xuống. {a}Đáp án A, đáy thì phải có người chặn bóng, chứ không chỉ đứng yên. {c}Còn đáp án C, {:than_thien}nghe tên thì vui thật. Có điều, món quà lần này là cổ phiếu, và người tặng thì đang cười.
+> dap Re-Distribution là gì? | B | r
+a | A | Một cái đáy, đã được xác nhận | Đáy phải có người chặn bóng
+b | B | Một vùng nghỉ, giữa đoạn giảm | Nghỉ xong, có thể đi tiếp xuống
+c | C | Một chương trình tặng quà lần hai | Người tặng thì đang cười
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm ở quán nước. {a}Hiểu nhầm thứ nhất: giảm nhiều rồi, thì hết giảm. {b}Con dốc thứ hai không biết con dốc thứ nhất dài bao nhiêu. {c}Hiểu nhầm thứ hai: đi ngang ở vùng thấp là tích lũy. {d}Cũng có thể là quán nước. {e}Hiểu nhầm thứ ba: chờ bằng chứng thì lỡ đáy. {f}Lỡ một ít ở đáy, rẻ hơn ngủ lại giữa đèo.
+> nham
+a | b | Giảm nhiều rồi thì hết giảm | Dốc sau không biết dốc trước dài bao nhiêu
+c | d | Đi ngang ở vùng thấp là tích lũy | Cũng có thể là quán nước
+e | f | Chờ bằng chứng thì lỡ đáy | Rẻ hơn ngủ lại giữa đèo
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tìm quán nước. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đã giảm sâu, và đang đi ngang. {c}Bấm nút 1W, xem đoạn dốc phía trước. {d}Trả lời ba câu hỏi, mỗi câu một dòng. {e}Bật lớp VSA, xem có chấm Hấp thụ cung, hay chỉ có chấm Cạn cầu. {:nghiem_tuc}{f}Chưa có bức tường, thì ghi: quán nước, chưa phải chân đèo.
+> app
+a | Phương pháp Wyckoff
+b | Mã giảm sâu, đang đi ngang
+c | Nút 1W
+> hang
+> ghi d | Ở quán nước | hoi | den
+d | 1 | Ba câu hỏi, mỗi câu một dòng
+e | 2 | Hấp thụ cung, hay Cạn cầu?
+> cau f | Chưa có bức tường | Ghi: quán nước, chưa phải chân đèo | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ quán nước. {a}Thứ nhất, đi ngang sau một đoạn giảm, chưa chắc là đáy. {b}Thứ hai, hỏi ba câu: đỉnh thấp dần, khối lượng ở đâu, khỏe hay yếu. {c}Thứ ba, chưa thấy bức tường, thì coi như dốc còn.
+> cot
+a | canh | Chưa chắc là đáy | Có thể là quán nước
+b | hoi | Hỏi ba câu | Đỉnh, khối lượng, khỏe yếu
+c | nui | Chưa thấy bức tường | Coi như dốc còn
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đi tìm quán nước cũ. {a}Tìm một mã đã giảm hơn một nửa, trong quá khứ. {b}Đếm xem trên đường xuống, nó nghỉ mấy lần. {c}Mỗi lần nghỉ, trả lời ba câu hỏi. {d}So với lần nghỉ cuối cùng, ở chân đèo. {e}Lớp VSA trên app giúp bạn so. Bài sau, người dạy lái xe, và mười lần nhắc: {f}bạn bị nhắc mấy lần? {:vui}Hẹn gặp bạn ở bài 6.37.
+> viec Tìm quán nước cũ
+a | Một mã | Đã giảm hơn một nửa, trong quá khứ
+b | Đếm | Trên đường xuống nghỉ mấy lần?
+c | Mỗi lần nghỉ | Trả lời ba câu hỏi
+d | So | Với lần nghỉ cuối, ở chân đèo
+||
+> ghi e | Trên app Paper2Pro | loc | den
+e | → | Phương pháp Wyckoff, lớp VSA
+> ghi f | Bài sau · 6.37 | sach
+f | ? | Bạn bị nhắc mấy lần?
+> luuy f

@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-15",
+ "title": "Kết quả của nỗ lực là gì?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Hai cửa hàng, cùng một chiến dịch",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Kết quả là phản ứng của giá",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Năm thước đo",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Cùng nỗ lực, khác kết quả",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Bảng bốn ô",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Đo quãng đường nhanh bằng mắt",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Một phiên tăng năm phần trăm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Điều gì sẽ phân biệt hai khả năng",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Hai tương lai của cùng một phiên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Phiếu chấm một phiên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

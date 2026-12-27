@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-8",
+ "title": "Những hiểu lầm phổ biến về cung cầu",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Bốn câu nói rất quen",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Hiểu lầm một: giá tăng là cầu mạnh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Khi người bán quay lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Hiểu lầm hai: khối lượng lớn là tốt",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Hiểu lầm ba: nhiều lệnh mua",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Hiểu lầm bốn: cầu thắng là đủ để mua",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Vì sao những câu này sống dai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Tập bắt lỗi một bài nhận định",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Bản nhận định đã sửa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Tấm thẻ bốn dòng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Khi chính mình là người nói",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

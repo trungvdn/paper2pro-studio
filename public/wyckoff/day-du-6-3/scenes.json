@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-3",
+ "title": "Inventory được chuyển giao như thế nào?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Căn nhà không đi đâu cả",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Một người bán, một người mua",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Tay khỏe và tay yếu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Hai chiều của dòng hàng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Chuyển từng lớp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Người mua nghĩ gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Không ai bị ép mua",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ai đang giữ hàng?",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Giá đứng yên, chủ đã khác",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Bốn thứ cùng đổi tay",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

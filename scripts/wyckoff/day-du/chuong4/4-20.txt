@@ -1,0 +1,202 @@
+@bai 4.20 | Tổng kết chương
+
+@canh 0 | Trở lại bến sông
+Ta quay lại bến sông ở bài 4.1. {:than_thien}Người lái đò vẫn ngồi đó. {a}Hồi ấy, bạn nhìn con nước và hỏi: bao giờ nó lên? {:hoai_nghi}Hôm nay, bạn sẽ hỏi gì? {b}Con nước đang ở đâu? {c}Mình thấy gì mà nói vậy? {d}Nếu sai thì sao? {:nghiem_tuc}{e}Con nước không đổi. Câu hỏi của bạn đã đổi, {:vui}và đó là thứ quý nhất bạn mang về từ chương này.
+> hang
+> ghi a | Hồi bài 4.1 | nuoc | den
+a | ? | Bao giờ nước lên?
+> ghi b | Hôm nay | mat
+b | ? | Con nước đang ở đâu?
+c | ? | Mình thấy gì mà nói vậy?
+d | ? | Nếu sai thì sao?
+> /hang
+> cau e co=38 | Con nước không đổi | Câu hỏi của bạn đã đổi | vang
+
+@canh 0 | Bài này học gì
+Đây là bài cuối của chương bốn. {a}Trước hết, ta ôn lại cả chương trong vài phút, mỗi phần gói lại một ý. {b}Sau đó là một bài tập lớn, dùng tất cả những gì đã học, trên một cổ phiếu mô phỏng hoàn toàn mới. {c}Và cuối cùng, một cây cầu nhỏ sang chương năm. {:than_thien}Bạn chuẩn bị {d}giấy bút nhé, bài tập này đáng để viết ra.
+> cot cao=310
+a | sach | Ôn lại cả chương | Mỗi phần một ý
+b | viet | Một bài tập lớn | Trên cổ phiếu hoàn toàn mới | den
+c | xe | Cây cầu sang chương 5 | Đi sâu vào mua gom
+> dai d
+
+@canh 1 | Phần một: vì sao có chu kỳ
+Phần một, {a}thị trường có chu kỳ, vì những dòng vốn lớn không thể mua hết, hay bán hết trong một ngày. {b}Vì vậy, đơn vị quan trọng không phải cây nến, mà là cả một chiến dịch. {c}Tiền biến thành cổ phiếu, rồi cổ phiếu biến lại thành tiền. {:nghiem_tuc}{d}Chu kỳ thị trường không phải chu kỳ của giá. Nó là chu kỳ của một chiến dịch đầu tư. {:than_thien}Nếu chỉ nhớ một câu, hãy nhớ câu này.
+> cau a | Vì sao có chu kỳ? | Dòng vốn lớn không thể mua hết, hay bán hết trong một ngày | den
+> chuoi
+c | Tiền
+c | Cổ phiếu
+c | Lại thành tiền
+> cau b | Đơn vị quan trọng | Không phải cây nến, mà là cả một chiến dịch | den
+> cau d co=36 | Nếu chỉ nhớ một câu | Chu kỳ thị trường là chu kỳ của một chiến dịch đầu tư | vang
+
+@canh 1 | Phần hai: bốn giai đoạn, bốn công việc
+Phần hai, bốn giai đoạn, trên cổ phiếu có quỹ 20 triệu cổ phiếu. {a}Mua gom: nhận hàng, giữ giá vốn thấp. {b}Tăng giá: để thị trường tự kéo, trông coi xu hướng. {c}Phân phối: tìm đủ người mua, biến lãi trên giấy thành tiền. {d}Giảm giá: tiền đã về, tìm nơi tiếp theo. {:than_thien}{e}Mỗi giai đoạn là một công việc, không phải một hình dạng.
+> nen chienDichTuan hien=2 cao=470
+a | chay | het1 | 1.2
+b | chay | dinh | 1.2
+c | chay | het3 | 1.2
+d | chay | cuoi | 1.1
+||
+> buoc co=25 cach=6
+a | kho | Mua gom | Nhận hàng, giữ giá vốn thấp
+b | tang | Tăng giá | Để thị trường tự kéo
+c | tien | Phân phối | Tìm đủ người mua | do
+d | cho | Giảm giá | Tìm nơi tiếp theo | den
+> cau e | Mỗi giai đoạn | Là một công việc, không phải một hình dạng | vang
+
+@canh 1 | Phần ba: hai người, hai quy trình
+Phần ba, con người. {a}Composite Man hỏi: giá có phục vụ mục tiêu của mình không? {b}Ta thường hỏi: giá mai tăng hay giảm? {c}Khi giá giảm, ta đi qua phủ nhận, hy vọng, sợ hãi, hoảng loạn. {:nghiem_tuc}{d}Khác biệt lớn nhất không phải trí thông minh, hay số vốn. {e}Mà là quy trình: để bằng chứng dẫn tới tiền, hay để cảm xúc dẫn tới tiền.
+> hang
+> cau a | Composite Man hỏi | Giá có phục vụ mục tiêu của mình không?
+> cau b | Ta thường hỏi | Giá mai tăng hay giảm? | den
+> /hang
+> chuoi do
+c | Phủ nhận
+c | Hy vọng
+c | Sợ hãi
+c | Hoảng loạn
+> hang
+> cau d | Khác biệt lớn nhất | Không phải trí thông minh, hay số vốn | den
+> cau e | Mà là quy trình | Bằng chứng dẫn tới tiền, hay cảm xúc dẫn tới tiền? | vang
+> /hang
+
+@canh 1 | Phần bốn: thực tế không gọn gàng
+Phần bốn, thực tế không gọn như sách. {a}Chu kỳ có thể gãy giữa đường, khi đó ta đổi giả thuyết, không đổi bằng chứng. {b}Chu kỳ nhỏ nằm trong chu kỳ lớn, nên hãy nói khung thời gian trước. {c}Đang tăng mà đi ngang, có thể chỉ là nghỉ, đang giảm mà đi ngang, chưa chắc là đáy. {:than_thien}{d}Càng hiểu thực tế, ta càng ít dùng chữ chắc chắn.
+> buoc co=32 cach=16
+a | canh | Chu kỳ có thể gãy | Đổi giả thuyết, không đổi bằng chứng | do
+b | lop | Chu kỳ lồng nhau | Nói khung thời gian trước
+c | gio | Nghỉ, hay hết chuyến? | Hỏi: giá đã đi tới đây từ đâu?
+> cau d co=36 | Càng hiểu thực tế | Ta càng ít dùng chữ "chắc chắn" | vang
+
+@canh 1 | Phần năm: từ quan sát tới tiền
+Phần năm, hai quy trình để mang theo. {a}Quy trình nhận diện: bối cảnh, cung cầu, phản ứng, Composite Man, xác suất. {b}Quy trình quyết định: bằng chứng, giả thuyết, mức tin cậy, phân bổ, theo dõi. {:nghiem_tuc}{c}Hai quy trình này nối vào nhau: kết quả của cái trước, là khởi đầu của cái sau. {:than_thien}{d}Bây giờ, ta dùng cả hai, cho bài tập lớn.
+> hang
+> dong co=28 dem=11 Quy trình nhận diện | xanh
+a | Bối cảnh
+a | Cung cầu
+a | Phản ứng
+a | Composite Man
+a | Xác suất
+> dong co=28 dem=11 Quy trình quyết định | vang
+b | Bằng chứng
+b | Giả thuyết
+b | Tin cậy
+b | Phân bổ
+b | Theo dõi
+> /hang
+||
+> cau c | Nối vào nhau | Kết quả của quy trình nhận diện, là khởi đầu của quy trình quyết định | den
+> cau d | Bây giờ | Ta dùng cả hai, cho bài tập lớn | vang
+
+@canh 1 | Năm câu hỏi để mang theo
+Tài liệu gốc kể rằng, trong hơn năm mươi buổi thực chiến, người dạy hiếm khi hỏi: {a}đây là giai đoạn gì? {:nghiem_tuc}Thay vào đó là năm câu này. {b}Bằng chứng hiện tại là gì? {c}Composite Man đang cố đạt mục tiêu nào? {d}Có bao nhiêu giả thuyết hợp lý? {e}Mức tin cậy của từng giả thuyết là bao nhiêu? {f}Và với mức đó, bạn phân bổ vốn thế nào? {:than_thien}Trả lời được năm câu, thì cái tên tự nhiên sẽ tới.
+> buoc so=1 co=31 cach=11
+b | soi | Bằng chứng hiện tại là gì?
+c | nguoi | Composite Man đang cố đạt mục tiêu nào?
+d | hoi | Có bao nhiêu giả thuyết hợp lý?
+e | can | Mức tin cậy của từng giả thuyết?
+f | tien | Với mức đó, phân bổ vốn thế nào?
+||
+> cau a | Hiếm khi hỏi | Đây là giai đoạn gì? | do
+
+@canh 2 | Bài tập lớn: đọc biểu đồ này
+Cổ phiếu mô phỏng mới. {a}Giá đi ngang 27 đến 30, rồi tăng lên 48. {b}Từ đó đi ngang, 46 đến 50,5, gần hai tháng. {c}Phiên này, giá vọt lên trên 51, rồi đóng cửa ở 48, giảm 3 phần trăm, khối lượng gấp hai lần rưỡi. {d}Hôm nay, giá quanh 47. {:hoai_nghi}{e}Mời bạn đi đủ năm bước nhận diện, và ghi ba phần trăm. {:nghiem_tuc}Dừng video, cứ thong thả.
+> nen onTap hien=nen
+a | chay | dinh | 1.8
+b | chay | gia-1 | 1
+b | vung | 46 | 50.5
+c | chay | gia | 0.7
+c | nhan | gia | 53.4 | trên 51, đóng cửa 48 | do | -90
+c | nhan | gia | vol | gấp hai lần rưỡi | do | -40 | -14
+d | chay | nay | 0.9
+||
+> ghi e | Năm bước, ba phần trăm | loc | den
+e | 1 | Bối cảnh
+e | 2 | Cung cầu
+e | 3 | Phản ứng của giá
+e | 4 | Composite Man
+e | 5 | Xác suất: ba con số
+> nghi e | Cứ thong thả
+
+@canh 2 | Cùng chữa bài
+Ta chữa từng dòng. {a}Bối cảnh: đi ngang sau khi đã tăng khoảng 60 phần trăm. {b}Cung cầu: phiên giảm có khối lượng lớn hơn phiên tăng. {c}Phản ứng: vọt qua mép trên, bị đẩy xuống ngay trong phiên. {d}Composite Man: giống người đang tìm người mua, hơn là đang nhận hàng. {:nghiem_tuc}{e}Xác suất: phân phối 60, nghỉ rồi đi tiếp 30, khả năng khác 10.
+> bang cot=320,1fr dem=15 co=30 Bước | Ghi nhận
+a | 1. Bối cảnh | Đi ngang, sau khi đã tăng khoảng 60%
+b | 2. Cung cầu | -Phiên giảm có khối lượng lớn hơn phiên tăng
+c | 3. Phản ứng | -Vọt qua mép trên, bị đẩy xuống ngay trong phiên
+d | 4. Composite Man | -Giống người đang tìm người mua
+> chia e
+60 | Phân phối | do
+30 | Nghỉ, rồi đi tiếp | xanh
+10 | Khác | den
+
+@canh 2 | Quyết định, và chuyện xảy ra sau đó
+Giả sử bạn đang giữ, mua từ vùng 30. {a}Kế hoạch: bán bớt một nửa, phần còn lại thoát ra nếu đóng cửa dưới 46. {b}Vài phiên sau, giá đóng cửa ở 44,6, khối lượng gấp đôi, và bạn ra nốt. {c}Hai tuần sau nữa, giá còn khoảng 40. {:nghiem_tuc}{d}Lần này bằng chứng nói đúng. {:hoai_nghi}Nếu giá vượt 50,5 thì sao? {e}Thì bạn vẫn còn một nửa. {:than_thien}Kế hoạch tốt, là kế hoạch ổn ở cả hai hướng.
+> nen onTap hien=nay tu=dinh-14
+a | vung | 46 | 50.5
+b | chay | thung | 0.8
+b | nhan | thung-1 | 43.2 | đóng cửa 44,6 | do | -110
+b | nhan | thung | vol | gấp đôi | do | -60 | -14
+c | chay | cuoi | 1.2
+||
+> ghi a | Kế hoạch, mua từ vùng 30 | giay | den
+a | 1 | Bán bớt một nửa
+a | 2 | Đóng cửa dưới 46 thì ra nốt
+> cau d | Lần này | Bằng chứng nói đúng | den
+> cau e | Nếu giá vượt 50,5 | Thì vẫn còn một nửa. Ổn ở cả hai hướng. | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh cuối chương. Chu kỳ thị trường là chu kỳ của điều gì? {a}A, của giá cổ phiếu, lặp lại đều đặn như đồng hồ. {b}B, của một chiến dịch đầu tư: tiền thành hàng, rồi hàng thành tiền. {c}C, của tin tức trên báo. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Chu kỳ thị trường là chu kỳ của điều gì? | B
+a | A | Của giá cổ phiếu, lặp lại đều như đồng hồ
+b | B | Của một chiến dịch đầu tư
+c | C | Của tin tức trên báo
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Tiền thành hàng, hàng tăng giá trị, hàng lại thành tiền, rồi tìm nơi mới. {a}Đáp án A sai ở chữ đều đặn, không chu kỳ nào giống hẳn chu kỳ nào. {c}Đáp án C thì tin tức chỉ đi kèm, {:nghiem_tuc}có khi đến rất muộn. {:vui}Nếu bạn chọn B mà không cần nghĩ lâu, chúc mừng bạn.
+> dap Chu kỳ thị trường là chu kỳ của điều gì? | B | r
+a | A | Của giá cổ phiếu, lặp lại đều như đồng hồ | Không chu kỳ nào giống hẳn chu kỳ nào
+b | B | Của một chiến dịch đầu tư | Tiền thành hàng, rồi hàng thành tiền
+c | C | Của tin tức trên báo | Tin chỉ đi kèm, có khi đến rất muộn
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm hay mang theo sau chương này. {a}Hiểu nhầm thứ nhất: học chu kỳ để đoán đỉnh, đoán đáy. {b}Học để hiểu bối cảnh, và quyết định tốt hơn. {c}Hiểu nhầm thứ hai: gọi đúng tên giai đoạn là xong. {d}Hãy hỏi tiếp: vậy mình làm gì khác đi? {e}Hiểu nhầm thứ ba: đọc sai một lần là mình không hợp. {f}Ai cũng sai, người tiến bộ là người ghi lại.
+> nham
+a | b | Học chu kỳ để đoán đỉnh, đoán đáy | Để hiểu bối cảnh, quyết định tốt hơn
+c | d | Gọi đúng tên giai đoạn là xong | Hỏi tiếp: vậy mình làm gì khác đi?
+e | f | Đọc sai một lần là mình không hợp | Ai cũng sai, người tiến bộ là người ghi lại
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn làm bài tốt nghiệp chương bốn. {a}Mở trang Toàn cảnh Wyckoff, {b}xem Bản đồ chu kỳ. {c}Chọn bốn mã, ở bốn vùng khác nhau. {d}Mở hồ sơ từng mã, đi năm bước, tự ghi phần trăm. {:nghiem_tuc}{e}Rồi so với app: chỗ nào giống, chỗ nào khác, và vì sao? {:than_thien}Khác cũng không sao, miễn là bạn nói được vì sao.
+> app
+a | Toàn cảnh Wyckoff
+b | Bản đồ chu kỳ
+c | Bốn mã, bốn vùng
+> hang
+> ghi d | Với từng mã | loc | den
+d | 1 | Đi đủ năm bước
+d | 2 | Tự ghi phần trăm
+> cau e | So với app | Chỗ nào giống, chỗ nào khác, và vì sao? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều, cho cả chương bốn. {a}Thứ nhất, chu kỳ thị trường là vòng đời của một chiến dịch đầu tư, không chỉ là biến động của giá. {b}Thứ hai, bắt đầu từ bằng chứng, kết thúc bằng phần trăm, không bắt đầu bằng cái tên. {c}Thứ ba, số tiền luôn là bước sau cùng, và luôn có mức vô hiệu đi kèm.
+> cot
+a | vong | Vòng đời của chiến dịch | Không chỉ là biến động của giá
+b | can | Bằng chứng, rồi phần trăm | Không bắt đầu bằng cái tên
+c | khien | Tiền là bước sau cùng | Luôn có mức vô hiệu đi kèm
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành cuối chương. {a}Chọn một mã bạn quan tâm nhất. {b}Viết một trang: năm bước nhận diện, năm bước quyết định. {c}Ghi ngày, cất đi. {d}Một tháng sau mở lại, và chấm chính mình. {e}Làm trước bằng tiền ảo trên app. Chương năm bắt đầu bằng một câu hỏi: {f}muốn mua một trăm triệu cổ phiếu, bạn sẽ mua thế nào? {:vui}Cảm ơn bạn đã đi hết chương bốn, hẹn gặp bạn ở bài 5.1.
+> viec Một trang cho một mã
+a | Một mã | Bạn quan tâm nhất
+b | Một trang | Năm bước nhận diện, năm bước quyết định
+c | Ghi ngày, cất đi | Không sửa lại
+d | Một tháng sau | Mở ra, và chấm chính mình
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập, tập với tiền ảo
+> ghi f | Bài sau · 5.1 | sach
+f | ? | Mua 100 triệu cổ phiếu, mua thế nào?
+> luuy f

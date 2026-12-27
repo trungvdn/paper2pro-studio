@@ -1,0 +1,173 @@
+@bai 4.5 | Giai đoạn 1: Inventory Acquisition (Accumulation)
+
+@canh 0 | Năm trăm chiếc ghế cũ
+Một người mở quán cà phê, cần năm trăm chiếc ghế gỗ cũ, cùng một kiểu. {a}Nếu đăng tin: cần mua gấp năm trăm chiếc, {:bat_ngo}{b}sáng hôm sau mọi tiệm đồ cũ đều tăng giá. {:than_thien}Nên người ấy không đăng gì cả. {c}Mỗi tuần ghé vài tiệm, mua vài chục chiếc, {d}có lúc còn chê: ghế này hơi mọt. {:nghiem_tuc}Bốn tháng sau, đủ năm trăm chiếc, mà {e}giá ghế ngoài chợ gần như không đổi.
+> hang
+> ghi a | Đăng tin mua gấp | tin | do
+b | ✕ | Sáng hôm sau, mọi tiệm đều tăng giá
+> ghi c | Mua lặng lẽ | mua
+c | ✓ | Mỗi tuần vài tiệm, vài chục chiếc
+d | ✓ | Không tỏ ra cần gấp
+> /hang
+> cau e co=38 | Bốn tháng sau | Đủ 500 chiếc, giá ghế ngoài chợ gần như không đổi | vang
+
+@canh 0 | Bài này học gì
+Phần hai của chương đi vào từng giai đoạn của một chiến dịch. {a}Bài này là giai đoạn một, mua gom, tên tiếng Anh là Inventory Acquisition, cũng chính là Accumulation. {b}Bạn sẽ biết bốn mục tiêu của người mua gom. {c}Bạn sẽ tính được vì sao họ cần nhiều tháng, bằng một phép chia. {:than_thien}Đây là {d}bài đầu của phần hai, và ta dùng chung một cổ phiếu cho cả bốn bài.
+> cot cao=310
+a | kho | Mua gom | Inventory Acquisition, hay Accumulation
+b | dich | Bốn mục tiêu | Của người mua gom | den
+c | tinh | Vì sao cần nhiều tháng | Tính bằng một phép chia
+> dai d
+
+@canh 1 | Xây một vị thế, không phải mua cổ phiếu
+Nhiều người nghĩ, tích lũy đơn giản là mua cổ phiếu. {:nghiem_tuc}Đúng, nhưng chưa đủ. {a}Bạn mua hai nghìn cổ phiếu thì đó là một giao dịch. {b}Một quỹ cần hai mươi triệu cổ phiếu, thì đó là một dự án. {c}Nó có mục tiêu, có ngân sách, có thời hạn. {:hoai_nghi}Và bài toán đầu tiên của dự án không phải là mua cho nhanh. {d}Bài toán là: mua được nhiều nhất, với chi phí thấp nhất.
+> hang
+> ghi a | Bạn mua 2.000 cổ phiếu | nguoi | den
+a | • | Là một giao dịch
+> ghi b | Quỹ cần 20 triệu cổ phiếu | bank
+b | • | Là một dự án
+c | • | Có mục tiêu, ngân sách, thời hạn
+> /hang
+> cau d co=38 | Bài toán đầu tiên | Mua được nhiều nhất, với chi phí thấp nhất | vang
+
+@canh 1 | Nếu mua thật nhanh
+Ta theo quỹ ấy. {a}Cần 20 triệu cổ phiếu, mỗi phiên cả thị trường chỉ giao dịch khoảng 2 triệu. {b}Giả sử họ mua dồn trong vài tuần, tự đẩy giá lên, và giá vốn bình quân là 32 nghìn. {c}Tổng tiền là 640 tỷ đồng. Còn nếu mua dần, giá vốn bình quân 26 nghìn, {e}thì chỉ cần 520 tỷ. {:bat_ngo}{f}Chênh nhau 120 tỷ, cho cùng một số cổ phiếu. {:nghiem_tuc}Sự kiên nhẫn ở đây có giá niêm yết.
+> cau a | Bài toán | Cần 20 triệu cổ phiếu, thị trường giao dịch khoảng 2 triệu mỗi phiên | den
+> thanh nhan=330 cao=56 Cùng 20 triệu cổ phiếu, hai cách mua | 700 | b | Tỷ đồng, ví dụ minh họa
+c | Mua dồn, giá vốn 32.000 | 640 | 640 tỷ | do
+e | Mua dần, giá vốn 26.000 | 520 | 520 tỷ
+> cau f co=36 | Chênh lệch | 120 tỷ đồng, cho cùng một số cổ phiếu | vang
+
+@canh 1 | Hai mục tiêu đầu tiên
+Người mua gom có bốn mục tiêu. {a}Mục tiêu thứ nhất, gom đủ hàng. {b}Đủ, chứ không phải càng nhiều càng tốt, vì lúc bán ra còn phải bán hết. {c}Mục tiêu thứ hai, giữ giá vốn thấp. {:hoai_nghi}Bạn thấy điều hơi ngược ở đây không? {d}Khi mới mua được một nửa, mà giá đã tăng mạnh, thì họ không vui. {:nghiem_tuc}Vì nửa còn lại phải mua đắt hơn. {e}Trong giai đoạn này, giá tăng sớm là tin xấu.
+> hang
+> ghi a | Mục tiêu 1: đủ hàng | kho
+b | • | Đủ cho quy mô danh mục
+b | • | Không phải càng nhiều càng tốt
+> ghi c | Mục tiêu 2: giá vốn thấp | xu
+d | • | Mới mua một nửa mà giá đã tăng
+d | • | Nửa còn lại phải mua đắt hơn
+> /hang
+> cau e co=36 | Điều hơi ngược | Trong giai đoạn này, giá tăng sớm là tin xấu | vang
+
+@canh 1 | Hai mục tiêu còn lại
+{a}Mục tiêu thứ ba, hấp thụ nguồn cung. {b}Họ không chỉ mua, mà còn chờ người khác bán, và nhận lấy. Người muốn bán càng cạn, đường đi lên sau này càng thoáng. {c}Mục tiêu thứ tư, không để ai chú ý. {:than_thien}Vì vậy, {d}một chiến dịch gom thành công thường rất nhàm chán: giá đi ngang, khối lượng vừa phải, tin tức không có gì. {:nghiem_tuc}{e}Sự nhàm chán ấy, với họ, là điều kiện làm việc lý tưởng.
+> hang
+> ghi a | Mục tiêu 3: hấp thụ nguồn cung | nuoc
+b | • | Chờ người khác bán, và nhận lấy
+b | • | Người bán càng cạn, đường càng thoáng
+> ghi c | Mục tiêu 4: không gây chú ý | mat
+d | • | Giá đi ngang, khối lượng vừa phải
+d | • | Tin tức không có gì nổi bật
+> /hang
+> cau e co=36 | Sự nhàm chán ấy | Với họ là điều kiện làm việc lý tưởng | vang
+
+@canh 1 | Cùng một đoạn, hai cảm giác
+Cũng đoạn ấy, từ ghế của chúng ta thì khác. {a}Ta thấy giá không tăng. {b}Ta thấy không có tin gì. {c}Ta nói: cổ phiếu này không chạy. {:lo_lang}Rồi ta mất kiên nhẫn, và {d}bán, để mua một mã đang chạy. {:nghiem_tuc}Không ai lừa ta cả. {e}Chỉ là ta bán đúng thứ mà người khác đang kiên nhẫn chờ mua, ở đúng mức giá mà họ muốn.
+> bang cot=1fr,1fr dem=22 co=30 Từ ghế của ta | Từ ghế người mua gom
+a | -Giá không tăng | +Giá vốn vẫn thấp
+b | -Không có tin gì | +Không ai chú ý
+c | -Cổ phiếu này không chạy | +Vẫn còn hàng để mua
+d | -Mất kiên nhẫn, bán ra | +Nhận thêm hàng
+> cau e | Không ai lừa ta cả | Ta bán đúng thứ người khác đang chờ mua, ở đúng mức giá họ muốn | vang
+
+@canh 1 | Nhìn trên biểu đồ
+Đây là đoạn đầu của cổ phiếu mô phỏng ấy. {a}Tám mươi phiên, giá loanh quanh từ 24,5 đến 27. {b}Khối lượng nhỏ dần. {:nghiem_tuc}Hôm nay giá tăng một phần trăm hay giảm hai phần trăm, người mua gom không quan tâm lắm. Họ hỏi bốn câu. {c}Đã mua đủ chưa? {d}Còn bao nhiêu người muốn bán? {e}Giá vốn bình quân bao nhiêu? {f}Có cần chờ thêm không?
+> nen chienDich hien=vung+6 den=het1+3
+a | vung | 24.5 | 27
+a | chay | het1 | 2.6
+b | nhan | vung+58 | vol | nhỏ dần | den | 0 | -14
+||
+> ghi c | Bốn câu hỏi của người mua gom | hoi
+c | 1 | Đã mua đủ chưa?
+d | 2 | Còn bao nhiêu người muốn bán?
+e | 3 | Giá vốn bình quân bao nhiêu?
+f | 4 | Có cần chờ thêm không?
+
+@canh 2 | Cần bao nhiêu phiên
+Bạn thử làm người lập kế hoạch cho quỹ. {a}Mục tiêu 20 triệu cổ phiếu. {b}Thị trường giao dịch trung bình 2 triệu mỗi phiên. {c}Để không đẩy giá, quỹ tự đặt luật: mỗi phiên chỉ mua tối đa một phần tám lượng giao dịch. {:hoai_nghi}{d}Cần bao nhiêu phiên để gom đủ? Đổi ra tháng là mấy tháng? {:nghiem_tuc}Dừng lại và chia thử nhé.
+> bang cot=560,1fr dem=22 Kế hoạch | Con số giả định
+a | Mục tiêu | 20 triệu cổ phiếu
+b | Giao dịch trung bình | 2 triệu mỗi phiên
+c | Luật tự đặt | Mua tối đa một phần tám mỗi phiên
+||
+> ghi d | Cần tính | tinh
+d | 1 | Bao nhiêu phiên?
+d | 2 | Đổi ra khoảng mấy tháng?
+> nghi d | Chia thử xem
+
+@canh 2 | Tám mươi phiên
+{a}Một phần tám của 2 triệu là 250 nghìn cổ phiếu mỗi phiên. {b}20 triệu chia 250 nghìn, là 80 phiên. {c}Một tháng khoảng 20 phiên, vậy là bốn tháng. {:bat_ngo}Đúng bằng độ dài của vùng đi ngang trên biểu đồ. {:nghiem_tuc}Tôi dựng ví dụ cho khớp, ngoài đời không đẹp thế. {d}Nhưng ý thì đúng: {e}vùng đi ngang kéo dài không phải vì thị trường lười, mà vì phép chia bắt phải thế.
+> bang cot=1.3fr,1fr dem=22 co=32 Phép tính | Kết quả
+a | 2 triệu : 8 | 250 nghìn cổ phiếu mỗi phiên
+b | 20 triệu : 250 nghìn | *80 phiên
+c | 80 phiên : 20 phiên mỗi tháng | *Khoảng 4 tháng
+> hang
+> cau d | Lưu ý | Ví dụ dựng cho khớp, ngoài đời không đẹp thế | den
+> cau e | Vùng đi ngang kéo dài | Vì phép chia bắt phải thế, không phải vì thị trường lười | vang
+> /hang
+
+@canh 2 | Khi giá chạy trước kế hoạch
+Giờ thêm một chuyện hay gặp. {a}Mới gom được 12 triệu, tức 60 phần trăm, thì có tin tốt, giá nhảy lên 30. {:hoai_nghi}Bạn là người lập kế hoạch, bạn làm gì? {b}Mua đuổi cho đủ, thì giá vốn tăng. {c}Dừng mua, chờ giá quay lại, thì có thể lỡ. {d}Chấp nhận chỉ có 60 phần trăm, thì lãi ít hơn, mà nhẹ đầu. {:nghiem_tuc}{e}Không có đáp án đúng cho mọi trường hợp. Có kế hoạch từ trước, thì lúc đó không phải quyết trong hoảng hốt.
+> bang cot=1fr,1fr,1fr dem=20 co=30 Lựa chọn | Được | Mất
+b | Mua đuổi cho đủ | +Đủ hàng | -Giá vốn tăng
+c | Dừng mua, chờ | +Giữ giá vốn thấp | -Có thể lỡ
+d | Chấp nhận 60% | +Nhẹ đầu, bớt rủi ro | -Lãi ít hơn
+||
+> cau a | Tình huống | Mới gom 12 triệu, tức 60%, giá nhảy lên 30 | den
+> cau e | Không có đáp án cho mọi trường hợp | Có kế hoạch từ trước, thì không phải quyết trong hoảng hốt | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Trong giai đoạn mua gom, người mua lớn mong điều gì nhất? {a}A, giá tăng thật mạnh ngay trong tuần này. {b}B, giá đi ngang, và vẫn còn người chịu bán. {c}C, báo chí viết nhiều về cổ phiếu. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trong giai đoạn mua gom, người mua lớn mong điều gì nhất? | B
+a | A | Giá tăng thật mạnh ngay trong tuần này
+b | B | Giá đi ngang, và vẫn còn người chịu bán
+c | C | Báo chí viết nhiều về cổ phiếu
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Đi ngang giữ giá vốn thấp, có người bán thì mới có hàng để mua. {a}Đáp án A làm phần hàng còn lại đắt lên, khi họ chưa mua xong. {c}Đáp án C kéo thêm người mua tới tranh. {:than_thien}Cùng một tuần giá đi ngang, ta thì chán, còn họ thì thấy đúng kế hoạch.
+> dap Trong giai đoạn mua gom, người mua lớn mong điều gì nhất? | B | r
+a | A | Giá tăng thật mạnh ngay trong tuần này | Phần hàng còn lại phải mua đắt hơn
+b | B | Giá đi ngang, và vẫn còn người chịu bán | Giá vốn thấp, và còn hàng để mua
+c | C | Báo chí viết nhiều về cổ phiếu | Kéo thêm người tới tranh mua
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về giai đoạn mua gom. {a}Hiểu nhầm thứ nhất: cứ đi ngang lâu là đang được gom. {b}Có thể chỉ vì không ai quan tâm, phải tìm dấu vết hấp thụ. {c}Hiểu nhầm thứ hai: thấy gom là mua ngay. {d}Giai đoạn này có thể còn kéo dài nhiều tháng, tiền của bạn sẽ nằm chờ. {e}Hiểu nhầm thứ ba: họ dìm giá để mua rẻ. {f}Ta không chứng minh được ý định, chỉ nhìn thấy giá và khối lượng.
+> nham
+a | b | Đi ngang lâu là đang được gom | Phải tìm dấu vết hấp thụ
+c | d | Thấy gom là mua ngay | Có thể còn chờ nhiều tháng
+e | f | Họ dìm giá để mua rẻ | Không chứng minh được ý định của ai
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tìm một chiến dịch có vẻ đang ở giai đoạn này. {a}Mở trang Toàn cảnh Wyckoff, {b}chọn vùng Pha B, ghi chú là Xây nguyên nhân. {c}Lấy một mã trong danh sách, mở biểu đồ. {d}Đếm số phiên giá đã đi ngang, và xem khối lượng có nhỏ dần không. {:nghiem_tuc}{e}Rồi tự hỏi: nếu mình cần hai mươi triệu cổ phiếu này, từng ấy phiên đã đủ chưa?
+> app
+a | Toàn cảnh Wyckoff
+b | Vùng Pha B
+c | Mở một mã
+> hang
+> ghi d | Kiểm tra trên biểu đồ | soi | den
+d | • | Đã đi ngang bao nhiêu phiên?
+d | • | Khối lượng có nhỏ dần không?
+> cau e | Tự hỏi | Nếu cần 20 triệu cổ phiếu, từng ấy phiên đã đủ chưa? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ năm trăm chiếc ghế. {a}Thứ nhất, giai đoạn một là xây một vị thế, nhiều nhất có thể với chi phí thấp nhất. {b}Thứ hai, bốn mục tiêu: đủ hàng, giá vốn thấp, hấp thụ nguồn cung, không gây chú ý. {c}Thứ ba, vùng đi ngang dài là do phép chia, lượng hàng cần mua chia cho lượng có thể mua mỗi phiên.
+> cot
+a | kho | Xây một vị thế | Nhiều nhất, với chi phí thấp nhất
+b | dich | Bốn mục tiêu | Đủ hàng, vốn thấp, hấp thụ, không gây chú ý
+c | tinh | Phép chia | Cần mua bao nhiêu, mỗi phiên mua được bao nhiêu
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn làm người lập kế hoạch một lần nữa. {a}Chọn một mã, ghi khối lượng trung bình mỗi phiên. {b}Giả sử cần gom 10 triệu cổ phiếu, mỗi phiên tối đa một phần tám. {c}Tính số phiên cần thiết. {d}So với vùng đi ngang gần nhất của mã đó. {e}Khối lượng có trên app, ở biểu đồ. Bài sau, hàng đã đủ rồi: {f}làm sao để giá đi lên? {:vui}Hẹn gặp bạn ở bài 4.6.
+> viec Lập kế hoạch gom hàng
+a | Chọn một mã | Ghi khối lượng trung bình mỗi phiên
+b | Đặt luật | Cần 10 triệu, mỗi phiên một phần tám
+c | Tính | Cần bao nhiêu phiên?
+d | So sánh | Với vùng đi ngang gần nhất
+||
+> ghi e | Trên app Paper2Pro | vol | den
+e | → | Phương pháp Wyckoff, lớp Khối lượng
+> ghi f | Bài sau · 4.6 | sach
+f | ? | Đủ hàng rồi, làm sao để giá đi lên?
+> luuy f

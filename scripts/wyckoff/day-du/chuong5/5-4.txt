@@ -1,0 +1,178 @@
+@bai 5.4 | Vì sao phải giữ giá thấp?
+
+@canh 0 | Bốn mươi nghìn viên gạch
+Một người sắp xây nhà, cần bốn mươi nghìn viên gạch. {a}Mới chở về được mười nghìn viên, {b}thì giá gạch tăng hai mươi phần trăm. {:hoai_nghi}Người ấy có vui không? {:than_thien}Đống gạch ngoài sân đúng là có giá hơn thật. {:nghiem_tuc}{c}Nhưng còn ba mươi nghìn viên chưa mua. {d}Vui một phần, lo ba phần. {e}Chỉ khi gạch đã về đủ, thì giá gạch tăng mới là tin vui trọn vẹn.
+> hang
+> ghi a | Đã mua 10.000 viên | xay
+b | ✓ | Đống gạch ngoài sân có giá hơn
+> ghi c | Còn thiếu 30.000 viên | canh | do
+c | ✕ | Phải mua đắt thêm 20%
+> /hang
+> cau d co=38 | Giá gạch tăng 20% | Vui một phần, lo ba phần | vang
+> cau e | Chỉ khi gạch đã về đủ | Giá tăng mới là tin vui trọn vẹn | den
+
+@canh 0 | Bài này học gì
+Bài trước, bạn thấy lượng hàng quyết định cảm xúc. Bài này trả lời một câu nghe rất ngược: vì sao người mua lớn lại mong giá thấp. {a}Bạn sẽ tính được, giá vốn đổi thì lãi đổi ra sao. {b}Bạn sẽ thấy giữ giá thấp, không có nghĩa là thao túng. {c}Và phân biệt giá rẻ, với doanh nghiệp kém. {:than_thien}Đây là {d}bài bốn của phần một.
+> cot cao=310
+a | tinh | Giá vốn và lãi | Đổi một chút, lãi đổi nhiều
+b | can | Giữ giá thấp là làm gì | Không có nghĩa là thao túng | den
+c | soi | Giá rẻ, hay doanh nghiệp kém | Hai chuyện khác nhau
+> dai d
+
+@canh 1 | Lãi được quyết định từ lúc mua
+Ta bắt đầu bằng con số. {a}Một quỹ mua một trăm triệu cổ phiếu, và sau này bán ở giá 30 nghìn. {b}Nếu giá vốn là 20 nghìn, thì lãi 50 phần trăm, tức là 1.000 tỷ đồng. {c}Nếu giá vốn là 24 nghìn, {:bat_ngo}thì lãi chỉ còn 25 phần trăm, tức là 600 tỷ. {:nghiem_tuc}Giá bán y như nhau. {d}Mua đắt thêm bốn nghìn đồng một cổ phiếu, là mất đi 400 tỷ. {e}Phần lớn khoản lãi đã được quyết định, từ lúc mua.
+> cau a | Đề bài | 100 triệu cổ phiếu, sau này bán ở giá 30.000 | den
+> thanh nhan=330 cao=56 Lãi theo giá vốn | 1100 | b | Tỷ đồng, ví dụ minh họa
+b | Giá vốn 20.000 | 1000 | 1.000 tỷ, lãi 50%
+c | Giá vốn 24.000 | 600 | 600 tỷ, lãi 25% | do
+> hang
+> cau d | Đắt thêm 4.000 đồng một cổ phiếu | Mất đi 400 tỷ | den
+> cau e | Phần lớn khoản lãi | Được quyết định từ lúc mua | vang
+> /hang
+
+@canh 1 | Mới một phần tư mà giá chạy
+Giờ giả sử quỹ mới có 25 phần trăm lượng hàng, thì giá tăng mạnh. {:hoai_nghi}Chuyện gì xảy ra? {a}Một, ba phần tư còn lại phải mua đắt hơn. {b}Hai, người mua mới nhảy vào, tranh cùng một nguồn hàng. {c}Ba, tâm lý sợ lỡ lan ra, ai cũng muốn mua ngay. {d}Bốn, người đang giữ thấy giá lên thì không bán nữa, nguồn hàng cạn dần. {:nghiem_tuc}{e}Bốn chuyện này kéo nhau, và kế hoạch của quỹ hỏng giữa đường.
+> buoc so=1 co=31 cach=12
+a | xu | Phần còn lại đắt hơn | Ba phần tư chưa mua | do
+b | nhom | Người mua mới tranh hàng | Cùng một nguồn hàng | do
+c | nhiet | Tâm lý sợ lỡ lan ra | Ai cũng muốn mua ngay | do
+d | khoa | Người đang giữ thôi bán | Nguồn hàng cạn dần | do
+||
+> cau e co=38 | Bốn chuyện này kéo nhau | Kế hoạch của quỹ hỏng giữa đường | vang
+
+@canh 1 | Giữ giá thấp là làm gì
+Vậy họ làm gì để giá không chạy? {:nghiem_tuc}Nói ngay cho rõ: {a}đặt lệnh giả, hay cố tình dìm giá, là thao túng, và là phạm luật. Đó không phải điều bài này nói tới. {b}Người mua lớn đàng hoàng có bốn cách. {c}Không mua quá mạnh. {d}Biết chờ. {e}Chỉ nhận hàng khi có người muốn bán. {f}Và để người mua, người bán, tự cân bằng nhau. {:than_thien}Nói gọn lại, {g}họ giữ giá thấp bằng cách không tự mình đẩy nó lên.
+> cau a | Không phải thao túng | Đặt lệnh giả, dìm giá, là phạm luật | den
+> ghi b | Bốn cách của người mua đàng hoàng | bat
+c | 1 | Không mua quá mạnh
+d | 2 | Biết chờ
+e | 3 | Chỉ nhận hàng khi có người muốn bán
+f | 4 | Để hai bên tự cân bằng
+> cau g co=36 | Nói gọn lại | Giữ giá thấp, bằng cách không tự mình đẩy nó lên | vang
+
+@canh 1 | Kiên nhẫn trông ra sao
+Trên cổ phiếu mô phỏng, sự kiên nhẫn ấy có thể trông như thế này. {a}Giá lên gần 24, {b}không ai mua đuổi, nên giá tự lùi xuống. {c}Giá về gần 20, thì có người nhận, nên giá không thủng. {d}Rồi lại lên gần 24, lại lùi. {:nghiem_tuc}{e}Điều nhìn thấy, là hai đầu vùng giá đều có phản ứng. {f}Điều suy ra, là có thể có người chỉ mua ở nửa dưới, và buông tay ở nửa trên. {:than_thien}Có thể thôi, ta vẫn cần thêm bằng chứng.
+> nen tichLuy tu=truoc-10 hien=sc+3 den=hetC
+a | vung | 20 | 24
+a | chay | ar | 0.8
+a | nhan | ar | 25.4 | gần 24 | den
+b | chay | st | 0.8
+c | nhan | st | 19 | có người nhận | xanh
+d | chay | hetB | 2
+d | nhan | st+42 | 25.4 | lại gần 24, lại lùi | den
+||
+> ghi e | Nhìn thấy | mat | den
+e | • | Hai đầu vùng giá đều có phản ứng
+> ghi f | Suy ra | nao
+f | ? | Có thể có người chỉ mua ở nửa dưới
+f | ? | Và buông tay ở nửa trên
+
+@canh 1 | Giá rẻ, và doanh nghiệp kém
+Nhưng khoan, giá thấp có phải lúc nào cũng tốt không? {:nghiem_tuc}Không. {a}Trường hợp thứ nhất, giá giảm vì thị trường chán, {b}còn doanh nghiệp vẫn bán được hàng, vẫn có lãi. Đó là giá rẻ. {c}Trường hợp thứ hai, giá giảm vì {d}doanh nghiệp mất khách, nợ chồng lên nợ. Đó là doanh nghiệp kém. {:hoai_nghi}Trên biểu đồ, hai đường giá có thể giống hệt nhau. {:nghiem_tuc}{e}Giá thấp chỉ là lợi thế, khi lý do mua ban đầu vẫn còn đúng.
+> hang
+> ghi a | Giá rẻ | xu
+a | • | Giá giảm vì thị trường chán
+b | ✓ | Vẫn bán được hàng, vẫn có lãi
+> ghi c | Doanh nghiệp kém | rui | do
+c | • | Giá cũng giảm, trông y như vậy
+d | ✕ | Mất khách, nợ chồng lên nợ
+> /hang
+> cau e co=36 | Giá thấp chỉ là lợi thế | Khi lý do mua ban đầu vẫn còn đúng | vang
+
+@canh 1 | Tới lúc không cần giá thấp nữa
+Mong muốn ấy không kéo dài mãi. {a}Khi kho mới có 20, 30 phần trăm, giá thấp là bạn. {b}Khi kho đã 60, 70 phần trăm, giá thấp vẫn tốt, nhưng bớt quan trọng. {c}Khi kho gần đầy, thì mọi thứ đảo chiều, {d}giá tăng mới là điều họ mong. {:bat_ngo}Cùng một người, cùng một cổ phiếu, mà mong muốn ngược hẳn. {:nghiem_tuc}{e}Đây là chìa khóa để đọc cả chương này: giá thấp, là mong muốn của người chưa mua xong.
+> bang cot=1fr,1.2fr dem=22 co=32 Kho đã có | Họ mong giá thế nào?
+a | 20% đến 30% | *Càng thấp càng tốt
+b | 60% đến 70% | Thấp vẫn tốt, bớt quan trọng
+c,d | Gần đầy | +Giá tăng mới là điều họ mong
+> cau e co=36 | Chìa khóa của cả chương | Giá thấp, là mong muốn của người chưa mua xong | vang
+
+@canh 2 | Giá tăng 15 phần trăm giữa đường
+Giờ bạn tính thử thiệt hại. {a}Kế hoạch: mua 100 triệu cổ phiếu, giá vốn bình quân 21 nghìn. {b}Đã mua được 40 triệu, đúng giá 21. {c}Rồi có tin, giá tăng 15 phần trăm, lên khoảng 24.150 đồng. {d}Còn 60 triệu cổ phiếu chưa mua. {:hoai_nghi}{e}Nếu mua nốt ở giá mới, thì giá vốn bình quân là bao nhiêu, và tốn thêm bao nhiêu tiền so với kế hoạch? {:nghiem_tuc}Dừng video, tính thử nhé.
+> bang cot=1.2fr,1fr dem=20 co=31 Kế hoạch gom hàng | Con số giả định
+a | Mục tiêu | 100 triệu, giá vốn 21.000
+b | Đã mua | 40 triệu, giá 21.000
+c | Giá mới, sau khi tăng 15% | -24.150
+d | Còn phải mua | 60 triệu
+||
+> ghi e | Cần tính | tinh
+e | 1 | Giá vốn bình quân mới?
+e | 2 | Tốn thêm bao nhiêu so với kế hoạch?
+> nghi e | Tính cả hai phần rồi cộng lại
+
+@canh 2 | Thêm 189 tỷ
+{a}Phần đã mua: 40 triệu nhân 21 nghìn, là 840 tỷ. {b}Phần còn lại: 60 triệu nhân 24.150, là 1.449 tỷ. {c}Cộng lại 2.289 tỷ, chia cho 100 triệu, giá vốn bình quân gần 22.900 đồng. {d}Kế hoạch ban đầu chỉ cần 2.100 tỷ. {:bat_ngo}{e}Tốn thêm 189 tỷ. {:nghiem_tuc}Doanh nghiệp không đổi, số cổ phiếu không đổi. {f}Chỉ vì giá chạy sớm hơn kế hoạch.
+> bang cot=1fr,1.3fr,0.9fr dem=18 co=31 Phần | Phép tính | Thành tiền
+a | Đã mua | 40 triệu × 21.000 | 840 tỷ
+b | Mua nốt | 60 triệu × 24.150 | 1.449 tỷ
+c | Cộng lại | Bình quân gần 22.900 | *2.289 tỷ
+d | Kế hoạch | 100 triệu × 21.000 | 2.100 tỷ
+> hang
+> cau e | Tốn thêm | 189 tỷ đồng | vang
+> cau f | Vì sao? | Chỉ vì giá chạy sớm hơn kế hoạch | den
+> /hang
+
+@canh 2 | Đuổi theo, hay chờ
+Mua đuổi là một lựa chọn. Còn lựa chọn khác không? {a}Giả sử quỹ dừng mua, và ít tuần sau giá lùi về 22 nghìn. {b}Mua nốt 60 triệu ở đó, thì tổng cộng là 2.160 tỷ, chỉ tốn thêm 60 tỷ. {c}So với mua đuổi, tiết kiệm được 129 tỷ. {:hoai_nghi}Nhưng nếu giá không lùi? {:nghiem_tuc}{d}Thì quỹ lỡ mất 60 triệu cổ phiếu. {e}Đó là cái giá của kiên nhẫn, và phải chấp nhận từ trước, chứ không phải lúc giá đang chạy.
+> bang cot=1.1fr,1fr,1.2fr dem=20 co=30 Lựa chọn | Nếu thuận | Nếu không thuận
+a | Mua đuổi ở 24.150 | Đủ hàng ngay | -Tốn thêm 189 tỷ
+b,d | Chờ giá lùi về 22.000 | +Chỉ tốn thêm 60 tỷ | -Lỡ mất 60 triệu cổ phiếu
+> hang
+> cau c | Chờ được | Tiết kiệm 129 tỷ | den
+> cau e | Cái giá của kiên nhẫn | Phải chấp nhận từ trước, không phải lúc giá đang chạy | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Người mua lớn giữ cho giá không chạy sớm bằng cách nào? {a}A, đặt nhiều lệnh bán giả để dọa người khác. {b}B, gọi điện nhờ mọi người đừng mua. {c}C, không mua đuổi, và chỉ nhận hàng khi có người muốn bán. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Người mua lớn giữ cho giá không chạy sớm bằng cách nào? | C
+a | A | Đặt nhiều lệnh bán giả để dọa người khác
+b | B | Gọi điện nhờ mọi người đừng mua
+c | C | Không mua đuổi, chỉ nhận hàng khi có người muốn bán
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Họ không tự mình tạo ra sức ép đẩy giá, nên giá ít có lý do để chạy. {a}Đáp án A là thao túng thị trường, phạm luật, và không phải điều Wyckoff dạy. {b}Đáp án B thì {:vui}chỉ làm cả làng biết mình đang mua. {:than_thien}Lặng lẽ và kiên nhẫn, nghe thì đơn giản, mà lại là phần khó nhất.
+> dap Người mua lớn giữ cho giá không chạy sớm bằng cách nào? | C | r
+a | A | Đặt nhiều lệnh bán giả để dọa người khác | Là thao túng, phạm luật
+b | B | Gọi điện nhờ mọi người đừng mua | Chỉ làm cả làng biết mình đang mua
+c | C | Không mua đuổi, chỉ nhận hàng khi có người muốn bán | Không tự mình đẩy giá lên
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về giá thấp. {a}Hiểu nhầm thứ nhất: giá không tăng là cổ phiếu yếu. {b}Có thể chỉ là chưa ai mua xong, phải xem thêm khối lượng và phản ứng giá. {c}Hiểu nhầm thứ hai: giá càng giảm sâu thì càng rẻ. {d}Nếu doanh nghiệp đang hỏng, thì giá thấp vẫn có thể là đắt. {e}Hiểu nhầm thứ ba: phải mua được đúng đáy. {f}Giá vốn bình quân hợp lý là đủ, không cần đúng một điểm.
+> nham
+a | b | Giá không tăng là cổ phiếu yếu | Phải xem khối lượng và phản ứng giá
+c | d | Giá càng giảm sâu thì càng rẻ | Doanh nghiệp hỏng, giá thấp vẫn có thể đắt
+e | f | Phải mua được đúng đáy | Giá vốn bình quân hợp lý là đủ
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tìm xem giá đang ở nửa nào của vùng. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đang đi ngang, {c}xem tab Mức giá. {d}Ghi lại mép trên, mép dưới, rồi tính điểm giữa. {:hoai_nghi}{e}Giá hôm nay đang ở nửa trên, hay nửa dưới? {:nghiem_tuc}Nếu bạn định mua mã đó, {f}hãy tự hỏi: mình đang mua theo kế hoạch, hay đang đuổi theo?
+> app
+a | Phương pháp Wyckoff
+b | Mã đang đi ngang
+c | Tab Mức giá
+> hang
+> ghi d | Ghi lại | viet | den
+d | • | Mép trên, mép dưới, điểm giữa
+e | ? | Hôm nay giá ở nửa trên, hay nửa dưới?
+> cau f | Tự hỏi | Mình mua theo kế hoạch, hay đang đuổi theo? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ đống gạch ngoài sân. {a}Thứ nhất, giá thấp là lợi thế của người chưa mua xong, vì phần lớn khoản lãi được quyết định từ lúc mua. {b}Thứ hai, giữ giá thấp là không tự mình đẩy giá, chứ không phải thao túng. {c}Thứ ba, giá thấp chỉ tốt khi lý do mua vẫn còn đúng.
+> cot
+a | xu | Giá thấp là lợi thế | Của người chưa mua xong
+b | gio | Không tự đẩy giá lên | Kiên nhẫn, không thao túng
+c | soi | Lý do mua còn đúng | Thì giá thấp mới là tốt
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn lập kế hoạch giá vốn cho chính mình. {a}Chọn một mã bạn muốn mua, bằng tiền giả lập. {b}Ghi giá vốn mục tiêu, và giá cao nhất bạn chấp nhận mua. {c}Chia làm ba lần mua. {d}Nếu giá vượt mức cao nhất, thì dừng, không đuổi. {e}Trang Đầu tư giả lập giúp bạn thử. Bài sau, trước cả lần mua đầu tiên: {f}khi nào thì một chiến dịch mới nên bắt đầu? {:vui}Hẹn gặp bạn ở bài 5.5.
+> viec Kế hoạch giá vốn
+a | Chọn một mã | Mua bằng tiền giả lập
+b | Ghi hai con số | Giá vốn mục tiêu, giá cao nhất chấp nhận
+c | Chia nhỏ | Ba lần mua
+d | Giá vượt mức | Dừng, không đuổi
+||
+> ghi e | Trên app Paper2Pro | vi | den
+e | → | Đầu tư giả lập, đặt lệnh
+> ghi f | Bài sau · 5.5 | sach
+f | ? | Khi nào thì một chiến dịch mới nên bắt đầu?
+> luuy f

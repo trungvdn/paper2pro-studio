@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-16",
+ "title": "Nỗ lực lớn nhưng kết quả nhỏ",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Hai người đẩy một chiếc xe",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Trong xu hướng tăng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Câu hỏi đúng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Chuyện xảy ra sau đó",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Trong xu hướng giảm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Tên gọi, và sự thận trọng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Không kết luận từ một phiên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Bạn đang giữ cổ phiếu này",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một câu trả lời cân bằng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Lật lại câu hỏi cho bên bán",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

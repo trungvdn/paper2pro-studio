@@ -1,0 +1,197 @@
+@bai 6.24 | Upthrust, viết tắt UT
+
+@canh 0 | Kiễng chân nhìn qua tường
+Bên kia bức tường, nghe tiếng ồn, chắc có hội. {a}Bạn kiễng chân, nhìn qua một chút, rồi hạ xuống. {:hoai_nghi}Thấy gì không? {b}Lần đầu, thấy vài chục người, cũng vui. {c}Lát sau kiễng lần nữa, chỉ còn mươi người. {d}Lần thứ ba, có mỗi ông bảo vệ, đang quét sân. {:nghiem_tuc}{e}Upthrust, viết tắt UT, là giá kiễng chân qua mép trên, nhìn xem bên kia còn ai mua, rồi hạ xuống.
+> buoc so=1 co=32 cach=13
+b | nhom | Lần đầu kiễng chân | Vài chục người, cũng vui
+c | nguoi | Lần thứ hai | Chỉ còn mươi người | den
+d | dung | Lần thứ ba | Mỗi ông bảo vệ, đang quét sân | do
+> hang
+> cau a | Kiễng chân | Nhìn qua một chút, rồi hạ xuống | den
+> cau e | Upthrust, UT | Giá nhìn xem bên kia còn ai mua | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Ở bài 6.9, ta đã gặp cú vượt lên rồi quay về. Hôm nay, ta đo nó thật kỹ. {a}Bạn sẽ học bốn chỗ cần đo trên một cú UT. {b}Bạn sẽ thấy, nhiều cú đứng cạnh nhau, thì kể chuyện rõ hơn một cú. {c}Và bạn biết, UT ở giữa vùng, chưa phải bài thử cuối. {:than_thien}Đây là {d}bài bốn của phần năm.
+> cot cao=310
+a | can | Bốn chỗ cần đo | Trên một cú UT
+b | nhom | Nhiều cú cạnh nhau | Kể chuyện rõ hơn | den
+c | gio | UT ở giữa vùng | Chưa phải bài thử cuối
+> dai d
+
+@canh 1 | Bốn chỗ cần đo
+Đây là một cú UT, trên cổ phiếu của chương, giữa Phase B. {a}Chỗ một, vượt bao xa: 50,8, chưa tới 2 phần trăm. {b}Chỗ hai, đóng cửa ở đâu: 49,4, lại nằm trong vùng. {c}Chỗ ba, khối lượng: 7 triệu rưỡi, gấp rưỡi ngày thường. {d}Chỗ bốn, những phiên sau: không ai đẩy nó lên lại. {:than_thien}{e}Bốn chỗ, mất chừng một phút. Mà đa số người ta, chỉ nhìn mỗi chỗ một.
+> nen phanPhoi tu=st hien=b1 den=ut+12
+a | muc | 50 | mép trên 50 | den
+a | chay | ut | 0.6
+a | nhan | ut | 52 | vượt tới 50,8 | do
+b | nhan | ut-1 | 45.2 | đóng cửa 49,4 | den
+c | nhan | ut | vol | gấp rưỡi | do | -20 | -6
+d | chay | ut+8 | 0.8
+||
+> ghi a | Bốn chỗ cần đo | can
+a | 1 | Vượt bao xa? Chưa tới 2%
+b | 2 | Đóng cửa ở đâu? Lại trong vùng
+c | 3 | Khối lượng? Gấp rưỡi ngày thường
+d | 4 | Phiên sau? Không ai đẩy lên lại
+> cau e co=32 | Mất chừng một phút | Đa số chỉ nhìn mỗi chỗ một | vang
+
+@canh 1 | Ba lần kiễng chân
+Một cú UT, nói chưa nhiều. {a}Nhưng xem cổ phiếu này, nó kiễng chân ba lần. {b}Lần một, lên 28,6, khối lượng 1 triệu rưỡi. {c}Lần hai, 28,5, còn 1 triệu 3. {d}Lần ba, 28,3, còn 800 nghìn. {:nghiem_tuc}{e}Mỗi lần thấp hơn một chút, và mỗi lần vắng hơn một chút. {:than_thien}Ông bảo vệ quét sân, tới lần thứ ba thì ta nhìn thấy ông ấy.
+> nen utBa hien=u1-6 den=cuoi+2
+a | muc | 28 | mép trên 28 | den
+b | chay | u1 | 0.6
+b | nhan | u1+2 | 29.3 | 28,6 | do
+b | nhan | u1 | vol | 1,5 triệu | den | -20 | -6
+c | chay | u2 | 0.8
+c | nhan | u2 | 29.3 | 28,5 | do
+c | nhan | u2 | vol | 1,3 triệu | den | -20 | -6
+d | chay | u3 | 0.8
+d | nhan | u3 | 29.3 | 28,3 | do
+d | nhan | u3 | vol | 0,8 triệu | den | -20 | -6
+||
+> cau e co=34 | Ba lần kiễng chân | Mỗi lần thấp hơn, và vắng hơn một chút | vang
+
+@canh 1 | Người mua ở lần kiễng chân
+Mỗi lần giá ló lên, có một nhóm người nhào vào. {:hoai_nghi}Rồi họ đi đâu? {:nghiem_tuc}{a}Lần một, một nhóm mua ở trên 28, giá quay về, họ kẹt. {b}Lần hai, lại một nhóm nữa. {c}Nên mỗi khi giá trở lại gần 28, những người kẹt mừng quá, bán ra cho hòa vốn. {d}Mép trên vì thế, mỗi ngày một dày. {:than_thien}{e}Đi qua cái cửa, mà sau cửa có người đứng chen nhau đòi ra, thì khó lắm.
+> buoc so=1 co=32 cach=13
+a | nhom | Lần một, một nhóm mua trên 28 | Giá quay về, họ kẹt
+b | nhom | Lần hai, thêm một nhóm nữa | Cũng kẹt
+c | xua | Giá về gần 28, họ mừng | Bán ra cho hòa vốn | vang
+||
+> cau d | Mép trên | Mỗi ngày một dày | den
+> cau e co=32 | Sau cửa có người chen nhau đòi ra | Thì đi qua khó lắm | vang
+
+@canh 1 | Khối lượng lớn, hay nhỏ?
+{:hoai_nghi}UT thì khối lượng phải lớn, đúng không? {:nghiem_tuc}{a}Không nhất thiết. {b}UT khối lượng lớn: nhiều người nhào vào, và nhiều hàng được đưa ra đón. {c}UT khối lượng nhỏ: ló lên, mà chẳng ai buồn nhào vào. {d}Hai câu chuyện khác nhau, cùng dẫn về một chỗ: giá không ở lại được. {:than_thien}Vì vậy, {e}chỗ đóng cửa quan trọng hơn cái cột khối lượng.
+> hang
+> ghi b | UT khối lượng lớn | vol
+b | • | Nhiều người nhào vào
+b | • | Nhiều hàng được đưa ra đón
+> ghi c | UT khối lượng nhỏ | nguoi | den
+c | • | Ló lên mà chẳng ai buồn vào
+> /hang
+> hang
+> cau a | UT phải có khối lượng lớn? | Không nhất thiết | den
+> cau d | Cùng dẫn về một chỗ | Giá không ở lại được | den
+> /hang
+> cau e | Chỗ đóng cửa | Quan trọng hơn cột khối lượng | vang
+
+@canh 1 | Ở giữa vùng, chưa phải cuối cùng
+Cú UT này, nằm ở Phase B. Bài thử cuối, ở Phase C, còn 35 phiên nữa mới tới. {:hoai_nghi}Làm sao phân biệt? {:nghiem_tuc}{a}Lúc UT xảy ra, kho hàng còn nhiều, chừng 70 phần trăm. {b}Nên đây vẫn là ngày làm việc bình thường: giá ló lên, có người mua, thì giao. {c}Sau nó, giá trở lại đi ngang, như không có gì. {d}Mức tin cậy nhích từ 60 lên khoảng 65. {:than_thien}{e}Một viên gạch thôi. Cả bức tường, còn xây tiếp.
+> nen phanPhoi tu=st hien=ut+2 den=utad+6
+c | chay | hetB | 1.4
+c | nhan | hetB-16 | 52.6 | đi ngang tiếp | den
+||
+> ghi a | Vẫn là Phase B | kho | den
+a | • | Kho còn chừng 70%
+b | • | Có người mua thì giao
+c | • | Sau đó, đi ngang tiếp
+> cau d | Mức tin cậy | Nhích từ 60 lên khoảng 65 | den
+> cau e co=34 | Một viên gạch thôi | Cả bức tường, còn xây tiếp | vang
+
+@canh 1 | Hai người, một cú ló đầu
+Vẫn cú ló đầu ấy. {a}Người đứng ngoài thấy: vượt đỉnh, xác nhận xu hướng, mua. {b}Phòng họp thấy: có người mua ở giá cao hơn, giao thêm được một ít, tốt. {:nghiem_tuc}{c}Không ai trong phòng, vỗ tay vì đã gài được ai. {d}Họ chỉ ghi: hôm nay, ở 50, giao được hàng, giá không giữ được. {:than_thien}{e}Một câu rất khô. Nhưng câu khô, thường là câu dùng được.
+> hang
+> ghi a | Người đứng ngoài | nguoi | do
+a | • | Vượt đỉnh, xác nhận xu hướng
+a | → | Mua
+> ghi b | Phòng họp | nhom
+b | • | Có người mua ở giá cao hơn
+b | → | Giao thêm được một ít
+> /hang
+> hang
+> cau c | Trong phòng | Không ai vỗ tay vì gài được ai | den
+> cau d | Họ ghi | Ở 50, giao được hàng, giá không giữ được | den
+> /hang
+> cau e | Một câu rất khô | Câu khô, thường là câu dùng được | vang
+
+@canh 2 | Đo bốn chỗ
+Bài tập. Cổ phiếu S đi ngang từ 70 tới 80, hai tháng nay. {a}Hôm thứ hai, giá lên 82, đóng cửa ở 78,5, khối lượng gấp rưỡi. {b}Thứ ba, giá 78. {c}Thứ tư, 77. {d}Cách đây ba tuần, nó cũng ló lên 83, khối lượng gấp hai. {:hoai_nghi}{e}Điền bốn chỗ cần đo. {f}Rồi so với lần trước, bạn thấy điều gì? {:nghiem_tuc}Dừng video, lấy giấy ra nhé.
+> ghi a co=29 | Cổ phiếu S, vùng 70 tới 80 | dulieu | den
+a | • | Thứ hai: lên 82, đóng 78,5, gấp rưỡi
+b | • | Thứ ba: 78
+c | • | Thứ tư: 77
+d | • | Ba tuần trước: ló lên 83, gấp hai
+||
+> ghi e | Cần trả lời | hoi
+e | 1 | Điền bốn chỗ cần đo
+f | 2 | So với lần trước, thấy gì?
+> nghi f | Lấy giấy ra
+
+@canh 2 | Bốn chỗ, và một xu hướng
+{a}Vượt: 2 rưỡi phần trăm. {b}Đóng cửa: 78,5, lại trong vùng. {c}Khối lượng: gấp rưỡi. {d}Phiên sau: yếu dần, hai phiên liền. {:nghiem_tuc}Đủ bốn chỗ của một cú UT. {e}So với ba tuần trước, lần này thấp hơn, và vắng hơn. {:than_thien}Một cú, thì là một chấm. {f}Hai cú, thì kẻ được một đường. Đường ấy đang dốc xuống.
+> bang cot=1fr,1fr,1fr dem=20 co=32 Chỗ đo | Ba tuần trước | Lần này
+a | Vượt mép 80 | 83 | *82
+b | Đóng cửa | Chưa rõ | 78,5, trong vùng
+c | Khối lượng | Gấp hai | *Gấp rưỡi
+d | Phiên sau | Quay về vùng | Yếu dần hai phiên
+> hang
+> cau e | So với lần trước | Thấp hơn, và vắng hơn | den
+> cau f | Hai cú, kẻ được một đường | Đường ấy đang dốc xuống | vang
+> /hang
+
+@canh 2 | Khi nó ló lên, rồi đứng luôn
+Cũng nhớ trường hợp kia, ở bài 6.9. {a}Giá ló lên, đóng cửa ngay ở trên. {b}Vài phiên sau vẫn ở trên, khối lượng lùi nhỏ. {:nghiem_tuc}{c}Khi đó, đừng gọi là UT nữa. {d}Gạch tên, viết tên mới: người mua còn khỏe. {:than_thien}Kiễng chân lên, thấy vui quá, {e}thì người ta trèo luôn sang bên kia, chứ đâu có hạ xuống.
+> buoc so=1 co=32 cach=13
+a | tang | Đóng cửa ngay ở trên mép | Khác với UT
+b | gio | Vài phiên sau vẫn ở trên | Khối lượng lùi nhỏ
+c | but | Gạch tên UT | Đừng cố giữ
+d | viet | Viết tên mới | Người mua còn khỏe | vang
+||
+> cau e co=34 | Thấy vui quá | Thì trèo luôn sang bên kia, đâu có hạ xuống | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Trong bốn chỗ cần đo của một cú UT, chỗ nào hay bị bỏ quên nhất? {a}A, vượt được bao xa. {b}B, đóng cửa ở đâu, và những phiên sau thế nào. {c}C, hôm đó mặc áo màu gì. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trong bốn chỗ cần đo của một cú UT, chỗ nào hay bị bỏ quên nhất? | B
+a | A | Vượt được bao xa
+b | B | Đóng cửa ở đâu, phiên sau thế nào
+c | C | Hôm đó mặc áo màu gì
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Cú nhảy thì ai cũng thấy, chỗ đáp xuống mới ít người xem. {a}Đáp án A, là chỗ ai cũng nhìn đầu tiên. {c}Còn đáp án C, {:than_thien}tôi biết có người kiêng áo đỏ thật. Nhưng cây nến đỏ, thì nó không kiêng mình.
+> dap Trong bốn chỗ cần đo của một cú UT, chỗ nào hay bị bỏ quên nhất? | B | r
+a | A | Vượt được bao xa | Ai cũng nhìn chỗ này đầu tiên
+b | B | Đóng cửa ở đâu, phiên sau thế nào | Chỗ đáp xuống, ít người xem
+c | C | Hôm đó mặc áo màu gì | Kiêng áo đỏ, nến đỏ vẫn tới
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm bên bức tường. {a}Hiểu nhầm thứ nhất: thấy một cú UT, là phân phối sắp xong. {b}Có thể mới giữa đường, kho còn nhiều. {c}Hiểu nhầm thứ hai: UT nào khối lượng cũng lớn. {d}Có lớn, có nhỏ, chỗ đóng cửa mới đáng nhìn. {e}Hiểu nhầm thứ ba: gọi tên ngay trong phiên. {f}Đợi đóng cửa, đợi thêm vài phiên.
+> nham
+a | b | Một cú UT là phân phối sắp xong | Có thể mới giữa đường, kho còn nhiều
+c | d | UT nào khối lượng cũng lớn | Có lớn có nhỏ, nhìn chỗ đóng cửa
+e | f | Gọi tên ngay trong phiên | Đợi đóng cửa, đợi thêm vài phiên
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn kiễng chân nhìn. {a}Mở trang Phương pháp Wyckoff, {b}chọn một mã đang đi ngang ở vùng cao. {c}Bật lớp Sự kiện, đếm số nhãn UT trong vùng. {d}Ghi mức cao nhất, và khối lượng của từng lần. {:nghiem_tuc}{e}Có từ hai lần trở lên, thì kẻ một đường nối chúng lại.
+> app
+a | Phương pháp Wyckoff
+b | Mã đi ngang ở vùng cao
+c | Lớp Sự kiện
+> hang
+> ghi c | Mỗi lần ló lên | viet | den
+c | 1 | Có mấy nhãn UT trong vùng?
+d | 2 | Cao tới đâu, khối lượng bao nhiêu?
+> cau e | Từ hai lần trở lên | Kẻ một đường nối chúng lại | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ bức tường. {a}Thứ nhất, UT là ló lên, rồi đóng cửa lại trong vùng. {b}Thứ hai, đo bốn chỗ, đừng chỉ đo cú nhảy. {c}Thứ ba, nhiều cú cạnh nhau, vẽ ra xu hướng của người mua.
+> cot
+a | mat | Ló lên, rồi hạ xuống | Đóng cửa trong vùng
+b | can | Đo bốn chỗ | Đừng chỉ đo cú nhảy
+c | nhom | Nhiều cú cạnh nhau | Vẽ ra sức người mua
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn kẻ một đường. {a}Tìm một vùng đi ngang, có ít nhất hai lần ló lên. {b}Đo bốn chỗ cho từng lần. {c}Nối các đỉnh lại, xem đường dốc lên hay xuống. {d}Nối các cột khối lượng, làm y như vậy. {e}Lớp Sự kiện trên app giúp bạn tìm nhanh. Bài sau, buổi diễn đã hạ màn, mà khán giả gọi thêm: {f}bài hát thêm ấy, dài được bao lâu? {:vui}Hẹn gặp bạn ở bài 6.25.
+> viec Kẻ đường qua các lần ló lên
+a | Một vùng | Có ít nhất hai lần ló lên
+b | Đo | Bốn chỗ cho từng lần
+c | Nối đỉnh | Dốc lên, hay dốc xuống?
+d | Nối khối lượng | Làm y như vậy
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, lớp Sự kiện
+> ghi f | Bài sau · 6.25 | sach
+f | ? | Bài hát thêm, dài được bao lâu?
+> luuy f

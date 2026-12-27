@@ -80,7 +80,16 @@ def synthesize(text: str, voice: str, model: str) -> bytes:
     if u is not None:  # ghi lại token để tính chi phí dựng video (docs/course.md)
         print(f"  token Gemini: vào {u.prompt_token_count}, ra {u.candidates_token_count}, tổng {u.total_token_count}")
     part = resp.candidates[0].content.parts[0]
-    return part.inline_data.data  # PCM 16-bit, mono, 24 kHz
+    return strip_wav_header(part.inline_data.data)
+
+
+def strip_wav_header(data: bytes) -> bytes:
+    """Model mới trả về file WAV thay vì PCM thô: bỏ phần đầu file, nếu không nó thành tiếng "tách" ở giây 0."""
+    if data[:4] == b"RIFF" and data[8:12] == b"WAVE":
+        start = data.find(b"data", 12)
+        if start > 0:
+            return data[start + 8:]
+    return data  # PCM 16-bit, mono, 24 kHz
 
 
 RATE = 24000

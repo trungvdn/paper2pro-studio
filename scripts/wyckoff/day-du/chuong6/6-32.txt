@@ -1,0 +1,179 @@
+@bai 6.32 | Allocation ở vùng cao
+
+@canh 0 | Vặn nhỏ bếp
+Bạn đang kho nồi cá. {a}Mới đặt lên, để lửa lớn. {b}Nước sôi, vặn vừa. {c}Nước cạn dần, vặn nhỏ. {d}Gần cạn, chỉ còn lửa liu riu, rồi tắt. {:hoai_nghi}Có ai để lửa lớn tới phút cuối, rồi tắt cái phụt không? {:than_thien}Có chứ, và cả nhà ăn cá khét. {e}Allocation, tức là phân bổ vốn, chính là cái núm vặn ấy.
+> buoc so=1 co=31 cach=12
+a | nhiet | Mới đặt lên | Lửa lớn
+b | nhiet | Nước sôi | Vặn vừa | den
+c | nhiet | Nước cạn dần | Vặn nhỏ | den
+d | xu | Gần cạn | Lửa liu riu, rồi tắt | vang
+||
+> cau e co=36 | Allocation, phân bổ vốn | Chính là cái núm vặn ấy | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Bậc cuối cùng của cầu thang. {a}Bạn sẽ nối con số tin cậy, với số tiền thật. {b}Bạn sẽ thấy, vì sao mua và bán, là hai chữ quá ít. {c}Và bạn tự kẻ một bảng, cho riêng mình. {:than_thien}Đây là {d}bài khép lại phần sáu.
+> cot cao=310
+a | tien | Nối tin cậy với tiền | Bậc cuối của cầu thang
+b | can | Mua và bán | Là hai chữ quá ít | den
+c | but | Bảng của bạn | Tự kẻ, cho riêng mình
+> dai d
+
+@canh 1 | Núm vặn, không phải công tắc
+Có hai kiểu bếp. {a}Kiểu một, công tắc: có hàng, hoặc không có hàng. {b}Kiểu hai, núm vặn: 100, 80, 60, 40, 20, 0. {:nghiem_tuc}{c}Với công tắc, lần nào quyết định, cũng là quyết định của đời người. {d}Với núm vặn, mỗi lần chỉ xoay một chút, sai thì xoay lại. {:than_thien}{e}Người cầm công tắc, thì ngón tay lúc nào cũng run. Người cầm núm vặn, vừa xoay vừa nếm.
+> hang
+> ghi a | Công tắc | bat | do
+a | • | Có hàng, hoặc không
+c | • | Lần nào cũng là chuyện lớn
+> ghi b | Núm vặn | loc
+b | • | 100, 80, 60, 40, 20, 0
+d | • | Xoay một chút, sai thì xoay lại
+> /hang
+> cau e co=36 | Cầm công tắc, ngón tay lúc nào cũng run | Cầm núm vặn, vừa xoay vừa nếm | vang
+
+@canh 1 | Tin lên, tiền xuống
+Bây giờ nối hai con số. {a}Tin vào phân phối 30, vẫn giữ 100. {b}Tin 60, giữ 70. {c}Tin 90, giữ 15. {d}Tin 98, giữ không. {:nghiem_tuc}{e}Đây là bảng ví dụ, không phải bảng cho bạn chép. {:hoai_nghi}Để ý xem, trong bảng này thiếu cái gì? {:than_thien}{f}Thiếu cột giá. Không có dòng nào ghi: giá lên bao nhiêu, thì bán.
+> bang cot=1fr,1.2fr,1fr dem=19 co=33 Tin vào phân phối | Đang có trên biểu đồ | Còn giữ
+a | 30% | Cao trào mua | 100%
+b | 60% | Thử lại đỉnh, vắng người | 70%
+c | 90% | Vượt lần hai, hồi yếu | 15%
+d | 98% | Hồi không nổi | 0%
+> hang
+> cau e | Bảng ví dụ | Không phải bảng để chép | den
+> cau f | Thiếu cột giá | Không dòng nào ghi: giá lên bao nhiêu thì bán | vang
+> /hang
+
+@canh 1 | Vặn bếp, trên cổ phiếu của ta
+Đặt cái núm ấy, lên biểu đồ. {a}Đầu tháng Bảy, vẫn để lửa lớn, 100. {b}Cuối tháng Bảy, sau lần thử lại, vặn xuống 70. {c}Tháng Mười Một, sau UTAD và cú hồi yếu, còn 15. {d}Đầu tháng Mười Hai, tắt bếp. {:nghiem_tuc}{e}Giá bán trung bình, quanh 48, trong khi đỉnh là 52. {:than_thien}Không ai bán đúng đỉnh cả. Mà nồi cá thì vừa ăn.
+> nen phanPhoi hien=bc den=cuoi
+a | nhan | bc | 53 | 100 | xanh
+b | chay | st+4 | 0.8
+b | nhan | st+4 | 52.4 | 70 | xanh
+c | chay | test+4 | 1.8
+c | nhan | test+4 | 52 | 15 | vang
+d | chay | lpsy | 0.8
+d | nhan | lpsy | 47.6 | 0 | do
+e | chay | cuoi | 1.4
+||
+> cau e | Giá bán trung bình | Quanh 48, trong khi đỉnh là 52 | den
+> cau e co=34 | Không ai bán đúng đỉnh | Mà nồi cá thì vừa ăn | vang
+
+@canh 1 | Nếu tin sai, thì sao?
+{:hoai_nghi}Lỡ vặn nhỏ rồi, mà giá lại đi lên thì sao? {:nghiem_tuc}{a}Thì bằng chứng đổi, con số tin cậy xuống, và núm vặn lại lên. {b}Tin 60, bạn đã bớt 30. Giá vượt, đứng vững, tin còn 25. {c}Bạn vẫn đang giữ 70, phần lớn vẫn đi cùng. {d}Muốn thì vặn lên lại 90. {:than_thien}{e}Mất một chút, của phần đã bán. Đó là tiền mua bảo hiểm, chứ không phải tiền phạt.
+> buoc so=1 co=31 cach=13
+a | nhip | Tin 60% | Đã bớt 30, còn giữ 70
+b | tang | Giá vượt, đứng vững | Tin còn 25% | den
+c | nhom | Vẫn giữ 70 | Phần lớn vẫn đi cùng
+d | loc | Muốn thì vặn lại lên 90 | Núm vặn xoay được hai chiều | vang
+||
+> cau e co=34 | Mất một chút của phần đã bán | Là tiền bảo hiểm, không phải tiền phạt | vang
+
+@canh 1 | Bốn thứ quyết định cái bảng
+{:hoai_nghi}Vậy bảng của bạn, khác bảng của tôi ở đâu? {:nghiem_tuc}{a}Một, mã ấy chiếm bao nhiêu trong túi bạn. Chiếm nửa túi, thì phải vặn sớm hơn. {b}Hai, bạn cần tiền lúc nào. {c}Ba, hàng của bạn nhiều hay ít. Ít, thì vài lần là xong. {d}Bốn, bạn ngủ được hay không. {:than_thien}{e}Thứ tư nghe không khoa học, mà bỏ qua nó, thì ba thứ trên cũng hỏng.
+> buoc so=1 co=31 cach=12
+a | can | Chiếm bao nhiêu trong túi? | Nửa túi, thì vặn sớm hơn
+b | lich | Cần tiền lúc nào? | Học phí tháng sau, hay mười năm nữa
+c | kho | Hàng nhiều, hay ít? | Ít thì vài lần là xong
+d | tinh | Ngủ được không? | Câu này cũng tính | vang
+||
+> cau e co=34 | Thứ tư nghe không khoa học | Mà bỏ qua nó, ba thứ trên cũng hỏng | vang
+
+@canh 1 | Cả cầu thang, một lần
+Giờ, ta đi lại cả cầu thang. {a}Nhìn thấy: vượt lên 52, đóng cửa 49,6. {b}Bằng chứng: bốn mẩu, cùng nói người mua vơi dần. {c}Giả thuyết: phân phối hợp nhất, trong ba lời giải thích. {d}Tin cậy: 90. {e}Phân bổ: còn 15. {:nghiem_tuc}Mỗi bậc, một dòng. {:than_thien}{f}Ai hỏi vì sao bạn bán, bạn đưa đúng năm dòng này. Khỏi nói: tôi linh cảm.
+> bang cot=0.9fr,2fr dem=17 co=32 Bậc | Trên cổ phiếu của ta
+a | Nhìn thấy | Vượt lên 52, đóng cửa 49,6
+b | Bằng chứng | Bốn mẩu, cùng nói người mua vơi dần
+c | Giả thuyết | Phân phối hợp nhất, trong ba lời giải thích
+d | Tin cậy | 90%
+e | Phân bổ | *Còn 15%
+> cau f co=36 | Ai hỏi vì sao bạn bán | Đưa đúng năm dòng này, khỏi nói: tôi linh cảm | vang
+
+@canh 2 | Ba nồi cá
+Bài tập. Ba người, cùng giữ cổ phiếu N, cùng tin 75 phần trăm là phân phối. {a}Người một: N chiếm 5 phần trăm túi tiền. {b}Người hai: N chiếm 60 phần trăm, tháng sau đóng học phí cho con. {c}Người ba: N chiếm 20 phần trăm, mỗi tối thức tới hai giờ sáng để xem tin. {:hoai_nghi}{d}Ai nên vặn bếp nhiều nhất, {e}và ai có thể thong thả? {:nghiem_tuc}Dừng video nhé.
+> bang cot=0.6fr,1fr,1.8fr dem=19 co=30 Người | N chiếm | Hoàn cảnh
+a | Một | 5% | Không có gì gấp
+b | Hai | 60% | Tháng sau đóng học phí cho con
+c | Ba | 20% | Mỗi tối thức tới hai giờ sáng
+||
+> ghi d | Cùng tin 75% là phân phối | hoi
+d | 1 | Ai nên vặn bếp nhiều nhất?
+e | 2 | Ai có thể thong thả?
+> nghi e | Vì sao?
+
+@canh 2 | Cùng con số, khác cái nồi
+{a}Người hai, vặn nhiều nhất. Sai ở đây, là đụng tới học phí. {b}Người ba, cũng nên vặn, tới mức ngủ được. {c}Người một, thong thả bớt dần theo bảng. {:nghiem_tuc}{d}Cả ba, đều tin 75. Cùng một tờ phân tích, mà ba việc làm khác nhau. {:than_thien}{e}Nên khi ai hỏi: mã này bán chưa, thì câu trả lời đúng, là hỏi lại: nồi của bạn cỡ nào?
+> bang cot=0.6fr,1.3fr,1.6fr dem=20 co=31 Người | Việc làm | Vì
+a | Hai | -Vặn nhiều nhất | Sai là đụng tới học phí
+b | Ba | Vặn tới mức ngủ được | Hai giờ sáng là một dấu hiệu
+c | Một | +Thong thả, theo bảng | Chỉ 5% túi tiền
+> hang
+> cau d | Cùng tin 75% | Mà ba việc làm khác nhau | den
+> cau e | Ai hỏi: mã này bán chưa? | Hỏi lại: nồi của bạn cỡ nào? | vang
+> /hang
+
+@canh 2 | Viết trước, vặn sau
+Cái bảng, chỉ có ích khi viết trước. {a}Viết lúc bếp còn nguội: tin 60 thì còn bao nhiêu, tin 90 thì còn bao nhiêu. {b}Tới lúc con số đổi, chỉ việc nhìn bảng mà vặn. {:nghiem_tuc}{c}Để tới lúc nước trào mới nghĩ, thì tay sẽ làm thay đầu. {d}Tay thì chỉ biết hai việc: ôm chặt, hoặc quăng đi. {:than_thien}{e}Mẹ tôi có tờ công thức dán ngay cạnh bếp, là có lý do cả đấy.
+> hang
+> ghi a | Lúc bếp còn nguội | but
+a | 1 | Viết: tin 60 thì còn bao nhiêu
+a | 2 | Viết: tin 90 thì còn bao nhiêu
+b | → | Con số đổi, nhìn bảng mà vặn
+> ghi c | Lúc nước trào mới nghĩ | xua | do
+c | • | Tay sẽ làm thay đầu
+d | • | Chỉ biết ôm chặt, hoặc quăng đi
+> /hang
+> cau e co=36 | Tờ công thức dán ngay cạnh bếp | Là có lý do cả đấy | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Vì sao nên bớt hàng, từng phần theo mức tin cậy? {a}A, vì ta luôn có thể sai, và mức tin thì đổi dần. {b}B, vì chia nhỏ thì sẽ bán đúng đỉnh. {c}C, vì bấm nhiều lần cho đỡ buồn tay. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vì sao nên bớt hàng, từng phần theo mức tin cậy? | A
+a | A | Vì ta luôn có thể sai, và mức tin đổi dần
+b | B | Vì chia nhỏ thì sẽ bán đúng đỉnh
+c | C | Vì bấm nhiều lần cho đỡ buồn tay
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Niềm tin đi từng bước, thì tiền cũng đi từng bước. {b}Đáp án B, chia nhỏ chỉ giúp bạn khỏi sai hết một lần, chứ không trúng đỉnh. {c}Còn đáp án C, {:than_thien}buồn tay thì bóc lạc. Rẻ hơn phí giao dịch nhiều.
+> dap Vì sao nên bớt hàng, từng phần theo mức tin cậy? | A | r
+a | A | Vì ta luôn có thể sai, và mức tin đổi dần | Tin từng bước, tiền từng bước
+b | B | Vì chia nhỏ thì sẽ bán đúng đỉnh | Chỉ giúp khỏi sai hết một lần
+c | C | Vì bấm nhiều lần cho đỡ buồn tay | Buồn tay thì bóc lạc
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm trước bếp. {a}Hiểu nhầm thứ nhất: thấy phân phối là bán hết. {b}Tin tới đâu, vặn tới đó. {c}Hiểu nhầm thứ hai: chép bảng của người giỏi là được. {d}Nồi của họ, khác nồi của bạn. {e}Hiểu nhầm thứ ba: đã bớt rồi, thì không được tăng lại. {f}Núm vặn xoay được hai chiều.
+> nham
+a | b | Thấy phân phối là bán hết | Tin tới đâu, vặn tới đó
+c | d | Chép bảng của người giỏi là được | Nồi của họ khác nồi của bạn
+e | f | Đã bớt thì không được tăng lại | Núm vặn xoay được hai chiều
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn tập vặn bếp bằng tiền giả lập. {a}Mở trang Đầu tư giả lập, {b}chọn một mã bạn đang giữ trong đó. {c}Viết cái bảng của bạn trước, ra giấy. {d}Mỗi lần đổi con số tin cậy, mới đặt một lệnh bớt, hoặc thêm. {e}Cuối tháng, mở Lịch sử lệnh, đặt cạnh cái bảng. {:nghiem_tuc}{f}Lệnh nào không có dòng nào trong bảng, thì đó là lệnh của cái tay.
+> app
+a | Đầu tư giả lập
+b | Một mã đang giữ
+c | Viết bảng trước
+> hang
+> ghi d | Tập vặn bếp | nhiet | den
+d | 1 | Con số tin cậy đổi, mới đặt lệnh
+e | 2 | Cuối tháng, so Lịch sử lệnh với bảng
+> cau f | Lệnh không có dòng nào trong bảng | Là lệnh của cái tay | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ nồi cá kho. {a}Thứ nhất, phân bổ vốn là núm vặn, không phải công tắc. {b}Thứ hai, tin đổi thì tiền đổi, đừng để giá vặn thay. {c}Thứ ba, viết bảng lúc bếp còn nguội.
+> cot
+a | loc | Núm vặn | Không phải công tắc
+b | can | Tin đổi thì tiền đổi | Đừng để giá vặn thay
+c | but | Viết bảng trước | Lúc bếp còn nguội
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn dán công thức cạnh bếp. {a}Viết bốn mức tin: 30, 60, 90, 98. {b}Bên cạnh, viết bạn còn giữ bao nhiêu. {c}Ghi thêm bốn điều về cái nồi của bạn. {d}Dán nó ở chỗ bạn hay đặt lệnh. {e}Tập thử trong Đầu tư giả lập trước. Phần bảy, cả phố chống bão, mà bão lại rẽ hướng: {f}thì ai sai? {:vui}Hẹn gặp bạn ở bài 6.33.
+> viec Công thức dán cạnh bếp
+a | Bốn mức tin | 30, 60, 90, 98
+b | Bên cạnh | Còn giữ bao nhiêu?
+c | Cái nồi | Bốn điều về hoàn cảnh của bạn
+d | Dán | Ở chỗ hay đặt lệnh
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập, Lịch sử lệnh
+> ghi f | Bài sau · 6.33 | sach
+f | ? | Chống bão, mà bão rẽ hướng, thì ai sai?
+> luuy f

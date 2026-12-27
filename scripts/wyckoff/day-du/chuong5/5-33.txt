@@ -1,0 +1,191 @@
+@bai 5.33 | Khi nào Accumulation thất bại?
+
+@canh 0 | Hạt giống không nảy mầm
+Bạn gieo một hạt giống. Đất tốt, tưới đều, nắng đủ. {a}Hai tuần, chưa thấy gì. {b}Bốn tuần, vẫn chưa thấy gì. {:hoai_nghi}Tưới tiếp, hay bới lên xem? {:nghiem_tuc}{c}Người làm vườn giỏi, bới nhẹ một góc. Hạt còn chắc, thì tưới tiếp. {d}Hạt đã thối, thì thay hạt khác. {:than_thien}{e}Họ không giận hạt giống, cũng không tưới gấp đôi cho bõ công.
+> chuoi
+a | Hai tuần: chưa thấy gì
+b | Bốn tuần: vẫn chưa thấy gì
+c | Bới nhẹ một góc xem
+> hang
+> cau c | Hạt còn chắc | Tưới tiếp | den
+> cau d | Hạt đã thối | Thay hạt khác | den
+> /hang
+> cau e co=38 | Người làm vườn giỏi | Không giận hạt giống, không tưới gấp đôi cho bõ công | vang
+
+@canh 0 | Bài này học gì
+Phần bảy, nói về điều mà ít người thích nói: khi mình sai. {a}Bạn sẽ biết năm nguyên nhân, khiến một vùng tích lũy hỏng. {b}Bạn sẽ phân biệt giá giảm, với bằng chứng đổi. {c}Và bạn có một quy trình bốn bước, cho ngày mọi thứ không như ý. {:than_thien}Học phần này kỹ, {d}thì những phần trước mới đáng tiền.
+> cot cao=310
+a | canh | Năm nguyên nhân | Khiến vùng tích lũy hỏng
+b | can | Giá giảm, hay bằng chứng đổi? | Hai chuyện khác nhau | den
+c | lap | Bốn bước | Cho ngày không như ý
+> dai d
+
+@canh 1 | Thị trường không nợ bạn kịch bản
+Học xong bảy sự kiện, ta rất dễ có một kỳ vọng. {a}Bán tháo, hồi, thử lại, Spring, vượt vùng, rồi lên. {:nghiem_tuc}{b}Đó là kịch bản đẹp. Thị trường không hề hứa sẽ diễn theo. {:hoai_nghi}Giá không lên, thì ai sai? {:nghiem_tuc}{c}Nhiều người nói: thị trường sai. {d}Người mua lớn nói: có thể là mình sai. {:than_thien}{e}Câu sau khó nghe hơn, nhưng chỉ câu sau, mới cứu được tiền.
+> chuoi
+a | Bán tháo
+a | Hồi
+a | Thử lại
+a | Spring
+a | Vượt vùng
+a | Lên
+> hang
+> ghi c | Nhiều người nói | noi | do
+c | • | Thị trường sai
+> ghi d | Người mua lớn nói | noi
+d | • | Có thể là mình sai
+> /hang
+> cau b | Đó là kịch bản đẹp | Thị trường không hứa sẽ diễn theo | den
+> cau e | Câu sau khó nghe hơn | Nhưng mới cứu được tiền | vang
+
+@canh 1 | Năm nguyên nhân
+Một vùng tích lũy hỏng, thường vì năm lý do. {a}Một, người bán không hề yếu đi. {b}Hai, lần thử lại thất bại: khối lượng lớn hơn, giá thấp hơn. {c}Ba, Spring không quay về. {d}Bốn, vượt vùng rồi rơi trở lại. {e}Năm, thế giới bên ngoài thay đổi. {:than_thien}Bốn lý do đầu, bạn đọc được trên biểu đồ. {:nghiem_tuc}{f}Lý do thứ năm, thì biểu đồ chỉ biết sau.
+> buoc
+a | nguoi | Người bán không yếu đi | Khối lượng bán vẫn lớn
+b | soi | Thử lại thất bại | Nhiều người bán hơn, giá thấp hơn
+c | gio | Spring không quay về | Nằm luôn dưới vùng
+d | xe | Vượt vùng, rồi rơi lại | Người mua không ở lại
+e | vu | Bên ngoài thay đổi | Lãi suất, luật, lợi nhuận
+||
+> cau f co=32 | Bốn lý do đầu, đọc được trên biểu đồ | Lý do thứ năm, biểu đồ chỉ biết sau | vang
+
+@canh 1 | Khi tin xấu tới giữa chừng
+Đây là lý do thứ năm. Vùng từ 30 tới 34, mọi thứ đang rất đẹp. {a}Khối lượng nhỏ dần, {b}có cú thủng nhẹ rồi quay về. {:than_thien}Ai cũng thấy có vẻ tốt. {:lo_lang}{c}Rồi một sáng, doanh nghiệp báo mất khách hàng lớn nhất. Giá rơi hết biên độ, còn 29,5, khối lượng gấp hơn ba lần. {d}Chín phiên sau, còn 25. {:nghiem_tuc}{e}Không ai đọc sai biểu đồ cả. Chỉ là lý do mua, vừa biến mất.
+> nen tinXau tu=het-44 hien=het-30 den=cuoi+2
+a | chay | het | 0.9
+a | vung | 30 | 34
+b | chay | bat | 0.6
+b | nhan | rung | 28.4 | thủng nhẹ, quay về | den | -50
+c | chay | tin | 0.4
+c | nhan | tin | vol | gấp hơn 3 | do | -40 | -4
+d | chay | cuoi | 0.8
+d | nhan | cuoi | 27 | về 25 | do | 0
+||
+> ghi a | Trên biểu đồ | nen
+a | ✓ | Khối lượng nhỏ dần
+b | ✓ | Thủng nhẹ, rồi quay về
+> ghi c | Ngoài biểu đồ | tin | do
+c | ✕ | Mất khách hàng lớn nhất
+> cau e | Không ai đọc sai biểu đồ | Chỉ là lý do mua, vừa biến mất | vang
+
+@canh 1 | Giá giảm, chưa chắc là hỏng
+Nhưng cẩn thận, đừng nhảy sang cực kia. {a}Giá giảm 10 phần trăm, là bỏ ngay? {:nghiem_tuc}{b}Trên cổ phiếu chính của chương, có lúc giá từ 23,65 về 20,4, tức là giảm gần 14 phần trăm. {c}Mà câu chuyện vẫn đúng, vì khối lượng rất nhỏ. {:than_thien}{d}Bỏ một giả thuyết, vì bằng chứng đã đổi, chứ không vì giá vừa đỏ. {:nghiem_tuc}{e}Giá là một mẩu bằng chứng, không phải tất cả bằng chứng.
+> nen tichLuy tu=sc-10 hien=ar den=st+14
+b | chay | st | 0.8
+b | nhan | st | 23.2 | giảm gần 14% | do | 10
+c | nhan | st | vol | rất nhỏ | xanh | 20 | -12
+d | chay | st+10 | 0.8
+||
+> cau a | Giảm 10% là bỏ ngay? | Chưa chắc | den
+> cau d | Bỏ một giả thuyết | Vì bằng chứng đã đổi, không vì giá vừa đỏ | vang
+> cau e | Giá là một mẩu bằng chứng | Không phải tất cả bằng chứng | den
+
+@canh 1 | Hai câu hỏi để tách ra
+Khi giá đi ngược ý mình, hỏi hai câu. {a}Câu một: có mẩu bằng chứng nào, trong danh sách của mình, vừa bị lật ngược không? {b}Câu hai: nếu hôm nay mới thấy cổ phiếu này lần đầu, mình có viết cùng câu chuyện đó không? {:nghiem_tuc}{c}Cả hai đều ổn, thì giữ kế hoạch. {d}Một câu không ổn, thì bớt lại. {e}Cả hai đều không ổn, {:than_thien}thì hạt giống ấy, đã thối rồi.
+> ghi a co=26 | Giá đi ngược ý mình, hỏi | hoi
+a | 1 | Có mẩu bằng chứng nào vừa bị lật ngược?
+b | 2 | Nếu thấy lần đầu, mình có viết cùng câu chuyện đó?
+> bang cot=1fr,1.4fr dem=16 co=30 Trả lời xong | Thì làm gì
+c | Cả hai đều ổn | +Giữ kế hoạch
+d | Một câu không ổn | *Bớt lại
+e | Cả hai không ổn | -Hạt đã thối, dừng
+
+@canh 1 | Bốn bước cho ngày không như ý
+Vậy người mua lớn làm gì, lúc bằng chứng đổi? {a}Bước một, ghi lại quan sát mới, thật bình tĩnh. {b}Bước hai, sửa câu chuyện, dời điểm. {c}Bước ba, hạ mức tin cậy. {d}Bước bốn, hạ số tiền đang đặt. {:nghiem_tuc}Bạn thấy quen không? {:than_thien}{e}Vẫn là vòng tròn năm bước, chỉ quay theo chiều đi xuống. {:nghiem_tuc}Lúc lên dùng nó, thì lúc xuống cũng phải dùng nó.
+> buoc
+a | mat | Ghi quan sát mới | Thật bình tĩnh
+b | but | Sửa câu chuyện | Dời điểm
+c | nhiet | Hạ mức tin cậy | Theo bằng chứng
+d | tien | Hạ số tiền đang đặt | Theo mức tin cậy
+||
+> cau e co=34 | Vẫn vòng tròn năm bước | Quay theo chiều đi xuống | vang
+
+@canh 2 | Ba mã, đều đang lỗ mười phần trăm
+Tới lượt bạn. Ba cổ phiếu, đều đang lỗ 10 phần trăm. {a}Mã một: giá về gần đáy vùng, khối lượng nhỏ, doanh nghiệp vẫn lãi đều. {b}Mã hai: thủng đáy ba phiên, khối lượng gấp ba, chưa quay về. {c}Mã ba: biểu đồ vẫn đẹp, nhưng doanh nghiệp vừa mất giấy phép chính. {:hoai_nghi}{d}Mã nào giữ kế hoạch, mã nào phải bớt, mã nào phải dừng? {:nghiem_tuc}Dừng video nhé.
+> bang cot=0.4fr,1.5fr,1.5fr dem=16 co=30 Mã | Biểu đồ | Doanh nghiệp
+a | 1 | Gần đáy vùng, khối lượng nhỏ | Vẫn lãi đều
+b | 2 | Thủng đáy ba phiên, khối lượng gấp ba | Chưa có tin gì
+c | 3 | Vẫn đẹp | Vừa mất giấy phép chính
+||
+> ghi d | Cùng lỗ 10% | can
+d | ? | Giữ, bớt, hay dừng?
+> nghi d | Ba mã, ba quyết định
+
+@canh 2 | Cùng một số lỗ, ba quyết định
+{a}Mã một, giữ kế hoạch. Chưa có mẩu bằng chứng nào bị lật. {b}Mã hai, bớt thật mạnh, vì hai mẩu quan trọng vừa đổi. {c}Mã ba, dừng, dù biểu đồ chưa nói gì. Lý do mua đã mất. {:than_thien}{d}Con số lỗ thì giống nhau, mà ba quyết định khác nhau. {:nghiem_tuc}{e}Nếu bạn chỉ có một quy tắc, lỗ 10 là bán, {:than_thien}thì bạn vừa bán nhầm mã tốt nhất.
+> bang cot=0.4fr,1fr,2fr dem=17 co=31 Mã | Quyết định | Vì sao
+a | 1 | +Giữ kế hoạch | Chưa có mẩu nào bị lật
+b | 2 | -Bớt thật mạnh | Hai mẩu quan trọng vừa đổi
+c | 3 | -Dừng | Lý do mua đã mất, dù biểu đồ còn đẹp
+> hang
+> cau d | Số lỗ giống nhau | Quyết định khác nhau | den
+> cau e | Chỉ có quy tắc lỗ 10% là bán | Thì bán nhầm mã tốt nhất | vang
+> /hang
+
+@canh 2 | Vẫn cần một cái sàn cứng
+{:hoai_nghi}Vậy là không cần mức cắt lỗ bằng giá nữa? {:nghiem_tuc}{a}Vẫn cần, và viết trước khi mua. {b}Vì lúc hoảng, ta sẽ tìm ra đủ lý do, để nói bằng chứng chưa đổi. {c}Mức vô hiệu, đặt ở chỗ mà giá tới đó, câu chuyện không thể còn đúng nữa. {:than_thien}Ví dụ, dưới đáy của cú Spring. {d}Bằng chứng là cái đầu, {e}còn mức vô hiệu, là dây an toàn khi cái đầu mệt.
+> hang
+> cau a | Vẫn cần mức cắt lỗ | Viết trước khi mua | den
+> cau b | Lúc hoảng | Ta tìm đủ lý do để nói: chưa đổi | den
+> /hang
+> cau c co=34 | Mức vô hiệu | Giá tới đó, câu chuyện không thể còn đúng | vang
+> hang
+> cau d | Bằng chứng | Là cái đầu | den
+> cau e | Mức vô hiệu | Là dây an toàn, khi cái đầu mệt | den
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Khi nào nên bỏ giả thuyết tích lũy? {a}A, khi giá giảm một phiên mạnh. {b}B, khi bằng chứng không còn ủng hộ nó nữa. {c}C, khi đã chờ hơn ba tháng. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Khi nào nên bỏ giả thuyết tích lũy? | B
+a | A | Khi giá giảm một phiên mạnh
+b | B | Khi bằng chứng không còn ủng hộ nó nữa
+c | C | Khi đã chờ hơn ba tháng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Bằng chứng dựng nên câu chuyện, thì bằng chứng mới được quyền dỡ nó xuống. {a}Đáp án A thì một phiên đỏ, chưa nói được bao nhiêu. {c}Còn đáp án C, {:than_thien}chờ lâu chỉ làm mình mỏi, chứ không làm câu chuyện sai đi.
+> dap Khi nào nên bỏ giả thuyết tích lũy? | B | r
+a | A | Khi giá giảm một phiên mạnh | Một phiên chưa nói được bao nhiêu
+b | B | Khi bằng chứng không còn ủng hộ nó nữa | Bằng chứng dựng lên, bằng chứng dỡ xuống
+c | C | Khi đã chờ hơn ba tháng | Chờ lâu không làm câu chuyện sai
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về thất bại. {a}Hiểu nhầm thứ nhất: tích lũy hỏng, là phương pháp sai. {b}Phương pháp tốt nào cũng có những lần hỏng, và biết trước điều đó. {c}Hiểu nhầm thứ hai: người giỏi thì ít khi sai. {d}Họ sai thường xuyên, chỉ là sai nhỏ. {e}Hiểu nhầm thứ ba: chỉ cần nhìn biểu đồ là đủ. {f}Tin xấu lớn, có khi tới trước cây nến.
+> nham
+a | b | Tích lũy hỏng là phương pháp sai | Phương pháp nào cũng có lần hỏng
+c | d | Người giỏi ít khi sai | Sai thường xuyên, chỉ là sai nhỏ
+e | f | Chỉ cần nhìn biểu đồ là đủ | Tin xấu lớn, có khi tới trước
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn xem cửa thua ở đâu. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã bạn đang giữ, {c}vào tab Mức giá, tìm Mức vô hiệu. {d}Rồi sang tab Kịch bản, đọc kịch bản xấu nhất. {e}Cuối cùng, mở Phân tích cơ bản, xem lợi nhuận có gì mới không. {:nghiem_tuc}{f}Ba chỗ đó, là ba nơi bằng chứng hay đổi nhất.
+> app
+a | Phương pháp Wyckoff
+b | Mã bạn đang giữ
+c | Tab Mức giá
+> hang
+> ghi c | Ba nơi bằng chứng hay đổi | khien | den
+c | 1 | Mức vô hiệu
+d | 2 | Kịch bản xấu nhất
+e | 3 | Lợi nhuận, trong Phân tích cơ bản
+> cau f | Mỗi tuần ghé một lần | Ba nơi, chỉ mất vài phút | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ hạt giống. {a}Thứ nhất, tích lũy là một giả thuyết, nên nó được phép sai. {b}Thứ hai, bỏ nó khi bằng chứng đổi, đừng bỏ chỉ vì một phiên đỏ. {c}Thứ ba, có sẵn mức vô hiệu, cho ngày cái đầu mệt mỏi.
+> cot
+a | mam | Được phép sai | Vì nó là giả thuyết
+b | soi | Bỏ khi bằng chứng đổi | Đừng bỏ vì một phiên đỏ
+c | khien | Có sẵn mức vô hiệu | Cho ngày cái đầu mệt
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn viết bản kế hoạch thua. {a}Chọn một mã đang giữ, hoặc đang theo dõi. {b}Viết ba mẩu bằng chứng đang đỡ nó. {c}Mỗi mẩu, viết: điều gì sẽ lật nó? {d}Viết mức vô hiệu. {e}Tab Mức giá có trên app. Bài sau, ta dìm quả bóng xuống nước: {f}nếu nó không nổi lên, thì sao? {:vui}Hẹn gặp bạn ở bài 5.34.
+> viec Bản kế hoạch thua
+a | Chọn một mã | Đang giữ, hoặc theo dõi
+b | Ba mẩu bằng chứng | Đang đỡ nó
+c | Mỗi mẩu | Điều gì sẽ lật nó?
+d | Mức vô hiệu | Ghi bằng con số
+||
+> ghi e | Trên app Paper2Pro | khien | den
+e | → | Phương pháp Wyckoff, tab Mức giá
+> ghi f | Bài sau · 5.34 | sach
+f | ? | Dìm bóng xuống, mà không nổi lên?
+> luuy f

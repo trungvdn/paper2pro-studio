@@ -1,0 +1,185 @@
+@bai 5.2 | Bài toán của Composite Man
+
+@canh 0 | Con voi trong cửa hàng gốm
+Một con voi bước vào cửa hàng gốm. {a}Trong đó chẳng có kẻ thù nào của nó cả. {b}Vậy mà chỉ xoay người một cái, cả kệ bát đã rung lên. {c}Muốn đi qua, nó phải đi thật chậm, dò từng bước. {:hoai_nghi}Cái gì đang làm khó con voi? {:nghiem_tuc}{d}Không phải ai khác, chính là kích thước của nó. {e}Với người quản lý hàng nghìn tỷ đồng, chuyện cũng y như vậy.
+> buoc co=32 cach=14
+a | dung | Không có kẻ thù nào | Trong cửa hàng chỉ có bát đĩa
+b | canh | Xoay người một cái | Cả kệ bát đã rung lên | do
+c | gio | Phải đi thật chậm | Dò từng bước | vang
+> hang
+> cau d | Cái làm khó con voi | Chính là kích thước của nó | vang
+> cau e | Người quản lý hàng nghìn tỷ | Chuyện cũng y như vậy | den
+> /hang
+
+@canh 0 | Bài này học gì
+Bài trước, bạn thấy vì sao phải mua dần. Bài này đi vào đầu của người mua. {a}Bạn sẽ biết đối thủ lớn nhất của họ là ai. {b}Bạn sẽ thấy họ thiếu bốn thứ, mà tiền không nằm trong đó. {c}Và năm bài toán phải giải cùng một lúc. {:than_thien}Đây là {d}bài hai của phần một. Nhắc lại một chút: Composite Man là một mô hình để ta suy nghĩ, không phải một người có thật.
+> cot cao=310
+a | nguoi | Đối thủ lớn nhất | Không phải nhà đầu tư nhỏ lẻ
+b | hoi | Bốn thứ họ thiếu | Tiền không nằm trong đó | den
+c | can | Năm bài toán | Phải giải cùng một lúc
+> dai d
+
+@canh 1 | Một trăm triệu, và mười nghìn tỷ
+Hai nhà đầu tư cùng thích một cổ phiếu, cùng một ngày. {a}Người thứ nhất có một trăm triệu đồng. {b}Đặt lệnh, vài giây là xong. {c}Người thứ hai có mười nghìn tỷ. {d}Đặt một lệnh hết số tiền ấy, cả thị trường sẽ nhìn thấy, và giá chạy mất. {:hoai_nghi}Cùng một ý tưởng. {:nghiem_tuc}{e}Với người thứ nhất, nó là một cú bấm. Với người thứ hai, nó là một dự án nhiều tháng.
+> hang
+> ghi a | Có 100 triệu đồng | nguoi | den
+b | ✓ | Đặt lệnh, vài giây là xong
+> ghi c | Có 10.000 tỷ đồng | bank
+d | ✕ | Cả thị trường nhìn thấy lệnh
+d | ✕ | Giá chạy trước khi mua đủ
+> /hang
+> cau e co=36 | Cùng một ý tưởng | Người này là một cú bấm, người kia là một dự án nhiều tháng | vang
+
+@canh 1 | Dấu chân trên cát
+Hiện tượng này có tên: {a}Market Impact, tức là tác động lên giá, của chính lệnh mình đặt. {b}Nó giống dấu chân trên cát, người càng nặng, dấu càng sâu. {c}Cổ phiếu giao dịch nhiều, thì như cát cứng, dấu chân mờ. {d}Cổ phiếu giao dịch ít, thì như cát ướt, bước nào cũng lún. {:nghiem_tuc}Nên trước khi hỏi cổ phiếu này có tốt không, họ phải hỏi thêm: {e}cổ phiếu này có chứa nổi mình không?
+> cau a | Market Impact | Tác động lên giá, của chính lệnh mình đặt | den
+> hang
+> ghi c | Giao dịch nhiều, như cát cứng | dung
+c | ✓ | Dấu chân mờ, giá gần như không đổi
+> ghi d | Giao dịch ít, như cát ướt | canh | do
+d | ✕ | Bước nào cũng lún, lệnh nào cũng đẩy giá
+> /hang
+> hang
+> cau b | Người càng nặng | Dấu càng sâu | den
+> cau e | Họ phải hỏi thêm | Cổ phiếu này có chứa nổi mình không? | vang
+> /hang
+
+@canh 1 | Bốn thứ họ thiếu
+Ta hay nghĩ, nhiều tiền thì không thiếu gì. {:nghiem_tuc}Thật ra họ thiếu bốn thứ. {a}Thiếu thanh khoản, tức là lượng cổ phiếu được mua bán mỗi ngày. {b}Thiếu người bán, vì có người bán thì mới mua được. {c}Thiếu thời gian, vì giá không chờ ai. {d}Và thiếu kiên nhẫn. {:than_thien}Cái này thì giống hệt chúng ta. {:bat_ngo}Thứ duy nhất họ không thiếu, {e}lại chính là tiền.
+> buoc so=1 co=32 cach=13
+a | nuoc | Thanh khoản | Lượng cổ phiếu mua bán mỗi ngày
+b | nhom | Người bán | Có người bán, thì mới mua được
+c | gio | Thời gian | Giá không chờ ai
+d | tim | Kiên nhẫn | Cái này giống hệt chúng ta
+||
+> cau e co=40 | Thứ duy nhất họ không thiếu | Lại chính là tiền | vang
+
+@canh 1 | Năm bài toán giằng nhau
+Bài trước có năm mục tiêu. Nhìn kỹ, đó là năm bài toán đang giằng nhau. {a}Chỉ lo mua thật nhanh, thì giá vốn tăng. {b}Chỉ lo giữ giá thật thấp, thì kéo dài mãi. {c}Chỉ lo giấu mình, thì mua không đủ hàng. {d}Chỉ lo nhận hết hàng người ta bán, thì cạn tiền trước khi xong. {:nghiem_tuc}Và bài toán thứ năm, ít người nghĩ tới: {e}mua xong rồi, liệu còn ai muốn mua nữa không? {:than_thien}Không còn người mua mới, thì giá lên bằng gì?
+> bang cot=1fr,1fr dem=19 co=30 Chỉ lo một việc | Thì hỏng việc khác
+a | Mua thật nhanh | -Giá vốn tăng
+b | Giữ giá thật thấp | -Kéo dài quá lâu
+c | Giấu mình thật kỹ | -Mua không đủ hàng
+d | Nhận hết hàng được bán ra | -Cạn tiền trước khi xong
+> cau e | Bài toán thứ năm | Mua xong rồi, liệu còn ai muốn mua nữa không? | vang
+
+@canh 1 | Vùng đi ngang là một thanh tiến độ
+Vì phải cân cả năm, họ không nghĩ theo từng phiên. {a}Ta hỏi: hôm nay mua hay bán? {b}Họ hỏi: ba tháng tới, cần xong bao nhiêu phần trăm? {c}Trên cổ phiếu mô phỏng, thử tưởng tượng một kế hoạch. Tới đây, xong 15 phần trăm. {d}Tới đây, 45. {e}Tới đây, 80. {:nghiem_tuc}Đây là ví dụ tự đặt ra, không đọc được từ biểu đồ. {:than_thien}Nhưng nó cho thấy, {f}họ nhìn vùng đi ngang này như một thanh tiến độ.
+> nen tichLuy tu=truoc-14 hien=truoc den=hetC
+b | vung | 20 | 24
+c | chay | st | 1
+c | nhan | st | 25.6 | xong 15% | xanh | -10
+d | chay | st+36 | 1.2
+d | nhan | st+36 | 25.6 | xong 45% | xanh
+e | chay | hetB | 1.2
+e | nhan | hetB | 25.6 | xong 80% | xanh | -24
+||
+> ghi a | Ta hỏi | nguoi | den
+a | ? | Hôm nay mua hay bán?
+> ghi b | Họ hỏi | bank
+b | ? | Ba tháng tới, cần xong bao nhiêu phần trăm?
+> cau f | Vùng đi ngang | Là một thanh tiến độ | vang
+
+@canh 1 | Khói và lửa
+Vì sao chương này không bắt đầu bằng những mẫu hình? {a}Vì vùng đi ngang, tiếng Anh là Trading Range, không phải thứ họ muốn tạo ra. {b}Thứ họ muốn là đủ hàng, ở giá tốt. {c}Vùng đi ngang chỉ là dấu vết để lại, khi ai đó mua dần mà không để giá chạy. {:nghiem_tuc}Giống như khói và lửa. {d}Học thuộc hình của khói, không giúp bạn hiểu lửa. {:than_thien}{e}Còn hiểu lửa rồi, thì nhìn khói sẽ rất khác.
+> hang
+> ghi a | Trading Range, vùng đi ngang | mat | den
+a | ✕ | Không phải thứ họ muốn tạo ra
+c | • | Là dấu vết, khi mua dần mà không để giá chạy
+> ghi b | Thứ họ thật sự muốn | kho
+b | ✓ | Đủ hàng
+b | ✓ | Ở giá tốt
+> /hang
+> hang
+> cau d | Học thuộc hình của khói | Không giúp bạn hiểu lửa | den
+> cau e | Hiểu lửa rồi | Nhìn khói sẽ rất khác | vang
+> /hang
+
+@canh 2 | Cổ phiếu nào chứa nổi bạn
+Giờ bạn ngồi ghế giám đốc đầu tư. {a}Quỹ muốn mua 3.000 tỷ đồng, và tự đặt luật: mỗi phiên chỉ chiếm tối đa một phần năm giá trị giao dịch. {b}Cổ phiếu X, mỗi phiên giao dịch 30 tỷ, kỳ vọng lãi 60 phần trăm. {c}Cổ phiếu Y, 150 tỷ, kỳ vọng lãi 40. {d}Cổ phiếu Z, 600 tỷ, kỳ vọng lãi 15. {:hoai_nghi}{e}Bạn chọn cổ phiếu nào? {:nghiem_tuc}Dừng video, tính số phiên trước, rồi hãy chọn.
+> cau a | Quỹ muốn mua 3.000 tỷ | Mỗi phiên tối đa một phần năm giá trị giao dịch | den
+> bang cot=1fr,1.2fr,1fr dem=20 co=30 Cổ phiếu | Giao dịch mỗi phiên | Kỳ vọng lãi
+b | X | 30 tỷ | +60%
+c | Y | 150 tỷ | +40%
+d | Z | 600 tỷ | +15%
+||
+> ghi e | Cần quyết định | hoi
+e | 1 | Mỗi cổ phiếu cần bao nhiêu phiên?
+e | 2 | Bạn chọn cổ phiếu nào?
+> nghi e | Tính số phiên trước
+
+@canh 2 | Lãi nhất chưa chắc mua được
+{a}X: mỗi phiên mua được 6 tỷ, cần 500 phiên, tức là hơn hai năm. {:bat_ngo}Lãi cao nhất, mà gần như không mua nổi. {b}Y: mỗi phiên 30 tỷ, cần 100 phiên, khoảng năm tháng. {c}Z: mỗi phiên 120 tỷ, chỉ cần 25 phiên, nhưng lãi mỏng. {:nghiem_tuc}{d}Với quy mô này, nhiều người sẽ nghiêng về Y. {:than_thien}Bạn chọn khác cũng được. {e}Điều cần thấy là: kích thước của người mua, tự nó đã gạch bớt lựa chọn.
+> bang cot=0.7fr,1.1fr,1.2fr,1fr dem=20 co=30 Cổ phiếu | Mua mỗi phiên | Số phiên | Kỳ vọng lãi
+a | X | 6 tỷ | -500, hơn 2 năm | +60%
+b | Y | 30 tỷ | *100, khoảng 5 tháng | +40%
+c | Z | 120 tỷ | +25, hơn 1 tháng | +15%
+> hang
+> cau d | Với quy mô này | Nhiều người sẽ nghiêng về Y | den
+> cau e | Điều cần thấy | Kích thước của người mua, tự nó gạch bớt lựa chọn | vang
+> /hang
+
+@canh 2 | Lợi thế của con kiến
+Giờ đổi lại, bạn là chính bạn, với 100 triệu đồng. {a}Cổ phiếu X, mỗi phiên giao dịch 30 tỷ. {b}Lệnh của bạn bằng một phần ba trăm. {:vui}{c}Mua xong ngay trong buổi sáng, giá gần như không đổi. {:than_thien}Con voi phải rón rén, còn con kiến đi qua cửa hàng gốm, chẳng vỡ cái gì. {:nghiem_tuc}{d}Vào nhanh, ra nhanh, là lợi thế thật của người ít vốn. {e}Đổi lại, bạn không có đội nghiên cứu như họ, nên càng phải có kỷ luật.
+> bang cot=1fr,1fr dem=20 co=31 Bạn, với 100 triệu đồng | Kết quả
+a,b | X giao dịch 30 tỷ mỗi phiên | Lệnh của bạn bằng 1 phần 300
+c | Thời gian mua | +Xong ngay trong buổi sáng
+c | Tác động lên giá | +Gần như không có
+> hang
+> cau d | Lợi thế thật của người ít vốn | Vào nhanh, ra nhanh | vang
+> cau e | Đổi lại | Không có đội nghiên cứu, nên càng phải có kỷ luật | den
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Đối thủ lớn nhất của người mua lớn, khi tích lũy, là ai? {a}A, chính quy mô vốn của họ. {b}B, những nhà đầu tư nhỏ lẻ. {c}C, các công ty chứng khoán. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Đối thủ lớn nhất của người mua lớn, khi tích lũy, là ai? | A
+a | A | Chính quy mô vốn của họ
+b | B | Những nhà đầu tư nhỏ lẻ
+c | C | Các công ty chứng khoán
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Vốn càng lớn, lệnh càng đẩy giá, và càng ít cổ phiếu chứa nổi. {b}Nhà đầu tư nhỏ lẻ không phải đối thủ, {:than_thien}họ là người bán, mà người mua lớn thì đang rất cần người bán. {:nghiem_tuc}{c}Công ty chứng khoán chỉ là nơi chuyển lệnh. Con voi, nhớ không, chỉ bị khó bởi chính nó.
+> dap Đối thủ lớn nhất của người mua lớn, khi tích lũy, là ai? | A | r
+a | A | Chính quy mô vốn của họ | Vốn càng lớn, lệnh càng đẩy giá
+b | B | Những nhà đầu tư nhỏ lẻ | Họ là người bán, mà người mua lớn cần người bán
+c | C | Các công ty chứng khoán | Chỉ là nơi chuyển lệnh
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về bài toán này. {a}Hiểu nhầm thứ nhất: người lớn tích lũy để hại người nhỏ. {b}Họ đang giải bài toán của mình, là mua đủ hàng ở giá tốt. {c}Hiểu nhầm thứ hai: chỉ cần giải xong từng bài toán một. {d}Năm bài toán giằng nhau, phải cân cả năm cùng lúc. {e}Hiểu nhầm thứ ba: vốn nhỏ thì luôn thiệt. {f}Vốn nhỏ vào ra dễ hơn, đó là một lợi thế thật.
+> nham
+a | b | Người lớn tích lũy để hại người nhỏ | Họ đang giải bài toán của chính mình
+c | d | Giải xong từng bài toán một là được | Phải cân cả năm cùng lúc
+e | f | Vốn nhỏ thì luôn thiệt | Vào ra dễ hơn là một lợi thế thật
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn thử so hai cổ phiếu, như so cát cứng với cát ướt. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã giao dịch rất nhiều, rồi một mã giao dịch ít. {c}Bật lớp Khối lượng cho cả hai. {d}Tìm những phiên khối lượng bỗng lớn gấp đôi. {:hoai_nghi}{e}Ở mã nào, giá nhảy xa hơn? {:nghiem_tuc}Mã đó dễ bị lệnh lớn đẩy đi hơn, {:than_thien}và cũng khó thoát ra hơn, khi thị trường xấu.
+> app
+a | Phương pháp Wyckoff
+b | Hai mã, nhiều và ít
+c | Lớp Khối lượng
+> hang
+> ghi d | Tìm trên cả hai mã | soi | den
+d | • | Phiên khối lượng bỗng lớn gấp đôi
+> cau e | Tự hỏi | Ở mã nào, giá nhảy xa hơn? | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ cửa hàng gốm. {a}Thứ nhất, đối thủ lớn nhất của người mua lớn, là quy mô vốn của chính họ. {b}Thứ hai, họ không thiếu tiền, họ thiếu thanh khoản, người bán, thời gian, và kiên nhẫn. {c}Thứ ba, vùng đi ngang là hệ quả của việc gom hàng, không phải thứ được vẽ ra để ta nhận mặt.
+> cot
+a | nguoi | Quy mô là đối thủ | Lệnh càng lớn, giá càng chạy
+b | gio | Bốn thứ họ thiếu | Thanh khoản, người bán, thời gian, kiên nhẫn
+c | mat | Vùng đi ngang là hệ quả | Khói, không phải lửa
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tập năm câu hỏi của người ra quyết định. {a}Chọn một mã, giả sử bạn quản lý một quỹ lớn. {b}Cần bao nhiêu cổ phiếu, mất bao lâu để mua đủ? {c}Thanh khoản có đáp ứng không, giá vốn mục tiêu là bao nhiêu? {d}Nếu thị trường phát hiện ra mình, thì sao? {e}Số liệu giao dịch có trên app. Bài sau, ta mở kho hàng: {f}vì sao lượng hàng đang nắm, lại quý hơn mọi dự đoán? {:vui}Hẹn gặp bạn ở bài 5.3.
+> viec Năm câu hỏi của người ra quyết định
+a | Chọn một mã | Giả sử bạn quản lý một quỹ lớn
+b | Câu 1 và 2 | Cần bao nhiêu? Mất bao lâu?
+c | Câu 3 và 4 | Thanh khoản đủ không? Giá vốn mục tiêu?
+d | Câu 5 | Bị phát hiện thì sao?
+||
+> ghi e | Trên app Paper2Pro | vol | den
+e | → | Phương pháp Wyckoff, lớp Khối lượng
+> ghi f | Bài sau · 5.3 | sach
+f | ? | Vì sao hàng đang nắm quý hơn mọi dự đoán?
+> luuy f

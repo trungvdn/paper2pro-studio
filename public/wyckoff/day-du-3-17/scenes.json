@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-17",
+ "title": "Nỗ lực nhỏ nhưng kết quả lớn",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Con thuyền trôi rất nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Câu người ta hay nói",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Tăng xa, khối lượng nhỏ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Hay gặp ở đâu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Giảm mạnh, khối lượng nhỏ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Hai lời giải thích",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Nỗ lực nhỏ không phải là không có tiền",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Giá giảm tám phần trăm",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Bốn việc kiểm tra",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Bốn cảnh của ô này",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-1",
+ "title": "Thị trường có thật sự ngẫu nhiên?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Ngã tư lúc năm giờ chiều",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Nếu mọi thứ đều là may rủi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Từng giao dịch thì khó đoán",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Nhưng hành vi thì lặp lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Ba điều hay lặp lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Có ích dù không đúng tuyệt đối",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Câu hỏi mà Wyckoff đặt ra",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ba đợt giảm trên biểu đồ",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Áp lực bán yếu dần",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Điều ta không được nói",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

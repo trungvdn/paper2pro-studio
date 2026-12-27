@@ -1,0 +1,184 @@
+@bai 6.13 | Tư duy trong Phase B
+
+@canh 0 | Can lớn, chai nhỏ
+Trong bếp, bạn có một can dầu ăn hai mươi lít, và một chai nhỏ, cổ bé xíu. {a}Dốc ngược can xuống, thì sao? {:lo_lang}{b}Dầu tràn ra bếp, chai chỉ được một ít. {:than_thien}Nên bạn rót chậm, {c}mắt nhìn miệng chai, chứ không nhìn cái can. {d}Chai kịp nuốt, thì rót tiếp. Sắp trào, thì nâng tay lên. {:nghiem_tuc}{e}Phase B, là rót cả một can hàng, qua cái cổ chai của thị trường.
+> hang
+> ghi a | Dốc ngược can | nuoc | do
+b | ✕ | Dầu tràn ra bếp
+b | ✕ | Chai chỉ được một ít
+> ghi c | Rót chậm | mat
+c | ✓ | Mắt nhìn miệng chai
+d | ✓ | Kịp nuốt thì rót, sắp trào thì nâng tay
+> /hang
+> cau e co=36 | Phase B | Rót cả can hàng, qua cổ chai của thị trường | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Cuộc họp thứ hai, câu hỏi đã đổi. {a}Bạn sẽ thấy, vì sao họ thôi hỏi có nên bán không, mà hỏi bán thế nào. {b}Bạn sẽ học cách họ chỉnh tay mỗi ngày, theo miệng chai. {c}Và vì sao, họ không cố bán ở giá cao nhất. {:than_thien}Đây là {d}bài hai của phần ba.
+> cot cao=310
+a | hoi | Bán thế nào? | Thay cho có nên bán không
+b | mat | Chỉnh tay mỗi ngày | Theo miệng chai | den
+c | nui | Không đòi giá cao nhất | Vậy họ đòi gì?
+> dai d
+
+@canh 1 | Quyết xong, mới tới phần khó
+Ở cuộc họp trước, họ còn đặt câu hỏi. {a}Giờ, bằng chứng đã nghiêng, khoảng 60 phần trăm về phía phân phối. {b}Quyết định thì có rồi: bán. {:hoai_nghi}Xong việc? {:nghiem_tuc}{c}Chưa. Quyết định chỉ mất một buổi chiều. {d}Còn làm cho xong, mất mấy tháng. {:than_thien}Giống như quyết định sơn lại nhà ấy. {e}Gật đầu thì nhanh, cạo tường mới lâu.
+> thanh nhan=300 cao=58 Thời gian, con số minh họa | 100 | c | Phiên
+c | Ra quyết định | 2 | Một buổi chiều | xanh
+d | Làm cho xong | 70 | Khoảng ba tháng rưỡi | do
+> hang
+> cau a | Bằng chứng đã nghiêng | Khoảng 60% về phía phân phối | den
+> cau b | Quyết định thì có rồi | Bán | den
+> /hang
+> cau e | Gật đầu thì nhanh | Cạo tường mới lâu | vang
+
+@canh 1 | Cùng một kho, hai cách rót
+Ta tính thử, với kho 100 triệu cổ phiếu, giá đang 50. {a}Cách một, dốc ngược can: bán trong vài phiên, giá bị ép xuống, bán được trung bình khoảng 43. {b}Cách hai, rót chậm trong mấy tháng, trung bình khoảng 48. {:hoai_nghi}Chênh có 5 nghìn một cổ phiếu, đáng gì? {:nghiem_tuc}{c}Nhân với 100 triệu, là 500 tỷ đồng. {:than_thien}{d}Vậy là chỉ riêng cách rót, đã đáng giá nửa nghìn tỷ.
+> bang cot=1.2fr,1fr,1fr,1fr dem=19 co=30 Cách rót | Thời gian | Giá trung bình | Thu về
+a | Dốc ngược can | Vài phiên | -43 | 4.300 tỷ
+b | Rót chậm | Vài tháng | +48 | 4.800 tỷ
+> cau c co=36 | Chênh 5 nghìn, nhân 100 triệu cổ phiếu | 500 tỷ đồng | vang
+> cau d | Chỉ riêng cách rót | Đã đáng giá nửa nghìn tỷ, con số minh họa | den
+
+@canh 1 | Mỗi ngày một vòng nhỏ
+Vậy mỗi ngày, họ làm gì? {a}Buổi sáng, đưa ra một ít hàng. {b}Rồi nhìn: có người mua nhận không? {c}Nhận hết mà giá vẫn yên, thì mai làm tiếp như vậy. {d}Giá vừa chùng xuống, thì mai bớt tay, có khi nghỉ hẳn vài hôm. {:nghiem_tuc}{e}Không có lịch cố định, chỉ có miệng chai. {:than_thien}Nên khối lượng của họ, ngày nhiều ngày ít, trông chẳng theo quy luật nào.
+> vong Một ngày trong Phase B
+a | Đưa ra một ít hàng
+b | Nhìn xem ai nhận
+c | Giá yên, mai làm tiếp
+d | Giá chùng, mai bớt tay
+||
+> cau e co=34 | Không có lịch cố định | Chỉ có miệng chai | vang
+
+@canh 1 | Bảng điều khiển đổi đồng hồ
+{:hoai_nghi}Lúc này, trên bàn làm việc của họ, có những con số gì? {:nghiem_tuc}{a}Không có con số lãi, vì lãi đã nằm đó rồi. {b}Có khối lượng mỗi phiên, để biết cổ chai hôm nay rộng bao nhiêu. {c}Có mức giá chùng xuống, sau mỗi lần bán. {d}Có tốc độ người mua mới quay lại. {:than_thien}{e}Còn bạn, sáng nay mở app, con số đầu tiên bạn nhìn là số nào?
+> hang
+> ghi a | Không có trên bàn | tien | do
+a | ✕ | Lãi bao nhiêu
+a | • | Vì lãi đã nằm đó rồi
+> ghi b | Có trên bàn | dulieu
+b | 1 | Khối lượng mỗi phiên
+c | 2 | Giá chùng xuống bao nhiêu
+d | 3 | Người mua quay lại nhanh không
+> /hang
+> cau e co=36 | Sáng nay mở app | Con số đầu tiên bạn nhìn, là số nào? | vang
+
+@canh 1 | Hai người vui vì cùng một điều
+Ta nhìn vùng đi ngang ấy, từ hai phía. {a}Giá giảm về 45, {b}rồi có người mua đẩy lên lại, {c}hết lần này tới lần khác. {d}Người đứng ngoài nghĩ: khỏe quá, sắp lên tiếp. {e}Người bán lớn nghĩ: tốt quá, vẫn còn người mua. {:nghiem_tuc}Cùng một biểu đồ, cùng một niềm vui, mà hai ý hoàn toàn khác nhau. {:than_thien}{f}Miệng chai còn rộng, người rót dầu mừng, chứ không phải cái chai.
+> nen phanPhoi tu=bc-8 hien=st den=hetB+3
+a | vung | 45 | 50
+a | chay | b1 | 1
+c | chay | hetB | 1.5
+b | nhan | b1-14 | 42.4 | lại có người mua | xanh
+c | nhan | b1+18 | 42.4 | lại có người mua | xanh
+||
+> ghi d | Cùng một niềm vui | nhom
+d | • | Đứng ngoài: khỏe quá, sắp lên tiếp
+e | • | Người bán lớn: vẫn còn người mua
+> cau f | Miệng chai còn rộng | Người rót dầu mừng, chứ không phải cái chai | vang
+
+@canh 1 | Không đòi bán đúng đỉnh
+Ta hay mơ, bán được đúng mức cao nhất. {:nghiem_tuc}{a}Với kho 100 triệu, mơ ước ấy vô nghĩa. {b}Ở đúng mức cao nhất, có khi chỉ khớp được vài trăm nghìn cổ phiếu. {c}Họ đòi một thứ khác: giá trung bình tốt, trên toàn bộ kho. {d}Bán 47, 49, 48, 50, rồi lại 47. {:than_thien}{e}Chẳng phiên nào đáng khoe, nhưng cộng lại thì rất đẹp.
+> hang
+> cau a | Bán đúng mức cao nhất | Với kho 100 triệu, là vô nghĩa | den
+> cau b | Ở đúng mức ấy | Có khi chỉ khớp được vài trăm nghìn | den
+> /hang
+> chuoi do
+d | Bán 47
+d | Bán 49
+d | Bán 48
+d | Bán 50
+d | Bán 47
+> hang
+> cau c | Họ đòi | Giá trung bình tốt, trên toàn bộ kho | den
+> cau e | Chẳng phiên nào đáng khoe | Nhưng cộng lại thì rất đẹp | vang
+> /hang
+
+@canh 2 | Hôm nay rót bao nhiêu?
+Bài tập, bạn cầm can. Kế hoạch là bán khoảng một triệu cổ phiếu mỗi phiên. {a}Thứ hai: bán một triệu, giá đứng yên. {b}Thứ ba: bán một triệu, giá giảm 3 phần trăm, tới cuối phiên không hồi. {c}Thứ tư: có tin tốt, khối lượng cả chợ gấp ba, giá lên 4 phần trăm. {:hoai_nghi}{d}Sau mỗi ngày, ngày kế tiếp bạn tăng tay, giữ nguyên, hay giảm tay? {:nghiem_tuc}Dừng video, viết ba chữ nhé.
+> bang cot=0.7fr,1.1fr,1.6fr dem=18 co=30 Ngày | Bạn bán | Thị trường trả lời
+a | Thứ hai | 1 triệu | Giá đứng yên
+b | Thứ ba | 1 triệu | Giảm 3%, cuối phiên không hồi
+c | Thứ tư | Chưa bán | Khối lượng gấp ba, giá lên 4%
+||
+> ghi d | Sau mỗi ngày, bạn chọn | but
+d | 1 | Tăng tay
+d | 2 | Giữ nguyên
+d | 3 | Giảm tay
+> nghi d | Viết ba chữ
+
+@canh 2 | Giữ, giảm, rồi tăng
+{a}Sau thứ hai: giữ nguyên, miệng chai nuốt vừa đủ. {b}Sau thứ ba: giảm tay, có khi nghỉ vài phiên. {c}Còn thứ tư, cổ chai bỗng rộng gấp ba, đó là ngày để rót nhiều hơn. {:nghiem_tuc}Bạn có thấy điều gì lạ không? {d}Ngày tin tốt, giá lên mạnh, lại là ngày họ bán nhiều nhất. {:than_thien}Không phải vì họ biết tin ấy sai. {e}Chỉ vì hôm đó, nhiều người muốn mua nhất.
+> bang cot=0.8fr,1fr,1.8fr dem=20 co=31 Sau ngày | Chọn | Vì
+a | Thứ hai | Giữ nguyên | Miệng chai nuốt vừa đủ
+b | Thứ ba | -Giảm tay | Dầu đang trào ra
+c | Thứ tư | +Tăng tay | Cổ chai rộng gấp ba
+> hang
+> cau d | Ngày tin tốt, giá lên mạnh | Lại là ngày họ bán nhiều nhất | den
+> cau e | Không phải họ biết tin ấy sai | Hôm đó nhiều người muốn mua nhất | vang
+> /hang
+
+@canh 2 | Nếu chai bỗng thành cái chậu
+Có khi, người mua đông tới mức kỳ lạ. {a}Bán bao nhiêu, cũng có người nhận, giá vẫn cứ lên. {:hoai_nghi}Họ mừng không? {:nghiem_tuc}{b}Mừng, nhưng dừng tay, và hỏi: hay là mình hiểu sai? {c}Có thể người mua mới, cũng là một quỹ lớn, và đang gom. {d}Khi ấy, mức tin cậy 60, phải viết lại. {:than_thien}{e}Người rót giỏi, không chỉ nhìn cái chai. Người ấy còn tự hỏi, có phải mình cầm nhầm can không.
+> buoc so=1 co=32 cach=13
+a | nhom | Bán bao nhiêu cũng hết | Mà giá vẫn cứ lên
+b | dung | Dừng tay, và hỏi | Hay là mình hiểu sai? | vang
+c | bank | Người mua mới | Có thể cũng là một quỹ lớn đang gom
+d | but | Mức tin cậy 60% | Phải viết lại
+||
+> cau e co=32 | Người rót giỏi | Còn tự hỏi, mình có cầm nhầm can không | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Trong Phase B, thành công của người bán lớn được đo bằng gì? {a}A, bán được đúng đỉnh. {b}B, giao được hàng, với giá trung bình tốt. {c}C, không ai trong phòng họp buồn ngủ. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trong Phase B, thành công của người bán lớn được đo bằng gì? | B
+a | A | Bán được đúng đỉnh
+b | B | Giao được hàng, với giá trung bình tốt
+c | C | Không ai trong phòng họp buồn ngủ
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Cả can dầu vào được trong chai, và bếp vẫn sạch. {a}Đáp án A, một giọt rót đẹp, không nói gì về cả can. {c}Còn đáp án C, {:than_thien}bảy mươi phiên làm đúng một việc, tôi nghĩ có người đã ngủ rồi. Mà ngủ được, là làm đúng đấy.
+> dap Trong Phase B, thành công của người bán lớn được đo bằng gì? | B | r
+a | A | Bán được đúng đỉnh | Một giọt đẹp, không nói gì về cả can
+b | B | Giao được hàng, với giá trung bình tốt | Dầu vào chai, và bếp vẫn sạch
+c | C | Không ai trong phòng họp buồn ngủ | Bảy mươi phiên một việc, chắc có người ngủ
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm khi rót. {a}Hiểu nhầm thứ nhất: họ bán đều đặn mỗi ngày. {b}Họ bán theo miệng chai, nên lúc nhiều, lúc nghỉ. {c}Hiểu nhầm thứ hai: giá lên trong vùng, là họ thôi bán. {d}Giá lên, đông người mua, thường là lúc bán dễ nhất. {e}Hiểu nhầm thứ ba: ta cũng phải chia ra bảy mươi lần bán. {f}Bạn có một nghìn cổ phiếu, thì vài lần là đủ rồi.
+> nham
+a | b | Họ bán đều đặn mỗi ngày | Theo miệng chai, lúc nhiều, lúc nghỉ
+c | d | Giá lên trong vùng là họ thôi bán | Đông người mua là lúc bán dễ nhất
+e | f | Ta cũng phải chia bảy mươi lần | Một nghìn cổ phiếu, vài lần là đủ
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi đo miệng chai. {a}Mở trang Phương pháp Wyckoff, {b}chọn một mã đang đi ngang ở vùng cao, bật lớp Khối lượng. {c}Tìm năm phiên có khối lượng lớn nhất trong vùng. {d}Đếm xem mấy phiên đóng cửa gần mức cao nhất, mấy phiên bị kéo xuống. {:nghiem_tuc}{e}Đông người mua, mà giá không giữ được, là miệng chai đang phải nuốt rất nhiều.
+> app
+a | Phương pháp Wyckoff
+b | Mã đi ngang ở vùng cao
+c | Lớp Khối lượng
+> hang
+> ghi c | Năm phiên đông nhất | vol | den
+c | 1 | Đánh dấu cả năm
+d | 2 | Mấy phiên đóng gần mức cao?
+d | 3 | Mấy phiên bị kéo xuống?
+> cau e | Đông người mua, giá không giữ được | Miệng chai đang phải nuốt rất nhiều | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ căn bếp. {a}Thứ nhất, quyết định thì nhanh, làm cho xong mới lâu. {b}Thứ hai, rót theo miệng chai, không theo cái can. {c}Thứ ba, giá trung bình của cả kho, quan trọng hơn một phiên đẹp.
+> cot
+a | gio | Quyết nhanh, làm lâu | Phần khó nằm ở tay
+b | mat | Theo miệng chai | Không theo cái can
+c | can | Trung bình cả kho | Hơn một phiên đẹp
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tập rót. {a}Lấy một mã trong danh mục giả lập. {b}Chia phần muốn bán làm ba lần. {c}Trước mỗi lần, viết điều kiện: thấy gì thì bán, thấy gì thì chờ. {d}Xong cả ba, tính giá trung bình. {e}Làm trên trang Đầu tư giả lập, không mất đồng nào. Bài sau, trong kho chỉ còn vài hộp: {f}làm sao biết, ngoài kia còn người mua? {:vui}Hẹn gặp bạn ở bài 6.14.
+> viec Tập rót ba lần
+a | Một mã | Trong danh mục giả lập
+b | Ba lần | Chia phần muốn bán
+c | Điều kiện | Thấy gì thì bán, thấy gì thì chờ?
+d | Tính | Giá trung bình của cả ba
+||
+> ghi e | Trên app Paper2Pro | tien | den
+e | → | Đầu tư giả lập, tập với tiền ảo
+> ghi f | Bài sau · 6.14 | sach
+f | ? | Làm sao biết còn người mua?
+> luuy f

@@ -1,0 +1,197 @@
+@bai 6.29 | Evidence, khi nhiều dấu cùng một ý
+
+@canh 0 | Tiếng động lạ trong xe máy
+Xe máy của bạn, sáng nay kêu lạch cạch. {a}Một tiếng lạch cạch, có thể là hòn sỏi. {b}Hôm sau, phanh hơi rung. {c}Hôm sau nữa, tay lái lệch nhẹ sang trái. {:nghiem_tuc}{d}Ba chuyện nhỏ, mà người thợ nghe xong, cúi ngay xuống bánh trước. {:hoai_nghi}Vì sao? {:than_thien}{e}Vì cả ba, cùng chỉ về một chỗ. Nhiều dấu, một hướng, đó là Evidence, bằng chứng.
+> buoc so=1 co=32 cach=13
+a | noi | Lạch cạch | Có thể là hòn sỏi
+b | nhip | Phanh hơi rung | Hôm sau
+c | laban | Tay lái lệch sang trái | Hôm sau nữa
+> hang
+> cau d | Người thợ nghe xong | Cúi ngay xuống bánh trước | den
+> cau e | Nhiều dấu, một hướng | Đó là Evidence, bằng chứng | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Bậc hai của cầu thang. {a}Bạn sẽ học cách ghép những điều nhìn thấy, thành một bằng chứng. {b}Bạn sẽ thấy, vì sao mười dấu giống nhau, chỉ đáng giá bằng một. {c}Và bạn biết, lúc nào thì bằng chứng yếu đi. {:than_thien}Đây là {d}bài hai của phần sáu.
+> cot cao=310
+a | noi | Ghép lại | Nhiều dấu, cùng một ý
+b | nhom | Mười dấu giống nhau | Chỉ đáng giá một | den
+c | giam | Khi bằng chứng yếu đi | Cũng phải ghi
+> dai d
+
+@canh 1 | Một mình thì chưa đủ
+Ta thử ghép, từng chút một. {a}Khối lượng tăng. Một mình nó, chưa nói gì. {b}Thêm: giá không đi thêm. Bắt đầu đáng để ý. {c}Thêm: vượt đỉnh, rồi đóng cửa lại trong vùng. {:nghiem_tuc}{d}Cả ba đứng cạnh nhau, thì gợi ý: có rất nhiều hàng, được đưa ra ở vùng ấy. {:than_thien}{e}Một mình, là tiếng động. Ba tiếng cùng một chỗ, mới là câu chuyện.
+> hang
+> cau a | Khối lượng tăng | Chưa nói gì | den
+> cau b | Giá không đi thêm | Đáng để ý | den
+> cau c | Vượt đỉnh, rồi quay về | Đáng nhìn kỹ | den
+> /hang
+> cau d co=38 | Cả ba đứng cạnh nhau, gợi ý | Có rất nhiều hàng, được đưa ra ở vùng ấy | vang
+> cau e co=34 | Một mình, là tiếng động | Ba tiếng cùng một chỗ, mới là câu chuyện | den
+
+@canh 1 | Ghép trên cổ phiếu của ta
+Bốn mẩu, trên cùng một biểu đồ. {a}Mẩu một, phiên cao trào, khối lượng gấp ba. {b}Mẩu hai, thử lại đỉnh, khối lượng chưa tới một phần tư. {c}Mẩu ba, vượt lên 52, rồi quay về. {d}Mẩu bốn, thử lên lần nữa, chỉ tới 48,9, rất vắng. {:nghiem_tuc}{e}Bốn mẩu, trải ra năm tháng, cùng nói: người mua đang vơi dần. {:than_thien}Người thợ mà nghe tới đây, thì đã cầm cờ lê rồi.
+> nen phanPhoi hien=truoc-2 den=hetC+2
+a | chay | bc | 0.4
+a | nhan | bc-2 | 53 | 1 | den
+b | chay | st | 0.8
+b | nhan | st | 52.4 | 2 | den
+c | chay | utad | 1.6
+c | nhan | utad | 54 | 3 | den
+d | chay | hetC | 0.8
+d | nhan | test+4 | 51.4 | 4 | den
+||
+> ghi a | Bốn mẩu | soi
+a | 1 | Cao trào, khối lượng gấp ba
+b | 2 | Thử lại đỉnh, chưa tới một phần tư
+c | 3 | Vượt 52, rồi quay về
+d | 4 | Chỉ tới 48,9, rất vắng
+> cau e co=32 | Trải ra năm tháng, cùng nói | Người mua đang vơi dần | vang
+
+@canh 1 | Mười dấu, mà chỉ đáng một
+Cẩn thận chỗ này. {a}Có người khoe: mười chỉ báo của tôi, đều báo giảm. {:hoai_nghi}Mười bằng chứng sao? {:nghiem_tuc}{b}Nếu cả mười, đều tính ra từ giá của mười phiên vừa rồi, {c}thì đó là một dấu, nói mười lần. {d}Bằng chứng tốt, phải tới từ những chỗ khác nhau: giá, khối lượng, thời gian, cả thị trường chung. {:than_thien}{e}Hỏi đường mười người trong cùng một nhà, thì sai một người là sai cả mười.
+> hang
+> ghi a | Mười chỉ báo cùng báo giảm | dulieu | do
+b | • | Đều tính từ giá của mười phiên
+c | ✕ | Một dấu, nói mười lần
+> ghi d | Bằng chứng từ nhiều chỗ | laban
+d | ✓ | Giá, và khối lượng
+d | ✓ | Thời gian, tuần này và tuần khác
+d | ✓ | Cả thị trường chung
+> /hang
+> cau e co=36 | Hỏi đường mười người cùng một nhà | Sai một người, là sai cả mười | vang
+
+@canh 1 | Dấu ngược chiều, cũng phải ghi
+Bằng chứng không chỉ có một phe. {a}Trên cổ phiếu này, vẫn có dấu ngược lại. {b}Lợi nhuận công ty còn tăng. {c}Cả ngành, vẫn đang được mua. {d}Mép dưới 45, giữ được suốt mấy tháng. {:nghiem_tuc}{e}Ghi cả hai cột, rồi so bên nào nặng hơn. {:than_thien}Người thợ giỏi, cũng nói: phanh sau thì vẫn tốt. {f}Nói vậy, không phải để bạn khỏi sửa phanh trước.
+> hang
+> ghi a | Nghiêng về phân phối | giam | do
+a | • | Người mua vơi dần, bốn mẩu
+> ghi b | Nghiêng về phía ngược lại | tang
+b | • | Lợi nhuận công ty còn tăng
+c | • | Cả ngành vẫn đang được mua
+d | • | Mép 45 giữ được mấy tháng
+> /hang
+> hang
+> cau e | Ghi cả hai cột | Rồi so bên nào nặng hơn | den
+> cau f | Phanh sau vẫn tốt | Không phải để khỏi sửa phanh trước | vang
+> /hang
+
+@canh 1 | Khi bằng chứng tan đi
+Bằng chứng, cũng có ngày yếu đi. {a}Xem lại mã ở bài 6.23. Có cao trào, có cú lùi. Hai mẩu, nghiêng về phân phối. {b}Rồi giá vượt đỉnh, đóng cửa ở trên, đông người. {c}Mẩu thứ ba ấy, nặng hơn cả hai mẩu trước. {:nghiem_tuc}{d}Phải làm một việc rất khó: xóa đi phần mình đã ghi. {:than_thien}{e}Hóa ra là hòn sỏi thật. Thì vui chứ, đỡ tốn tiền sửa xe.
+> nen stVuot hien=truoc den=cuoi+2
+a | chay | ar | 1
+a | nhan | bc-3 | 62.4 | 1 | den
+a | nhan | ar | 52.8 | 2 | den
+b | chay | cuoi | 1.6
+b | nhan | qua-3 | 66 | 3, nặng hơn cả hai | xanh
+||
+> cau c | Mẩu thứ ba | Nặng hơn cả hai mẩu trước | den
+> cau d | Việc rất khó | Xóa đi phần mình đã ghi | den
+> cau e co=32 | Hóa ra là hòn sỏi thật | Thì vui chứ, đỡ tốn tiền sửa xe | vang
+
+@canh 1 | Tín hiệu, và bằng chứng
+Có hai kiểu người, ngồi trước biểu đồ. {a}Kiểu một, đi tìm tín hiệu: hiện ra một mũi tên, là bấm. {b}Kiểu hai, đi tìm bằng chứng: hiện ra một điều, thì hỏi, nó hợp với những điều cũ không? {:nghiem_tuc}{c}Tín hiệu, bắt bạn làm ngay. Bằng chứng, cho bạn thời gian. {:than_thien}Chuông báo cháy kêu một phát, ai cũng chạy. {d}Người lính cứu hỏa thì hỏi thêm: có khói không, {e}có mùi khét không, hay có ai vừa nướng mực?
+> hang
+> ghi a | Tìm tín hiệu | bat | do
+a | • | Hiện một mũi tên, là bấm
+c | • | Bắt bạn làm ngay
+> ghi b | Tìm bằng chứng | tim
+b | • | Có hợp với những điều cũ không?
+c | • | Cho bạn thời gian
+> /hang
+> hang
+> cau d | Chuông báo cháy kêu | Lính cứu hỏa hỏi: có khói không? | den
+> cau e | Hay là | Có ai vừa nướng mực? | vang
+> /hang
+
+@canh 2 | Ghép được mấy bằng chứng?
+Bài tập. Sáu điều nhìn thấy, trên cổ phiếu L. {a}Một: chỉ báo thứ nhất báo giảm. {b}Hai: chỉ báo thứ hai, cũng tính từ giá ấy, báo giảm. {c}Ba: khối lượng lúc lên, nhỏ dần suốt ba tháng. {d}Bốn: hai lần vượt đỉnh, đều quay về. {e}Năm: cả ngành vẫn đi lên. {f}Sáu: hôm qua, bạn mơ thấy nó giảm. {:hoai_nghi}Có mấy bằng chứng thật sự, nghiêng về phân phối? {:nghiem_tuc}Dừng video, gạch và gộp nhé.
+> ghi a co=28 | Sáu điều, trên cổ phiếu L | dulieu | den
+a | 1 | Chỉ báo thứ nhất báo giảm
+b | 2 | Chỉ báo thứ hai, tính từ giá ấy, báo giảm
+c | 3 | Khối lượng lúc lên nhỏ dần, ba tháng
+d | 4 | Hai lần vượt đỉnh, đều quay về
+e | 5 | Cả ngành vẫn đi lên
+f | 6 | Hôm qua mơ thấy nó giảm
+||
+> cau f | Có mấy bằng chứng thật sự | Nghiêng về phân phối? | vang
+> nghi f | Gạch và gộp
+
+@canh 2 | Ba, chứ không phải năm
+{a}Một và hai, gộp thành một, vì cùng tính từ giá. {b}Ba, là một bằng chứng riêng, từ khối lượng. {c}Bốn, là một bằng chứng riêng, từ phản ứng ở đỉnh. {d}Năm, ghi sang cột bên kia. {e}Sáu, gạch. {:nghiem_tuc}{f}Vậy là ba, nghiêng về phân phối, và một, nghiêng ngược lại. {:than_thien}Riêng giấc mơ, thì để dành kể lúc ăn sáng.
+> bang cot=0.7fr,1.2fr,1.4fr dem=17 co=30 Điều | Xử lý | Vì
+a | 1 và 2 | *Gộp làm một | Cùng tính từ giá
+b | 3 | +Một bằng chứng | Từ khối lượng
+c | 4 | +Một bằng chứng | Từ phản ứng ở đỉnh
+d | 5 | Ghi sang cột kia | Nghiêng ngược lại
+e | 6 | -Gạch | Giấc mơ, để kể lúc ăn sáng
+> cau f co=36 | Kết quả | Ba nghiêng về phân phối, một nghiêng ngược lại | vang
+
+@canh 2 | Tờ giấy hai cột
+Vậy bạn cần đúng một tờ giấy, kẻ hai cột. {a}Cột trái, nghiêng về ý của mình. {b}Cột phải, nghiêng ngược lại. {c}Mỗi dòng, ghi thêm nguồn: giá, khối lượng, thời gian, thị trường. {:nghiem_tuc}{d}Cột phải mà trống trơn, thì khoan mừng. Thường là vì bạn chưa đi tìm. {:than_thien}{e}Vợ chồng nào mà bảo, chưa từng cãi nhau, thì hoặc là mới cưới, hoặc là chưa hỏi kỹ.
+> hang
+> ghi a | Cột trái | but
+a | • | Nghiêng về ý của mình
+> ghi b | Cột phải | but | den
+b | • | Nghiêng ngược lại
+> /hang
+> hang
+> cau c | Mỗi dòng ghi thêm nguồn | Giá, khối lượng, thời gian, thị trường | den
+> cau d | Cột phải trống trơn | Thường là vì chưa đi tìm | den
+> /hang
+> cau e | Bảo chưa từng cãi nhau | Hoặc mới cưới, hoặc chưa hỏi kỹ | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Bộ nào sau đây, là bằng chứng tốt nhất? {a}A, ba dấu từ giá, khối lượng, và thời gian, cùng một ý. {b}B, mười chỉ báo, cùng tính từ một chuỗi giá. {c}C, một linh cảm, mà cực kỳ mạnh. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Bộ nào sau đây, là bằng chứng tốt nhất? | A
+a | A | Ba dấu từ giá, khối lượng, thời gian, cùng một ý
+b | B | Mười chỉ báo, cùng tính từ một chuỗi giá
+c | C | Một linh cảm, mà cực kỳ mạnh
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là A. {a}Ba nguồn khác nhau, mà nói cùng một ý. {b}Đáp án B, là một người, nói mười lần, bằng mười giọng. {c}Còn đáp án C, {:than_thien}linh cảm của tôi cũng mạnh lắm. Nó mạnh nhất, vào lúc tôi đang đói.
+> dap Bộ nào sau đây, là bằng chứng tốt nhất? | A | r
+a | A | Ba dấu từ giá, khối lượng, thời gian, cùng một ý | Ba nguồn khác nhau, cùng một ý
+b | B | Mười chỉ báo, cùng tính từ một chuỗi giá | Một người, nói bằng mười giọng
+c | C | Một linh cảm, mà cực kỳ mạnh | Mạnh nhất lúc đang đói
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm ở tiệm sửa xe. {a}Hiểu nhầm thứ nhất: càng nhiều chỉ báo, càng chắc. {b}Phải khác nguồn, thì mới chắc thêm. {c}Hiểu nhầm thứ hai: có dấu ngược chiều, là hỏng cả phân tích. {d}Có dấu ngược, mới là phân tích thật. {e}Hiểu nhầm thứ ba: bằng chứng cũ thì dùng mãi. {f}Có mẩu mới nặng hơn, thì mẩu cũ phải nhường.
+> nham
+a | b | Càng nhiều chỉ báo càng chắc | Khác nguồn thì mới chắc thêm
+c | d | Có dấu ngược chiều là hỏng cả | Có dấu ngược, mới là phân tích thật
+e | f | Bằng chứng cũ thì dùng mãi | Mẩu mới nặng hơn, mẩu cũ phải nhường
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn vào tiệm sửa xe. {a}Mở trang Phương pháp Wyckoff, {b}nhập mã bạn đang theo. {c}Bật ba lớp: Khối lượng, Sự kiện, VSA. {d}Mỗi lớp, lấy đúng một điều, ghi vào giấy hai cột. {e}Rồi đọc phần Phản biện, để điền cột bên phải. {:nghiem_tuc}{f}Bốn dòng, khác nguồn, là một tờ giấy rất tốt rồi.
+> app
+a | Phương pháp Wyckoff
+b | Mã bạn đang theo
+c | Ba lớp, Khối lượng, Sự kiện, VSA
+> hang
+> ghi d | Điền tờ giấy hai cột | but | den
+d | 1 | Mỗi lớp lấy đúng một điều
+e | 2 | Phản biện, điền cột bên phải
+> cau f | Bốn dòng, khác nguồn | Là một tờ giấy rất tốt rồi | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ tiệm sửa xe. {a}Thứ nhất, bằng chứng, là nhiều dấu cùng một ý. {b}Thứ hai, khác nguồn mới tính là nhiều. {c}Thứ ba, ghi cả cột ngược chiều, và chịu xóa khi có mẩu mới.
+> cot
+a | noi | Nhiều dấu, một ý | Mới là bằng chứng
+b | laban | Khác nguồn | Mới tính là nhiều
+c | but | Hai cột | Và chịu xóa
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn kẻ tờ giấy hai cột. {a}Chọn một mã đang đi ngang ở vùng cao. {b}Cột trái ba dòng, cột phải ba dòng. {c}Mỗi dòng ghi nguồn. {d}Gộp những dòng cùng nguồn lại. {e}Phần Phản biện trên app, giúp bạn cột bên phải. Bài sau, miếng bánh trong tủ lạnh biến mất: {f}ai đã ăn? {:vui}Hẹn gặp bạn ở bài 6.30.
+> viec Tờ giấy hai cột
+a | Một mã | Đi ngang ở vùng cao
+b | Hai cột | Mỗi bên ba dòng
+c | Nguồn | Giá, khối lượng, thời gian, thị trường
+d | Gộp | Những dòng cùng nguồn
+||
+> ghi e | Trên app Paper2Pro | noi | den
+e | → | Phương pháp Wyckoff, phần Phản biện
+> ghi f | Bài sau · 6.30 | sach
+f | ? | Ai đã ăn miếng bánh?
+> luuy f

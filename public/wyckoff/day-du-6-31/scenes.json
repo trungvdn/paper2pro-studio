@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "6-31",
+ "title": "Confidence, tin bao nhiêu",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Đi trên mặt băng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.8
+  },
+  {
+   "id": "scene3",
+   "title": "Có, không, hay bao nhiêu?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Bảy lần gõ, bảy con số",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Vì sao bước dài, bước ngắn?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Có lúc phải lùi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Vì sao không đợi 100?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Con số của bạn, có đáng tin không?",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Gõ và ghi số",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Lên, xuống, rồi lên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Hai con số, một câu hỏi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

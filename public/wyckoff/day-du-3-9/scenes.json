@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "3-9",
+ "title": "Nguyên nhân là gì?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Hai người cùng chuẩn bị sáu tháng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Kết quả lớn cần chuẩn bị dài",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Nguyên nhân là cả quá trình",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bốn tháng buồn tẻ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Hiểu lầm về thời gian",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Đo bằng hàng đã đổi chủ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Ba dấu vết của sự chuẩn bị",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "So hai vùng đi ngang",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Hai tháng thắng tám tháng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Nói thế nào cho đúng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

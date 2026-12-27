@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "4-1",
+ "title": "Thị trường có thật sự đi theo chu kỳ?",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Con nước ở bến sông",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Giá không đi theo đường thẳng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Chu kỳ là trạng thái bình thường",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Vì sao nhịp tăng tự yếu đi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Nhịp giảm cũng tự yếu đi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Không ai ngồi điều khiển",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Giống nhau, nhưng không giống hệt",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Bạn đang đứng ở tuần này",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Hai khả năng, hai điều cần nhìn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Phần còn lại của biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

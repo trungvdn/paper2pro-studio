@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-39",
+ "title": "Framework phân tích",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Năm ô cửa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Ô một: điều gì đang xảy ra",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Ô hai: điều đó nghĩa là gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Ô ba: câu chuyện nào hợp nhất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Ô bốn: tin bao nhiêu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Ô năm: vậy nên làm gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Rồi quay về ô một",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Hồ sơ này đang ở ô mấy",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một, ba, hai, năm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Dùng năm câu với lời khuyên của người khác",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

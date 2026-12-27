@@ -1,0 +1,392 @@
+[
+ {
+  "text": "Giờ",
+  "startMs": 0,
+  "endMs": 194
+ },
+ {
+  "text": "tới",
+  "startMs": 194,
+  "endMs": 388
+ },
+ {
+  "text": "hiểu",
+  "startMs": 388,
+  "endMs": 582
+ },
+ {
+  "text": "lầm",
+  "startMs": 582,
+  "endMs": 776
+ },
+ {
+  "text": "lớn",
+  "startMs": 776,
+  "endMs": 971
+ },
+ {
+  "text": "nhất.",
+  "startMs": 971,
+  "endMs": 1165
+ },
+ {
+  "text": "Nhiều",
+  "startMs": 1733,
+  "endMs": 1933
+ },
+ {
+  "text": "người",
+  "startMs": 1933,
+  "endMs": 2133
+ },
+ {
+  "text": "nói:",
+  "startMs": 2133,
+  "endMs": 2333
+ },
+ {
+  "text": "đi",
+  "startMs": 2555,
+  "endMs": 2776
+ },
+ {
+  "text": "ngang",
+  "startMs": 2776,
+  "endMs": 2996
+ },
+ {
+  "text": "càng",
+  "startMs": 2996,
+  "endMs": 3217
+ },
+ {
+  "text": "lâu,",
+  "startMs": 3217,
+  "endMs": 3438
+ },
+ {
+  "text": "nguyên",
+  "startMs": 3651,
+  "endMs": 3853
+ },
+ {
+  "text": "nhân",
+  "startMs": 3853,
+  "endMs": 4055
+ },
+ {
+  "text": "càng",
+  "startMs": 4055,
+  "endMs": 4257
+ },
+ {
+  "text": "lớn.",
+  "startMs": 4257,
+  "endMs": 4459
+ },
+ {
+  "text": "Chưa",
+  "startMs": 4982,
+  "endMs": 5170
+ },
+ {
+  "text": "chính",
+  "startMs": 5170,
+  "endMs": 5358
+ },
+ {
+  "text": "xác.",
+  "startMs": 5358,
+  "endMs": 5546
+ },
+ {
+  "text": "Xem",
+  "startMs": 6208,
+  "endMs": 6362
+ },
+ {
+  "text": "cổ",
+  "startMs": 6362,
+  "endMs": 6516
+ },
+ {
+  "text": "phiếu",
+  "startMs": 6516,
+  "endMs": 6670
+ },
+ {
+  "text": "này,",
+  "startMs": 6670,
+  "endMs": 6824
+ },
+ {
+  "text": "đi",
+  "startMs": 7238,
+  "endMs": 7481
+ },
+ {
+  "text": "ngang",
+  "startMs": 7481,
+  "endMs": 7724
+ },
+ {
+  "text": "năm",
+  "startMs": 7724,
+  "endMs": 7968
+ },
+ {
+  "text": "tháng,",
+  "startMs": 7968,
+  "endMs": 8211
+ },
+ {
+  "text": "còn",
+  "startMs": 8486,
+  "endMs": 8630
+ },
+ {
+  "text": "lâu",
+  "startMs": 8630,
+  "endMs": 8774
+ },
+ {
+  "text": "hơn",
+  "startMs": 8774,
+  "endMs": 8918
+ },
+ {
+  "text": "mã",
+  "startMs": 8918,
+  "endMs": 9061
+ },
+ {
+  "text": "vừa",
+  "startMs": 9061,
+  "endMs": 9205
+ },
+ {
+  "text": "rồi.",
+  "startMs": 9205,
+  "endMs": 9349
+ },
+ {
+  "text": "Nhưng",
+  "startMs": 9871,
+  "endMs": 10077
+ },
+ {
+  "text": "khối",
+  "startMs": 10077,
+  "endMs": 10282
+ },
+ {
+  "text": "lượng",
+  "startMs": 10282,
+  "endMs": 10488
+ },
+ {
+  "text": "thấp",
+  "startMs": 10488,
+  "endMs": 10694
+ },
+ {
+  "text": "lè",
+  "startMs": 10694,
+  "endMs": 10899
+ },
+ {
+  "text": "tè",
+  "startMs": 10899,
+  "endMs": 11105
+ },
+ {
+  "text": "từ",
+  "startMs": 11105,
+  "endMs": 11311
+ },
+ {
+  "text": "đầu",
+  "startMs": 11311,
+  "endMs": 11516
+ },
+ {
+  "text": "tới",
+  "startMs": 11516,
+  "endMs": 11722
+ },
+ {
+  "text": "cuối.",
+  "startMs": 11722,
+  "endMs": 11928
+ },
+ {
+  "text": "Không",
+  "startMs": 12439,
+  "endMs": 12644
+ },
+ {
+  "text": "có",
+  "startMs": 12644,
+  "endMs": 12848
+ },
+ {
+  "text": "ai",
+  "startMs": 12848,
+  "endMs": 13053
+ },
+ {
+  "text": "bán",
+  "startMs": 13053,
+  "endMs": 13258
+ },
+ {
+  "text": "mạnh",
+  "startMs": 13258,
+  "endMs": 13463
+ },
+ {
+  "text": "để",
+  "startMs": 13463,
+  "endMs": 13668
+ },
+ {
+  "text": "thử,",
+  "startMs": 13668,
+  "endMs": 13873
+ },
+ {
+  "text": "cũng",
+  "startMs": 13873,
+  "endMs": 14078
+ },
+ {
+  "text": "chẳng",
+  "startMs": 14078,
+  "endMs": 14283
+ },
+ {
+  "text": "có",
+  "startMs": 14283,
+  "endMs": 14487
+ },
+ {
+  "text": "ai",
+  "startMs": 14487,
+  "endMs": 14692
+ },
+ {
+  "text": "nhận",
+  "startMs": 14692,
+  "endMs": 14897
+ },
+ {
+  "text": "hàng.",
+  "startMs": 14897,
+  "endMs": 15102
+ },
+ {
+  "text": "Kết",
+  "startMs": 15777,
+  "endMs": 15927
+ },
+ {
+  "text": "cục",
+  "startMs": 15927,
+  "endMs": 16077
+ },
+ {
+  "text": "là",
+  "startMs": 16263,
+  "endMs": 16493
+ },
+ {
+  "text": "giá",
+  "startMs": 16493,
+  "endMs": 16724
+ },
+ {
+  "text": "trôi",
+  "startMs": 16724,
+  "endMs": 16954
+ },
+ {
+  "text": "dần",
+  "startMs": 16954,
+  "endMs": 17184
+ },
+ {
+  "text": "xuống,",
+  "startMs": 17184,
+  "endMs": 17414
+ },
+ {
+  "text": "về",
+  "startMs": 17626,
+  "endMs": 17788
+ },
+ {
+  "text": "quanh",
+  "startMs": 17788,
+  "endMs": 17951
+ },
+ {
+  "text": "11.",
+  "startMs": 17951,
+  "endMs": 18276
+ },
+ {
+  "text": "Đây",
+  "startMs": 18968,
+  "endMs": 19123
+ },
+ {
+  "text": "chính",
+  "startMs": 19123,
+  "endMs": 19278
+ },
+ {
+  "text": "là",
+  "startMs": 19278,
+  "endMs": 19434
+ },
+ {
+  "text": "người",
+  "startMs": 19434,
+  "endMs": 19589
+ },
+ {
+  "text": "mua",
+  "startMs": 19771,
+  "endMs": 19961
+ },
+ {
+  "text": "giày",
+  "startMs": 19961,
+  "endMs": 20151
+ },
+ {
+  "text": "rồi",
+  "startMs": 20151,
+  "endMs": 20342
+ },
+ {
+  "text": "để",
+  "startMs": 20572,
+  "endMs": 20742
+ },
+ {
+  "text": "ở",
+  "startMs": 20742,
+  "endMs": 20912
+ },
+ {
+  "text": "góc",
+  "startMs": 20912,
+  "endMs": 21083
+ },
+ {
+  "text": "nhà.",
+  "startMs": 21083,
+  "endMs": 21253
+ }
+]

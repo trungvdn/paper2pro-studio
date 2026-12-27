@@ -1,0 +1,182 @@
+@bai 6.38 | Checklist nhận diện phân phối
+
+@canh 0 | Trước khi khóa cửa đi xa
+Cả nhà chuẩn bị về quê ba ngày. Xe đã nổ máy. {a}Mẹ đứng ở cửa, đếm trên ngón tay: bếp ga, nước, ổ cắm, cửa sổ. {:hoai_nghi}Mẹ có quên bao giờ đâu, sao năm nào cũng đếm? {:nghiem_tuc}{b}Vì có một năm, chỉ một năm thôi, cả nhà quay lại giữa đường, vì cái bàn ủi. {:than_thien}{c}Bảng kiểm, không dành cho người dốt. {d}Nó dành cho người đang vội.
+> ghi a co=30 | Mẹ đếm trên ngón tay | lap | den
+a | ✓ | Bếp ga, nước
+a | ✓ | Ổ cắm, cửa sổ
+> cau b | Có một năm | Quay lại giữa đường, vì cái bàn ủi | den
+> hang
+> cau c | Bảng kiểm không dành cho | Người dốt | den
+> cau d | Nó dành cho | Người đang vội | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Phần cuối của chương, ta gói hành lý. {a}Hôm nay là một bảng kiểm, bảy bước, in ra được. {b}Bạn sẽ thấy, vì sao bước một, lại là bước hay bị bỏ qua nhất. {c}Và ta chạy thử, trên cổ phiếu của chương. {:than_thien}Phần tám có bốn bài, {d}rồi chúng ta khép chương sáu.
+> cot cao=310
+a | lap | Bảng kiểm bảy bước | In ra được
+b | mat | Bước một | Hay bị bỏ qua nhất | den
+c | nen | Chạy thử | Trên cổ phiếu của chương
+> dai d
+
+@canh 1 | Bước một: đang ở đâu?
+Bước một, chưa nhìn vùng đi ngang vội. {a}Hỏi: trước đó, đã có một đoạn tăng dài chưa? {b}Giá đang cao, so với chính nó mọi năm không? {c}Người ta đang nói về nó, vui tới mức nào? {:nghiem_tuc}{d}Nếu cả ba đều là chưa, thì dừng ở đây. Khả năng phân phối rất thấp. {:than_thien}{e}Nhà chưa có ai đi đâu, thì khóa cửa làm gì?
+> buoc so=1 co=33 cach=14
+a | tang | Đã có đoạn tăng dài chưa? | Phân phối cần hàng đã lên giá
+b | can | Giá cao so với mọi năm? | So với chính nó
+c | nhom | Người ta vui tới mức nào? | Hờ hững, hay ai cũng khoe
+||
+> cau d | Cả ba đều là chưa | Thì dừng ở đây | den
+> cau e co=34 | Nhà chưa có ai đi đâu | Thì khóa cửa làm gì? | vang
+
+@canh 1 | Bước hai, bước ba: giá và khối lượng
+Bước hai, giá. {a}Có cao trào mua, có cú lùi đầu tiên không? {b}Có vùng đi ngang, và đỉnh bắt đầu thấp dần không? {:nghiem_tuc}Bước ba, khối lượng. {c}Đông người ở mép trên, mà giá không đi tiếp? {d}Lúc giá lên, người mua thưa dần? {:nghiem_tuc}Hai bước này, chỉ là nhìn thấy. {:than_thien}{e}Chưa được dùng chữ vì, chưa được dùng chữ nên.
+> hang
+> ghi a | Bước hai: giá | nen | den
+a | ? | Có cao trào mua, có cú lùi đầu tiên?
+b | ? | Vùng đi ngang, đỉnh thấp dần?
+> ghi c | Bước ba: khối lượng | vol
+c | ? | Đông ở mép trên, giá không đi tiếp?
+d | ? | Lúc giá lên, người mua thưa dần?
+> /hang
+> cau e co=36 | Mới chỉ là nhìn thấy | Chưa được dùng chữ vì, chưa được dùng chữ nên | vang
+
+@canh 1 | Bước bốn: thị trường trả lời
+Bước bốn, quan trọng nhất cả bảng. {a}Sau cú vượt đỉnh, giá có ở lại không? {b}Sau mỗi lần giảm, có người mua lên mạnh không? {c}Trên cổ phiếu của ta: vượt lên 52, không ở lại. {d}Lùi về 47, rồi hồi lại, chỉ tới 48,9. {:nghiem_tuc}{e}Ba bước đầu là câu hỏi. Bước bốn, là câu trả lời. {:than_thien}Hỏi mà không đợi nghe, thì khác gì nói một mình.
+> nen phanPhoi tu=hetB-16 hien=hetB den=hetC+2
+- | muc | 50 | 50 | den
+c | chay | lui | 0.9
+c | nhan | utad | 53.6 | vượt, không ở lại | do | 75
+d | chay | hetC | 0.9
+d | nhan | test+3 | 51 | chỉ tới 48,9 | do
+||
+> ghi a | Hai câu hỏi | noi
+a | 1 | Sau cú vượt, giá có ở lại không?
+b | 2 | Sau mỗi lần giảm, có người mua lên?
+> cau e co=32 | Ba bước đầu là câu hỏi | Bước bốn, là câu trả lời | vang
+
+@canh 1 | Bước năm, sáu, bảy
+Ba bước cuối, bạn quen rồi. {a}Bước năm, viết ba giả thuyết, mỗi cái một lời hứa. {b}Bước sáu, ghi một con số tin cậy, {c}và ghi điều gì sẽ làm nó giảm một nửa. {d}Bước bảy, nhìn bảng của mình, xem núm vặn đang ở đâu. {:nghiem_tuc}{e}Bước bảy, không hề có chữ bán hết. Nó chỉ hỏi: phần đang giữ, có khớp với con số không? {:than_thien}Khớp rồi, thì đi ngủ.
+> buoc so=5 co=32 cach=14
+a | hoi | Ba giả thuyết | Mỗi cái một lời hứa
+b | phantram | Một con số tin cậy | Và điều gì làm nó giảm một nửa
+d | loc | Nhìn bảng, vặn núm | Phần đang giữ có khớp không? | vang
+||
+> cau c | Con số nào cũng cần | Một điều kiện làm nó giảm | den
+> cau e co=32 | Không có chữ bán hết | Chỉ hỏi: có khớp với con số không? | vang
+
+@canh 1 | Cả bảng, trên một tờ giấy
+Đây là cả tờ giấy. {a}Một, hoàn cảnh. {b}Hai, giá. {c}Ba, khối lượng. {d}Bốn, câu trả lời của thị trường. {e}Năm, giả thuyết. {f}Sáu, tin cậy. {g}Bảy, phân bổ. {:nghiem_tuc}Mỗi bước, một dòng, viết tay. {:than_thien}{h}Chụp màn hình lại nhé, tôi đứng yên cho bạn chụp.
+> bang cot=0.4fr,1.1fr,2fr dem=12 co=28 # | Bước | Câu hỏi
+a | 1 | Hoàn cảnh | Đã tăng dài, đang đắt, ai cũng vui?
+b | 2 | Giá | Cao trào, cú lùi, đỉnh thấp dần?
+c | 3 | Khối lượng | Đông mà không đi tiếp?
+d | 4 | *Trả lời | Vượt có ở lại, giảm có người mua?
+e | 5 | Giả thuyết | Ba lời giải thích, ba lời hứa?
+f | 6 | Tin cậy | Bao nhiêu, và gì làm nó giảm một nửa?
+g | 7 | Phân bổ | Phần đang giữ có khớp không?
+> cau h | Chụp màn hình lại nhé | Tôi đứng yên cho bạn chụp | vang
+
+@canh 1 | Dùng bảng kiểm, sao cho đừng hại mình
+Bảng kiểm cũng có cách dùng sai. {a}Sai một: đếm được mấy dấu tích, thì nhân lên thành phần trăm. {b}Sai hai: thiếu một ô, thì cố nhìn cho ra. {c}Sai ba: chỉ lôi ra dùng, khi đang muốn bán. {:nghiem_tuc}{d}Dùng đúng, là dùng vào một ngày cố định, dù vui hay buồn. {:than_thien}{e}Mẹ kiểm bếp ga, đâu phải vì ngửi thấy mùi. Ngửi thấy mùi rồi, thì hơi muộn.
+> hang
+> ghi a | Dùng sai | xua | do
+a | ✕ | Đếm dấu tích, nhân thành phần trăm
+b | ✕ | Thiếu một ô, cố nhìn cho ra
+c | ✕ | Chỉ lôi ra khi đang muốn bán
+> ghi d | Dùng đúng | lich
+d | ✓ | Vào một ngày cố định
+d | ✓ | Dù vui, hay buồn
+> /hang
+> cau e co=36 | Mẹ kiểm bếp ga, đâu phải vì ngửi thấy mùi | Ngửi thấy mùi rồi, thì hơi muộn | vang
+
+@canh 2 | Chạy thử bảng kiểm
+Bài tập. Cổ phiếu U, ta chạy từ trên xuống. {a}Hoàn cảnh: tăng gấp đôi trong một năm, giá đắt nhất năm năm. {b}Giá: đi ngang bốn tháng, đỉnh gần đây thấp hơn đỉnh trước. {c}Khối lượng: ba lần đông ở mép trên, đều không qua. {d}Trả lời: tuần này giảm, có người mua lên, nhưng chỉ được nửa đường. {:hoai_nghi}{e}Viết giúp tôi bước năm, sáu, bảy, {f}nếu bạn đang giữ 100? {:nghiem_tuc}Dừng video nhé.
+> bang cot=0.9fr,2fr dem=19 co=30 Bước | Cổ phiếu U
+a | Hoàn cảnh | Tăng gấp đôi trong một năm, đắt nhất năm năm
+b | Giá | Đi ngang bốn tháng, đỉnh thấp dần
+c | Khối lượng | Ba lần đông ở mép trên, đều không qua
+d | Trả lời | Giảm có người mua lên, chỉ được nửa đường
+||
+> ghi e | Cần viết | but
+e | 5 | Ba giả thuyết
+e | 6 | Một con số tin cậy
+f | 7 | Đang giữ 100, còn giữ bao nhiêu?
+> nghi f | Ba dòng
+
+@canh 2 | Một cách viết
+Đây là bài của tôi. {a}Bước năm: phân phối hợp nhất, tích lũy lại thứ hai, đi ngang thứ ba. {b}Bước sáu: 70 phần trăm. Giảm một nửa, nếu giá vượt mép trên, và ở lại năm phiên. {c}Bước bảy: từ 100, còn chừng 60. {:nghiem_tuc}{d}Bài của bạn ghi 60, hay 80, đều được, miễn là có câu, giảm một nửa nếu. {:than_thien}{e}Thiếu câu ấy, thì tờ giấy này chỉ là một lá thư tình.
+> bang cot=0.9fr,2.2fr dem=20 co=32 Bước | Một cách viết
+a | 5. Giả thuyết | Phân phối, tích lũy lại, đi ngang
+b | 6. Tin cậy | *70%, giảm một nửa nếu vượt và ở lại năm phiên
+c | 7. Phân bổ | Từ 100, còn chừng 60
+> hang
+> cau d | Bạn ghi 60, hay 80, đều được | Miễn là có câu: giảm một nửa nếu | den
+> cau e | Thiếu câu ấy | Tờ giấy chỉ là một lá thư tình | vang
+> /hang
+
+@canh 2 | Mười phút, mỗi tháng một lần
+{:hoai_nghi}Bảy bước, mất bao lâu? {:nghiem_tuc}{a}Bước một tới bước ba, năm phút. {b}Bước bốn, hai phút. {c}Ba bước cuối, ba phút. {d}Mười phút cho một mã, mỗi tháng một lần. {:nghiem_tuc}Có năm mã, là chưa tới một tiếng. {:than_thien}{e}Người ta mất một tiếng, để chọn chỗ ăn tối. Mà bữa tối, thì chỉ no tới sáng.
+> thanh nhan=330 cao=52 Phút, cho một mã | 10 | a | phút
+a | Bước một tới ba | 5 | 5 phút | den
+b | Bước bốn | 2 | 2 phút | vang
+c | Bước năm tới bảy | 3 | 3 phút | den
+> hang
+> cau d | Mười phút một mã | Mỗi tháng một lần | den
+> cau e | Một tiếng để chọn chỗ ăn tối | Mà bữa tối chỉ no tới sáng | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Bước nào, phải làm đầu tiên? {a}A, tìm xem có UT không. {b}B, xem đang ở đâu trong chu kỳ. {c}C, hỏi trong nhóm có ai bán chưa. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Bước nào, phải làm đầu tiên? | B
+a | A | Tìm xem có UT không
+b | B | Xem đang ở đâu trong chu kỳ
+c | C | Hỏi trong nhóm có ai bán chưa
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Chưa có đoạn tăng dài, thì chưa có gì để phân phối. {a}Đáp án A, tìm UT ở một mã vừa giảm ba năm, thì giống tìm tuyết ở Cần Thơ. {c}Còn đáp án C, {:than_thien}hỏi thì cứ hỏi. Nhưng người bán rồi, họ thường trả lời: chưa, đang giữ chắc lắm.
+> dap Bước nào, phải làm đầu tiên? | B | r
+a | A | Tìm xem có UT không | Như tìm tuyết ở Cần Thơ
+b | B | Xem đang ở đâu trong chu kỳ | Chưa tăng dài, chưa có gì để phân phối
+c | C | Hỏi trong nhóm có ai bán chưa | Người bán rồi thường nói: đang giữ chắc
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về bảng kiểm. {a}Hiểu nhầm thứ nhất: đủ bảy dấu tích mới được làm. {b}Tới đâu, vặn tới đó. {c}Hiểu nhầm thứ hai: có bảng kiểm là không sai nữa. {d}Vẫn sai, nhưng sai ít hơn, và biết sai ở dòng nào. {e}Hiểu nhầm thứ ba: người giỏi thì khỏi cần. {f}Phi công bay ba mươi năm, vẫn đọc bảng kiểm mỗi chuyến.
+> nham
+a | b | Đủ bảy dấu tích mới được làm | Tới đâu, vặn tới đó
+c | d | Có bảng kiểm là không sai nữa | Sai ít hơn, và biết sai ở dòng nào
+e | f | Người giỏi thì khỏi cần | Phi công vẫn đọc bảng kiểm mỗi chuyến
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, mỗi bước có một chỗ để nhìn. {a}Mở trang Phương pháp Wyckoff, {b}bấm nút 1W cho bước một. {c}Quay về nến ngày, bật lớp Khối lượng, và Sự kiện, cho bước hai, ba, bốn. {d}Tab Kịch bản, cho bước năm. {e}Tab Mức giá, xem Mức vô hiệu, cho bước sáu. {:nghiem_tuc}{f}Bước bảy thì app không làm giùm được. Đó là tờ giấy của bạn.
+> app
+a | Phương pháp Wyckoff
+b | Nút 1W, bước một
+c | Khối lượng, Sự kiện, bước hai tới bốn
+> hang
+> ghi d | Các bước sau | lap | den
+d | 5 | Tab Kịch bản
+e | 6 | Tab Mức giá, Mức vô hiệu
+> cau f | Bước bảy, app không làm giùm | Đó là tờ giấy của bạn | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều trước khi khóa cửa. {a}Thứ nhất, hoàn cảnh trước, rồi mới tới giá, và khối lượng. {b}Thứ hai, bước bốn, câu trả lời của thị trường, là bước nặng nhất. {c}Thứ ba, làm vào ngày cố định, dù vui hay buồn.
+> cot
+a | laban | Hoàn cảnh trước | Rồi mới tới giá
+b | noi | Câu trả lời | Bước nặng nhất
+c | lich | Ngày cố định | Dù vui, hay buồn
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn in tờ giấy ra. {a}Chép bảy bước lên một tờ giấy. {b}Chọn mã bạn đang có lãi nhiều nhất. {c}Chạy đủ bảy dòng, trong mười phút. {d}Khoanh dòng nào bạn trả lời khó nhất. {e}Trang Phương pháp Wyckoff trên app, có đủ chỗ để nhìn. Bài sau, có người hỏi mua chiếc xe cũ của bạn: {f}sáu câu, trước khi gật đầu? {:vui}Hẹn gặp bạn ở bài 6.39.
+> viec In tờ giấy ra
+a | Bảy bước | Chép lên một tờ giấy
+b | Một mã | Đang có lãi nhiều nhất
+c | Mười phút | Chạy đủ bảy dòng
+d | Khoanh | Dòng trả lời khó nhất
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff
+> ghi f | Bài sau · 6.39 | sach
+f | ? | Sáu câu, trước khi bán xe cũ?
+> luuy f

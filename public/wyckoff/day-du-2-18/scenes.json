@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-18",
+ "title": "Vì sao ta hay mua muộn",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Lúc nào cũng tới sau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Chặng một: khó chịu vì đi ngang",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Chặng hai: nghi ngờ khi tăng nhẹ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Chặng ba: chắc chắn, và muộn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Cái giá của sự chắc chắn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Composite Man chọn khác",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Không phải đúng hay sai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Tính thử hai thời điểm",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Kết quả làm nhiều người ngạc nhiên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Đi giữa hai cách",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

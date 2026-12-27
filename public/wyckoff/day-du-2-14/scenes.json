@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-14",
+ "title": "Phân bổ vốn: quyết định thật sự",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Mua hay không mua",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Từ công tắc sang núm xoay",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Ba mức trong ví dụ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Đọc kỹ hơn ba con số",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Vì sao không dồn hết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Hai giới hạn đi cùng nhau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Đi từng nấc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Lập kế hoạch cho 500 triệu",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Hai con số, chọn số nhỏ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Khi mức tin cậy thay đổi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

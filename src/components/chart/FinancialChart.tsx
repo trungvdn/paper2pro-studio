@@ -57,6 +57,8 @@ export type FinancialChartProps = {
   annotate?: (s: Scales) => React.ReactNode;
   /** Hiện chú giải OHLC góc trái (mặc định có). */
   legend?: boolean;
+  /** Hiện chữ KL và MA20 ở góc vùng khối lượng (mặc định có); tắt khi các cột đầu cao, chữ đè lên cột. */
+  volLegend?: boolean;
   /** Làm nổi các phiên (tô nền cột) theo chỉ số → độ đậm 0..1. */
   highlight?: Record<number, number>;
   /** Biên độ dao động (0,07 của HOSE): tô tím phiên đóng cửa ở giá trần. Bỏ trống thì không tô. */
@@ -85,7 +87,8 @@ const LEGEND_H = 0;
 
 export const fmtPrice = (p: number) => p.toLocaleString("vi-VN", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 export const fmtVol = (v: number) => (v >= 1e6 ? `${(v / 1e6).toLocaleString("vi-VN", { maximumFractionDigits: 2 })} tr` : `${Math.round(v / 1000).toLocaleString("vi-VN")} N`);
-export const fmtDate = (t: string) => `${t.slice(8, 10)}/${t.slice(5, 7)}`;
+/** Nhãn ngày trên trục; `t` có dạng "khóa|nhãn" thì dùng thẳng nhãn (nến tuần, nến giờ). */
+export const fmtDate = (t: string) => (t.includes("|") ? t.split("|")[1] : `${t.slice(8, 10)}/${t.slice(5, 7)}`);
 export const fmtPct = (x: number) => `${x > 0 ? "+" : x < 0 ? "−" : ""}${Math.abs(x).toLocaleString("vi-VN", { minimumFractionDigits: 1, maximumFractionDigits: 1 })}%`;
 
 /** Phiên `bar` đã chạy được phần `f` (0..1): đường giá trong phiên đi qua hai râu theo thứ tự hợp lý rồi về giá đóng. */
@@ -156,6 +159,7 @@ export const FinancialChart: React.FC<FinancialChartProps> = ({
   annotate,
   highlight = {},
   legend = true,
+  volLegend = true,
   band,
   note,
 }) => {
@@ -279,10 +283,12 @@ export const FinancialChart: React.FC<FinancialChartProps> = ({
         ))}
         {ma20 && maPts.length > 1 ? <polyline points={maPts.map((p) => `${x(p.i)},${yv(p.m)}`).join(" ")} fill="none" stroke={PAPER.blue} strokeWidth={3} opacity={0.85} /> : null}
       </g>
-      <text x={plot.left + 12} y={plot.volTop + 28} fontSize={24} fontWeight={700} fill={PAPER.inkSoft}>
-        KL {last ? fmtVol(last.v) : ""}
-        {ma20 && maPts.length ? <tspan fill={PAPER.blue}>{`   MA20 ${fmtVol(maPts[maPts.length - 1].m)}`}</tspan> : null}
-      </text>
+      {volLegend ? (
+        <text x={plot.left + 12} y={plot.volTop + 28} fontSize={24} fontWeight={700} fill={PAPER.inkSoft}>
+          KL {last ? fmtVol(last.v) : ""}
+          {ma20 && maPts.length ? <tspan fill={PAPER.blue}>{`   MA20 ${fmtVol(maPts[maPts.length - 1].m)}`}</tspan> : null}
+        </text>
+      ) : null}
       {/* trục giá bên phải */}
       <line x1={plot.width} x2={plot.width} y1={plot.top} y2={plot.volTop + plot.volHeight} stroke="rgba(31,27,22,0.25)" strokeWidth={2} />
       {ticks.map((p) => (
@@ -290,10 +296,10 @@ export const FinancialChart: React.FC<FinancialChartProps> = ({
           {fmtPrice(p)}
         </text>
       ))}
-      {/* ngày giao dịch */}
+      {/* ngày giao dịch; bỏ nhãn đầu khi đẩy vào mép trái làm nó dính nhãn kế tiếp */}
       {bars.map((b, i) =>
-        i % dateEvery === 0 && i >= from && i <= to && i < shown.length ? (
-          <text key={b.t} x={x(i)} y={height - 12} textAnchor="middle" fontSize={24} fontWeight={600} fill={PAPER.inkSoft}>
+        i % dateEvery === 0 && i >= from && i <= to && i < shown.length && !(x(i) < 34 && x(i + dateEvery) < 122) ? (
+          <text key={b.t} x={Math.max(34, x(i))} y={height - 12} textAnchor="middle" fontSize={24} fontWeight={600} fill={PAPER.inkSoft}>
             {fmtDate(b.t)}
           </text>
         ) : null,

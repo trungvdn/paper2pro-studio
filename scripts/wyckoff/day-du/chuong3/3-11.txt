@@ -1,0 +1,184 @@
+@bai 3.11 | Vì sao tích lũy càng lâu thì tăng càng mạnh?
+@canh 0 | Câu nói nổi tiếng nhất
+Trong giới học Wyckoff, có một câu gần như ai cũng thuộc: {a}nền càng dài, sóng càng cao. {:vui}Ngắn, có vần, nghe là muốn tin. {:hoai_nghi}Rồi có người tìm một cổ phiếu đi ngang hai năm, mua vào, chờ sóng. {b}Hai năm sau, nó vẫn đi ngang. {:lo_lang}Người ấy trách Wyckoff. {:nghiem_tuc}Thật ra, {c}câu nói bị cắt mất một nửa. Hôm nay, ta đi tìm {d}nửa đã mất đó, vì nó mới là phần có giá trị.
+> cau a co=42 | Câu ai cũng thuộc | Nền càng dài, sóng càng cao
+> hang
+> ghi b | Có người làm theo | gio | do
+b | • | Mua một mã đi ngang hai năm
+b | • | Hai năm sau, nó vẫn đi ngang
+> cau c | Vấn đề | Câu nói bị cắt mất một nửa | den
+> /hang
+> cau d | Hôm nay | Đi tìm nửa đã mất, vì đó mới là phần có giá trị | vang
+
+@canh 0 | Bài này học gì
+Bài này trả lời trọn vẹn câu hỏi vì sao. {a}Bạn sẽ thấy lượng hàng nắm giữ quyết định động lực của người mua lớn. {b}Bạn sẽ thấy hấp thụ càng nhiều, thì phía trước càng ít vật cản. {c}Và bạn sẽ học bốn thứ có thể phá vỡ một nền rất đẹp. {:than_thien}Đây là {d}bài thứ ba của phần nhân quả, và là bài dùng lại nhiều nhất ở chương năm.
+> cot cao=310
+a | kho | Lượng hàng nắm giữ | Tạo ra động lực
+b | toi | Ít vật cản hơn | Khi hàng bán ra đã được hấp thụ
+c | canh | Bốn thứ phá vỡ nền | Không nền nào là bảo đảm | do
+> dai d
+
+@canh 1 | Không phải thời gian tạo ra sóng
+Trước hết, nói lại cho đủ câu. {a}Không phải thời gian tạo ra nhịp tăng. {b}Thứ tạo ra nó là lượng hàng được hấp thụ trong thời gian đó. {:hoai_nghi}Vậy vì sao người ta vẫn nói tới thời gian? {:nghiem_tuc}{c}Vì muốn hấp thụ nhiều, thì cần thời gian. Người mua lớn không gom xong trong một tuần được. {:than_thien}Nói cách khác, thời gian là {d}điều kiện cần, chưa phải điều kiện đủ. Muốn học giỏi thì phải ngồi vào bàn lâu, mà ngồi lâu chưa chắc đã học.
+> hang
+> cau a | Không phải | Thời gian tạo ra nhịp tăng | do
+> cau b | Mà là | Lượng hàng được hấp thụ trong thời gian đó
+> /hang
+> chuoi
+c | Muốn hấp thụ nhiều
+c | Cần thời gian
+c | Nên nền thường dài
+> cau d | Thời gian là điều kiện cần, chưa đủ | Ngồi vào bàn lâu chưa chắc đã học | vang
+
+@canh 1 | Quỹ A và quỹ B
+Lý do thứ nhất nằm ở lượng hàng, tức là Inventory. {a}Quỹ A mua được năm triệu cổ phiếu. {b}Quỹ B mua được tám mươi triệu. {:hoai_nghi}Khi giá bắt đầu tăng, quỹ nào có động lực giữ cho xu hướng đi tiếp hơn? {:nghiem_tuc}Rõ ràng là quỹ B. {c}Giá tăng thêm một nghìn đồng, quỹ A lãi năm tỷ, {d}quỹ B lãi tám mươi tỷ. {e}Hàng càng nhiều, họ càng muốn xu hướng kéo dài.
+> thanh nhan=200 cao=62 Lượng hàng đã mua | 88 | a | Đơn vị: triệu cổ phiếu
+a | Quỹ A | 5 | 5 triệu | den
+b | Quỹ B | 80 | 80 triệu
+> bang cot=1fr,1fr,1fr dem=18 co=30 Giá tăng thêm 1.000 đồng | Quỹ A | Quỹ B
+c,d | Tiền lãi tăng thêm | 5 tỷ | +80 tỷ
+> cau e | Suy ra | Hàng càng nhiều, họ càng muốn xu hướng kéo dài | vang
+
+@canh 1 | Phía trước ít vật cản hơn
+Lý do thứ hai nằm ở phía người bán. {a}Trong lúc gom hàng, người mua lớn cũng đang dọn đường. {b}Những ai muốn bán ở vùng này, đã bán cho họ rồi. {c}Lượng hàng sẵn sàng bán ra còn lại ít hẳn. {:nghiem_tuc}Tới khi có người mua mới, {d}giá đi nhanh, vì không còn mấy ai đứng chắn. {:than_thien}Bạn thử nghĩ tới con đường sau giờ tan tầm. {e}Vẫn chiếc xe đó, mà đường vắng thì đi nhanh hơn nhiều.
+> binh cao=190
+b | 90 | Trước khi gom | Rất nhiều hàng chờ bán ở vùng này | do
+c | 25 | Sau khi gom | Hàng chờ bán còn ít hẳn
+> hang
+> cau d | Khi có người mua mới | Giá đi nhanh, vì không còn mấy ai đứng chắn
+> cau e | Giống như | Vẫn chiếc xe đó, đường vắng thì đi nhanh hơn | vang
+> /hang
+> cau a | Trong lúc gom hàng | Người mua lớn cũng đang dọn đường | den
+
+@canh 1 | Nền ngắn, nhịp ngắn
+Ta so hai biểu đồ mô phỏng. Đây là nền ngắn. {a}Giá nghỉ ở vùng 30 đến 31,5, chỉ ba tuần. {b}Rồi vượt lên, trông rất hăng hái. {c}Đi được tới khoảng 33,5, thì hết đà, {d}và quay về chỗ cũ. {:nghiem_tuc}Ba tuần, không đủ để nhiều hàng đổi chủ. {e}Vẫn còn rất nhiều người sẵn sàng bán, chỉ chờ giá nhích lên một chút.
+> nen nhoVung hien=het tu=vung-12
+a | vung | 30 | 31.5
+b | chay | vuot | 0.5
+c | chay | dinh | 1
+c | nhan | dinh | 34.25 | khoảng 33,5 | den
+d | chay | cuoi | 1.4
+||
+> ghi a | Nền ngắn | gio | den
+a | • | Vùng 30 đến 31,5, ba tuần
+> ghi b | Nhịp tăng | tang | do
+b | • | Vượt lên rất hăng hái
+c | • | Tới 33,5 thì hết đà
+d | • | Quay về chỗ cũ
+> cau e | Vì sao | Vẫn còn nhiều người chờ bán khi giá nhích lên | vang
+
+@canh 1 | Nền dài, có hấp thụ
+Còn đây là nền bốn tháng quen thuộc. {a}Khối lượng nhỏ dần, hàng chờ bán cạn dần. {b}Vượt 20 với khối lượng lớn. {c}Lùi về gần 20, mà ít người bán. {d}Rồi đi tiếp lên trên 24, tức là tăng hơn 20 phần trăm so với mép vùng. {:hoai_nghi}Vậy bốn tháng thì luôn tăng 20 phần trăm sao? {:nghiem_tuc}Không. {e}Không có bảng quy đổi nào từ số tháng sang số phần trăm. {:than_thien}Nền lớn chỉ làm khả năng đi xa cao hơn.
+> nen gom hien=hai
+- | vung | 18 | 20
+a | chay | ba | 1
+a | nhan | hai+12 | vol | nhỏ dần | den
+b | chay | vuot | 0.5
+c | chay | vuot+4 | 0.9
+d | chay | vuot+22 | 1.6
+||
+> ghi a | Nền bốn tháng | kho
+a | • | Hàng chờ bán cạn dần
+b | • | Vượt 20, khối lượng lớn
+c | • | Lùi lại, ít người bán
+d | • | Lên trên 24, hơn 20%
+> cau e | Đừng hiểu nhầm | Không có bảng quy đổi từ số tháng sang số phần trăm | vang
+
+@canh 1 | Bốn thứ phá vỡ nền
+Và đây là phần hay bị bỏ qua nhất. {:nghiem_tuc}Một nền đẹp vẫn có thể hỏng. {a}Khi doanh nghiệp gặp vấn đề thật. {b}Khi thị trường chung bước vào xu hướng giảm. {c}Khi chính sách vĩ mô thay đổi. {d}Khi có nguồn cung mới, ngoài dự kiến, như một cổ đông lớn bán ra, hay phát hành thêm. {:than_thien}Wyckoff nhấn mạnh: {e}nguyên nhân làm tăng xác suất, không tạo ra sự chắc chắn.
+> the cot=2 cao=140
+a | nha | Doanh nghiệp có vấn đề | Lợi nhuận, nợ, pháp lý | do
+b | vu | Thị trường chung giảm | Kéo theo cả mã tốt | do
+c | bua | Chính sách thay đổi | Lãi suất, thuế, quy định | do
+d | xe | Nguồn cung mới | Cổ đông lớn bán, phát hành thêm | do
+> cau e co=36 | Wyckoff nhấn mạnh | Nguyên nhân làm tăng xác suất, không tạo ra sự chắc chắn | vang
+
+@canh 2 | Một nền rất đẹp
+Mời bạn làm một bài khó hơn. {a}Cổ phiếu này đi ngang 22 đến 24 nghìn, gần ba tháng, {b}khối lượng nhỏ dần đều đặn. {:vui}Đẹp như trong sách. {:nghiem_tuc}Nhưng có một thông tin nữa. {c}Tháng này, chỉ số chung đã giảm ba tuần liền. {:hoai_nghi}{d}Bạn đánh giá thế nào, và bạn cần viết sẵn điều gì, trước khi nghĩ tới chuyện mua?
+> nen gayCause hien=het
+a | vung | 22 | 24
+b | nhan | vung+42 | vol | nhỏ dần | den
+||
+> ghi a | Ủng hộ | dung
+a | ✓ | Nền gần ba tháng
+b | ✓ | Khối lượng nhỏ dần
+> ghi c | Cần cân nhắc | vu | do
+c | ! | Chỉ số chung giảm ba tuần liền
+> nghi d | Đánh giá thế nào, viết sẵn điều gì?
+
+@canh 2 | Nền đẹp cũng có thể vỡ
+Điều cần viết sẵn là {a}mức vô hiệu: nếu giá đóng cửa dưới 22, thì nền này không còn là nền. {b}Và đây là diễn biến tiếp theo. Giá thủng 22, khối lượng gấp đôi, {c}rồi trôi về dưới 19. {:lo_lang}Nền rất đẹp, mà vẫn vỡ. {:nghiem_tuc}Người chỉ nhớ câu nền càng dài, sóng càng cao, {d}sẽ mua thêm vì thấy rẻ. {e}Người có mức vô hiệu thì dừng ở quanh 21, lỗ một khoản nhỏ đã tính trước.
+> nen gayCause hien=het
+a | muc | 22 | vô hiệu dưới 22 | do | duoi | 200
+b | chay | thung | 0.6
+b | sang | thung
+b | nhan | thung-9 | vol | gấp đôi | den
+c | chay | cuoi | 1.4
+||
+> ghi b | Diễn biến | giam | do
+b | • | Thủng 22, khối lượng gấp đôi
+c | • | Trôi về dưới 19
+> cau d | Chỉ nhớ một câu | Mua thêm vì thấy rẻ | do
+> cau e | Có mức vô hiệu | Dừng ở quanh 21, lỗ một khoản nhỏ đã tính trước
+
+@canh 2 | Năm câu hỏi cho một cái nền
+Bây giờ ta có bộ câu hỏi đầy đủ, để chấm một cái nền. {a}Dài bao lâu? {b}Có dấu vết hấp thụ không? {c}Khối lượng cuối vùng có nhỏ hơn đầu vùng không? {d}Bối cảnh chung và doanh nghiệp có ủng hộ không? {e}Mức vô hiệu ở đâu? {:nghiem_tuc}Người thuộc nửa câu chỉ hỏi câu đầu tiên. {:vui}Bạn thì có thêm bốn câu nữa.
+> buoc co=31 cach=12
+a | gio | Dài bao lâu? | Điều kiện cần
+b | nuoc | Có dấu vết hấp thụ không? | Bán mạnh mà giữ được đáy
+c | vol | Khối lượng có nhỏ dần không? | Cuối vùng so với đầu vùng
+d | vu | Bối cảnh có ủng hộ không? | Thị trường chung và doanh nghiệp
+e | canh | Mức vô hiệu ở đâu? | Viết trước khi mua | do
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh cho câu nói nổi tiếng. Cách hiểu nào đầy đủ nhất? {a}A, đi ngang càng lâu, thì chắc chắn tăng càng mạnh. {b}B, thời gian không có ý nghĩa gì cả. {c}C, thời gian cho phép hấp thụ nhiều hàng hơn, nên khả năng đi xa cao hơn, nhưng không bảo đảm. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Nền càng dài, sóng càng cao. Hiểu thế nào là đầy đủ? | C
+a | A | Đi ngang càng lâu, chắc chắn tăng càng mạnh
+b | B | Thời gian không có ý nghĩa gì cả
+c | C | Có thời gian để hấp thụ, khả năng đi xa cao hơn, không bảo đảm
+
+@canh 3 | Đáp án câu hỏi nhanh
+Cách hiểu đầy đủ nhất {r}là C. {c}Có thời gian, có hấp thụ, có chữ khả năng, và có chữ không bảo đảm. {a}Đáp án A chính là nửa câu, đã làm người trong mở bài chờ hai năm. {b}Đáp án B đi quá đà sang phía bên kia. Không có thời gian, thì lấy đâu ra chỗ để gom hàng? {:than_thien}Câu đầy đủ khó đọc thuộc hơn, nhưng dùng được trong đời thật.
+> dap Nền càng dài, sóng càng cao. Hiểu thế nào là đầy đủ? | C | r
+a | A | Đi ngang càng lâu, chắc chắn tăng càng mạnh | Nửa câu, làm người ta chờ hai năm
+b | B | Thời gian không có ý nghĩa gì cả | Không có thời gian thì gom hàng lúc nào?
+c | C | Có thời gian để hấp thụ, khả năng đi xa cao hơn, không bảo đảm | Đủ cả hai nửa
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm đi kèm câu nói này. {a}Hiểu nhầm thứ nhất: vượt khỏi nền là mua được ngay. {b}Hãy xem lần lùi đầu tiên, người bán còn nhiều hay ít. {c}Hiểu nhầm thứ hai: nền vỡ là do bị đánh xuống, rồi sẽ lên lại. {d}Có thể đúng, nhưng phải chờ giá tự chứng minh, khi quay lại vùng. {e}Hiểu nhầm thứ ba: nền ngắn thì bỏ qua hết. {f}Nền ngắn vẫn có nhịp tăng, chỉ là nên kỳ vọng ít hơn.
+> nham
+a | b | Vượt khỏi nền là mua được ngay | Xem lần lùi đầu tiên, người bán còn nhiều không
+c | d | Nền vỡ rồi sẽ lên lại | Chờ giá tự chứng minh khi quay lại vùng
+e | f | Nền ngắn thì bỏ qua hết | Vẫn có nhịp tăng, chỉ nên kỳ vọng ít hơn
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn chấm một cái nền chỉ trong ba phút. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đang đi ngang. {c}Tab 3 Quy luật cho bạn độ dài của vùng. {d}Lớp VSA cho bạn những lần Hấp thụ cung và Cạn cung. {e}Tab Kịch bản cho bạn mức vô hiệu của từng hướng. {:nghiem_tuc}Còn bối cảnh chung, {f}bạn xem ở trang Thị trường.
+> app
+a | Phương pháp Wyckoff
+b | Mã đang đi ngang
+> buoc co=31
+c | gio | Tab 3 Quy luật | Độ dài của vùng
+d | nuoc | Lớp VSA | Các lần Hấp thụ cung, Cạn cung
+e | canh | Tab Kịch bản | Mức vô hiệu của từng hướng
+f | vu | Trang Thị trường | Bối cảnh chung
+
+@canh 5 | Ba điều cần nhớ
+Ba điều, để câu nói nổi tiếng không làm bạn mất tiền. {a}Thứ nhất, hấp thụ tạo ra nhịp tăng, thời gian chỉ cho phép việc đó xảy ra. {b}Thứ hai, hàng càng nhiều thì động lực càng lớn, và người chờ bán càng ít thì đường càng thoáng. {c}Thứ ba, nền đẹp tới đâu cũng cần một mức vô hiệu, vì có những thứ phá được nó.
+> cot
+a | kho | Hấp thụ, không phải thời gian | Thời gian chỉ cho phép điều đó xảy ra
+b | toi | Động lực và đường thoáng | Nhiều hàng, ít người chờ bán
+c | canh | Luôn có mức vô hiệu | Nền đẹp vẫn có thể vỡ
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn chấm một cái nền thật. {a}Chọn một mã đi ngang từ hai tháng trở lên. {b}Trả lời năm câu hỏi vừa học. {c}Cho mỗi câu một điểm: có, không, hay chưa rõ. {d}Viết mức vô hiệu bằng một con số. {e}Bạn lấy dữ liệu từ các tab trên app. Bài sau, ta lật ngược tất cả: {f}phân phối càng lâu, vì sao giảm càng mạnh? {:vui}Hẹn gặp bạn ở bài 3.12.
+> viec Chấm một cái nền thật
+a | Chọn mã | Đi ngang từ hai tháng trở lên
+b | Trả lời | Năm câu hỏi của bài
+c | Chấm điểm | Có, không, hay chưa rõ
+d | Mức vô hiệu | Một con số cụ thể
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | 3 Quy luật, VSA, Kịch bản
+> ghi f | Bài sau · 3.12 | sach
+f | ? | Phân phối càng lâu, giảm càng mạnh?
+> luuy f

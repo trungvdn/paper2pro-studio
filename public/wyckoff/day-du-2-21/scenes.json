@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-21",
+ "title": "Đừng đoán Composite Man",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Câu hỏi hấp dẫn nhất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Những điều ta không thể biết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Những điều ta quan sát được",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bẫy nhân cách hóa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Vì sao câu chuyện lại hấp dẫn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Từ ai sang điều gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Vậy học về ông để làm gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Dịch một câu chuyện",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Bản dịch",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Dịch thêm ba câu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

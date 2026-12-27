@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-17",
+ "title": "Hai hệ tư duy khác nhau",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Cùng một cổ phiếu tăng 8 phần trăm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Nhìn ngoài thì giống hệt nhau",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Chuỗi bắt đầu từ giá",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Chuỗi bắt đầu từ mục tiêu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Hai ngôn ngữ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Hai hệ điều hành",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Phiên bản cho nhà đầu tư cá nhân",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Thử dịch sang hệ kia",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Ba câu trả lời",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Theo dõi thêm vài phiên",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

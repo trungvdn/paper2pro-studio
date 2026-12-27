@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "5-30",
+ "title": "Hypothesis",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Nhà hàng xóm tắt đèn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Hai chữ có khả năng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Đúng sai, và nhiều ít",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Một biểu đồ, ba câu chuyện",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Chia một trăm điểm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Manh mối mới, dời điểm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Một giả thuyết tốt phải có cửa thua",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Chia điểm cho cổ phiếu này",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một cách chia, không phải đáp án",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Ai cũng yêu câu chuyện của mình",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

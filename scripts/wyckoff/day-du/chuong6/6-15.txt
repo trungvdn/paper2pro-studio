@@ -1,0 +1,183 @@
+@bai 6.15 | Tư duy trong Phase D
+
+@canh 0 | Chợ tan, túi đầy tiền
+Bốn giờ chiều, phiên chợ quê vừa tan. {a}Bà chủ sạp vải bán gần hết hàng, trong túi đầy tiền. {:hoai_nghi}Việc quan trọng nhất của bà lúc này là gì? {b}Mời chào thêm vài khách nữa chăng? {:nghiem_tuc}{c}Không. Là kéo khóa túi, đi đường sáng, về tới nhà. {:than_thien}Còn hai mảnh vải lẻ, {d}ai hỏi thì bán rẻ, không ai hỏi thì gói lại. {e}Phase D, là đoạn đường từ chợ về nhà.
+> buoc co=32 cach=13
+a | tien | Bán gần hết, túi đầy tiền | Bốn giờ chiều, chợ tan
+b | hoi | Mời thêm vài khách nữa? | Không phải lúc này | den
+c | nha | Kéo khóa túi, về tới nhà | Việc quan trọng nhất
+> hang
+> cau d | Hai mảnh vải lẻ | Có người hỏi thì bán rẻ | den
+> cau e | Phase D | Đoạn đường từ chợ về nhà | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Cuộc họp thứ tư, không khí đã khác hẳn. {a}Bạn sẽ thấy, câu hỏi đổi từ kiếm thêm, sang giữ lấy. {b}Bạn sẽ hiểu, vì sao đây lại là lúc họ bình tĩnh nhất. {c}Và vì sao cũng đúng lúc này, người khác bắt đầu lo. {:than_thien}Đây là {d}bài bốn của phần ba.
+> cot cao=310
+a | khoa | Từ kiếm thêm sang giữ lấy | Câu hỏi đã đổi
+b | nguoi | Lúc bình tĩnh nhất | Vì sao vậy? | den
+c | xua | Người khác bắt đầu lo | Đúng vào lúc này
+> dai d
+
+@canh 1 | Ba câu hỏi của một chuyến đi
+Một chiến dịch dài hai ba năm, đi qua ba câu hỏi. {a}Lúc giá đang tăng: làm sao cho lớn thêm? {b}Lúc phân phối: làm sao đưa hàng ra cho gọn? {c}Bây giờ: làm sao giữ được những gì đã có? {:hoai_nghi}Nghe đơn giản, sao nhiều người vấp? {:nghiem_tuc}{d}Vì họ mang câu hỏi cũ, sang chặng mới. {:than_thien}{e}Chợ tan rồi, mà vẫn ngồi rao: vải đẹp đây, vải đẹp đây.
+> bang cot=1fr,1.8fr dem=20 co=33 Chặng | Câu hỏi đúng
+a | Đang tăng giá | Làm sao cho lớn thêm?
+b | Đang phân phối | Làm sao đưa hàng ra cho gọn?
+c | Phase D | +Làm sao giữ được những gì đã có?
+> hang
+> cau d | Nhiều người vấp | Mang câu hỏi cũ, sang chặng mới | den
+> cau e | Chợ tan rồi | Vẫn ngồi rao: vải đẹp đây | vang
+> /hang
+
+@canh 1 | Cú giảm không còn đau
+Xem cái ngày thủng sàn, bằng mắt hai người. {a}Hôm đó, giá đóng cửa ở 43,9, {b}giảm khoảng 7 phần trăm, so với tuần trước. {c}Người còn giữ 100 phần trăm: tài sản hụt đúng 7. {d}Người chỉ còn giữ 5 phần trăm: hụt chưa tới nửa phần trăm. {:nghiem_tuc}{e}Cùng một cây nến đỏ. Một người thức trắng, một người đi ăn tối. {:than_thien}Không phải họ gan hơn, họ chỉ mang ít hàng hơn.
+> nen phanPhoi tu=b1 hien=hetC den=sow+3
+a | chay | sow | 0.7
+a | sang | sow
+a | nhan | sow | 41 | đóng cửa 43,9 | do | -30
+b | nhan | hetC-6 | 51.6 | trước đó hơn 47 | den | -20
+||
+> ghi c | Giảm 7%, ai hụt bao nhiêu? | dulieu
+c | • | Còn giữ 100%: hụt 7%
+d | • | Còn giữ 5%: hụt chưa tới 0,5%
+> cau e co=32 | Cùng một cây nến đỏ | Một người thức trắng, một người đi ăn tối | vang
+
+@canh 1 | Vì sao bình tĩnh?
+Nhiều người nghĩ, lúc giá thủng, phòng họp chắc ầm ĩ lắm. {:nghiem_tuc}Ngược lại. {a}Đoán, thì đã đoán ở Phase A. {b}Đi giao hàng, đã giao ở Phase B. {c}Thử, đã thử ở Phase C. {d}Bây giờ, chỉ còn làm nốt những gì đã viết. {:than_thien}{e}Người ồn ào nhất trong ngày thi, thường là người chưa học bài.
+> buoc so=1 co=32 cach=13
+a | hoi | Đoán | Đã làm ở Phase A
+b | kho | Giao hàng | Đã làm ở Phase B
+c | noi | Thử | Đã làm ở Phase C
+d | viet | Làm nốt | Những gì đã viết | vang
+||
+> cau e co=36 | Ồn ào nhất trong ngày thi | Thường là người chưa học bài | vang
+
+@canh 1 | Con số 98
+Cuối buổi họp thứ tư, bảng ghi thế này. {a}Đã thấy: giá thủng sàn, khối lượng lớn, cú hồi yếu. {b}Mức tin cậy: khoảng 98 phần trăm. {c}Việc làm: bán nốt phần còn lại. {:hoai_nghi}Sao không chờ cho đủ 100? {:nghiem_tuc}{d}Vì 100 phần trăm, chỉ có khi mọi chuyện đã xong, và lúc ấy thì chẳng còn ai mua. {:than_thien}{e}Bà chủ sạp thấy trời sẩm tối là về, đâu có chờ tới lúc tối mịt để cho chắc.
+> bang cot=0.9fr,2fr dem=20 co=32 Bảng ghi | Cuộc họp thứ tư
+a | Đã thấy | Thủng sàn, khối lượng lớn, cú hồi yếu
+b | Mức tin cậy | *Khoảng 98%
+c | Việc làm | Bán nốt phần còn lại
+> hang
+> cau d | Chờ đủ 100% | Lúc ấy chẳng còn ai mua | den
+> cau e | Trời sẩm tối là về | Đâu chờ tối mịt cho chắc | vang
+> /hang
+
+@canh 1 | Phía bên kia bức tường
+Cùng tuần đó, ở những căn nhà khác. {a}Có người lần đầu tiên thấy, có gì đó không ổn. {b}Có người mở app hai mươi lần một ngày. {c}Có người lên nhóm hỏi: có ai còn giữ không? {:lo_lang}{d}Câu ấy không hỏi về cổ phiếu, mà đang tìm người ngồi cạnh. {:nghiem_tuc}Bên này việc khó đã xong, bên kia việc khó mới bắt đầu. {:than_thien}{e}Khoảng cách giữa hai bên, là vài tháng chuẩn bị.
+> hang
+> ghi a | Ở những căn nhà khác | nha | do
+a | • | Lần đầu thấy có gì không ổn
+b | • | Mở app hai mươi lần một ngày
+c | • | Có ai còn giữ không?
+> ghi d | Câu hỏi thứ ba | noi | den
+d | ✕ | Không hỏi về cổ phiếu
+d | ✓ | Đang tìm người ngồi cạnh
+> /hang
+> cau e co=36 | Khoảng cách giữa hai bên | Là vài tháng chuẩn bị | vang
+
+@canh 1 | Mắt đã nhìn sang chỗ khác
+Và có một điều, chỉ người trong phòng mới thấy. {a}Trên bàn, tập hồ sơ cổ phiếu cũ đã gấp lại. {b}Thay vào đó, là bốn chữ mới: tiền mặt, rủi ro, chuyển chỗ, chiến dịch tới. {:nghiem_tuc}{c}Họ còn đứng ở đây, mà đầu đã đi rồi. {:than_thien}Bà chủ sạp vừa kéo khóa túi, vừa nghĩ, {d}phiên sau, nên lấy vải hoa hay vải trơn? Người mang tiền về nhà, mới được nghĩ câu ấy.
+> hang
+> ghi a | Trên bàn, đã gấp lại | sach | den
+a | • | Hồ sơ cổ phiếu cũ
+> ghi b | Trên bàn, vừa mở ra | laban
+b | 1 | Tiền mặt
+b | 2 | Rủi ro
+b | 3 | Chuyển chỗ, sang ngành nào?
+b | 4 | Chiến dịch tới
+> /hang
+> hang
+> cau c | Họ còn đứng ở đây | Mà đầu đã đi rồi | den
+> cau d | Bà chủ sạp cũng vậy | Phiên sau, vải hoa hay vải trơn? | vang
+> /hang
+
+@canh 2 | Hai mảnh vải lẻ
+Bài tập. Bạn đã bán chín phần mười, còn giữ 100 cổ phiếu, giá đang 44. {a}Tuần trước còn 49. {b}Bạn tự nhủ: chờ về 49 bán nốt, cho đẹp. {c}Dấu vết thì đã rõ: thủng sàn, hồi yếu. {:hoai_nghi}{d}Chờ, hay bán? {e}Và nếu chờ, thì chờ tới mức nào là thôi? {:nghiem_tuc}Dừng video, viết ra câu trả lời, kèm một con số.
+> ghi a co=29 | Tình huống của bạn | dulieu | den
+a | • | Đã bán chín phần mười
+a | • | Còn 100 cổ phiếu, giá 44, tuần trước 49
+b | • | Muốn chờ về 49 cho đẹp
+c | • | Đã thủng sàn, hồi yếu
+||
+> ghi d | Cần trả lời | hoi
+d | 1 | Chờ, hay bán?
+e | 2 | Nếu chờ, tới mức nào thì thôi?
+> nghi e | Kèm một con số
+
+@canh 2 | Năm trăm nghìn đồng
+Ta làm phép tính nhỏ. {a}Chờ được về 49, bạn có thêm 5 nghìn, nhân 100 cổ phiếu, là 500 nghìn đồng. {b}Rơi xuống 33, như biểu đồ của ta, thì mất 1 triệu 1. {:nghiem_tuc}{c}Được một, mất hơn hai, mà bằng chứng lại nghiêng về phía mất. {d}Bán luôn là hợp lý, hoặc chờ, với điều kiện: thủng 43 là thôi. {:than_thien}{e}Còn chờ cho đẹp, thì đẹp ấy, chỉ mình bạn ngắm.
+> bang cot=1.2fr,1fr,1.2fr dem=20 co=32 Nếu chờ | Giá tới | 100 cổ phiếu
+a | Được như ý | +49 | +Thêm 500 nghìn
+b | Như biểu đồ của ta | -33 | -Mất 1,1 triệu
+> hang
+> cau c | Được một, mất hơn hai | Bằng chứng lại nghiêng về phía mất | den
+> cau d | Hợp lý | Bán luôn, hoặc chờ với mức thôi là 43 | den
+> /hang
+> cau e | Chờ cho đẹp | Thì đẹp ấy, chỉ mình bạn ngắm | vang
+
+@canh 2 | Quay lại mua, có được không?
+{:hoai_nghi}Có người hỏi: bán hết rồi, lỡ nó lên lại thì sao? {:nghiem_tuc}{a}Thì bạn được phép quay lại, với một vé mới. {b}Giá về trên vùng, đứng vững, khối lượng lớn, đó là bằng chứng mới. {c}Lập giả thuyết mới, mức sai mới, bắt đầu từ phần nhỏ. {:than_thien}{d}Cái không nên làm, là giữ mãi, chỉ vì sợ phải mua lại cao hơn. {e}Về nhà rồi, mai chợ vẫn họp mà.
+> buoc so=1 co=32 cach=13
+a | cho | Được phép quay lại | Với một vé mới
+b | soi | Cần bằng chứng mới | Về trên vùng, đứng vững, khối lượng lớn
+c | viet | Giả thuyết mới, mức sai mới | Bắt đầu từ phần nhỏ
+||
+> cau d | Không nên | Giữ mãi, chỉ vì sợ mua lại cao hơn | den
+> cau e co=34 | Về nhà rồi | Mai chợ vẫn họp mà | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Vì sao người bán lớn bình tĩnh nhất ở Phase D? {a}A, vì họ biết trước giá sẽ giảm tới đâu. {b}B, vì việc khó đã làm xong, và hàng còn rất ít. {c}C, vì họ uống trà tâm sen. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vì sao người bán lớn bình tĩnh nhất ở Phase D? | B
+a | A | Vì biết trước giá sẽ giảm tới đâu
+b | B | Vì việc khó đã xong, hàng còn rất ít
+c | C | Vì họ uống trà tâm sen
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Hàng ít, thì cây nến đỏ cũng nhẹ. {a}Đáp án A, họ không biết trước, và thú thật là cũng không cần biết. {c}Còn đáp án C, {:than_thien}trà tâm sen dễ ngủ thật. Nhưng cầm 100 phần trăm mà uống trà, thì chỉ được cái mất ngủ có mùi thơm.
+> dap Vì sao người bán lớn bình tĩnh nhất ở Phase D? | B | r
+a | A | Vì biết trước giá sẽ giảm tới đâu | Không biết, và cũng không cần biết
+b | B | Vì việc khó đã xong, hàng còn rất ít | Hàng ít, cây nến đỏ cũng nhẹ
+c | C | Vì họ uống trà tâm sen | Mất ngủ, nhưng có mùi thơm
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm trên đường về. {a}Hiểu nhầm thứ nhất: bình tĩnh là do tính cách. {b}Phần lớn, là do mang theo bao nhiêu hàng. {c}Hiểu nhầm thứ hai: phải đợi thật chắc, mới bán nốt. {d}Lúc thật chắc, thường đã hết người mua. {e}Hiểu nhầm thứ ba: bán rồi là không được quay lại. {f}Được chứ, miễn là với bằng chứng mới.
+> nham
+a | b | Bình tĩnh là do tính cách | Phần lớn do mang theo bao nhiêu hàng
+c | d | Phải đợi thật chắc mới bán nốt | Lúc thật chắc thường đã hết người mua
+e | f | Bán rồi không được quay lại | Được, miễn là có bằng chứng mới
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn kiểm tra cái khóa túi. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã bạn đang giữ. {c}Vào tab Mức giá, đọc dòng Mức vô hiệu. {d}So với giá hôm nay, còn cách bao nhiêu phần trăm? {e}Rồi mở Đầu tư giả lập, xem mã ấy chiếm bao nhiêu tài sản. {:nghiem_tuc}{f}Nhân hai số ấy với nhau, là phần bạn chịu mất, nếu mình sai.
+> app
+a | Phương pháp Wyckoff
+b | Mã bạn đang giữ
+c | Tab Mức giá
+> hang
+> ghi d | Hai con số | dulieu | den
+d | 1 | Cách Mức vô hiệu bao nhiêu phần trăm?
+e | 2 | Mã ấy chiếm bao nhiêu tài sản?
+> cau f | Nhân hai số với nhau | Là phần chịu mất, nếu mình sai | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều trên đường từ chợ về. {a}Thứ nhất, tới chặng này, câu hỏi là giữ lấy, không phải kiếm thêm. {b}Thứ hai, bình tĩnh tới từ chuẩn bị, và từ số hàng còn lại. {c}Thứ ba, gần chắc là đủ, đừng chờ tới tối mịt.
+> cot
+a | khoa | Giữ lấy | Không phải kiếm thêm
+b | nguoi | Bình tĩnh nhờ chuẩn bị | Và nhờ hàng còn ít
+c | gio | Gần chắc là đủ | Đừng chờ tối mịt
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn đếm tiền trước khi về. {a}Liệt kê các mã đang có lãi. {b}Mỗi mã, ghi nếu giảm 10 phần trăm, bạn mất bao nhiêu tiền thật. {c}Khoanh con số làm bạn khó ngủ. {d}Viết một câu: bớt xuống bao nhiêu, thì ngủ được? {e}Tab Mức giá trên app sẽ giúp bạn. Bài sau, đã về tới nhà: {f}sáng mai thức dậy, họ nghĩ tới chuyện gì? {:vui}Hẹn gặp bạn ở bài 6.16.
+> viec Đếm tiền trước khi về
+a | Liệt kê | Các mã đang có lãi
+b | Giảm 10% | Mất bao nhiêu tiền thật?
+c | Khoanh | Con số làm bạn khó ngủ
+d | Một câu | Bớt xuống bao nhiêu thì ngủ được?
+||
+> ghi e | Trên app Paper2Pro | khien | den
+e | → | Phương pháp Wyckoff, tab Mức giá
+> ghi f | Bài sau · 6.16 | sach
+f | ? | Sáng mai thức dậy, họ nghĩ gì?
+> luuy f

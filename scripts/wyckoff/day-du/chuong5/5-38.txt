@@ -1,0 +1,184 @@
+@bai 5.38 | Checklist của Composite Man
+
+@canh 0 | Tờ giấy đi chợ
+Bạn đi siêu thị, định mua muối. {a}Vào tới nơi, thấy bánh giảm giá, thấy áo mới, thấy đủ thứ. {b}Về nhà, tay xách ba túi, mà quên muối. {:than_thien}Quen không ạ? {:nghiem_tuc}{c}Lần sau, bạn cầm tờ giấy nhỏ: muối, trứng, rau. {d}Tờ giấy không thông minh hơn bạn. {e}Nó chỉ không bị bánh giảm giá, làm quên việc chính.
+> hang
+> ghi a | Không có tờ giấy | mua | do
+a | • | Bánh giảm giá, áo mới, đủ thứ
+b | ✕ | Ba túi đồ, quên muối
+> ghi c | Có tờ giấy | viet
+c | ✓ | Muối, trứng, rau
+> /hang
+> cau d | Tờ giấy | Không thông minh hơn bạn | den
+> cau e co=36 | Nó chỉ | Không bị bánh giảm giá, làm quên việc chính | vang
+
+@canh 0 | Bài này học gì
+Đây là phần tám, phần cuối của chương. {a}Ta gom ba mươi bảy bài, vào một tờ giấy, có bảy dòng. {b}Bạn sẽ biết vì sao thứ tự bảy dòng ấy quan trọng. {c}Và ta dùng nó, chấm thử một cổ phiếu, từ đầu tới cuối. {:nghiem_tuc}Biết đọc biểu đồ, {d}mà không biết quyết định, thì vẫn mất tiền như thường.
+> cot cao=310
+a | giay | Bảy dòng | Gom ba mươi bảy bài
+b | so | Đúng thứ tự | Vì sao quan trọng? | den
+c | but | Chấm thử một mã | Từ đầu tới cuối
+> dai d
+
+@canh 1 | Vì sao người giỏi vẫn cần tờ giấy
+{:hoai_nghi}Học kỹ rồi, còn cần danh sách làm gì? {:nghiem_tuc}{a}Vì khi đã thích một cổ phiếu, mắt ta tự lọc. {b}Tin tốt thì thấy rõ, tin xấu thì lướt qua. {c}Tiếng Anh gọi là confirmation bias, thiên lệch xác nhận. {:than_thien}Người càng giỏi, càng tìm được lý do hay. {d}Tờ giấy bắt ta trả lời cả những câu, mà mình không muốn hỏi.
+> hang
+> ghi b | Tin tốt | tim
+b | ✓ | Thấy rõ
+> ghi b | Tin xấu | sai | do
+b | ✕ | Lướt qua
+> /hang
+> hang
+> cau a | Khi đã thích một cổ phiếu | Mắt ta tự lọc | den
+> cau c | Confirmation bias | Thiên lệch xác nhận | den
+> /hang
+> cau d co=34 | Tờ giấy bắt ta trả lời | Cả những câu mình không muốn hỏi | vang
+
+@canh 1 | Dòng một tới dòng ba: hỏi về bên ngoài
+Ba dòng đầu, chưa nói gì tới hình dáng. {a}Dòng một, bối cảnh: thị trường chung ra sao, ngành này ra sao? {b}Dòng hai, người bán: họ đang đông lên, hay thưa đi? {c}Dòng ba, người mua: có ai chịu mua ở giá cao hơn chưa? {:nghiem_tuc}{d}Dòng một không ổn, thì ghi thật to, vì cả ngành đang rơi, {:than_thien}cổ phiếu đẹp mấy cũng ướt.
+> buoc
+a | vu | Bối cảnh | Thị trường, và ngành
+b | giam | Người bán | Đông lên, hay thưa đi?
+c | tang | Người mua | Có ai chịu mua giá cao hơn chưa?
+||
+> cau d co=34 | Dòng một không ổn | Ghi thật to, cổ phiếu đẹp mấy cũng ướt | vang
+
+@canh 1 | Dòng bốn và năm: hỏi về biểu đồ
+Dòng bốn, giá và khối lượng, có kể cùng một câu chuyện không? {a}Ví dụ, giá về đáy, mà khối lượng nhỏ, là hợp nhau. {b}Dòng năm, cấu trúc: những cái đáy, có cao dần lên không? {c}Đáy bán tháo 20. {d}Đáy Spring 19,3, thấp hơn, nhưng quay về ngay. {e}Đáy sau cùng 20,9, rồi 24,45. {:than_thien}Nối bốn cái đáy lại, là thấy cấu trúc.
+> nen tichLuy tu=sc-8 hien=st den=lps+14
+b | chay | spring+2 | 1
+c | nhan | sc | 18 | 20 | den | 0
+d | nhan | spring | 17.6 | 19,3 | do | -40
+e | chay | lps+6 | 1
+e | nhan | test | 18.6 | 20,9 | xanh | 40
+e | nhan | lps | 22.2 | 24,45 | xanh | 20
+||
+> ghi a | Dòng bốn: cùng câu chuyện? | vol | den
+a | ✓ | Giá về đáy, khối lượng nhỏ
+> ghi b | Dòng năm: đáy cao dần? | can
+c | • | 20
+d | • | 19,3, quay về ngay
+e | ✓ | 20,9, rồi 24,45
+
+@canh 1 | Dòng sáu và bảy: hỏi về chính mình
+Hai dòng cuối, quay vào trong. {a}Dòng sáu, liệt kê: mình có mấy mẩu bằng chứng, ủng hộ, và chống lại? {b}Phải có cả hai cột. Cột chống mà trống, thì có lẽ bạn chưa tìm. {c}Dòng bảy, mức tin cậy: một con số. {d}Khoảng 45, thì quan sát tiếp. {e}Khoảng 70, có thể tăng vốn. {f}Khoảng 90, thì chiến dịch gần xong rồi.
+> hang
+> ghi a | Dòng sáu: hai cột | viet
+a | ✓ | Mấy mẩu ủng hộ?
+a | ✕ | Mấy mẩu chống lại?
+> cau b | Cột chống mà trống | Có lẽ bạn chưa tìm | vang
+> /hang
+> bang cot=1fr,1.6fr dem=16 co=31 Dòng bảy: tin cậy | Thì nên
+c,d | Khoảng 45% | Quan sát tiếp
+e | Khoảng 70% | +Có thể tăng vốn
+f | Khoảng 90% | Chiến dịch gần xong
+
+@canh 1 | Vì sao phải đúng thứ tự
+Thử làm ngược xem. {a}Bắt đầu từ dòng năm: hình đẹp quá. {b}Rồi mới xem khối lượng: ừ, cũng được. {c}Rồi xem bối cảnh: ngành hơi xấu, mà thôi, hình đẹp thế cơ mà. {:nghiem_tuc}{d}Làm ngược, thì mọi dòng sau, chỉ để bênh dòng đầu. {:than_thien}{e}Đi từ rộng vào hẹp, thì hình đẹp, chỉ là một mẩu trong bảy mẩu.
+> chuoi do
+a | Hình đẹp quá
+b | Khối lượng cũng được
+c | Ngành hơi xấu, mà thôi
+> cau d | Làm ngược | Mọi dòng sau, chỉ để bênh dòng đầu | den
+> cau e co=38 | Đi từ rộng vào hẹp | Hình đẹp, chỉ là một mẩu trong bảy mẩu | vang
+
+@canh 1 | Bảy dòng, một tờ giấy
+Đây là tờ giấy của bạn. {a}Một, bối cảnh. {b}Hai, người bán. {c}Ba, người mua. {d}Bốn, giá và khối lượng. {e}Năm, cấu trúc. {f}Sáu, bằng chứng hai phía. {g}Bảy, mức tin cậy. {:nghiem_tuc}Không có dòng nào hỏi: đây là Phase mấy? {:than_thien}{h}Tên gọi có sau, câu trả lời có trước.
+> bang cot=1fr,1.5fr dem=12 co=27 Hỏi về | Câu hỏi
+a | 1. Bối cảnh | Thị trường, ngành ra sao?
+b | 2. Người bán | Đông lên, hay thưa đi?
+c | 3. Người mua | Có ai chịu mua giá cao hơn?
+d | 4. Giá, khối lượng | Có kể cùng một câu chuyện?
+e | 5. Cấu trúc | Đáy có cao dần?
+f | 6. Bằng chứng | Mấy mẩu ủng hộ, mấy mẩu chống?
+g | 7. Mức tin cậy | Con số bao nhiêu?
+||
+> cau h | Tên gọi có sau | Câu trả lời có trước | vang
+
+@canh 2 | Điền tờ giấy cho một cổ phiếu
+Tới lượt bạn. Cổ phiếu này, có những dữ kiện sau. {a}Thị trường chung đi ngang, ngành đang hồi nhẹ. {b}Về đáy lần ba, khối lượng còn một phần ba. {c}Chưa có phiên nào vượt vùng. {d}Đáy: 30, rồi 30,5, rồi 31. {e}Lợi nhuận quý vừa rồi, giảm 5 phần trăm. {:hoai_nghi}{f}Điền bảy dòng, và chốt một con số. {:nghiem_tuc}Dừng video và viết nhé.
+> ghi a co=26 | Dữ kiện | dulieu | den
+a | • | Thị trường đi ngang, ngành hồi nhẹ
+b | • | Đáy lần ba, khối lượng còn một phần ba
+c | • | Chưa có phiên nào vượt vùng
+d | • | Đáy: 30, rồi 30,5, rồi 31
+e | • | Lợi nhuận quý giảm 5%
+||
+> ghi f | Việc của bạn | viet
+f | ? | Điền bảy dòng, chốt một con số
+> nghi f | Bảy dòng, một con số
+
+@canh 2 | Một cách điền
+{a}Bối cảnh: tạm ổn. {b}Người bán: thưa đi rõ. {c}Người mua: chưa thấy. {d}Giá và khối lượng: hợp nhau. {e}Cấu trúc: đáy cao dần. {f}Bằng chứng: ba mẩu ủng hộ, hai mẩu chống, là chưa có người mua, và lợi nhuận giảm. {g}Tin cậy: khoảng 60. {:nghiem_tuc}Vậy là chưa phải lúc đặt nhiều. {:than_thien}{h}Bạn chấm 55 hay 65 cũng được, miễn là đủ bảy dòng.
+> bang cot=1.1fr,1.1fr,0.9fr dem=12 co=27 Dòng | Điền | Nghiêng về
+a | 1. Bối cảnh | Tạm ổn | Trung tính
+b | 2. Người bán | Thưa đi rõ | +Ủng hộ
+c | 3. Người mua | Chưa thấy | -Chống
+d | 4. Giá, khối lượng | Hợp nhau | +Ủng hộ
+e | 5. Cấu trúc | Đáy cao dần | +Ủng hộ
+f | 6. Bằng chứng | Lợi nhuận giảm 5% | -Chống
+g | 7. Tin cậy | *Khoảng 60 | Đặt ít, chờ
+||
+> cau h | Chấm 55 hay 65 cũng được | Miễn là đủ bảy dòng | vang
+
+@canh 2 | Khi tờ giấy bảo chờ
+Có một tình huống rất hay gặp. {a}Điền xong, ra 45, mà lòng thì muốn mua. {:hoai_nghi}Làm sao? {:nghiem_tuc}{b}Nhiều người quay lại, sửa dòng ba, cho đẹp hơn một chút. {:than_thien}Giống như gạch chữ muối, viết chữ bánh. {:nghiem_tuc}{c}Quy tắc là: chỉ được sửa, khi có dữ kiện mới. {d}Không có dữ kiện mới, thì gấp tờ giấy lại, {e}tuần sau mở ra.
+> hang
+> cau a | Tờ giấy ra 45 | Mà lòng thì muốn mua | den
+> cau b | Sửa cho đẹp hơn | Là gạch chữ muối, viết chữ bánh | den
+> /hang
+> cau c co=36 | Quy tắc | Chỉ được sửa, khi có dữ kiện mới | vang
+> cau d | Không có dữ kiện mới | Gấp lại, tuần sau mở ra | den
+> luuy e
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Tờ giấy bảy dòng, giúp bạn điều gì nhất? {a}A, đoán đúng giá ngày mai. {b}B, tìm cổ phiếu nhanh hơn mọi người. {c}C, không bỏ sót câu mình không muốn hỏi. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Tờ giấy bảy dòng, giúp điều gì nhất? | C
+a | A | Đoán đúng giá ngày mai
+b | B | Tìm cổ phiếu nhanh hơn mọi người
+c | C | Không bỏ sót câu mình không muốn hỏi
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Nó giữ cho mắt bạn công bằng, kể cả lúc lòng đã nghiêng. {a}Đáp án A thì không tờ giấy nào làm được. {b}Còn đáp án B, {:than_thien}điền bảy dòng thì chậm hơn thật, nhưng ít khi quên muối.
+> dap Tờ giấy bảy dòng, giúp điều gì nhất? | C | r
+a | A | Đoán đúng giá ngày mai | Không tờ giấy nào làm được
+b | B | Tìm cổ phiếu nhanh hơn mọi người | Chậm hơn, nhưng ít quên
+c | C | Không bỏ sót câu mình không muốn hỏi | Giữ cho mắt công bằng
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về danh sách. {a}Hiểu nhầm thứ nhất: đủ bảy dòng đẹp là mua. {b}Nó cho một mức tin cậy, không cho một mệnh lệnh. {c}Hiểu nhầm thứ hai: danh sách càng dài càng tốt. {d}Dài quá, thì đến tuần thứ ba là bỏ. {e}Hiểu nhầm thứ ba: người giỏi điền trong đầu cũng được. {f}Điền trong đầu, thì tẩy lúc nào chẳng ai biết.
+> nham
+a | b | Đủ bảy dòng đẹp là mua | Cho mức tin cậy, không cho mệnh lệnh
+c | d | Danh sách càng dài càng tốt | Dài quá, tuần thứ ba là bỏ
+e | f | Điền trong đầu cũng được | Tẩy lúc nào, chẳng ai biết
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, mỗi dòng có một chỗ để tra. {a}Dòng một, trang Toàn cảnh Wyckoff. {b}Dòng hai và ba, trang Phương pháp Wyckoff, lớp Khối lượng và lớp VSA. {c}Dòng bốn, tab 3 Quy luật. {d}Dòng năm, tab Tiến trình. {e}Dòng sáu, phần Phản biện. {:nghiem_tuc}{f}Riêng dòng bảy, thì bạn tự viết, {:than_thien}app không viết hộ được lòng tin.
+> bang cot=1.2fr,2.4fr dem=14 co=30 Dòng | Tra ở đâu
+a | 1. Bối cảnh | Toàn cảnh Wyckoff
+b | 2 và 3. Người bán, người mua | Phương pháp Wyckoff, lớp Khối lượng, lớp VSA
+c | 4. Giá, khối lượng | Tab 3 Quy luật
+d | 5. Cấu trúc | Tab Tiến trình
+e | 6. Bằng chứng | Phần Phản biện
+f | 7. Tin cậy | *Bạn tự viết
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ tờ giấy đi chợ. {a}Thứ nhất, danh sách không làm bạn giỏi hơn, nó giữ bạn không quên. {b}Thứ hai, đi từ bối cảnh, vào tới mức tin cậy, đúng thứ tự. {c}Thứ ba, chỉ sửa tờ giấy khi có dữ kiện mới, đừng sửa vì lòng muốn mua.
+> cot
+a | giay | Giữ bạn không quên | Nhất là câu không muốn hỏi
+b | so | Từ rộng vào hẹp | Bối cảnh trước, tin cậy sau
+c | khoa | Chỉ sửa khi có dữ kiện mới | Đừng sửa vì lòng muốn mua
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn làm tờ giấy của mình. {a}Chép bảy dòng ra một tờ giấy thật. {b}Điền cho ba mã, mỗi mã năm phút. {c}Xếp ba mã theo mức tin cậy. {d}Một tuần sau, điền lại, và khoanh dòng nào đã đổi. {e}Toàn cảnh Wyckoff có trên app. Bài sau, đi làm giấy tờ qua năm ô cửa: {f}thiếu một con dấu, là quay lại từ đầu? {:vui}Hẹn gặp bạn ở bài 5.39.
+> viec Tờ giấy của mình
+a | Chép bảy dòng | Ra một tờ giấy thật
+b | Điền cho ba mã | Mỗi mã năm phút
+c | Xếp hạng | Theo mức tin cậy
+d | Một tuần sau | Điền lại, khoanh dòng đã đổi
+||
+> ghi e | Trên app Paper2Pro | giay | den
+e | → | Toàn cảnh Wyckoff
+> ghi f | Bài sau · 5.39 | sach
+f | ? | Năm ô cửa, thiếu một con dấu thì sao?
+> luuy f

@@ -1,0 +1,188 @@
+@bai 6.30 | Hypothesis, ba lời giải thích
+
+@canh 0 | Ai ăn mất miếng bánh?
+Trong tủ lạnh, còn miếng bánh cuối cùng. Tối về, nó biến mất. {:nghiem_tuc}{a}Bằng chứng: dưới sàn có vụn bánh, cái ghế bị kéo ra, và một cái muỗng nhỏ trong bồn. {:hoai_nghi}Ai ăn? {b}Có thể là cậu con trai năm tuổi. {c}Có thể là ông xã, giả vờ dùng muỗng nhỏ. {d}Cũng có thể, chính mình ăn hôm qua, rồi quên. {:than_thien}{e}Ba lời giải thích, cùng hợp với bằng chứng. Mỗi lời, gọi là một Hypothesis, một giả thuyết.
+> ghi a | Bằng chứng | soi | den
+a | • | Vụn bánh dưới sàn
+a | • | Cái ghế bị kéo ra, muỗng nhỏ trong bồn
+> hang
+> cau b | Giả thuyết 1 | Cậu con trai năm tuổi | den
+> cau c | Giả thuyết 2 | Ông xã, giả vờ dùng muỗng nhỏ | den
+> cau d | Giả thuyết 3 | Chính mình, hôm qua, rồi quên | den
+> /hang
+> cau e | Ba lời giải thích | Cùng hợp với bằng chứng | vang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Bậc ba của cầu thang. {a}Bạn sẽ học cách, luôn viết ít nhất ba giả thuyết, cho một vùng ở trên cao. {b}Bạn sẽ thấy, mỗi giả thuyết đều để lại một lời hứa, có thể kiểm tra. {c}Và bạn tập đi tìm thứ, làm cho mình sai. {:than_thien}Đây là {d}bài ba của phần sáu.
+> cot cao=310
+a | hoi | Ba giả thuyết | Cho một vùng ở trên cao
+b | lich | Lời hứa | Kiểm tra được | den
+c | tim | Đi tìm chỗ sai | Của chính mình
+> dai d
+
+@canh 1 | Một vùng, ba lời giải thích
+Đây là cổ phiếu của ta, vào cuối tháng Mười. {:hoai_nghi}Có thể là chuyện gì? {:nghiem_tuc}{a}Giả thuyết A, phân phối: hàng đang được giao. {b}Giả thuyết B, tích lũy lại: nghỉ một nhịp, rồi đi tiếp. {c}Giả thuyết C, chỉ đi ngang: hai bên cân sức, chưa ai thắng. {:than_thien}{d}Ngày hôm đó, cả ba đều chưa chết. {e}Người viết đúng một dòng, thì chỉ còn một cánh cửa.
+> nen phanPhoi hien=utad den=utad+8
+a | vung | 45 | 50 | st
+||
+> ghi a | Ba giả thuyết | hoi
+a | A | Phân phối: hàng đang được giao
+b | B | Tích lũy lại: nghỉ, rồi đi tiếp
+c | C | Đi ngang: hai bên cân sức
+> cau d | Ngày hôm đó | Cả ba đều chưa chết | den
+> cau e co=34 | Viết đúng một dòng | Thì chỉ còn một cánh cửa | vang
+
+@canh 1 | Mỗi giả thuyết, một lời hứa
+{:hoai_nghi}Vậy chọn giữa ba cái ấy, bằng cách nào? {:nghiem_tuc}Bắt mỗi giả thuyết, hứa một điều. {a}A nói: lần hồi tới sẽ yếu, rồi giá thủng 45. {b}B nói: lần giảm tới sẽ vắng người bán, rồi giá vượt 50, và đứng lại. {c}C nói: chẳng có gì cả, cứ chạm hai mép rồi quay vào. {:than_thien}{d}Giờ thì chỉ việc ngồi chờ, xem ai giữ lời. {e}Giả thuyết mà không chịu hứa gì, thì giống người hẹn: hôm nào rảnh, đi cà phê nhé.
+> bang cot=0.9fr,2fr dem=21 co=32 Giả thuyết | Lời hứa
+a | A, phân phối | Lần hồi tới yếu, rồi thủng 45
+b | B, tích lũy lại | Lần giảm tới vắng, rồi vượt 50, đứng lại
+c | C, đi ngang | Chạm hai mép, rồi quay vào
+> hang
+> cau d | Chỉ việc ngồi chờ | Xem ai giữ lời | den
+> cau e | Không chịu hứa gì | Hôm nào rảnh, đi cà phê nhé | vang
+> /hang
+
+@canh 1 | Ai đã giữ lời?
+Một tháng sau, ta quay lại kiểm tra. {a}Lần hồi giữa tháng Mười Một, chỉ tới 48,9, rất vắng. A giữ được nửa lời. {b}Rồi giá thủng 45, đông người. A giữ nốt nửa còn lại. {:nghiem_tuc}{c}B hứa vượt 50, mà chưa tới được mép. {d}C hứa quay vào ở 45, mà giá đi thẳng qua. {:than_thien}{e}Không ai phải cãi nhau. Lời hứa tự trả lời.
+> nen phanPhoi tu=b1 hien=lui den=dayD+3
+- | muc | 45 | 45 | den | duoi
+- | muc | 50 | 50 | den
+a | chay | test | 0.7
+a | nhan | test | 52 | hồi yếu, 48,9 | do
+b | chay | dayD | 1
+b | nhan | sow | 41.6 | thủng 45 | do | -26
+||
+> ghi a | Ai giữ lời? | soi
+b | ✓ | A: hồi yếu, rồi thủng 45
+c | ✕ | B: chưa tới được mép 50
+d | ✕ | C: không quay vào ở 45
+> cau e co=34 | Không ai phải cãi nhau | Lời hứa tự trả lời | vang
+
+@canh 1 | Lời giải thích, không phải lời tiên tri
+Có một chỗ, rất hay bị lẫn. {a}Tiên tri nói: giá sẽ về 30. {b}Giả thuyết nói: hiện giờ, phân phối là lời giải thích hợp nhất cho những gì tôi thấy. {:nghiem_tuc}{c}Một câu nói về tương lai. Một câu nói về hiện tại. {d}Câu thứ hai, ngày mai đổi được, mà không ai mất mặt. {:than_thien}{e}Bác sĩ nói: tôi nghiêng về viêm họng. Hôm sau có kết quả, bác sĩ đổi thuốc. Không ai gọi bác sĩ là kẻ ba phải.
+> hang
+> ghi a | Tiên tri | noi | do
+a | • | Giá sẽ về 30
+c | • | Nói về tương lai
+> ghi b | Giả thuyết | sach
+b | • | Lời giải thích hợp nhất lúc này
+c | • | Nói về hiện tại
+d | ✓ | Ngày mai đổi được
+> /hang
+> cau e co=36 | Bác sĩ: tôi nghiêng về viêm họng | Có kết quả, bác sĩ đổi thuốc | vang
+
+@canh 1 | Đi tìm chỗ mình sai
+Bây giờ, tới phần khó nhất. {a}Khi đã nghiêng về A, mắt ta tự đi tìm thứ ủng hộ A. {b}Đọc mười bài, nhớ đúng ba bài nói giống mình. {:nghiem_tuc}{c}Người làm nghề, thì làm ngược lại. Họ đi hỏi: nếu tôi sai, thì tôi sẽ thấy gì? {d}Nếu không phải phân phối, thì những lần giá giảm, phải vắng dần. {:than_thien}{e}Đi tìm con trai trong bếp, thì cũng nên hé cửa phòng khách. Biết đâu ông xã đang chùi mép.
+> hang
+> ghi a | Mắt ta tự làm | mat | do
+a | • | Đi tìm thứ ủng hộ mình
+b | • | Đọc mười bài, nhớ ba bài giống mình
+> ghi c | Người làm nghề làm ngược lại | tim
+c | ? | Nếu tôi sai, tôi sẽ thấy gì?
+d | → | Những lần giảm phải vắng dần
+> /hang
+> cau e co=36 | Đi tìm con trai trong bếp | Cũng nên hé cửa phòng khách | vang
+
+@canh 1 | Đừng yêu giả thuyết
+{:hoai_nghi}Vì sao bỏ một giả thuyết, lại khó thế? {:nghiem_tuc}{a}Vì ta đã kể nó cho bạn bè. {b}Vì ta đã bỏ tiền theo nó. {c}Vì nó là của ta. {d}Giả thuyết chỉ là đồ dùng, như cái áo mưa. {:than_thien}Hết mưa thì cởi ra. {e}Không ai mặc áo mưa đi ăn cưới, chỉ vì lỡ mua loại đắt.
+> buoc so=1 co=33 cach=14
+a | noi | Đã kể nó cho bạn bè | Giờ đổi ý thì ngại
+b | tien | Đã bỏ tiền theo nó | Càng khó bỏ
+c | tim | Vì nó là của ta | Của mình thì thương
+||
+> cau d | Giả thuyết | Là đồ dùng, như cái áo mưa | den
+> cau e co=32 | Hết mưa thì cởi ra | Không ai mặc áo mưa đi ăn cưới | vang
+
+@canh 2 | Viết ba giả thuyết
+Bài tập. Cổ phiếu M, tăng từ 40 lên 80, rồi đi ngang giữa 72 và 80, đã ba tháng. {a}Hai lần chạm 80, đều đông, và đều quay xuống. {b}Hai lần về 72, khối lượng nhỏ, bật lên. {c}Cả ngành đang đi ngang. {:hoai_nghi}{d}Hãy viết ba giả thuyết, {e}và mỗi giả thuyết, hứa một điều. {:nghiem_tuc}Dừng video, viết ba dòng nhé.
+> ghi a co=29 | Cổ phiếu M | dulieu | den
+a | • | Từ 40 lên 80, đi ngang 72 tới 80, ba tháng
+a | • | Hai lần chạm 80: đông, đều quay xuống
+b | • | Hai lần về 72: khối lượng nhỏ, bật lên
+c | • | Cả ngành đang đi ngang
+||
+> ghi d | Cần viết | but
+d | 1 | Ba giả thuyết
+e | 2 | Mỗi giả thuyết, hứa một điều
+> nghi e | Ba dòng
+
+@canh 2 | Ba dòng, ba lời hứa
+Một cách viết, để bạn so. {a}A, phân phối: lần tới về 72, sẽ đông người bán hơn, rồi thủng. {b}B, tích lũy lại: lần tới về 72, vẫn vắng, rồi vượt 80, và đứng lại được. {c}C, đi ngang: thêm một tháng nữa, vẫn chưa ra khỏi hai mép. {:nghiem_tuc}{d}Để ý, cả A và B, đều được kiểm tra ở cùng một chỗ: lần tới giá về 72. {:than_thien}{e}Vậy là bạn biết, phải nhìn vào đâu, và chờ cái gì.
+> bang cot=0.9fr,2fr dem=21 co=32 Giả thuyết | Lời hứa ở lần tới
+a | A, phân phối | Về 72, đông người bán hơn, rồi thủng
+b | B, tích lũy lại | Về 72 vẫn vắng, rồi vượt 80, đứng lại
+c | C, đi ngang | Một tháng nữa, vẫn trong hai mép
+> hang
+> cau d | A và B được kiểm tra cùng một chỗ | Lần tới giá về 72 | den
+> cau e | Vậy là bạn biết | Nhìn vào đâu, và chờ cái gì | vang
+> /hang
+
+@canh 2 | Hỏi, khi cả ba đều có vẻ đúng
+{:hoai_nghi}Nếu cả ba, đều có vẻ đúng thì sao? {:nghiem_tuc}{a}Thì đó là câu trả lời: chưa biết. {b}Chưa biết, thì giữ ít thôi, và chờ lời hứa đầu tiên. {c}Đừng chọn đại một cái, chỉ vì khó chịu khi chưa biết. {:than_thien}{d}Trong nhà mà chưa tìm ra ai ăn bánh, thì cách hay nhất, là mua cái khác, {e}và lần này, để camera trong bếp.
+> hang
+> ghi a | Cả ba đều có vẻ đúng | hoi | den
+a | → | Câu trả lời là: chưa biết
+b | • | Giữ ít thôi, chờ lời hứa đầu tiên
+> ghi c | Đừng làm | xua | do
+c | ✕ | Chọn đại, vì khó chịu khi chưa biết
+> /hang
+> hang
+> cau d | Chưa tìm ra ai ăn bánh | Thì mua cái khác | den
+> cau e | Lần này | Để camera trong bếp | vang
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Một giả thuyết tốt, cần có gì? {a}A, thật nhiều người đồng ý. {b}B, một lời hứa, có thể kiểm tra được. {c}C, một cái tên tiếng Anh thật kêu. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Một giả thuyết tốt, cần có gì? | B
+a | A | Thật nhiều người đồng ý
+b | B | Một lời hứa, có thể kiểm tra được
+c | C | Một cái tên tiếng Anh thật kêu
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Có lời hứa, thì mới biết lúc nào nó sai. {a}Đáp án A, ở vùng cao, giả thuyết đông người đồng ý nhất, thường là: còn lên nữa. {c}Còn đáp án C, {:than_thien}gọi miếng bánh là cheesecake, thì nó vẫn biến mất như thường.
+> dap Một giả thuyết tốt, cần có gì? | B | r
+a | A | Thật nhiều người đồng ý | Ở vùng cao, đông nhất là: còn lên nữa
+b | B | Một lời hứa, có thể kiểm tra được | Biết lúc nào nó sai
+c | C | Một cái tên tiếng Anh thật kêu | Bánh vẫn biến mất như thường
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm trước tủ lạnh. {a}Hiểu nhầm thứ nhất: có nhiều giả thuyết, là không có chính kiến. {b}Có nhiều cửa, mới biết cửa nào đang mở. {c}Hiểu nhầm thứ hai: đổi giả thuyết là ba phải. {d}Có bằng chứng mới mà không đổi, mới đáng lo. {e}Hiểu nhầm thứ ba: giả thuyết là dự báo giá. {f}Nó giải thích hiện tại, chưa nói giá ngày mai.
+> nham
+a | b | Nhiều giả thuyết là không có chính kiến | Nhiều cửa, mới biết cửa nào đang mở
+c | d | Đổi giả thuyết là ba phải | Có bằng chứng mới mà không đổi mới đáng lo
+e | f | Giả thuyết là dự báo giá | Nó giải thích hiện tại
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, đã có sẵn chỗ cho nhiều cánh cửa. {a}Mở trang Phương pháp Wyckoff, {b}nhập mã bạn đang theo. {c}Vào tab Kịch bản, đọc hết các kịch bản, đừng chỉ đọc cái đầu tiên. {d}Mỗi kịch bản, tìm lời hứa của nó. {e}Rồi đọc phần Phản biện, xem hệ thống tự cãi mình ra sao. {:nghiem_tuc}{f}Kịch bản bạn ghét nhất, là kịch bản nên đọc kỹ nhất.
+> app
+a | Phương pháp Wyckoff
+b | Mã bạn đang theo
+c | Tab Kịch bản
+> hang
+> ghi d | Đọc cho hết | hoi | den
+d | 1 | Lời hứa của từng kịch bản
+e | 2 | Phần Phản biện, tự cãi ra sao?
+> cau f | Kịch bản bạn ghét nhất | Nên đọc kỹ nhất | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ miếng bánh. {a}Thứ nhất, luôn viết ít nhất ba giả thuyết. {b}Thứ hai, mỗi giả thuyết, phải hứa một điều kiểm tra được. {c}Thứ ba, đi tìm chỗ mình sai, trước khi thị trường tìm giùm.
+> cot
+a | hoi | Ít nhất ba | Phân phối, tích lũy lại, đi ngang
+b | lich | Phải hứa | Một điều kiểm tra được
+c | tim | Tìm chỗ mình sai | Trước khi thị trường tìm giùm
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn làm thám tử tủ lạnh. {a}Chọn một mã đi ngang trên cao. {b}Viết ba giả thuyết. {c}Mỗi giả thuyết, một lời hứa. {d}Hẹn ngày quay lại, xem ai giữ lời. {e}Tab Kịch bản trên app, giúp bạn so. Bài sau, ta ra mặt hồ đóng băng: {f}tin tám mươi phần trăm, là tin tới đâu? {:vui}Hẹn gặp bạn ở bài 6.31.
+> viec Thám tử tủ lạnh
+a | Một mã | Đi ngang trên cao
+b | Ba dòng | Ba giả thuyết
+c | Lời hứa | Mỗi giả thuyết một điều
+d | Hẹn ngày | Quay lại xem ai giữ lời
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, tab Kịch bản
+> ghi f | Bài sau · 6.31 | sach
+f | ? | Tin 80% là tin tới đâu?
+> luuy f

@@ -1,0 +1,193 @@
+@bai 5.19 | Vì sao Retail không mua được Phase C?
+
+@canh 0 | Đợi tạnh mưa hẳn mới về
+Tan làm, trời đang mưa to. {a}Một lúc sau, mưa ngớt. Bạn nghĩ: đợi tạnh hẳn đã. {b}Hai mươi phút sau, tạnh thật. {:hoai_nghi}Và cả thành phố, cũng vừa đợi xong như bạn. {:lo_lang}{c}Đường kẹt cứng, về tới nhà trễ một tiếng. {:nghiem_tuc}{d}Người về lúc mưa ngớt, có ướt một chút, nhưng đường rất trống. {:than_thien}Cả hai cách đều được. {e}Chỉ cần biết, sự chắc chắn cũng có giá của nó.
+> hang
+> ghi a | Đợi tạnh hẳn | gio | den
+b | • | Hai mươi phút sau, tạnh thật
+c | ✕ | Đường kẹt, trễ một tiếng
+> ghi d | Về lúc mưa ngớt | toi
+d | • | Ướt một chút
+d | ✓ | Đường rất trống
+> /hang
+> cau e co=38 | Cả hai cách đều được | Nhưng sự chắc chắn cũng có giá của nó | vang
+
+@canh 0 | Bài này học gì
+Nhiều người học xong Spring, liền nói: dễ thôi, đợi Spring rồi mua. {a}Bạn sẽ thấy vì sao nhìn lại thì dễ, còn đứng ngay lúc đó thì rất khó. {b}Bạn sẽ gặp một thói quen của đầu óc: chỉ tìm thứ giống điều mình đã tin. {c}Và bạn tập đổi câu hỏi, từ có chắc không, sang bao nhiêu phần trăm. {:than_thien}Đây là {d}bài ba của phần bốn.
+> cot cao=310
+a | mat | Nhìn lại, và nhìn tại chỗ | Một dễ, một rất khó
+b | loc | Thói quen của đầu óc | Chỉ tìm thứ giống ý mình | den
+c | phantram | Đổi câu hỏi | Từ có chắc không, sang bao nhiêu phần trăm
+> dai d
+
+@canh 1 | Nhìn lại, ai cũng thấy
+Đây là hình bạn hay gặp trong sách. {a}Giá thủng đáy, quay lại, rồi đi lên. {b}Người ta khoanh một vòng, và viết: Spring, điểm mua hoàn hảo. {:than_thien}Nhìn vậy, ai mà không mua. {:nghiem_tuc}{c}Nhưng cái vòng ấy được vẽ sau khi mọi chuyện đã xong. {d}Vào đúng buổi chiều hôm đó, phần bên phải của biểu đồ, còn trắng tinh. {:hoai_nghi}Ta thử che nó lại nhé.
+> nen tichLuy tu=st+44 hien=hetC-2 den=hetD+4
+a | vung | 20 | 24
+a | chay | hetD | 1.2
+b | sang | spring | spring
+b | nhan | spring | 18.4 | Spring | xanh | 0
+||
+> cau b | Trong sách | Điểm mua hoàn hảo | den
+> ghi c | Nhưng | canh | do
+c | • | Vòng tròn vẽ sau khi mọi chuyện đã xong
+d | • | Hôm đó, bên phải còn trắng tinh
+
+@canh 1 | Đứng tại chỗ, ta thấy gì
+Vẫn cổ phiếu ấy, dừng ở đúng phiên đó. {a}Bạn đã giữ bốn tháng, chưa lời đồng nào. {b}Và sáng nay, giá xuống dưới đáy cũ. {:hoai_nghi}Trong hình này, có chữ Spring nào không? {:nghiem_tuc}{c}Không có. Chỉ có hai chữ: thủng đáy. {d}Mọi thứ bạn nhìn thấy, đều nói đừng mua. {:than_thien}Nên nếu lúc đó bạn không dám mua, {e}thì bạn hoàn toàn bình thường.
+> nen tichLuy tu=truoc-4 hien=hetB-2 den=hetC+4
+a | vung | 20 | 24
+b | chay | spring | 0.5
+c | nhan | spring | 18.4 | thủng đáy | do | -30
+||
+> ghi a | Bạn đang có gì trong tay | nguoi | den
+a | • | Giữ bốn tháng, chưa lời đồng nào
+b | • | Sáng nay giá xuống dưới đáy cũ
+d | • | Mọi thứ đều nói: đừng mua
+> cau e | Không dám mua lúc đó | Là hoàn toàn bình thường | vang
+
+@canh 1 | Đầu óc thích mình đúng
+Còn một thứ nữa kéo tay ta lại. {a}Mấy tháng nay, bạn đã nghĩ: mã này đang giảm. {b}Giá thủng đáy, đầu bạn nói ngay: thấy chưa, mình đoán đúng mà. {c}Rồi bạn mở điện thoại, đọc thêm ba tin xấu. {d}Tin nào trái ý, thì lướt qua. {:nghiem_tuc}Thói quen này có tên là Confirmation Bias, {e}chỉ đi tìm thứ giống điều mình đã tin. {:than_thien}Chữa nó không khó: cố tìm một lý do ngược lại, rồi hẵng quyết.
+> chuoi
+a | Đã tin: đang giảm
+b | Thủng đáy: mình đúng mà
+c | Đọc thêm ba tin xấu
+d | Tin trái ý thì lướt qua
+> hang
+> cau e | Confirmation Bias | Chỉ tìm thứ giống điều mình đã tin | den
+> cau e | Cách chữa | Cố tìm một lý do ngược lại, rồi hẵng quyết | vang
+> /hang
+
+@canh 1 | Có chắc không, và bao nhiêu phần trăm
+Hai người đứng trước cùng cú thủng ấy. {a}Người thứ nhất hỏi: có chắc là đáy không? {b}Câu trả lời thật thà là: không chắc. Vậy là không làm gì. {c}Người thứ hai hỏi: bao nhiêu phần trăm? {d}Trả lời: khoảng 70, và sẽ rõ hơn sau vài phiên. Vậy thì thử một phần. {:nghiem_tuc}{e}Thị trường không bao giờ trả lời được câu đầu. {:than_thien}Nên người chỉ biết hỏi câu đầu, sẽ đợi rất lâu.
+> hang
+> dong Có chắc không? | den
+a | Hỏi: có chắc là đáy không?
+b | Đáp: không chắc
+b | Không làm gì
+> dong Bao nhiêu phần trăm? | xanh
+c | Hỏi: bao nhiêu phần trăm?
+d | Đáp: khoảng 70, sẽ rõ hơn sau vài phiên
+d | Thử một phần
+> /hang
+> cau e co=36 | Câu hỏi có chắc không | Thị trường không bao giờ trả lời được | vang
+
+@canh 1 | Hóa đơn của sự chắc chắn
+Chờ chắc hơn thì tốn bao nhiêu? Nhìn hóa đơn nhé. {a}Sau phép thử, giá khoảng 21. {b}Chờ thấy giá vượt vùng, mua ở quanh 25. {c}Chờ xu hướng thật rõ, mua ở khoảng 29. {d}Chờ tới khi ai cũng nói tốt, mua ở trên 32. {:nghiem_tuc}Mỗi lần chờ, là yên tâm thêm một chút, và trả thêm vài nghìn đồng. {:than_thien}{e}Không ai ép bạn mua ở 21. Nhưng nên đọc hóa đơn, trước khi trả tiền.
+> nen tichLuy tu=st+50 hien=test den=cuoi+4
+a | vung | 20 | 24
+a | nhan | test | 18.8 | 21 | xanh | -10
+b | chay | sos | 0.8
+b | nhan | sos | 27 | 25 | den | -40
+c | chay | e1 | 0.8
+c | nhan | e1-2 | 31.4 | 29 | den | -40
+d | chay | cuoi | 0.8
+d | nhan | cuoi | 33.3 | trên 32 | do | -80
+||
+> ghi a | Hóa đơn | xu
+a | 1 | Sau phép thử: 21
+b | 2 | Chờ vượt vùng: 25
+c | 3 | Chờ xu hướng rõ: 29
+d | 4 | Chờ ai cũng khen: trên 32
+> cau e | Không ai ép mua ở 21 | Nhưng nên đọc hóa đơn, trước khi trả tiền | vang
+
+@canh 1 | Chờ cũng là một lựa chọn tốt
+Tôi nói điều này cho rõ. {:nghiem_tuc}{a}Mua ở Phase C không phải là giỏi hơn, chỉ là chấp nhận sai nhiều hơn, để mua rẻ hơn. {b}Bài 5.9, cổ phiếu kia thủng rồi đi luôn, người mua sớm là người lỗ. {c}Chính người mua lớn cũng không biết phép thử nào sẽ thành công. {:than_thien}{d}Nên có người chọn chờ tới Phase D, và như vậy rất hợp lý. {e}Chỉ có một cách không hợp lý, là chờ một ngày hết bất định.
+> hang
+> ghi a | Mua ở Phase C | can
+a | ✓ | Rẻ hơn
+b | ✕ | Sai nhiều lần hơn
+> ghi d | Chờ tới Phase D | cho | den
+d | ✓ | Đỡ sai hơn
+d | ✕ | Đắt hơn
+> /hang
+> cau c | Chính người mua lớn | Cũng không biết phép thử nào sẽ thành công | den
+> cau e co=36 | Cách không hợp lý | Chờ một ngày hết bất định | vang
+
+@canh 2 | Ai được nhiều hơn, sau mười lần
+Giờ tính thử, trên mười lần thủng đáy. {a}An mua sớm. Đúng thì được 6 nghìn mỗi cổ phiếu, sai thì mất 2. An chỉ đúng 5 lần. {b}Bình chờ chắc hơn. Đúng thì được 2 nghìn, sai thì mất 2. Bình đúng tới 8 lần. {:hoai_nghi}{c}Sau mười lần, ai được nhiều hơn? {d}Và nếu hỏi, ai có cảm giác mình giỏi hơn, thì là ai? {:nghiem_tuc}Dừng video, cộng trừ một chút nhé.
+> bang cot=1.2fr,1fr,1fr dem=20 co=32 Mười lần, số giả định | An, mua sớm | Bình, chờ chắc
+a,b | Số lần đúng | 5 trên 10 | 8 trên 10
+a,b | Mỗi lần đúng | +Được 6 nghìn | +Được 2 nghìn
+a,b | Mỗi lần sai | -Mất 2 nghìn | -Mất 2 nghìn
+||
+> ghi c | Sau mười lần | tinh
+c | 1 | Ai được nhiều hơn?
+d | 2 | Ai thấy mình giỏi hơn?
+> nghi d | Cộng trừ một chút
+
+@canh 2 | Đúng ít hơn, được nhiều hơn
+{a}An đúng 5 lần, được 30 nghìn. Sai 5 lần, mất 10. Còn lại 20 nghìn. {b}Bình đúng 8 lần, được 16. Sai 2 lần, mất 4. Còn lại 12. {:bat_ngo}{c}Người đúng ít hơn, lại được nhiều hơn. {:nghiem_tuc}{d}Nhưng An phải chịu được năm lần sai, mà vẫn làm đúng cách. {:than_thien}Không chịu nổi, thì cách của Bình tốt hơn cho bạn. {e}Đừng đếm số lần đúng, hãy đếm số tiền sau nhiều lần.
+> thanh nhan=330 cao=58 Sau mười lần, mỗi cổ phiếu | 24 | a | Nghìn đồng, con số giả định
+a | An: 30 trừ 10 | 20 | 20
+b | Bình: 16 trừ 4 | 12 | 12 | den
+> hang
+> cau c | Người đúng ít hơn | Lại được nhiều hơn | den
+> cau d | Nhưng An phải chịu được | Năm lần sai, mà vẫn làm đúng cách | den
+> /hang
+> cau e co=36 | Đừng đếm số lần đúng | Hãy đếm số tiền sau nhiều lần | vang
+
+@canh 2 | Một cách làm cho người hay sợ
+Nếu bạn vừa muốn thử, vừa sợ, thì có cách ở giữa. {a}Chia phần định mua làm ba. {b}Phần một, khi giá đã quay lại vùng, và lùi nhẹ với khối lượng nhỏ. {c}Phần hai, khi giá vượt vùng, và lần lùi đầu tiên giữ được. {d}Phần ba, khi xu hướng đã rõ, hoặc không mua nữa. {:nghiem_tuc}{e}Mỗi phần đều có mức vô hiệu, viết sẵn. {:than_thien}Đây là ví dụ để tập, không phải lời khuyên cho mã nào cả.
+> buoc so=1 co=32 cach=14
+b | xu | Phần một | Quay lại vùng, lùi nhẹ khối lượng nhỏ
+c | xu | Phần hai | Vượt vùng, lần lùi đầu giữ được
+d | xu | Phần ba | Xu hướng đã rõ, hoặc thôi
+||
+> cau a | Vừa muốn thử, vừa sợ | Chia phần định mua làm ba | den
+> cau e | Mỗi phần | Đều có mức vô hiệu, viết sẵn | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Giá vừa thủng đáy vùng tích lũy. Câu nào đáng hỏi nhất? {a}A, đây có chắc là Spring không? {b}B, bằng chứng nào vừa thay đổi, và mình tin bao nhiêu phần trăm? {c}C, nhóm chat đang nói gì? {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Giá vừa thủng đáy vùng tích lũy. Câu nào đáng hỏi nhất? | B
+a | A | Đây có chắc là Spring không?
+b | B | Bằng chứng nào vừa đổi, mình tin bao nhiêu?
+c | C | Nhóm chat đang nói gì?
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là B. {b}Câu này lúc nào cũng trả lời được, và trả lời xong là biết làm gì. {a}Đáp án A thì hôm đó, không ai trả lời được cả. {c}Còn đáp án C, {:than_thien}thì ta biết trước rồi: {:nghiem_tuc}cả nhóm cũng vừa thấy đúng hai chữ, thủng đáy.
+> dap Giá vừa thủng đáy vùng tích lũy. Câu nào đáng hỏi nhất? | B | r
+a | A | Đây có chắc là Spring không? | Hôm đó không ai trả lời được
+b | B | Bằng chứng nào vừa đổi, mình tin bao nhiêu? | Trả lời xong là biết làm gì
+c | C | Nhóm chat đang nói gì? | Cả nhóm cũng chỉ thấy: thủng đáy
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về chuyện mua ở Phase C. {a}Hiểu nhầm thứ nhất: không dám mua là do thiếu kiến thức. {b}Thường là do thiếu một quy trình làm việc với phần trăm. {c}Hiểu nhầm thứ hai: phải mua ở Phase C mới là giỏi. {d}Chờ tới Phase D cũng hợp lý, chỉ là trả giá khác. {e}Hiểu nhầm thứ ba: đúng nhiều lần là lời nhiều. {f}Còn phải xem mỗi lần đúng được bao nhiêu, mỗi lần sai mất bao nhiêu.
+> nham
+a | b | Không dám mua là do thiếu kiến thức | Thiếu quy trình làm việc với phần trăm
+c | d | Phải mua ở Phase C mới giỏi | Chờ Phase D cũng hợp lý, giá khác
+e | f | Đúng nhiều lần là lời nhiều | Xem mỗi lần được, mất bao nhiêu
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn xem trước hóa đơn của sự chắc chắn. {a}Mở trang Phương pháp Wyckoff, {b}nhập một mã đang đi ngang, {c}vào tab Mức giá. {d}Tìm Mức xác nhận. {e}Lấy mức đó, trừ đi giá hôm nay. {:nghiem_tuc}Hiệu số ấy, là số tiền bạn trả thêm, nếu chờ cho chắc. {:than_thien}{f}Thấy đáng, thì cứ yên tâm mà chờ.
+> app
+a | Phương pháp Wyckoff
+b | Mã đang đi ngang
+c | Tab Mức giá
+> hang
+> ghi d | Tính hóa đơn | tinh | den
+d | 1 | Tìm Mức xác nhận
+e | 2 | Trừ đi giá hôm nay
+> cau f | Số tiền trả thêm để chắc hơn | Thấy đáng, thì cứ yên tâm mà chờ | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ cơn mưa chiều. {a}Thứ nhất, Spring chỉ rõ khi nhìn lại, đứng tại chỗ thì chỉ thấy thủng đáy. {b}Thứ hai, đầu óc hay tìm thứ giống điều đã tin, nên phải cố tìm một lý do ngược lại. {c}Thứ ba, sự chắc chắn có giá, hãy đọc hóa đơn trước khi trả.
+> cot
+a | mat | Chỉ rõ khi nhìn lại | Tại chỗ, chỉ thấy thủng đáy
+b | loc | Tìm lý do ngược lại | Trước khi quyết định
+c | xu | Chắc chắn cũng có giá | Đọc hóa đơn trước
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn tập đứng tại chỗ. {a}Mở một biểu đồ cũ, che nửa bên phải. {b}Kéo tới một phiên thủng đáy vùng. {c}Ghi: mình tin bao nhiêu phần trăm, và cần thấy gì tiếp theo? {d}Rồi mới mở ra xem năm phiên sau. {e}Biểu đồ có trên app. Bài sau, từ không dám mua, sang sợ không kịp mua: {f}FOMO bắt đầu từ lúc nào? {:vui}Hẹn gặp bạn ở bài 5.20.
+> viec Tập đứng tại chỗ
+a | Mở biểu đồ cũ | Che nửa bên phải
+b | Dừng ở | Một phiên thủng đáy vùng
+c | Ghi | Tin bao nhiêu, cần thấy gì tiếp?
+d | Mở ra xem | Năm phiên sau
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, biểu đồ
+> ghi f | Bài sau · 5.20 | sach
+f | ? | FOMO bắt đầu từ lúc nào?
+> luuy f

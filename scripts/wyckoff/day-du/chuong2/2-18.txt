@@ -1,0 +1,168 @@
+@bai 2.18 | Vì sao ta hay mua muộn
+@canh 0 | Lúc nào cũng tới sau
+Bạn có từng có cảm giác này chưa? {a}Theo dõi một cổ phiếu suốt mấy tháng, thấy nó chẳng nhúc nhích, nên thôi. {b}Rồi nó tăng, bạn chưa tin. {c}Nó tăng nữa, ai cũng nói tới, bạn mới mua. {:lo_lang}{d}Và đúng lúc đó, nó dừng lại. {:hoai_nghi}Có phải thị trường nhìn thấy bạn không? {:nghiem_tuc}Không đâu. {e}Lý do nằm ở một nhu cầu rất con người: nhu cầu được chắc chắn. Hôm nay ta xem cái giá của sự chắc chắn.
+> chuoi do
+a | Không nhúc nhích, nên thôi
+b | Tăng, nhưng chưa tin
+c | Ai cũng nói tới, mới mua
+d | Rồi nó dừng lại
+> hang
+> cau d | Có phải thị trường nhìn thấy bạn? | Không đâu | den
+> cau e | Lý do thật | Nhu cầu được chắc chắn | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Bài hai của phần bốn nói về chuyện mua muộn. {a}Bạn sẽ đi lại hành trình tâm lý từ lúc chê cổ phiếu tới lúc mua nó. {b}Bạn sẽ hiểu sự đánh đổi giữa xác suất đúng và phần thưởng còn lại. {c}Và bạn sẽ biết cách tham gia sớm hơn, mà không phải liều hơn. {:than_thien}Nhắc lại nhé, {d}ta không nói rằng nhà đầu tư cá nhân luôn mua sai. Ta nói về một thói quen mà ai cũng có thể mắc, kể cả người đã làm nhiều năm.
+> cot cao=310
+a | bando | Hành trình tâm lý | Từ lúc chê tới lúc mua
+b | can | Sự đánh đổi | Xác suất đúng và phần thưởng
+c | mam | Tham gia sớm hơn | Mà không phải liều hơn
+> dai d
+
+@canh 1 | Chặng một: khó chịu vì đi ngang
+Ta đi theo một cổ phiếu mô phỏng từ đầu. {a}Giá đi ngang nhiều tháng, trong vùng 15 đến 16 nghìn rưỡi. {b}Người theo dõi thấy khó chịu. Ngày nào cũng mở ra, ngày nào cũng y như cũ. {:hoai_nghi}Họ nghĩ: {c}cổ phiếu này chẳng có gì đặc biệt. {:nghiem_tuc}Và họ xóa nó khỏi danh sách. {d}Lúc này rủi ro lại khá dễ đo, vì mép dưới của vùng ở ngay gần. Nhưng cảm xúc thì không đo như vậy.
+> nen muaMuon hien=het
+a | vung | 15 | 16.5
+b | nhan | vung+22 | 14.2 | nhiều tháng y như cũ | den
+||
+> cau c | Người theo dõi nghĩ | Cổ phiếu này chẳng có gì đặc biệt | do
+> ghi d | Ít ai để ý | khien
+d | • | Mép dưới của vùng ở ngay gần
+d | • | Rủi ro lúc này khá dễ đo
+
+@canh 1 | Chặng hai: nghi ngờ khi tăng nhẹ
+Rồi giá bắt đầu nhích lên khoảng 18 nghìn. {a}Người theo dõi nhìn thấy, nhưng {b}vẫn nghi ngờ: chắc chỉ là hồi kỹ thuật thôi. {:nghiem_tuc}Nghi ngờ lúc này là hợp lý, vì bằng chứng còn ít. {c}Vấn đề là họ dừng lại ở nghi ngờ. {d}Họ không hỏi tiếp: vậy mình cần thấy điều gì thì sẽ tin? {:than_thien}Nghi ngờ mà kèm một điều kiện, thì là kỷ luật. {e}Nghi ngờ mà không kèm gì, thì chỉ là chờ.
+> nen muaMuon hien=het
+- | vung | 15 | 16.5
+a | chay | nhe | 1
+a | nhan | nhe-8 | 18.8 | nhích lên | den
+||
+> cau b | Người theo dõi nghĩ | Chắc chỉ là hồi kỹ thuật thôi | do
+> ghi c | Câu bị thiếu | hoi | den
+d | ? | Mình cần thấy điều gì thì sẽ tin?
+> cau e | Khác nhau | Kèm điều kiện là kỷ luật. Không kèm gì thì chỉ là chờ. | vang
+
+@canh 1 | Chặng ba: chắc chắn, và muộn
+Giá tiếp tục tăng. {a}Tin tức bắt đầu tích cực. {b}Các chỉ báo bắt đầu xác nhận. Bạn bè bắt đầu nhắc tới. {:vui}Lúc này người theo dõi mới thở phào: {c}xu hướng đã rõ! Và họ mua, ở khoảng 22 nghìn. {:nghiem_tuc}Nhìn lại vùng cũ, {d}giá đã đi hơn 30 phần trăm. {:lo_lang}Trong ví dụ này, giá lùi về dưới 20 ngay sau đó. {e}Họ không mua sai công ty. Họ mua sai thời điểm so với rủi ro.
+> nen muaMuon hien=nhe
+- | vung | 15 | 16.5
+a | chay | dinh | 1.6
+c | nhan | dinh-14 | 23.2 | mua ở khoảng 22 | do
+d | chay | cuoi | 1.4
+||
+> ghi a | Ba tiếng gật đầu | dung
+a | 1 | Tin tức tích cực
+b | 2 | Chỉ báo xác nhận
+b | 3 | Bạn bè nhắc tới
+> cau c | Người theo dõi | Xu hướng đã rõ! Mua thôi. | do
+> cau e | Không phải sai công ty | Mà sai thời điểm so với rủi ro | vang
+
+@canh 1 | Cái giá của sự chắc chắn
+Ta vẽ lại hành trình này bằng hai con số. {a}Lúc còn đi ngang, xác suất đúng chưa cao, {b}nhưng phần thưởng còn lại thì lớn. {c}Khi xu hướng đã rõ, xác suất đúng cao hơn, {d}nhưng phần thưởng còn lại nhỏ đi nhiều. {:nghiem_tuc}Nói cách khác, {e}bạn trả tiền để mua sự chắc chắn. {:hoai_nghi}Đắt hay rẻ? Tùy lúc. {f}Nhưng nhiều người đã trả, mà không biết là mình đang trả.
+> bang cot=360,1fr,1fr dem=22 Thời điểm | Xác suất đúng | Phần thưởng còn lại
+a,b | Còn đi ngang | -Chưa cao | +Lớn
+c,d | Xu hướng đã rõ | +Cao hơn | -Nhỏ đi nhiều
+> hang
+> cau e | Nói cách khác | Bạn trả tiền để mua sự chắc chắn | vang
+> cau f | Điều đáng ngại | Nhiều người trả mà không biết mình đang trả | do
+> /hang
+
+@canh 1 | Composite Man chọn khác
+Composite Man hiểu rằng khi xu hướng đã quá rõ, thì một phần lớn lợi nhuận đã trôi qua. {a}Ông không cần sự chắc chắn. {b}Ông cần giá trị kỳ vọng dương, tiếng Anh là Expected Value, như bài 2.9. {:nghiem_tuc}Vì thế ông sẵn sàng mua khi {c}chưa có nhiều người quan tâm, {d}khi tin tức chưa tích cực, {e}khi giá còn đi ngang. {f}Đó chính là giai đoạn tích lũy. Và ông biết trước rằng {:than_thien}nhiều lần mình sẽ sai.
+> hang
+> cau a | Ông không cần | Sự chắc chắn | do
+> cau b | Ông cần | Giá trị kỳ vọng dương, Expected Value
+> /hang
+> hang
+> ghi c | Sẵn sàng mua khi | mua
+c | • | Chưa có nhiều người quan tâm
+d | • | Tin tức chưa tích cực
+e | • | Giá còn đi ngang
+> cau f | Giai đoạn này gọi là | Tích lũy, và nhiều lần ông vẫn sẽ sai | vang
+> /hang
+
+@canh 1 | Không phải đúng hay sai
+Tới đây, xin bạn đừng kết luận vội rằng cứ mua sớm là đúng. {a}Mua sớm: rẻ hơn, phần thưởng lớn hơn, {b}nhưng dễ sai hơn, và có khi phải chờ rất lâu. {c}Mua khi đã xác nhận: đắt hơn, {d}nhưng ít sai hơn, và ít phải chờ. {:nghiem_tuc}Đây là một bài toán đánh đổi, không phải bài toán đúng sai. {e}Điều duy nhất cần tránh, là chọn mà không biết mình đang đổi cái gì.
+> bang cot=360,1fr,1fr dem=22 Cách | Được | Phải chịu
+a,b | Mua sớm | +Rẻ hơn, phần thưởng lớn hơn | -Dễ sai hơn, có khi chờ rất lâu
+c,d | Mua khi đã xác nhận | +Ít sai hơn, ít phải chờ | -Đắt hơn, phần thưởng nhỏ hơn
+> cau e | Điều cần tránh | Chọn mà không biết mình đang đổi cái gì | vang
+
+@canh 2 | Tính thử hai thời điểm
+Ta tính bằng số giả định, cùng một mã, cùng mục tiêu 24 nghìn. {a}Mua sớm ở 16 nghìn, vô hiệu ở 14 nghìn rưỡi, xác suất đúng 40 phần trăm. {b}Mua muộn ở 22 nghìn, vô hiệu ở 19 nghìn, xác suất đúng 65 phần trăm. {:hoai_nghi}Trực giác nói mua muộn an toàn hơn, vì 65 lớn hơn 40. {c}Bạn hãy dừng lại, tính lợi nhuận kỳ vọng của hai cách. Dùng công thức của bài 2.9 nhé.
+> bang cot=260,1fr,1fr,1fr dem=22 Cách | Lãi nếu đúng | Lỗ nếu sai | Xác suất đúng
+a | Mua sớm ở 16 | +Lên 24: 50% | -Về 14,5: khoảng 9,4% | 40%
+b | Mua muộn ở 22 | Lên 24: khoảng 9,1% | -Về 19: khoảng 13,6% | +65%
+> nghi c | Lợi nhuận kỳ vọng của mỗi cách là bao nhiêu?
+
+@canh 2 | Kết quả làm nhiều người ngạc nhiên
+Mua sớm: {a}40 phần trăm nhân 50, trừ 60 phần trăm nhân 9,4, được cộng khoảng 14 phần trăm. {b}Mua muộn: 65 phần trăm nhân 9,1, trừ 35 phần trăm nhân 13,6, được cộng khoảng 1 phần trăm. {:bat_ngo}Cách có xác suất đúng cao hơn, {c}lại gần như không còn gì để hưởng. {:nghiem_tuc}Nhưng nhớ rằng đây là số giả định. {d}Nếu mua sớm chỉ đúng 15 phần trăm, thì kết quả gần như bằng không.
+> bang cot=240,1fr,1fr,240 dem=20 co=29 Cách | Phần được | Phần mất | Kỳ vọng
+a | Mua sớm | 40% × 50% = 20% | 60% × 9,4% = 5,6% | ++14%
+b | Mua muộn | 65% × 9,1% = 5,9% | 35% × 13,6% = 4,8% | *+1%
+> hang
+> cau c | Bất ngờ | Xác suất đúng cao hơn, mà gần như không còn gì để hưởng | vang
+> ghi d | Thử đổi giả định | sua | den
+d | • | Mua sớm chỉ đúng 15%: kỳ vọng gần bằng không
+> /hang
+
+@canh 2 | Đi giữa hai cách
+Trong thực tế, bạn không buộc phải chọn một trong hai. {a}Bỏ một phần nhỏ khi mới có bằng chứng sớm, với mức vô hiệu ngay gần. {b}Thêm một phần khi giá rời vùng và có xác nhận đầu tiên. {c}Và dừng thêm khi giá đã đi quá xa mức vô hiệu. {:nghiem_tuc}Cách này không cho bạn kết quả tốt nhất trong mọi trường hợp. {d}Nó cho bạn một chỗ đứng, {:than_thien}để không phải chạy theo khi mọi người đã reo lên.
+> buoc co=32
+a | mam | Bằng chứng sớm | Một phần nhỏ, mức vô hiệu ngay gần
+b | dung | Xác nhận đầu tiên | Thêm một phần khi giá rời vùng
+c | canh | Giá đã đi quá xa | Dừng thêm, vì mức vô hiệu ở xa
+||
+> cau d | Bạn có gì | Một chỗ đứng, để không phải chạy theo khi mọi người reo lên
+
+@canh 3 | Câu hỏi nhanh
+Bạn thử trả lời câu hỏi nhanh về chuyện mua muộn. Khi chờ thêm nhiều xác nhận rồi mới mua, điều gì thường xảy ra? {a}A, xác suất đúng tăng, phần thưởng cũng tăng. {b}B, xác suất đúng giảm, phần thưởng tăng. {c}C, xác suất đúng tăng, phần thưởng còn lại giảm. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Chờ thêm nhiều xác nhận rồi mới mua, điều gì thường xảy ra? | C
+a | A | Xác suất đúng tăng, phần thưởng cũng tăng
+b | B | Xác suất đúng giảm, phần thưởng tăng
+c | C | Xác suất đúng tăng, phần thưởng còn lại giảm
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án đúng của câu hỏi vừa rồi {r}là C. {c}Bạn đổi phần thưởng lấy sự chắc chắn. {a}Đáp án A là điều ai cũng mong, nhưng nếu có thật thì chẳng ai cần suy nghĩ nữa. {b}Đáp án B mô tả gần đúng việc mua sớm, chứ không phải chờ thêm. {:than_thien}Nhớ được sự đánh đổi này, bạn sẽ tự hỏi trước mỗi lần chờ: tôi chờ thêm để đổi lấy điều gì?
+> dap Chờ thêm nhiều xác nhận rồi mới mua, điều gì thường xảy ra? | C | r
+a | A | Xác suất đúng tăng, phần thưởng cũng tăng | Điều ai cũng mong, nhưng hiếm có
+b | B | Xác suất đúng giảm, phần thưởng tăng | Gần với việc mua sớm hơn
+c | C | Xác suất đúng tăng, phần thưởng còn lại giảm | Đổi phần thưởng lấy sự chắc chắn
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về mua sớm và mua muộn. {a}Hiểu nhầm thứ nhất: cứ thấy đi ngang là mua. {b}Nhiều vùng đi ngang kết thúc bằng một đợt giảm. Vẫn cần bằng chứng, và mức vô hiệu. {c}Hiểu nhầm thứ hai: lỡ rồi thì mua đuổi cho kịp. {d}Lỡ một chuyến xe thì chờ chuyến sau, đừng chạy theo giữa đường. {e}Hiểu nhầm thứ ba: phải mua đúng đáy. {f}Không ai cần điểm thấp nhất để có kết quả tốt.
+> nham
+a | b | Cứ thấy đi ngang là mua | Nhiều vùng kết thúc bằng một đợt giảm
+c | d | Lỡ rồi thì mua đuổi cho kịp | Lỡ chuyến này, chờ chuyến sau
+e | f | Phải mua đúng đáy | Không cần điểm thấp nhất để có kết quả tốt
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn có thể tập nhìn những mã chưa ai nhắc tới. {a}Vào trang Phương pháp Wyckoff, {b}mở một mã đang đi ngang. {c}Đọc xem app mô tả bằng chứng thế nào, và {d}ghi lại: nếu tham gia bây giờ, mức vô hiệu cách giá bao nhiêu phần trăm? {e}Rồi mở một mã đang tăng rất mạnh, và làm y như vậy. {:nghiem_tuc}Đặt hai con số cạnh nhau. {:than_thien}Bạn sẽ thấy sự đánh đổi của bài hôm nay, bằng số thật.
+> app
+a | Phương pháp Wyckoff
+b | Mở một mã đang đi ngang
+c | Đọc bằng chứng
+> bang cot=1fr,1fr,1fr dem=20 Mã | Mức vô hiệu cách giá | Bằng chứng xác nhận
+d | Đang đi ngang | *... % | ~Nhiều hay ít?
+e | Đang tăng rất mạnh | *... % | ~Nhiều hay ít?
+
+@canh 5 | Ba điều cần nhớ
+Ghi nhớ ba điều từ bài mua muộn. {a}Thứ nhất, ta mua muộn vì cần chắc chắn, không phải vì thị trường chống lại ta. {b}Thứ hai, chờ thêm xác nhận thì xác suất đúng tăng, nhưng phần thưởng giảm. {c}Thứ ba, mua sớm hay muộn là một sự đánh đổi. Biết mình đang đổi gì, và chia nhỏ các lần tham gia, thì bạn không cần chạy theo ai.
+> cot
+a | tim | Cần chắc chắn | Nên thường tới sau
+b | can | Đổi phần thưởng | Lấy xác suất đúng cao hơn
+c | mam | Chia nhỏ | Không cần chạy theo ai
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành hôm nay là nhìn lại một lần mua muộn. {a}Tìm một mã bạn từng mua sau khi nó đã tăng nhiều. {b}Ghi lại ba chặng: lúc chê, lúc nghi ngờ, lúc mua. {c}Ở mỗi chặng, ghi giá, và {d}mức vô hiệu gần nhất cách bao nhiêu. {e}Mở app để xem lại biểu đồ. Bài sau là mặt còn lại của cùng một thói quen: {f}vì sao ta hay bán muộn? {:vui}Hẹn gặp bạn ở bài 2.19.
+> viec Nhìn lại một lần mua muộn
+a | Mã | Mua sau khi đã tăng nhiều
+b | Ba chặng | Lúc chê, lúc nghi ngờ, lúc mua
+c | Mỗi chặng | Ghi giá
+d | Mức vô hiệu | Cách bao nhiêu phần trăm?
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Trang Phương pháp Wyckoff
+> ghi f | Bài sau · 2.19 | sach
+f | ? | Vì sao ta hay bán muộn?
+> luuy f

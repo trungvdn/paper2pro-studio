@@ -1,0 +1,176 @@
+@bai 2.10 | Composite Man nhìn chi phí cơ hội
+@canh 0 | Khoản chi không có hóa đơn
+Có một loại chi phí mà không công ty chứng khoán nào ghi trong sao kê. {a}Bạn mua một cổ phiếu, giữ hai năm, {b}rồi bán đúng bằng giá mua. {c}Bạn nói: tôi hòa vốn. {:hoai_nghi}Có thật là hòa không? {d}Trong hai năm đó, chỉ cần gửi tiết kiệm lãi 5 phần trăm một năm, số tiền ấy đã sinh ra hơn 10 phần trăm. {:nghiem_tuc}Bạn không mất tiền, {e}nhưng bạn đã mất điều mình có thể có. Khoản đó gọi là chi phí cơ hội.
+> thanh nhan=420 cao=74 100 triệu đồng sau hai năm | 128 | a | Lãi suất 5% một năm là số giả định
+b | Giữ cổ phiếu, bán hòa vốn | 100 | 100 triệu | den
+d | Gửi tiết kiệm 5% một năm | 110.25 | 110,25 triệu
+> hang
+> cau c | Bạn nói | Tôi hòa vốn | den
+> cau e | Thật ra | Bạn đã mất điều mình có thể có | do
+> /hang
+
+@canh 0 | Bài này học gì
+Bài cuối của phần hai trả lời ba câu hỏi. {a}Chi phí cơ hội là gì, và vì sao rất nhiều người bỏ qua nó. {b}Vì sao tiền mặt cũng là một lựa chọn, chứ không phải là không làm gì. {c}Và vì sao Composite Man không hỏi cổ phiếu này có tốt không, mà hỏi một câu khó hơn. {:than_thien}Học xong {d}bài này, bạn đã đi qua đủ năm thứ nằm dưới mặt nước của tảng băng.
+> cot cao=310
+a | can | Chi phí cơ hội | Thứ bạn từ bỏ khi chọn thứ khác
+b | vi | Tiền mặt là lựa chọn | Đứng ngoài không phải là không làm gì
+c | hoi | Câu hỏi khó hơn | Đây có phải lựa chọn tốt nhất không?
+> dai d
+
+@canh 1 | Chi phí cơ hội là gì
+Hãy bắt đầu bằng một buổi tối thứ bảy. {a}Bạn có đúng một buổi tối, và hai lời mời: đi xem phim, hoặc ăn tối với bạn cũ. {b}Bạn chọn xem phim. {:nghiem_tuc}Cái giá thật của buổi xem phim không chỉ là tiền vé. {c}Nó gồm cả bữa tối mà bạn đã bỏ lỡ. Trong đầu tư, định nghĩa cũng y như vậy. {d}Chi phí cơ hội là lợi ích của lựa chọn tốt nhất mà bạn đã từ bỏ, {:vui}để đi theo lựa chọn hiện tại.
+> cau d | Chi phí cơ hội | Lợi ích của lựa chọn tốt nhất mà bạn đã từ bỏ
+> hang
+> dong Bạn chọn | xanh
+b | Đi xem phim
+c | Trả tiền vé
+> dong Bạn từ bỏ | do
+a | Ăn tối với bạn cũ
+c | Bữa tối đã bỏ lỡ
+> /hang
+> cau c | Giá thật của buổi xem phim | Tiền vé, cộng với bữa tối đã bỏ lỡ | vang
+
+@canh 1 | Một trăm tỷ, hai cơ hội
+Giờ ta đưa nó vào danh mục. {a}Bạn quản lý 100 tỷ đồng, và chỉ được chọn một trong hai cơ hội. {b}Cơ hội A có lợi nhuận kỳ vọng 12 phần trăm. {c}Cơ hội B có lợi nhuận kỳ vọng 9 phần trăm. Đây là số giả định. {d}Nếu chọn A, bạn từ bỏ 9 tỷ kỳ vọng của B, và {e}phần hơn thật sự chỉ là 3 tỷ. {:lo_lang}Nếu chọn B, {f}bạn đã bỏ lại 3 tỷ trên bàn, dù B vẫn có lãi. {:nghiem_tuc}Có lãi, mà vẫn có thể là lựa chọn kém.
+> bang cot=1fr,1fr,1fr,1fr dem=22 co=31 Nếu chọn | Kỳ vọng nhận | Từ bỏ | So với cơ hội kia
+b,e | A, kỳ vọng 12% | 12 tỷ | 9 tỷ | +Hơn 3 tỷ
+c,f | B, kỳ vọng 9% | 9 tỷ | 12 tỷ | -Kém 3 tỷ
+> hang
+> ghi a | Điều kiện | bank | den
+a | • | 100 tỷ đồng, chỉ được chọn một
+d | • | Chọn A là từ bỏ 9 tỷ kỳ vọng của B
+> cau f | Nhận ra | Có lãi mà vẫn có thể là lựa chọn kém | vang
+> /hang
+
+@canh 1 | Vì sao ta hay bỏ qua
+Chi phí này rất lớn, mà lại vô hình. {a}Khi lỗ, bạn thấy số màu đỏ. {b}Khi trả phí giao dịch, bạn thấy dòng phí. {c}Còn khi bỏ lỡ một cơ hội tốt hơn, {:hoai_nghi}không có màn hình nào báo cho bạn cả. {:nghiem_tuc}Vì vậy, {d}có những cổ phiếu nằm im trong tài khoản ba năm, không lãi, không lỗ, và chủ của nó vẫn thấy yên tâm. {e}Yên tâm vì không đau, chứ không phải vì đang làm đúng.
+> bang cot=560,1fr dem=20 Loại chi phí | Bạn thấy nó ở đâu
+a | Khoản lỗ | -Số màu đỏ trong tài khoản
+b | Phí giao dịch | Dòng phí trong sao kê
+c | Cơ hội tốt hơn đã bỏ lỡ | ~Không ở đâu cả
+> hang
+> ghi d | Ba năm nằm im | gio | den
+d | • | Không lãi, không lỗ, chủ vẫn yên tâm
+> cau e | Yên tâm | Vì không đau, chứ không phải vì đang làm đúng | vang
+> /hang
+
+@canh 1 | Tiền mặt cũng là một lựa chọn
+Có một hiểu nhầm rất phổ biến: {a}không mua gì nghĩa là không đầu tư. {:nghiem_tuc}Composite Man không nghĩ như vậy. Với ông, {b}giữ tiền mặt là một quyết định có lý do. {c}Khi mọi cơ hội đều có mức tin cậy thấp, {d}rủi ro cao, {e}và lợi nhuận kỳ vọng không hấp dẫn, {f}thì chi phí cơ hội của việc giữ tiền gần như bằng không. {:than_thien}Đó là lý do có những quỹ {g}giữ tỷ trọng tiền mặt rất lớn trong một thời gian dài, và không hề thấy sốt ruột.
+> hang
+> cau a | Hiểu nhầm | Không mua gì là không đầu tư | do
+> cau b | Composite Man | Giữ tiền mặt là một quyết định có lý do
+> /hang
+> hang
+> ghi c | Khi mọi cơ hội đều | loc | den
+c | • | Mức tin cậy thấp
+d | • | Rủi ro cao
+e | • | Lợi nhuận kỳ vọng không hấp dẫn
+> cau f | Thì chi phí cơ hội của việc giữ tiền | Gần như bằng không
+> /hang
+> cau g | Vì thế | Có những quỹ giữ nhiều tiền mặt trong một thời gian dài | vang
+
+@canh 1 | Tiền mặt cho bạn quyền chọn
+Tiền mặt còn có một giá trị nữa, khó thấy hơn. {a}Hãy nghĩ tới người còn chỗ trống trong xe khi gặp bạn giữa đường. {b}Xe đã đầy thì gặp ai cũng đành chào. {:nghiem_tuc}Khi thị trường giảm mạnh, cổ phiếu tốt được bán rẻ, {c}người còn tiền mới mua được. Người đã dùng hết tiền {d}thì chỉ có thể đứng nhìn, hoặc phải bán thứ khác đang lỗ. {:hoai_nghi}Vậy giữ bao nhiêu là đủ? {e}Không có con số chung cho mọi người. Nhưng con số không, thì gần như luôn là quá ít.
+> bang cot=1fr,1fr,1fr dem=20 Khi thị trường giảm mạnh | Còn tiền mặt | Đã dùng hết tiền
+a,b | Giống như chiếc xe | +Còn chỗ trống | -Đã đầy
+c,d | Gặp cổ phiếu tốt giá rẻ | +Mua được | -Đứng nhìn, hoặc bán thứ đang lỗ
+> cau e | Giữ bao nhiêu là đủ? | Không có con số chung. Nhưng con số không thì gần như luôn là quá ít. | vang
+
+@canh 1 | Câu hỏi khó hơn
+Từ đó, câu hỏi của Composite Man thay đổi. {a}Ông không hỏi: cổ phiếu này có tốt không? {b}Ông hỏi: trong tất cả các cơ hội hiện có, đây có phải lựa chọn tốt nhất để phân bổ vốn không? {:nghiem_tuc}Câu thứ nhất chỉ cần nhìn một mã. {c}Câu thứ hai buộc bạn đặt nó cạnh những mã khác, và {d}cạnh cả tiền mặt. {:than_thien}Khó hơn thật. Nhưng {e}đây chính là bản chất của việc quản lý danh mục.
+> cau a | Câu hỏi thường gặp | Cổ phiếu này có tốt không? | den
+> cau b co=36 | Câu hỏi của Composite Man | Trong tất cả các cơ hội hiện có, đây có phải lựa chọn tốt nhất để phân bổ vốn không?
+> the cot=3 cao=130
+b | dich | Mã đang xét | Kỳ vọng, rủi ro, thanh khoản
+c | lop | Những mã khác | Cùng thước đo
+d | vi | Tiền mặt | Cũng là một ứng viên | den
+> cau e | Đó là | Bản chất của việc quản lý danh mục | vang
+
+@canh 2 | Ba ứng viên cho một khoản tiền
+Ta thử đặt chúng cạnh nhau. Bạn có 60 triệu đồng rảnh. {b}Ứng viên một: cổ phiếu X, kỳ vọng 10 phần trăm, có thể lỗ tới 15. {c}Ứng viên hai: cổ phiếu Y, kỳ vọng 9 phần trăm, có thể lỗ tới 6. {d}Ứng viên ba: tiền gửi, 5 phần trăm, gần như không lỗ. {:hoai_nghi}Theo bạn, {e}ứng viên nào đáng chọn nhất, và vì sao? Không nhất thiết phải chọn cái có con số lớn nhất đâu nhé.
+> bang cot=1fr,1fr,1fr dem=22 co=32 Ứng viên | Kỳ vọng một năm | Có thể lỗ tới
+b | Cổ phiếu X | +10% | -15%
+c | Cổ phiếu Y | +9% | 6%
+d | Tiền gửi | +5% | ~Gần như không
+> nghi e | 60 triệu đồng rảnh: ứng viên nào đáng chọn nhất, vì sao?
+
+@canh 2 | So sánh cho công bằng
+Không có đáp án duy nhất, nhưng có cách nghĩ rõ ràng. {a}X hơn Y một phần trăm kỳ vọng, {b}nhưng rủi ro gấp hai lần rưỡi. Rất khó thấy X xứng đáng. {c}Y so với tiền gửi: thêm 4 phần trăm kỳ vọng, đổi lấy khả năng lỗ 6 phần trăm. {:nghiem_tuc}Người chịu được có thể chọn Y. {d}Người cần tiền trong vài tháng tới nên chọn tiền gửi. {:than_thien}Bạn thấy đấy, {e}nhìn riêng một mình, X trông rất ổn. Chỉ khi đặt cạnh Y, ta mới thấy nó đắt.
+> bang cot=360,1fr,1fr dem=20 So sánh | Được thêm | Phải chịu thêm
+a,b | X so với Y | 1% kỳ vọng | -Rủi ro gấp 2,5 lần
+c | Y so với tiền gửi | +4% kỳ vọng | Khả năng lỗ 6%
+> hang
+> ghi d | Tùy người | nguoi | den
+c | • | Chịu được rủi ro: có thể chọn Y
+d | • | Cần tiền trong vài tháng tới: tiền gửi
+> cau e | Chỉ thấy khi đặt cạnh nhau | Một mình X trông rất ổn. Cạnh Y, X thành đắt. | vang
+> /hang
+
+@canh 2 | Nhìn lại cả phần hai
+Đến đây ta đã đi hết phần chìm của tảng băng. {a}Lượng hàng nắm giữ cho biết ông đang mong gì. {b}Thanh khoản cho biết ông làm được nhanh hay chậm. {c}Rủi ro cho biết ông có thể mất bao nhiêu. {d}Lợi nhuận kỳ vọng cho biết có đáng không. {e}Và chi phí cơ hội cho biết có gì đáng hơn không. {:nghiem_tuc}Bạn thấy không, {f}giá không đứng trong danh sách này. Nó chỉ là một phần nhỏ trong cả quá trình suy luận.
+> buoc co=30 cach=11
+a | kho | Lượng hàng nắm giữ | Đang mong điều gì?
+b | nuoc | Thanh khoản | Làm được nhanh hay chậm?
+c | rui | Rủi ro | Có thể mất bao nhiêu?
+d | phantram | Lợi nhuận kỳ vọng | Có đáng không?
+e | can | Chi phí cơ hội | Có gì đáng hơn không?
+||
+> cau f | Không đứng trong danh sách | Giá | vang
+> ghi f | Vai trò của giá | do | den
+f | • | Một phần nhỏ trong cả quá trình suy luận
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh khép lại phần hai đây. Ba tháng qua, bạn không tìm thấy cơ hội nào đạt tiêu chuẩn, nên vẫn giữ tiền mặt. Cách nhìn nào đúng nhất? {a}A, bạn đã lãng phí ba tháng, vì không đầu tư gì. {b}B, bạn đã đưa ra một quyết định phân bổ vốn hợp lý. {c}C, bạn nên mua tạm một mã nào đó cho đỡ sốt ruột. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Ba tháng không có cơ hội đạt tiêu chuẩn, bạn giữ tiền mặt. Cách nhìn nào đúng nhất? | B
+a | A | Lãng phí ba tháng, vì không đầu tư gì
+b | B | Một quyết định phân bổ vốn hợp lý
+c | C | Nên mua tạm một mã cho đỡ sốt ruột
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án phù hợp nhất {r}là B. {b}Bạn đã so sánh, thấy chưa có gì đáng hơn tiền mặt, và hành động theo đúng điều đó. {a}Đáp án A đánh đồng việc đứng ngoài với việc không làm gì. {c}Đáp án C trả tiền thật để mua một cảm giác. {:nghiem_tuc}Tất nhiên, nếu ba năm liền không có gì đạt tiêu chuẩn, bạn cũng nên xem lại, có thể tiêu chuẩn đang đặt quá cao.
+> dap Ba tháng không có cơ hội đạt tiêu chuẩn, bạn giữ tiền mặt. Cách nhìn nào đúng nhất? | B | r
+a | A | Lãng phí ba tháng, vì không đầu tư gì | Đứng ngoài không phải là không làm gì
+b | B | Một quyết định phân bổ vốn hợp lý | Đã so sánh, và làm đúng theo kết quả
+c | C | Nên mua tạm một mã cho đỡ sốt ruột | Trả tiền thật để mua một cảm giác
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về chi phí cơ hội. {a}Hiểu nhầm thứ nhất: phải nhảy sang ngay khi thấy mã khác tốt hơn. {b}Đổi qua đổi lại tốn phí, thuế và thời gian. Phần hơn phải đủ lớn mới đáng. {c}Hiểu nhầm thứ hai: nhìn lại quá khứ, thấy mã nào tăng nhất thì tiếc. {d}Chi phí cơ hội tính trên thông tin lúc ra quyết định, không tính bằng kết quả về sau. {e}Hiểu nhầm thứ ba: tiền mặt không có chi phí. {f}Lạm phát vẫn âm thầm làm nó nhỏ đi, nên giữ tiền cũng cần lý do.
+> nham
+a | b | Thấy mã tốt hơn là phải nhảy sang ngay | Đổi tốn phí, thuế: phần hơn phải đủ lớn
+c | d | Tiếc mã tăng mạnh nhất trong quá khứ | Tính trên thông tin lúc ra quyết định
+e | f | Tiền mặt không có chi phí | Lạm phát vẫn làm nó nhỏ đi
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, có một chỗ cho thấy rõ điều này. {a}Mở trang Đầu tư giả lập, tab Tài sản. {b}Ở đó, bạn thấy cơ cấu tài sản: bao nhiêu cổ phiếu, bao nhiêu tiền mặt. {c}Và bạn thấy tổng tài sản của mình, đặt cạnh chỉ số VN-Index trong cùng thời gian. {:nghiem_tuc}Đường so sánh đó {d}chính là một cách nhìn chi phí cơ hội: nếu chỉ mua cả thị trường, bạn đã có gì? {:than_thien}Nhìn để hiểu mình, không phải để tự trách.
+> app
+a | Đầu tư giả lập
+a | Tab Tài sản
+> hang
+> ghi b | Cơ cấu tài sản | banh
+b | • | Bao nhiêu cổ phiếu, bao nhiêu tiền mặt
+> ghi c | Đường so sánh | tang | den
+c | • | Tổng tài sản, đặt cạnh VN-Index
+> /hang
+> cau d | Một cách nhìn chi phí cơ hội | Nếu chỉ mua cả thị trường, bạn đã có gì?
+
+@canh 5 | Ba điều cần nhớ
+Ba điều cần nhớ để khép lại phần hai. {a}Thứ nhất, chi phí cơ hội là lợi ích của lựa chọn tốt nhất bạn đã từ bỏ. Nó vô hình, nhưng có thật. {b}Thứ hai, tiền mặt là một lựa chọn, có lúc là lựa chọn tốt nhất. {c}Thứ ba, đừng hỏi cổ phiếu này có tốt không. Hãy hỏi, đây có phải là lựa chọn tốt nhất cho khoản tiền này không.
+> cot
+a | can | Vô hình nhưng có thật | Lợi ích của lựa chọn tốt nhất đã từ bỏ
+b | vi | Tiền mặt là lựa chọn | Có lúc là lựa chọn tốt nhất
+c | hoi | Đổi câu hỏi | Đây có phải lựa chọn tốt nhất cho khoản tiền này?
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành của phần hai là một bảng so sánh nhỏ. {a}Chọn mã bạn đang giữ lâu nhất. {b}Đặt cạnh nó một mã khác bạn quan tâm, {c}và tiền gửi. {d}Với mỗi dòng, ghi kỳ vọng, và mức có thể lỗ. {e}Rồi trả lời: nếu hôm nay chỉ có tiền mặt, tôi có mua lại mã này không? {f}Tab Tài sản trên app sẽ giúp bạn. Sang phần ba, ta xem {g}Composite Man ra quyết định theo từng bước, mở đầu bằng bằng chứng. {:vui}Hẹn gặp bạn ở bài 2.11.
+> viec Đặt mã giữ lâu nhất cạnh hai ứng viên
+a | Mã giữ lâu nhất | Kỳ vọng, có thể lỗ
+b | Một mã khác | Kỳ vọng, có thể lỗ
+c | Tiền gửi | Lãi suất
+e | Hôm nay có mua lại không? | Có hoặc không, vì sao
+||
+> ghi f | Trên app Paper2Pro | viet | den
+d | • | Ghi hai con số cho mỗi dòng
+f | → | Đầu tư giả lập, tab Tài sản
+> ghi g | Bài sau · 2.11 | sach
+g | ? | Thế nào mới gọi là bằng chứng?
+> luuy g

@@ -1,0 +1,181 @@
+@bai 2.16 | Học từ mỗi quyết định
+@canh 0 | Lãi vì may, lỗ vì xui
+Hai người bạn cùng tổng kết một năm đầu tư. {a}Người thứ nhất mua theo tin đồn, không ghi chép gì, và lãi 15 phần trăm. {b}Người thứ hai làm đủ quy trình, bỏ ít tiền, cắt đúng chỗ đã viết, và lỗ 3 phần trăm. {:hoai_nghi}Ai là người quyết định tốt hơn? {:nghiem_tuc}Nếu chỉ nhìn kết quả, câu trả lời quá dễ. {c}Nhưng nếu cho cả hai làm lại một trăm lần, {d}thì câu trả lời có thể đảo ngược. Hôm nay, ta học cách chấm điểm đúng thứ cần chấm.
+> bang cot=300,1fr,220 dem=19 Người | Cách quyết định | Kết quả
+a | Thứ nhất | Mua theo tin đồn, không ghi chép | +Lãi 15%
+b | Thứ hai | Đủ quy trình, bỏ ít tiền, cắt đúng chỗ | -Lỗ 3%
+> hang
+> cau c | Nếu cho cả hai làm lại 100 lần | Điều gì sẽ xảy ra? | den
+> cau d | Câu trả lời | Có thể đảo ngược | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Đây là bước cuối cùng của quy trình: học hỏi, tiếng Anh là Learning. {a}Bạn sẽ biết cách tách chất lượng quyết định ra khỏi kết quả lãi lỗ. {b}Bạn sẽ học vòng năm câu hỏi mà Composite Man tự hỏi sau mỗi chiến dịch. {c}Và bạn sẽ có một mẫu nhật ký quyết định chỉ sáu dòng, để dùng ngay tối nay. {:than_thien}Đây cũng là {d}bài khép lại phần ba, nên cuối bài ta sẽ nối cả sáu bước lại thành một.
+> cot cao=310
+a | can | Tách khỏi lãi lỗ | Chấm điểm chất lượng quyết định
+b | vong | Vòng năm câu hỏi | Sau mỗi chiến dịch
+c | viet | Nhật ký sáu dòng | Dùng ngay tối nay
+> dai d
+
+@canh 1 | Chấm điểm điều gì
+Composite Man không đánh giá mình bằng lợi nhuận của một lần. {a}Ông đánh giá bằng chất lượng của quá trình ra quyết định. {:hoai_nghi}Vì sao lại tách ra như vậy? {b}Vì kết quả của một lần gồm hai phần trộn vào nhau: {c}quyết định của bạn, {d}và may rủi. {:nghiem_tuc}Phần may rủi, bạn không điều khiển được. {e}Phần quyết định thì có. {:than_thien}Nên thời gian học hỏi quý giá, hãy dành cho phần mà bạn sửa được.
+> cau a | Composite Man chấm điểm | Chất lượng của quá trình ra quyết định
+> hang
+> ghi b | Kết quả một lần gồm | lop | den
+c | 1 | Quyết định của bạn
+d | 2 | May rủi
+> ghi e | Bạn sửa được phần nào? | bua
+e | ✓ | Quyết định: có
+e | ✕ | May rủi: không
+> /hang
+
+@canh 1 | Bốn ô kết quả
+Ta vẽ ra bốn ô để nhìn cho rõ. {a}Quyết định tốt, kết quả tốt: xứng đáng, cứ thế mà làm. {b}Quyết định tốt, kết quả xấu: xui, nhưng đừng bỏ quy trình. {c}Quyết định tệ, kết quả xấu: học phí, hãy sửa. {:lo_lang}Và ô nguy hiểm nhất, {d}quyết định tệ, kết quả tốt. {:hoai_nghi}Vì sao lại nguy hiểm nhất? {:nghiem_tuc}Vì nó thưởng cho một thói quen xấu, {e}và lần sau bạn sẽ làm lại, với số tiền lớn hơn.
+> bang cot=340,1fr,1fr dem=22 Quyết định | Kết quả tốt | Kết quả xấu
+a,b | Quyết định tốt | +Xứng đáng, cứ thế mà làm | *Xui, nhưng đừng bỏ quy trình
+d,c | Quyết định tệ | -Nguy hiểm nhất | Học phí, hãy sửa
+> cau e | Vì sao nguy hiểm nhất | Nó thưởng cho một thói quen xấu, và lần sau bạn làm lại với số tiền lớn hơn | do
+
+@canh 1 | Lỗ chưa chắc sai, lãi chưa chắc đúng
+Ta viết điều đó thành hai câu ngắn. {a}Một khoản lỗ không đồng nghĩa với quyết định sai. {b}Một khoản lãi không đồng nghĩa với quyết định đúng. {:nghiem_tuc}Có người sẽ nói: vậy thì ai cũng tự an ủi được. {:hoai_nghi}Không hẳn. {c}Bởi để nói lỗ mà vẫn đúng, bạn phải chỉ ra được những gì mình đã viết trước khi mua. {d}Không có gì viết trước, thì không có gì để chấm. {:than_thien}Đó là lý do cuốn nhật ký quan trọng đến vậy.
+> hang
+> cau a co=34 | Câu thứ nhất | Lỗ không đồng nghĩa với quyết định sai
+> cau b co=34 | Câu thứ hai | Lãi không đồng nghĩa với quyết định đúng
+> /hang
+> hang
+> ghi c | Để không thành lời tự an ủi | canh | do
+c | → | Chỉ ra những gì đã viết trước khi mua
+> cau d | Vì vậy | Không có gì viết trước, thì không có gì để chấm | vang
+> /hang
+
+@canh 1 | Vòng năm câu hỏi
+Sau mỗi chiến dịch, Composite Man đi lại đúng những bước đã qua, và hỏi năm câu. {a}Bằng chứng: lúc đó đã đầy đủ chưa? {b}Giả thuyết: có hợp lý không, có bỏ quên khả năng nào không? {c}Mức tin cậy: mình đánh giá đúng chưa, hay quá tự tin? {d}Phân bổ vốn: số tiền có phù hợp không? {e}Theo dõi: có bỏ sót tín hiệu nào không? {:nghiem_tuc}Để ý nhé, {f}không có câu nào hỏi lãi bao nhiêu.
+> bang cot=360,1fr dem=17 Bước | Câu hỏi sau chiến dịch
+a | Bằng chứng | Đã đầy đủ chưa?
+b | Giả thuyết | Có hợp lý không?
+c | Mức tin cậy | Đánh giá đúng chưa?
+d | Phân bổ vốn | Có phù hợp không?
+e | Theo dõi | Có bỏ sót tín hiệu nào không?
+> cau f | Để ý | Không có câu nào hỏi lãi bao nhiêu | vang
+
+@canh 1 | Nhật ký quyết định
+Công cụ để làm việc này gọi là nhật ký quyết định, tiếng Anh là Decision Journal. {a}Đây là thói quen rất phổ biến của nhiều người quản lý danh mục. {b}Nó chỉ có sáu dòng. Vì sao mua? {c}Vì sao bán? {d}Bằng chứng lúc đó là gì? {e}Mức tin cậy bao nhiêu? {f}Điều gì xảy ra sau đó? {g}Và sai ở đâu? {:nghiem_tuc}Bốn dòng viết lúc hành động, hai dòng cuối viết khi đã xong. {:than_thien}Không phải để trách bản thân, {h}mà để cải thiện hệ thống ra quyết định.
+> bang cot=90,1fr,1fr dem=13 Dòng | Câu hỏi | Viết khi nào
+b | 1 | Vì sao mua? | +Trước khi mua
+c | 2 | Vì sao bán? | +Trước khi bán
+d | 3 | Bằng chứng lúc đó là gì? | +Lúc hành động
+e | 4 | Mức tin cậy bao nhiêu? | +Lúc hành động
+f | 5 | Điều gì xảy ra sau đó? | ~Khi đã xong
+g | 6 | Sai ở đâu? | ~Khi đã xong
+> hang
+> cau a | Decision Journal | Thói quen phổ biến của nhiều người quản lý danh mục
+> cau h | Để làm gì | Cải thiện hệ thống, không phải trách bản thân
+> /hang
+
+@canh 1 | Vì sao phải viết ra
+Có bạn sẽ hỏi: tôi nhớ được mà, cần gì viết? {:hoai_nghi}Khoan đã, {a}trí nhớ của chúng ta có một tật xấu. Khi biết kết quả rồi, {b}ta tự nhớ lại rằng mình đã biết trước. {:nghiem_tuc}Giá giảm, ta nói: tôi đã nghi từ đầu. {c}Giá tăng, ta nói: tôi biết ngay mà. {d}Trang giấy thì không sửa được như vậy. {:vui}Nó giữ nguyên câu bạn đã viết hôm đó, {e}kể cả khi câu đó làm bạn hơi ngượng.
+> hang
+> ghi a | Tật xấu của trí nhớ | nao | do
+b | • | Biết kết quả rồi, ta nhớ rằng mình đã biết trước
+> ghi d | Trang giấy | giay
+d | • | Không tự sửa theo kết quả
+e | • | Kể cả khi câu đó làm bạn hơi ngượng
+> /hang
+> hang
+> cau b | Khi giá giảm | Tôi đã nghi từ đầu! | do
+> cau c | Khi giá tăng | Tôi biết ngay mà! | do
+> /hang
+
+@canh 2 | Chấm điểm một nhật ký
+Bây giờ bạn làm người chấm điểm. {a}Đây là nhật ký của một thương vụ giả định. {b}Vì sao mua: thấy khối lượng tăng mạnh hai phiên. {c}Bằng chứng khác: không ghi. {d}Mức tin cậy: 90 phần trăm. {e}Số tiền: 60 phần trăm tài khoản. {f}Kết quả: lãi 12 phần trăm sau ba tuần. {:hoai_nghi}Bạn hãy dừng lại, {g}đi qua năm câu hỏi, và chấm: quyết định này nằm ở ô nào trong bốn ô?
+> bang cot=360,1fr dem=17 Nhật ký | Nội dung
+b | Vì sao mua | Khối lượng tăng mạnh hai phiên
+c | Bằng chứng khác | ~Không ghi
+d | Mức tin cậy | 90%
+e | Số tiền | 60% tài khoản
+f | Kết quả | +Lãi 12% sau ba tuần
+||
+> cau a | Bạn là người chấm điểm | Một thương vụ giả định | den
+> nghi g | Nằm ở ô nào trong bốn ô?
+
+@canh 2 | Chấm từng bước
+Ta đi qua năm câu. {a}Bằng chứng: chưa đủ, chỉ có một dữ kiện. {b}Giả thuyết: không có khả năng thứ hai, thứ ba. {c}Mức tin cậy: 90 là quá cao cho một dữ kiện. {d}Phân bổ: 60 phần trăm là quá lớn, sai một lần sẽ rất đau. {e}Theo dõi: không ghi mức vô hiệu. {:nghiem_tuc}Vậy là quyết định tệ, kết quả tốt, {f}đúng ô nguy hiểm nhất. Lãi 12 phần trăm lần này có thể là khoản lãi đắt nhất, nếu nó dạy sai bài.
+> bang cot=300,1fr,220 dem=16 Bước | Nhận xét | Chấm
+a | Bằng chứng | Chỉ có một dữ kiện | -Thiếu
+b | Giả thuyết | Không có khả năng thứ hai | -Thiếu
+c | Mức tin cậy | 90% cho một dữ kiện | -Quá cao
+d | Phân bổ vốn | 60% tài khoản | -Quá lớn
+e | Theo dõi | Không ghi mức vô hiệu | -Thiếu
+> cau f | Kết luận | Quyết định tệ, kết quả tốt: đúng ô nguy hiểm nhất | do
+
+@canh 2 | Cả phần ba trong một vòng
+Bây giờ ta nối sáu bài của phần ba lại. {a}Bằng chứng. {b}Giả thuyết. {c}Mức tin cậy. {d}Phân bổ vốn. {e}Theo dõi. {f}Và học hỏi, {g}để lần sau nhìn bằng chứng tốt hơn. {:nghiem_tuc}Bạn để ý một điều rất đặc biệt: {h}không có bước nào cố đoán tương lai. {:than_thien}Cả quy trình chỉ làm bốn việc: hiểu hiện tại, đánh giá xác suất, phân bổ vốn hợp lý, và cập nhật liên tục khi có bằng chứng mới.
+> vong ve=g lần sau tốt hơn | Quy trình ra quyết định
+a | Bằng chứng
+b | Giả thuyết
+c | Mức tin cậy
+d | Phân bổ vốn
+e | Theo dõi
+f | Học hỏi
+||
+> cau h | Điều đặc biệt | Không có bước nào cố đoán tương lai | vang
+> ghi h | Chỉ làm bốn việc | toi
+h | 1 | Hiểu hiện tại
+h | 2 | Đánh giá xác suất
+h | 3 | Phân bổ vốn hợp lý
+h | 4 | Cập nhật liên tục
+
+@canh 3 | Câu hỏi nhanh
+Đây là câu hỏi nhanh khép lại phần ba. Một thương vụ lỗ 4 phần trăm, đúng bằng mức lỗ đã viết trước, và mọi bước đều có ghi chép. Bạn nên rút ra điều gì? {a}A, phương pháp này không dùng được. {b}B, lần sau nới mức lỗ ra để không bị cắt. {c}C, quyết định hợp lý, hãy ghi lại rồi làm tiếp. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Một thương vụ lỗ 4%, đúng bằng mức đã viết trước, mọi bước đều có ghi chép. Rút ra điều gì? | C
+a | A | Phương pháp này không dùng được
+b | B | Lần sau nới mức lỗ ra để không bị cắt
+c | C | Quyết định hợp lý, ghi lại rồi làm tiếp
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án đúng cho thương vụ lỗ đó {r}là C. {c}Đây là ô quyết định tốt, kết quả xấu. {a}Đáp án A kết luận về cả phương pháp chỉ từ một lần, quá vội. {b}Đáp án B còn nguy hiểm hơn: nó sửa đúng cái phần đang bảo vệ bạn. {:nghiem_tuc}Nếu hai mươi lần như vậy mà vẫn lỗ, thì lúc đó mới cần xem lại quy trình. Một lần thì chưa đủ để kết luận.
+> dap Một thương vụ lỗ 4%, đúng bằng mức đã viết trước, mọi bước đều có ghi chép. Rút ra điều gì? | C | r
+a | A | Phương pháp này không dùng được | Kết luận từ một lần, quá vội
+b | B | Lần sau nới mức lỗ ra để không bị cắt | Sửa đúng phần đang bảo vệ bạn
+c | C | Quyết định hợp lý, ghi lại rồi làm tiếp | Quyết định tốt, kết quả xấu
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về việc học từ quyết định. {a}Hiểu nhầm thứ nhất: chỉ cần xem lại lần lỗ. {b}Lần lãi vì may cần xem lại hơn cả. {c}Hiểu nhầm thứ hai: nhật ký phải thật dài. {d}Sáu dòng viết đều, hơn sáu trang viết một lần rồi bỏ. {e}Hiểu nhầm thứ ba: cứ giao dịch nhiều là sẽ giỏi. {f}Không xem lại thì mười năm kinh nghiệm có khi chỉ là một năm, lặp lại mười lần.
+> nham
+a | b | Chỉ cần xem lại lần lỗ | Lần lãi vì may cần xem lại hơn cả
+c | d | Nhật ký phải thật dài | Sáu dòng viết đều là đủ
+e | f | Giao dịch nhiều là sẽ giỏi | Không xem lại thì chỉ lặp lại
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro có sẵn chỗ để bạn làm nhật ký. {a}Mở trang Đầu tư giả lập, {b}chọn tab Lịch sử. {c}Mỗi thương vụ đã xong có một ô ghi chú. {d}Bạn viết vào đó hai dòng cuối của nhật ký: điều gì đã xảy ra, và sai ở đâu. {:nghiem_tuc}Mỗi cuối tháng, đọc lại một lượt. {e}Nếu cùng một lỗi xuất hiện ba lần, bạn vừa tìm ra việc đáng sửa nhất. {:than_thien}Tiền là tiền ảo, nhưng bài học thì thật.
+> app
+a | Đầu tư giả lập
+b | Tab Lịch sử
+c | Ô ghi chú từng thương vụ
+> hang
+> ghi d | Viết hai dòng cuối | viet | den
+d | 5 | Điều gì đã xảy ra?
+d | 6 | Sai ở đâu?
+> cau e | Mỗi cuối tháng | Lỗi nào lặp lại ba lần là việc đáng sửa nhất | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Phần ba khép lại với ba điều cần nhớ. {a}Thứ nhất, chấm điểm quyết định, đừng chỉ chấm điểm lãi lỗ. {b}Thứ hai, sáu dòng nhật ký, viết trước khi biết kết quả. {c}Thứ ba, sáu bước nối thành một vòng, và lợi thế bền vững nằm ở việc đi hết vòng đó nhiều lần, không nằm ở khả năng dự đoán.
+> cot
+a | can | Chấm quyết định | Đừng chỉ chấm lãi lỗ
+b | viet | Sáu dòng nhật ký | Viết trước khi biết kết quả
+c | vong | Một vòng sáu bước | Đi hết vòng, nhiều lần
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành tối nay là nhìn lại một lần đã qua. {a}Chọn một thương vụ đã kết thúc, lãi hay lỗ đều được. {b}Viết sáu dòng nhật ký, theo trí nhớ thật thà nhất. {c}Trả lời năm câu hỏi của vòng học hỏi. {d}Và đặt nó vào một trong bốn ô. {e}Rồi mở tab Lịch sử trên app để ghi lại. Bài sau mở sang phần bốn: {f}cùng nhìn một cổ phiếu tăng 8 phần trăm, vì sao hai người lại nghĩ khác hẳn nhau? {:vui}Hẹn gặp bạn ở bài 2.17.
+> viec Nhìn lại một thương vụ đã qua
+a | Thương vụ | Lãi hay lỗ đều được
+b | Nhật ký | Sáu dòng
+c | Vòng học hỏi | Năm câu hỏi
+d | Kết luận | Nằm ở ô nào?
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Đầu tư giả lập, tab Lịch sử
+> ghi f | Bài sau · 2.17 | sach
+f | ? | Cùng nhìn mã tăng 8%, vì sao nghĩ khác nhau?
+> luuy f

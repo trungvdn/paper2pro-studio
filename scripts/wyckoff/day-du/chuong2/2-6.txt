@@ -1,0 +1,187 @@
+@bai 2.6 | Composite Man nhìn Inventory
+@canh 0 | Cùng một phiên tăng, hai cảm xúc
+Hai người quản lý quỹ cùng nhìn một cổ phiếu tăng mạnh sáng nay. {a}Người thứ nhất cười rất tươi. {b}Người thứ hai thì nhăn mặt, thở dài. {:hoai_nghi}Cùng một cổ phiếu, cùng một phiên, cùng tin là doanh nghiệp tốt. Vậy vì sao cảm xúc lại ngược nhau? {c}Người thứ nhất đã mua đủ chín phần mười số cổ phiếu mình cần. {d}Người thứ hai mới mua được một phần mười. {:nghiem_tuc}Với người thứ hai, giá tăng nghĩa là {e}phần còn lại phải mua đắt hơn. Thứ quyết định cảm xúc của họ không phải là giá, mà là lượng hàng trong tay.
+> binh cao=230
+c | 90 | Người thứ nhất | Đã mua gần đủ
+d | 10 | Người thứ hai | Mới bắt đầu mua | do
+> hang
+> ghi a | Khi giá tăng mạnh | tang
+a | ✓ | Cười rất tươi
+> ghi b | Cũng phiên đó | giam | do
+b | ✕ | Nhăn mặt, thở dài
+> /hang
+> cau e | Lý do | Phần còn lại phải mua đắt hơn | vang
+
+@canh 0 | Bài này học gì
+Lượng hàng đó có một cái tên: Inventory. {a}Hôm nay, bạn sẽ hiểu Inventory là gì, và vì sao Composite Man coi trọng nó hơn cả giá. {b}Bạn sẽ thấy ba trạng thái của Inventory, và mỗi trạng thái dẫn tới một mong muốn khác nhau. {c}Rồi ta dùng nó để đọc lại một đoạn đi ngang, bằng con mắt của người đang mua. {:than_thien}Đây là {d}bài thứ hai trong sáu bài của phần này, và nhiều người nói rằng, học xong bài này thì nhìn biểu đồ khác hẳn.
+> cot cao=310
+a | kho | Inventory là gì | Lượng cổ phiếu tổ chức đang sở hữu
+b | do | Ba trạng thái | Mới bắt đầu, gần đủ, và đã quá nhiều
+c | nen | Đọc lại đoạn đi ngang | Bằng con mắt của người đang mua
+> dai d
+
+@canh 1 | Inventory là gì
+Inventory trong tiếng Anh nghĩa là hàng tồn kho. {a}Trong đầu tư, nó là lượng cổ phiếu mà một tổ chức đang sở hữu. {b}Hãy nghĩ tới một tiệm gạo trước mùa mưa. Chủ tiệm biết gạo sắp lên giá, nên muốn nhập thật nhiều. {:nghiem_tuc}Khi kho còn trống, {c}chủ tiệm mong giá gạo đứng yên, càng lâu càng tốt. Khi kho đã đầy, {d}chủ tiệm lại mong giá lên thật nhanh. {:vui}Vẫn là một người, vẫn là một loại gạo. {e}Chỉ có lượng hàng trong kho là thay đổi, và mong muốn đảo ngược hoàn toàn.
+> cau a | Inventory | Lượng cổ phiếu mà tổ chức đang sở hữu
+> bang cot=1fr,1fr,1fr dem=20 Tiệm gạo trước mùa mưa | Kho | Chủ tiệm mong
+c | Lúc mới nhập hàng | -Còn trống | Giá đứng yên, càng lâu càng tốt
+d | Lúc nhập xong | +Đã đầy | Giá lên thật nhanh
+> hang
+> cau b | Trước mùa mưa | Gạo sắp lên giá, cần nhập thật nhiều | den
+> cau e | Thứ duy nhất thay đổi | Lượng hàng trong kho | vang
+> /hang
+
+@canh 1 | Vì sao quan trọng hơn giá
+Với nhiều nhà đầu tư cá nhân, {a}một cổ phiếu là một khoản đầu tư: mua, chờ, rồi bán. Với Composite Man, {b}nó là một phần của cả danh mục, và lượng nắm giữ quyết định bốn việc. {c}Khả năng sinh lời: có một ít thì tăng gấp đôi cũng chẳng đáng kể. {d}Mức rủi ro: có quá nhiều thì sai một lần là đau. {e}Động lực bảo vệ xu hướng. Và {f}khả năng bán ra: hàng càng nhiều, bán càng lâu. {:nghiem_tuc}Vì vậy mọi chiến dịch đầu tư đều mở đầu bằng việc mua đủ hàng.
+> hang
+> cau a | Nhà đầu tư cá nhân | Một khoản đầu tư: mua, chờ, bán | den
+> cau b | Composite Man | Một phần của cả danh mục
+> /hang
+> the cot=2 cao=150
+c | tang | Khả năng sinh lời | Có quá ít thì tăng gấp đôi cũng chẳng đáng kể
+d | rui | Mức rủi ro | Có quá nhiều thì sai một lần là đau | do
+e | khien | Động lực bảo vệ xu hướng | Càng nhiều hàng, càng không muốn giá gãy
+f | xe | Khả năng bán ra | Hàng càng nhiều, bán càng lâu | den
+
+@canh 1 | Trạng thái một: mới có 10%
+Ta đi qua từng trạng thái. {a}Trạng thái một: Composite Man mới mua được 10% lượng hàng mong muốn. {b}Còn 90% phải mua tiếp. {:nghiem_tuc}Lúc này, {c}ông không muốn giá tăng mạnh. {d}Ông không vui khi báo chí khen doanh nghiệp. {e}Ông thích thị trường buồn tẻ, có người chán nản bán ra mỗi ngày. {:hoai_nghi}Bạn thấy lạ không? {f}Người tin vào cổ phiếu này nhất, lại là người ít mong nó tăng nhất, ít nhất là trong vài tháng tới.
+> hang
+> binh cao=250 rong=1
+a | 10 | Đã mua | Còn 90% phải mua tiếp
+> ghi b | Điều ông mong lúc này | nguoi
+c | ✕ | Không muốn giá tăng mạnh
+d | ✕ | Không vui khi báo chí khen
+e | ✓ | Thích thị trường buồn tẻ
+e | ✓ | Có người chán nản bán ra mỗi ngày
+> /hang
+> cau f co=34 | Điều hơi lạ | Người tin vào cổ phiếu nhất lại là người ít mong nó tăng nhất | vang
+
+@canh 1 | Trạng thái hai: đã có 90%
+Trạng thái hai: {a}ông đã mua được 90%. Bây giờ mọi thứ đảo chiều. {b}Ông muốn giai đoạn tăng giá, tiếng Anh là Markup, bắt đầu càng sớm càng tốt. {:nghiem_tuc}Vì mỗi tháng tiền nằm yên là một tháng tốn chi phí. {c}Ông không còn ngại tin tốt nữa. {d}Lượng cổ phiếu trôi nổi bên ngoài cũng đã ít đi, vì phần lớn nằm trong tay người kiên nhẫn. {:vui}Lúc này, {e}chỉ cần thêm một ít người mua, giá đã có thể đi lên khá dễ.
+> hang
+> binh cao=250
+a | 90 | Đã mua | Gần đủ lượng mong muốn
+> ghi b | Điều ông mong lúc này | nguoi
+b | ✓ | Giai đoạn tăng giá bắt đầu sớm
+c | ✓ | Không còn ngại tin tốt
+d | • | Lượng cổ phiếu trôi nổi đã ít đi
+> /hang
+> cau e co=34 | Vì vậy | Chỉ cần thêm một ít người mua, giá có thể đi lên khá dễ
+
+@canh 1 | Trạng thái ba: đã quá nhiều
+Trạng thái ba tới sau một đợt tăng dài. {a}Lượng hàng đã rất lớn, giá đã cao, và {b}phần lãi mới chỉ nằm trên giấy. {:nghiem_tuc}Muốn biến lãi trên giấy thành tiền thật, ông phải bán. Nhưng {c}bán hàng triệu cổ phiếu cũng khó như mua. Ông phải chuẩn bị giai đoạn phân phối, tiếng Anh là Distribution: {d}bán từ từ, khi có nhiều người muốn mua. {:hoai_nghi}Và khi nào có nhiều người muốn mua nhất? {e}Khi tin tức đẹp, khi ai cũng nói về cổ phiếu đó.
+> buoc co=31
+a | kho | Lượng hàng đã rất lớn | Giá cũng đã cao
+b | giay | Lãi mới nằm trên giấy | Phải bán mới thành tiền thật | den
+c | xe | Bán cũng khó như mua | Hàng triệu cổ phiếu cần người nhận | do
+d | gio | Bán từ từ | Khi có nhiều người muốn mua
+||
+> cau d | Giai đoạn phân phối | Distribution: bán dần cho người đến sau | do
+> ghi e | Lúc nhiều người mua nhất | tin | den
+e | • | Tin tức đẹp
+e | • | Ai cũng nói về cổ phiếu đó
+
+@canh 1 | Hành động phụ thuộc lượng hàng
+Ghép ba trạng thái lại, bạn có một bảng rất đáng nhớ. {a}Hàng còn ít: mong giá đứng yên, việc cần làm là mua. {b}Hàng gần đủ: mong giá tăng, việc cần làm là nắm giữ. {c}Hàng quá nhiều: mong có người mua, việc cần làm là bán dần. {:nghiem_tuc}Bạn để ý, {d}trong bảng này không có cột giá. Hành động của Composite Man không phụ thuộc vào giá hôm nay tăng hay giảm, mà phụ thuộc vào trạng thái hàng trong kho.
+> bang cot=360,1fr,1fr dem=22 co=32 Lượng hàng | Ông mong | Việc cần làm
+a | Còn ít | Giá đứng yên | +Mua dần
+b | Gần đủ | Giá tăng | *Nắm giữ
+c | Quá nhiều | Có nhiều người mua | -Bán dần
+> cau d | Cột không có trong bảng | Giá hôm nay tăng hay giảm | vang
+
+@canh 2 | Đọc một đoạn đi ngang dài
+Giờ ta mở một biểu đồ mô phỏng. {a}Cổ phiếu giảm về quanh 19 nghìn, rồi đi ngang trong vùng 18 đến 20 nghìn khoảng bốn tháng. {b}Lúc đầu khối lượng còn lớn, {c}càng về sau càng nhỏ dần. {:hoai_nghi}Giả sử có một người đang mua dần ở đây. {d}Bạn đoán lượng hàng trong tay người đó đang ở đâu: mới bắt đầu, khoảng một nửa, hay gần đủ? Dừng lại, và tìm một lý do trên biểu đồ cho câu trả lời của bạn.
+> nen gom hien=ba
+a | vung | 18 | 20
+b | nhan | vung+10 | vol | lớn | den
+c | nhan | hai+14 | vol | nhỏ dần | den
+||
+> ghi a | Nhìn thấy | mat | den
+a | • | Vùng 18 đến 20, khoảng bốn tháng
+b | • | Lúc đầu khối lượng còn lớn
+c | • | Về sau nhỏ dần
+> nghi d | Mới bắt đầu, một nửa, hay gần đủ?
+
+@canh 2 | Suy luận từ khối lượng
+Ta không có cách nào biết chính xác. {a}Nhưng có thể suy luận thế này. Lúc đầu nhiều người còn muốn bán, nên khối lượng lớn. {b}Về sau, mỗi lần giá lùi xuống, lượng bán ra ít hơn hẳn. {c}Có thể vì người muốn bán đã bán gần hết. {:nghiem_tuc}Nếu đúng là có người mua dần, thì {d}lượng hàng của họ có lẽ đã khá lớn. {e}Nhưng cũng có thể chẳng có ai mua dần cả, chỉ là thị trường quên cổ phiếu này. {:than_thien}Vì vậy ta giữ cả hai cách giải thích, và chờ thêm dữ kiện.
+> chuoi
+a | Lúc đầu khối lượng lớn
+b | Về sau lượng bán ít hẳn
+c | Người muốn bán có thể đã cạn
+> hang
+> ghi d | Giải thích thứ nhất | kho
+d | • | Có người mua dần, lượng hàng có lẽ đã khá lớn
+> ghi e | Giải thích thứ hai | hoi | den
+e | • | Không có ai mua dần, thị trường chỉ quên cổ phiếu này
+> /hang
+> cau e | Lúc này | Giữ cả hai cách giải thích, và chờ thêm dữ kiện | vang
+
+@canh 2 | Phiên trả lời
+Ta cho biểu đồ chạy tiếp. {a}Một phiên vượt lên trên 20, khối lượng lớn nhất trong nhiều tuần. {b}Vài phiên sau, giá lùi về gần 20, và {c}khối lượng nhỏ hẳn, không có ai vội bán. {d}Rồi giá đi tiếp lên trên 24. {:nghiem_tuc}Diễn biến này hợp với cách giải thích thứ nhất: {e}người nắm nhiều hàng không muốn bán ở 20, và giờ họ muốn giá lên. {:than_thien}Lần này dữ kiện ủng hộ. Lần khác thì có thể không, và bạn vẫn phải viết trước điều kiện đổi ý.
+> nen gom hien=ba
+a | chay | vuot | 0.5
+a | nhan | vuot-4 | 21.6 | vượt 20 | xanh
+b | chay | vuot+4 | 1.2
+c | muc | 20 | mép cũ 20 | xanh | duoi | 705
+d | chay | vuot+22 | 2
+||
+> ghi a | Dữ kiện mới | dung
+a | 1 | Vượt 20, khối lượng lớn
+b | 2 | Lùi về gần 20
+c | 3 | Khối lượng nhỏ, không ai vội bán
+d | 4 | Đi tiếp lên trên 24
+> cau e | Hợp với giải thích một | Người nhiều hàng không muốn bán ở 20
+
+@canh 3 | Câu hỏi nhanh
+Đến lượt bạn với câu hỏi nhanh của bài Inventory. Một quỹ mới mua được 10% lượng hàng mong muốn, và giá bỗng tăng 15% trong một tuần. Quỹ đó nhiều khả năng cảm thấy thế nào? {a}A, rất vui, vì khoản đầu tư đang có lãi. {b}B, không vui, vì phần còn lại phải mua đắt hơn. {c}C, không quan tâm, vì giá không ảnh hưởng gì. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Quỹ mới mua được 10%, giá tăng 15% trong một tuần. Quỹ đó cảm thấy thế nào? | B
+a | A | Rất vui, vì khoản đầu tư đang có lãi
+b | B | Không vui, vì phần còn lại phải mua đắt hơn
+c | C | Không quan tâm, vì giá không ảnh hưởng gì
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án hợp lý nhất {r}là B. {b}Chỉ một phần mười có lãi, còn chín phần mười chưa mua thì đắt lên. {a}Đáp án A là cảm xúc của người đã mua đủ. {c}Đáp án C thì quên rằng giá mua ảnh hưởng trực tiếp tới giá vốn. {:nghiem_tuc}Một quỹ trong tình huống này có thể chọn dừng mua, chờ giá lùi, hoặc chấp nhận mua ít hơn dự định. Và đó là lý do nhiều đợt tăng sớm thường bị lùi lại.
+> dap Quỹ mới mua được 10%, giá tăng 15% trong một tuần. Quỹ đó cảm thấy thế nào? | B | r
+a | A | Rất vui, vì khoản đầu tư đang có lãi | Đó là cảm xúc của người đã mua đủ
+b | B | Không vui, vì phần còn lại phải mua đắt hơn | Chín phần mười chưa mua đều đắt lên
+c | C | Không quan tâm, vì giá không ảnh hưởng gì | Giá mua ảnh hưởng trực tiếp tới giá vốn
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm khi học về Inventory. {a}Hiểu nhầm thứ nhất: có thể tính đúng lượng hàng của tổ chức từ biểu đồ. {b}Bạn chỉ ước lượng được trạng thái, không tính ra con số. {c}Hiểu nhầm thứ hai: đi ngang càng lâu thì càng chắc sẽ tăng mạnh. {d}Đi ngang lâu cũng có thể là hàng đang được bán dần, nhất là ở vùng cao. {e}Hiểu nhầm thứ ba: nhà đầu tư cá nhân thì không có Inventory. {f}Lượng cổ phiếu bạn đang nắm chính là Inventory của bạn, và nó cũng đang ảnh hưởng tới cách bạn nhìn thị trường.
+> nham
+a | b | Tính đúng được lượng hàng của tổ chức | Chỉ ước lượng được trạng thái, không ra con số
+c | d | Đi ngang càng lâu càng chắc tăng | Cũng có thể là hàng đang được bán dần
+e | f | Cá nhân thì không có Inventory | Lượng cổ phiếu bạn nắm chính là Inventory
+
+@canh 4 | Xem trên app
+Ta thử soi Inventory của chính bạn. {a}Trên app Paper2Pro, mở trang Đầu tư giả lập, tab Danh mục. {b}Chọn mã bạn đang giữ nhiều nhất. {:hoai_nghi}Rồi trả lời thật lòng: {c}bạn đọc tin tốt về mã này nhiều hơn, hay tin xấu nhiều hơn? {:nghiem_tuc}Khi đang nắm nhiều hàng, ta rất dễ chỉ tìm tin làm mình yên tâm. {d}Biết điều đó về bản thân cũng quan trọng như đoán xem tổ chức đang nắm bao nhiêu.
+> app
+a | Đầu tư giả lập
+a | Tab Danh mục
+b | Mã đang giữ nhiều nhất
+> hang
+> ghi c | Trả lời thật lòng | hoi | den
+c | ? | Bạn đọc tin tốt nhiều hơn, hay tin xấu nhiều hơn?
+> cau d | Vì sao phải hỏi | Đang nắm nhiều hàng, ta dễ chỉ tìm tin làm mình yên tâm | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều đọng lại từ bài Inventory. {a}Thứ nhất, Inventory là lượng cổ phiếu đang nắm giữ, và nó quyết định mong muốn. {b}Thứ hai, có ít thì mong giá đứng yên, gần đủ thì mong giá tăng, quá nhiều thì mong có người mua. {c}Thứ ba, từ biểu đồ ta chỉ ước lượng được trạng thái, bằng khối lượng và phản ứng của giá, chứ không bao giờ biết con số chính xác.
+> cot
+a | kho | Lượng hàng quyết định | Mong muốn đến từ hàng trong kho, không từ giá
+b | do | Ba trạng thái | Còn ít, gần đủ, quá nhiều
+c | mat | Chỉ là ước lượng | Dựa vào khối lượng và phản ứng của giá
+
+@canh 5 | Thực hành và bài sau
+Phần thực hành, bạn đóng vai người đang mua. {a}Trên app, vào trang Phương pháp Wyckoff, mở mã DEMO, tìm một đoạn đi ngang. {b}Ghi ba dòng: khối lượng đầu đoạn và cuối đoạn khác nhau ra sao, {c}bạn đoán trạng thái hàng là gì, {d}và dữ kiện nào sẽ làm bạn đổi ý. Bài sau, ta gặp thứ cản trở lớn nhất của người muốn mua nhiều hàng: {e}thanh khoản. Có tiền, có niềm tin, mà vẫn không mua được. {:vui}Hẹn gặp bạn ở bài 2.7.
+> viec Đóng vai người đang mua dần
+b | Khối lượng đầu và cuối đoạn | Lớn hơn hay nhỏ hơn
+c | Trạng thái hàng | Còn ít, gần đủ, quá nhiều
+d | Đổi ý khi | Một dữ kiện
+||
+> ghi a | Trên app Paper2Pro | viet | den
+a | → | Phương pháp Wyckoff, mã DEMO
+a | → | Tìm một đoạn đi ngang
+> ghi e | Bài sau · 2.7 | sach
+e | ? | Có tiền mà vẫn không mua được?
+> luuy e

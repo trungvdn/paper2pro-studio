@@ -1,0 +1,189 @@
+@bai 6.22 | Automatic Reaction, cú lùi đầu tiên
+
+@canh 0 | Vừa chạy nước rút xong
+Có người vừa chạy nước rút một trăm mét. {a}Vạch đích qua rồi, người ấy chống tay lên gối, thở. {b}Không ai đẩy ngã, không ai bắt dừng. Cơ thể tự làm vậy. {:hoai_nghi}Yếu rồi chăng? {:nghiem_tuc}{c}Chưa biết. Phải xem, bao lâu thì đứng thẳng lên lại. {d}Hai phút, là khỏe. Nửa tiếng còn thở dốc, là chuyện khác. {:than_thien}{e}Automatic Reaction, viết tắt AR, là lúc cả thị trường chống tay lên gối.
+> buoc co=32 cach=13
+a | nguoi | Chống tay lên gối, thở | Vừa qua vạch đích
+b | tim | Cơ thể tự làm vậy | Không ai đẩy, không ai bắt dừng | den
+c | gio | Bao lâu thì đứng thẳng lại? | Hai phút, hay nửa tiếng
+> hang
+> cau d | Đứng thẳng nhanh, là khỏe | Nửa tiếng còn thở dốc, là chuyện khác | den
+> cau e | Automatic Reaction, AR | Cả thị trường chống tay lên gối | vang
+> /hang
+
+@canh 0 | Bài này học gì | nghi=0.8
+Dấu chân thứ hai, là cú lùi ngay sau cao trào mua. {a}Bạn sẽ hiểu chữ tự động, nghĩa là không ai điều khiển. {b}Bạn sẽ đo bốn con số của một cú lùi. {c}Và bạn sẽ thấy, nó vẽ ra cái sàn của cả vùng về sau. {:than_thien}Đây là {d}bài hai của phần năm.
+> cot cao=310
+a | lap | Tự động | Không ai điều khiển
+b | can | Bốn con số | Để đo cú lùi | den
+c | nha | Cái sàn của vùng | Do chính nó vẽ ra
+> dai d
+
+@canh 1 | Vì sao gọi là tự động?
+{:hoai_nghi}Ai đã bán, để giá rơi như vậy? {:nghiem_tuc}{a}Hôm qua, hàng người xếp dài để mua. {b}Hôm nay, ai muốn mua thì mua rồi, hàng chỉ còn vài người. {c}Trong khi người muốn bán, vẫn còn nguyên đó. {d}Thế là giá lùi, chẳng cần ai bán tháo. {:than_thien}{e}Quán ăn hết khách lúc hai giờ chiều, đâu phải vì đầu bếp nấu dở. Chỉ là, ai cũng ăn trưa rồi.
+> hang
+> ghi a | Hôm qua | nhom
+a | • | Hàng dài người muốn mua
+> ghi b | Hôm nay | nguoi | den
+b | • | Ai muốn mua, đã mua rồi
+c | • | Người muốn bán, vẫn còn nguyên
+> /hang
+> cau d co=36 | Vì thế gọi là tự động | Giá lùi, mà chẳng cần ai bán tháo | den
+> cau e co=36 | Quán hết khách lúc hai giờ chiều | Không phải nấu dở, chỉ là ai cũng ăn trưa rồi | vang
+
+@canh 1 | Bốn con số của cú lùi
+Ta đo trên cổ phiếu của chương. {a}Con số một, lùi bao xa: từ 50 về hơn 45, gần 10 phần trăm. {b}Con số hai, mất mấy phiên: sáu phiên. {c}Con số ba, khối lượng, gần 5 triệu mỗi phiên. {d}Con số bốn, so với lần lùi trước: chưa tới 8 phần trăm, và chưa tới 3 triệu một phiên. {:nghiem_tuc}{e}Con số bốn đáng giá nhất: đây là lần lùi sâu nhất, và đông người bán nhất, từ đầu đà tăng.
+> nen phanPhoi hien=bc den=st+2
+a | chay | ar | 0.9
+a | nhan | ar+3 | 43 | về 45,3 | do
+d | nhan | 28 | 32.4 | lần trước: chưa tới 8% | den
+||
+> ghi a | Bốn con số | can
+a | 1 | Lùi gần 10 phần trăm
+b | 2 | Trong sáu phiên
+c | 3 | Gần 5 triệu cổ phiếu mỗi phiên
+d | 4 | Lần lùi trước: nông hơn, thưa hơn
+> cau e co=34 | Con số bốn đáng giá nhất | Sâu nhất, đông người bán nhất, từ đầu đà tăng | vang
+
+@canh 1 | Lùi khỏe, và lùi mệt
+Đặt hai cú lùi cạnh nhau, thì dễ thấy hơn. {a}Bên này là cổ phiếu hôm trước, sau phiên khổng lồ ở 38. {b}Lùi rất nông, khối lượng cạn nhanh, chừng một tuần rồi thôi. {c}Rồi nó đi tiếp. {:nghiem_tuc}{d}Nhìn lại cổ phiếu của ta: lùi sâu hơn, khối lượng chưa chịu cạn. {:than_thien}{e}Cùng chống tay lên gối. Một người thở hai phút, một người xin thêm chai nước.
+> nen bcTiep tu=truoc-10 hien=bc den=lui
+a | nhan | bc+5 | 39.4 | sau phiên khổng lồ | den
+b | chay | ar | 0.7
+b | nhan | ar+2 | 32 | nông, cạn nhanh | xanh
+c | chay | vuot+3 | 0.9
+||
+> ghi b | So hai cú lùi | soi
+b | ✓ | Mã này: nông, khối lượng cạn nhanh
+d | ✕ | Mã của ta: sâu hơn, chưa chịu cạn
+> cau e co=32 | Một người thở hai phút | Một người xin thêm chai nước | vang
+
+@canh 1 | Cái sàn được vẽ ra
+Cú lùi này, còn để lại một món quà. {a}Chỗ nó dừng, 45,3, trở thành mép dưới của cả vùng. {b}Đỉnh cao trào, 50, trở thành mép trên. {c}Suốt mấy tháng sau, giá đi qua đi lại, giữa hai mức ấy. {:nghiem_tuc}Nên hôm ấy, bạn chỉ cần kẻ hai đường. {:than_thien}{d}Chưa biết tên cái phòng, nhưng đã biết trần cao tới đâu, sàn thấp tới đâu.
+> nen phanPhoi hien=ar den=hetB+3
+b | muc | 50 | mép trên | den | duoi
+a | muc | 45 | mép dưới | den | duoi
+c | chay | hetB | 1.8
+||
+> ghi a | Kẻ hai đường | but
+b | 1 | Đỉnh cao trào mua: 50
+a | 2 | Chỗ cú lùi dừng lại: 45,3
+> cau d co=32 | Chưa biết tên căn phòng | Đã biết trần cao, sàn thấp tới đâu | vang
+
+@canh 1 | Người lớn nhìn cái gì?
+Trong phòng họp, cú lùi được đọc rất khác. {a}Người đứng ngoài hỏi: giảm mấy phần trăm rồi? {b}Phòng họp hỏi: có ai quay lại mua không, và quay lại nhanh cỡ nào? {:nghiem_tuc}{c}Vì họ còn một kho hàng, cần biết sức mua sẽ hồi ra sao. {d}Người mua quay lại nhanh, đông, là đà tăng còn khỏe. {e}Quay lại chậm, thưa, là phải nhìn kỹ lần tới. {:than_thien}Cùng một cú lùi, một bên đếm tiền mất, một bên đếm người tới.
+> hang
+> ghi a | Người đứng ngoài hỏi | nguoi | den
+a | ? | Giảm mấy phần trăm rồi?
+> ghi b | Phòng họp hỏi | nhom
+b | ? | Có ai quay lại mua không?
+b | ? | Quay lại nhanh cỡ nào?
+> /hang
+> hang
+> cau d | Quay lại nhanh, đông | Đà tăng còn khỏe | den
+> cau e | Quay lại chậm, thưa | Phải nhìn kỹ lần tới | vang
+> /hang
+> cau c | Vì sao họ hỏi vậy? | Còn một kho hàng, cần biết sức mua hồi ra sao | den
+
+@canh 1 | Mới được 40 điểm
+{:hoai_nghi}Vậy có BC, có AR rồi, đã gọi là phân phối được chưa? {:nghiem_tuc}{a}Chưa. Mức tin cậy, chỉ nhích từ 30 lên 40. {b}Vì đà tăng nào, cũng có lúc lùi sâu. {c}Cái ta có thêm, là một giả thuyết đáng theo dõi, và hai đường kẻ. {:than_thien}{d}Người chạy đang thở, thì đừng vội gọi xe cấp cứu. {e}Cứ đứng đó, và bấm đồng hồ.
+> tin cao=280 Mức tin cậy vào giả thuyết phân phối
+a | 30 | Sau BC | den
+a | 40 | Sau AR | den
+> hang
+> cau b | Đà tăng nào | Cũng có lúc lùi sâu | den
+> cau c | Ta có thêm | Một giả thuyết, và hai đường kẻ | den
+> /hang
+> hang
+> cau d | Đang thở | Đừng vội gọi xe cấp cứu | den
+> cau e | Cứ đứng đó | Và bấm đồng hồ | vang
+> /hang
+
+@canh 2 | Ai thở hai phút, ai thở nửa tiếng?
+Bài tập. Hai cổ phiếu, vừa có một phiên khổng lồ. {a}Cổ phiếu E: tăng từ 40 lên 60. Rồi lùi về 57,5 trong bốn phiên, khối lượng mỗi ngày một nhỏ. {b}Cổ phiếu F: cũng 40 lên 60. Rồi lùi về 54 trong năm phiên, khối lượng gấp rưỡi trung bình. {c}Suốt đà tăng, chưa mã nào lùi quá 5 phần trăm. {:hoai_nghi}{d}Mỗi cú lùi, mấy phần trăm? {e}Mã nào làm bạn phải nhìn kỹ hơn? {:nghiem_tuc}Dừng video, tính thử nhé.
+> bang cot=0.9fr,1.2fr,1.2fr dem=18 co=30 So sánh | Cổ phiếu E | Cổ phiếu F
+a,b | Lùi từ 60 về | 57,5 | 54
+a,b | Số phiên | Bốn | Năm
+a,b | Khối lượng | Nhỏ dần | Gấp rưỡi trung bình
+c | Lùi sâu nhất trước đó | 5% | 5%
+||
+> ghi d | Cần trả lời | hoi
+d | 1 | Mỗi cú lùi mấy phần trăm?
+e | 2 | Mã nào phải nhìn kỹ hơn?
+> nghi e | Tính thử
+
+@canh 2 | Bốn phần trăm, và mười phần trăm
+{a}Cổ phiếu E lùi hơn 4 phần trăm, vẫn nằm trong thói quen cũ của nó. {b}Cổ phiếu F lùi 10, gấp đôi lần sâu nhất trước đó, lại còn đông người bán. {c}F là mã phải nhìn kỹ. {:nghiem_tuc}Để ý xem, ta không so F với E. {d}Ta so F với chính F, trong nửa năm qua. {:than_thien}{e}Có người leo ba tầng lầu đã thở, có người thì không. Lạ, là khi người ấy hôm nay thở khác mọi hôm.
+> bang cot=0.9fr,1.2fr,1.2fr dem=20 co=32 So sánh | Cổ phiếu E | Cổ phiếu F
+a,b | Lùi | Hơn 4% | -10%
+a,b | So với thói quen 5% | +Vẫn như cũ | -Gấp đôi
+c | Kết luận tạm | Theo dõi bình thường | *Nhìn kỹ hơn
+> hang
+> cau d | Ta so F | Với chính F, trong nửa năm qua | den
+> cau e | Lạ, là khi | Hôm nay thở khác mọi hôm | vang
+> /hang
+
+@canh 2 | Đừng vội nhảy vào bắt
+Cú lùi này, có một sức hút rất lạ. {a}Hôm qua thèm mua ở 50, hôm nay thấy 45, tay ngứa lắm. {:hoai_nghi}Mua được không? {:nghiem_tuc}{b}Biết vì sao nó dừng, thì hãy tính. {c}Mua chỉ vì rẻ hơn hôm qua, là bài neo số, ở 6.17. {d}Còn nếu vẫn muốn, thì ghi mức sai ngay dưới chỗ cú lùi dừng, và mua phần nhỏ. {:than_thien}{e}Dấu chân thứ ba sẽ tới, và nó trả lời giúp bạn nhiều hơn.
+> buoc so=1 co=32 cach=13
+b | hoi | Biết vì sao nó dừng chưa? | Chưa, thì khoan
+c | but | Chỉ vì rẻ hơn hôm qua? | Bài neo số, ở 6.17
+d | khien | Vẫn muốn mua? | Mức sai ngay dưới chỗ dừng, phần nhỏ | vang
+||
+> cau a | Hôm qua thèm ở 50 | Hôm nay thấy 45, tay ngứa lắm | den
+> cau e co=32 | Dấu chân thứ ba sẽ tới | Và trả lời giúp bạn nhiều hơn | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh. Vì sao gọi cú lùi này là tự động? {a}A, vì máy tính đặt lệnh bán. {b}B, vì cứ đúng ngày là giá giảm. {c}C, vì người mua vừa vơi đi, nên giá tự lùi. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Vì sao gọi cú lùi này là tự động? | C
+a | A | Vì máy tính đặt lệnh bán
+b | B | Vì cứ đúng ngày là giá giảm
+c | C | Vì người mua vừa vơi đi, nên giá tự lùi
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án {r}là C. {c}Ai cũng ăn trưa rồi, nên quán vắng. {a}Đáp án A, ông Wyckoff viết điều này cách đây cả trăm năm, hồi đó máy tính còn chưa ra đời. {b}Còn đáp án B, {:than_thien}giá mà đúng ngày như vậy, thì tôi đã dán lịch lên tủ lạnh rồi.
+> dap Vì sao gọi cú lùi này là tự động? | C | r
+a | A | Vì máy tính đặt lệnh bán | Trăm năm trước, chưa có máy tính
+b | B | Vì cứ đúng ngày là giá giảm | Vậy tôi đã dán lịch lên tủ lạnh
+c | C | Vì người mua vừa vơi đi, nên giá tự lùi | Ai cũng ăn trưa rồi
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Ba hiểu nhầm về cú lùi. {a}Hiểu nhầm thứ nhất: lùi mạnh, tức là đà tăng đã hết. {b}Mới có hai dấu chân, chưa đủ một câu chuyện. {c}Hiểu nhầm thứ hai: có người cố tình ép giá. {d}Hết người mua, giá tự lùi được. {e}Hiểu nhầm thứ ba: cứ nhìn phần trăm là đủ. {f}Phải so với những lần lùi trước, của chính nó.
+> nham
+a | b | Lùi mạnh tức là đà tăng đã hết | Hai dấu chân, chưa đủ một câu chuyện
+c | d | Có người cố tình ép giá | Hết người mua, giá tự lùi được
+e | f | Cứ nhìn phần trăm là đủ | So với những lần lùi trước của nó
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đi kẻ hai đường. {a}Mở trang Phương pháp Wyckoff, {b}nhập mã bạn đã tìm ở bài trước. {c}Bật lớp Sự kiện, tìm nhãn AR. {d}Xem tab Mức giá, vùng đỡ có gần đúng chỗ cú lùi dừng không. {e}Rồi đo ba lần lùi trước đó, để so. {:nghiem_tuc}{f}Lần này sâu gấp đôi, thì đánh một dấu sao.
+> app
+a | Phương pháp Wyckoff
+b | Mã ở bài trước
+c | Lớp Sự kiện
+> hang
+> ghi d | Đo và so | can | den
+d | 1 | Vùng đỡ có gần chỗ cú lùi dừng?
+e | 2 | Ba lần lùi trước, sâu bao nhiêu?
+> cau f | Lần này sâu gấp đôi | Thì đánh một dấu sao | vang
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều từ vạch đích. {a}Thứ nhất, AR là giá tự lùi, khi hàng người mua vừa vơi. {b}Thứ hai, so cú lùi với chính thói quen cũ của nó. {c}Thứ ba, chỗ nó dừng, là mép dưới của vùng về sau.
+> cot
+a | lap | Giá tự lùi | Hàng người mua vừa vơi
+b | soi | So với chính nó | Trong nửa năm qua
+c | but | Kẻ mép dưới | Ở chỗ nó dừng
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn bấm đồng hồ. {a}Lấy ba phiên pháo to ở bài trước. {b}Đo cú lùi sau mỗi phiên: mấy phần trăm, mấy phiên. {c}So với lần lùi sâu nhất trước đó. {d}Đánh dấu sao cho mã nào khác thường. {e}Lớp Sự kiện trên app giúp bạn dò lại. Bài sau, người chạy đứng dậy, chạy lần nữa: {f}lần hai, có nhanh bằng lần đầu? {:vui}Hẹn gặp bạn ở bài 6.23.
+> viec Bấm đồng hồ cho ba cú lùi
+a | Ba phiên | Pháo to ở bài trước
+b | Đo | Mấy phần trăm, mấy phiên?
+c | So | Với lần lùi sâu nhất trước đó
+d | Dấu sao | Cho mã khác thường
+||
+> ghi e | Trên app Paper2Pro | nen | den
+e | → | Phương pháp Wyckoff, lớp Sự kiện
+> ghi f | Bài sau · 6.23 | sach
+f | ? | Lần hai, có nhanh bằng lần đầu?
+> luuy f
