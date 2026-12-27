@@ -1,0 +1,174 @@
+@bai 2.2 | Composite Man có thật không
+@canh 0 | Một câu hỏi trong mọi lớp học
+Gần như lớp học Wyckoff nào cũng có người giơ tay hỏi câu này. {a}Composite Man có thật không? {:hoai_nghi}Một người trả lời: {b}có chứ, đó là các tay to. Người khác nói: {c}đó là một nhóm bí mật lái cả thị trường. Người thứ ba lắc đầu: {d}toàn chuyện bịa, đừng học. {:nghiem_tuc}Cả ba câu trả lời đều khiến bạn dùng sai công cụ này. Câu trả lời đúng ngắn hơn nhiều, chỉ có một chữ: {e}không. Nhưng cái lý do phía sau chữ không đó mới là thứ đáng tiền.
+> cau a | Câu hỏi | Composite Man có thật không? | vang
+> the cot=3 cao=170
+b | nguoi | Có, đó là các tay to | Biến công cụ thành trò săn đuổi | do
+c | khoa | Một nhóm bí mật | Biến công cụ thành thuyết âm mưu | do
+d | sai | Toàn chuyện bịa | Vứt luôn một công cụ tốt | do
+> cau e | Câu trả lời đúng | Không. Và lý do mới là phần đáng học
+
+@canh 0 | Bài này học gì
+Bài học này sẽ gỡ câu hỏi đó thành ba phần nhỏ. {a}Một, Composite Man gồm những ai, nếu ông không phải là một người. {b}Hai, vì sao nhiều tổ chức không quen nhau mà vẫn hành động giống nhau. {c}Ba, vì sao một mô hình không thật vẫn có thể rất hữu ích. {:nghiem_tuc}Đây là {d}bài thứ hai trong bốn bài về câu hỏi Composite Man là ai. Hiểu bài này rồi, bạn sẽ không bao giờ phải tranh cãi chuyện có hay không có cá mập nữa.
+> cot cao=310
+a | nhom | Gồm những ai | Quỹ, bảo hiểm, ngân hàng và nhiều tổ chức khác
+b | bat | Vì sao giống nhau | Không cần thông đồng, không cần quen biết
+c | bando | Mô hình có ích | Đơn giản hơn thực tế, nhưng giúp nghĩ rõ
+> dai d
+
+@canh 1 | Không phải một người, cũng không phải một hội kín
+Ta bắt đầu bằng việc loại bỏ hai cách hiểu phổ biến. {a}Composite Man không phải là một cá nhân, không có tên, không có văn phòng. {b}Ông cũng không phải là một tổ chức bí mật đang điều khiển thị trường. {c}Wyckoff chưa bao giờ khẳng định điều đó. {:than_thien}Tên gọi đã nói rõ rồi: {d}composite nghĩa là tổng hợp, ghép lại từ nhiều phần. Giống như một bức ảnh ghép từ hàng trăm gương mặt. Nhìn vào, bạn thấy một khuôn mặt rất quen, nhưng ngoài đời không có ai như vậy.
+> buoc co=32
+a | sai | Không phải một cá nhân | Không có tên, không có văn phòng | do
+b | sai | Không phải một hội kín | Không ai bí mật điều khiển thị trường | do
+c | sach | Wyckoff chưa bao giờ nói vậy | Đó là cách hiểu của người đến sau | den
+||
+> cau d | Composite nghĩa là | Tổng hợp, ghép lại từ nhiều phần
+> ghi d | Giống như ảnh ghép | nhom | den
+d | • | Ghép từ hàng trăm gương mặt
+d | • | Trông rất quen, nhưng ngoài đời không có ai như vậy
+
+@canh 1 | Phía sau là những ai
+Một thị trường hiện đại có rất nhiều người chơi cỡ lớn. {a}Có quỹ đầu tư cổ phiếu, {b}quỹ hưu trí, {c}quỹ ETF mô phỏng chỉ số, {d}công ty bảo hiểm, {e}ngân hàng đầu tư, {f}quỹ phòng hộ, {g}quỹ của nhà nước, và {h}văn phòng quản lý tài sản gia đình. {:nghiem_tuc}Mỗi nơi có mục tiêu riêng, quy mô riêng và chiến lược riêng. Quỹ hưu trí nghĩ bằng chục năm, có quỹ chỉ nghĩ bằng vài tuần. Họ không giống nhau chút nào, và đó là điều cần nhớ trước khi gom họ lại.
+> the cot=4 cao=128 phong=1.1
+a | banh | Quỹ đầu tư | Chọn cổ phiếu
+b | gio | Quỹ hưu trí | Rất dài hạn
+c | lop | Quỹ ETF | Theo chỉ số
+d | khien | Bảo hiểm | Cần an toàn
+e | bank | Ngân hàng đầu tư | Nhiều vai trò
+f | nhip | Quỹ phòng hộ | Linh hoạt
+g | vu | Quỹ nhà nước | Quy mô rất lớn
+h | nha | Quỹ gia đình | Giữ tài sản
+> cau h | Trước khi gom lại | Mỗi nơi một mục tiêu, một quy mô, một chiến lược | den
+
+@canh 1 | Không quen nhau vẫn đi cùng hướng
+Vậy vì sao những nơi khác nhau như thế lại có lúc giống một người? Hãy nghĩ tới một cơn mưa bất chợt trên phố. {a}Hàng trăm người cùng bung ô trong một phút. {b}Không ai ra hiệu cho ai, và {c}không ai cầm đầu. {:vui}Họ chỉ cùng thấy một thứ: trời mưa. Trên thị trường cũng thế. {d}Khi một doanh nghiệp tốt bị định giá quá thấp, nhiều quỹ có thể cùng bắt đầu mua. {:nghiem_tuc}Họ không cần thông đồng, không cần biết nhau. {e}Họ chỉ ra quyết định dựa trên những dữ liệu tương tự.
+> hang
+> dong Trên phố | den
+a | Trời đổ mưa
+b | Mỗi người tự thấy
+c | Cùng bung ô
+> dong Trên thị trường | xanh
+d | Giá thấp hơn giá trị
+e | Mỗi quỹ tự phân tích
+e | Cùng bắt đầu mua
+> /hang
+> cau e | Nguyên nhân | Dữ liệu giống nhau dẫn tới quyết định giống nhau
+
+@canh 1 | Người đứng ngoài thấy gì
+Bạn đang đứng bên ngoài, và chỉ nhìn thấy kết quả cuối cùng. {a}Mười quỹ mua riêng rẽ, bằng mười lý do, trong ba tháng. {b}Trên biểu đồ, tất cả nhập lại thành một dòng cầu đều đặn. {c}Bạn không thể tách được đâu là quỹ thứ nhất, đâu là quỹ thứ mười. {:than_thien}Đối với người quan sát, {d}chuyện đó giống hệt như có một lực lượng thống nhất. Wyckoff gọi lực lượng nhìn từ xa đó là Composite Man. {:nghiem_tuc}Nói cách khác, ông mô tả {e}cách hành vi hiện ra, chứ không mô tả một con người.
+> chuoi
+a | 10 quỹ, 10 lý do
+b | Một dòng cầu trên biểu đồ
+c | Không tách được từng nơi
+d | Trông như một người
+> hang
+> ghi d | Composite Man là | mat
+d | ✓ | Cách hành vi hiện ra khi nhìn từ xa
+> ghi e | Không phải là | sai | do
+e | ✕ | Một con người đứng phía sau
+> /hang
+
+@canh 1 | Khoa học cũng làm như vậy
+Có thể bạn vẫn thấy hơi khó chịu với một thứ không có thật. Nhưng khoa học làm điều này hằng ngày. {a}Trong vật lý, người ta coi cả một chiếc xe là một điểm có khối lượng, để tính quãng đường. {b}Trong kinh tế học, người ta giả sử có một người tiêu dùng đại diện cho cả triệu người. {c}Tấm bản đồ thành phố cũng vậy, nó bỏ hết cây cối và biển hiệu. {:nghiem_tuc}Các mô hình này {d}không phản ánh hết thực tế. Chúng cố ý bỏ bớt, để ta nghĩ rõ hơn về điều quan trọng.
+> cot cao=330
+a | dich | Vật lý | Cả chiếc xe được coi là một điểm có khối lượng
+b | nguoi | Kinh tế học | Một người tiêu dùng đại diện cho hàng triệu người
+c | bando | Bản đồ | Bỏ hết cây cối, biển hiệu, chỉ giữ đường đi
+> cau d | Điểm chung | Cố ý bỏ bớt chi tiết, để nghĩ rõ về điều quan trọng
+
+@canh 1 | Một mô hình tốt cần hai điều
+Ta có thể đánh giá một mô hình bằng hai câu hỏi. {a}Câu thứ nhất: nó có giúp tôi nhìn ra điều trước đây tôi bỏ sót không? {b}Câu thứ hai: tôi có biết nó sai ở đâu không? {:nghiem_tuc}Với Composite Man, câu thứ nhất là có, vì {c}nó khiến ta để ý tới lượng hàng, thanh khoản và thời gian. Câu thứ hai cũng có, vì ta biết {d}ngoài đời các tổ chức thường mua bán ngược nhau. {:than_thien}Biết chỗ sai của mô hình thì dùng mới an toàn. Bản đồ không vẽ ổ gà, nên lái xe vẫn phải nhìn đường.
+> bang cot=560,1fr dem=20 Câu hỏi | Với Composite Man
+a,c | Giúp nhìn ra điều hay bỏ sót? | +Có: lượng hàng, thanh khoản, thời gian
+b,d | Biết nó sai ở đâu không? | *Có: các tổ chức thường mua bán ngược nhau
+> cau d | Dùng cho an toàn | Bản đồ không vẽ ổ gà, nên lái xe vẫn phải nhìn đường | vang
+
+@canh 2 | Một phiên, ba quỹ
+Ta thử một ví dụ với những con số giả định. Trong một phiên, một cổ phiếu có 3 triệu đơn vị được khớp. {a}Quỹ thứ nhất mua 600 nghìn, vì thấy giá rẻ. {b}Quỹ thứ hai bán 500 nghìn, vì cần tiền trả cho nhà đầu tư. {c}Quỹ ETF mua 200 nghìn, vì chỉ số vừa thêm mã này. {d}Phần còn lại là hàng nghìn lệnh nhỏ, mua có, bán có. {:hoai_nghi}Bây giờ có người nói: {e}hôm nay cá mập đang gom. Theo bạn, câu đó đúng ở đâu và thiếu ở đâu? Dừng lại vài giây nhé.
+> bang cot=250,220,1fr dem=12 Ai | Lượng | Lý do
+a | Quỹ thứ nhất | +Mua 600 nghìn | Thấy giá rẻ
+b | Quỹ thứ hai | -Bán 500 nghìn | Cần tiền trả nhà đầu tư
+c | Quỹ ETF | +Mua 200 nghìn | Chỉ số vừa thêm mã này
+d | Các lệnh nhỏ | ~Phần còn lại | Mua có, bán có
+||
+> cau e | Có người nói | Hôm nay cá mập đang gom | do
+> nghi e | Câu đó đúng ở đâu, thiếu ở đâu?
+
+@canh 2 | Ta nói được gì, và không nói được gì
+Câu nói đó chỉ đúng một phần rất nhỏ. {a}Cộng ba tổ chức lại, họ mua 800 nghìn và bán 500 nghìn, tức {b}mua ròng 300 nghìn. Nhưng ngoài đời, bạn không hề có bảng này. {:nghiem_tuc}Bạn chỉ thấy {c}giá, 3 triệu đơn vị khớp lệnh, và vị trí trên biểu đồ. Từ đó, câu nói trung thực hơn là: {d}hôm nay lượng mua đủ lớn để giữ được giá. {:than_thien}Câu này không nhắc tới cá mập nào cả, {e}nhưng nó kiểm tra được, và ngày mai bạn có thể sửa nếu thấy khác.
+> bang cot=430,1fr dem=14 Nếu biết hết | Con số
+a | Ba tổ chức mua và bán | 800 nghìn và 500 nghìn
+b | Mua ròng | +300 nghìn
+c | Nhưng ngoài đời chỉ thấy | *Giá, 3 triệu khớp lệnh, vị trí
+||
+> cau d | Nói trung thực hơn | Lượng mua đủ lớn để giữ được giá
+> ghi e | Vì sao tốt hơn | dung
+e | ✓ | Kiểm tra được
+e | ✓ | Sửa được khi dữ liệu đổi
+
+@canh 2 | Hai cách nói về cùng một điều
+Bạn hãy so hai cách nói về cùng một đoạn đi ngang. {a}Cách thứ nhất: họ đang ép giá để gom hàng của nhỏ lẻ. {b}Cách thứ hai: giá giảm về đáy vùng ba lần, khối lượng nhỏ dần, nên lượng bán có thể đang cạn. {:hoai_nghi}Cách thứ nhất nghe hấp dẫn hơn nhiều. {:nghiem_tuc}Nhưng nếu tuần sau giá thủng đáy, {c}người nói cách thứ nhất sẽ bảo: họ vẫn đang ép. Câu chuyện đó không bao giờ sai được, {d}nên nó cũng chẳng giúp gì. Còn cách thứ hai sẽ sai một cách rõ ràng, và nhờ vậy, bạn biết lúc nào phải đổi ý.
+> hang
+> cau a | Cách nói thứ nhất | Họ đang ép giá để gom hàng của nhỏ lẻ | do
+> cau b | Cách nói thứ hai | Về đáy ba lần, khối lượng nhỏ dần: lượng bán có thể đang cạn
+> /hang
+> bang cot=430,1fr,1fr dem=18 Nếu tuần sau giá thủng đáy | Cách thứ nhất | Cách thứ hai
+c | Người nói sẽ bảo | -Họ vẫn đang ép | +Tôi đã sai, cần đổi ý
+d | Giúp ích cho bạn? | -Không, vì không bao giờ sai | +Có, vì biết lúc nào phải dừng
+
+@canh 3 | Câu hỏi nhanh
+Ta sang phần câu hỏi nhanh của bài hôm nay. Nhiều quỹ cùng mua một cổ phiếu trong một giai đoạn. Cách giải thích nào cần ít giả định nhất? {a}A, họ họp kín và thống nhất với nhau. {b}B, họ nhìn thấy dữ liệu tương tự, nên quyết định tương tự. {c}C, có một người đứng sau ra lệnh cho tất cả. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Nhiều quỹ cùng mua một cổ phiếu. Cách giải thích nào cần ít giả định nhất? | B
+a | A | Họ họp kín và thống nhất với nhau
+b | B | Họ thấy dữ liệu tương tự nên quyết định tương tự
+c | C | Có một người đứng sau ra lệnh cho tất cả
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án đúng của câu này {r}là B. {b}Dữ liệu giống nhau là đủ để giải thích, giống như cả phố cùng bung ô khi trời mưa. {a}Đáp án A cần thêm một cuộc họp mà ta không có bằng chứng. {c}Đáp án C cần cả một người ra lệnh, tức là còn nhiều giả định hơn nữa. {:nghiem_tuc}Không ai nói rằng chuyện làm giá chưa từng xảy ra. Đã có những vụ bị xử lý theo luật. Nhưng đó là việc của cơ quan quản lý, còn việc của bạn là đọc cung và cầu.
+> dap Nhiều quỹ cùng mua một cổ phiếu. Cách giải thích nào cần ít giả định nhất? | B | r
+a | A | Họ họp kín và thống nhất với nhau | Cần thêm một cuộc họp không có bằng chứng
+b | B | Họ thấy dữ liệu tương tự nên quyết định tương tự | Như cả phố cùng bung ô khi trời mưa
+c | C | Có một người đứng sau ra lệnh cho tất cả | Cần nhiều giả định hơn nữa
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm rất hay đi kèm với câu hỏi này. {a}Hiểu nhầm thứ nhất: không có thật thì vô dụng. {b}Bản đồ cũng không phải là thành phố, nhưng bạn vẫn cần nó. {c}Hiểu nhầm thứ hai: các tổ chức luôn đứng cùng một phía. {d}Họ mua bán ngược nhau mỗi ngày, nếu không thì chẳng có ai khớp lệnh. {e}Hiểu nhầm thứ ba: tổ chức thì luôn đúng. {f}Họ cũng thua lỗ, cũng phải cắt lỗ. Khác biệt nằm ở quy trình, và ta sẽ học kỹ ở phần ba của chương.
+> nham
+a | b | Không có thật thì vô dụng | Bản đồ không phải là thành phố, nhưng bạn vẫn cần nó
+c | d | Các tổ chức luôn đứng cùng một phía | Họ mua bán ngược nhau mỗi ngày
+e | f | Tổ chức thì luôn đúng | Họ cũng thua lỗ. Khác biệt nằm ở quy trình
+
+@canh 4 | Xem trên app
+Khi mở app Paper2Pro, bạn hãy để ý cách hệ thống dùng từ. {a}Vào trang Phương pháp Wyckoff, {b}nhập một mã, {c}chọn tab Tổng quan. {:nghiem_tuc}Hệ thống {d}viết về lực mua, lực bán, khối lượng và vùng giá, {e}chứ không khẳng định tổ chức nào đang làm gì. {:than_thien}Bạn thử một trò nhỏ: lấy một nhận định về cổ phiếu trên mạng có chữ cá mập, {f}rồi viết lại nó mà không dùng chữ đó. Nếu viết lại xong mà chẳng còn gì, thì nhận định đó vốn cũng không có gì.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Tab Tổng quan
+> hang
+> ghi d | Bạn sẽ đọc thấy | mat
+d | ✓ | Lực mua, lực bán, khối lượng, vùng giá
+> ghi e | Bạn sẽ không thấy | sai | do
+e | ✕ | Tổ chức nào đang làm gì
+> /hang
+> cau f | Trò nhỏ | Viết lại một nhận định mà không dùng chữ cá mập | vang
+
+@canh 5 | Ba điều cần nhớ
+Sau bài này, bạn chỉ cần giữ lại ba điều. {a}Thứ nhất, Composite Man không có thật. Ông là bức ảnh ghép của nhiều tổ chức. {b}Thứ hai, nhiều nơi có thể hành động giống nhau mà không cần thông đồng, vì họ nhìn vào dữ liệu tương tự. {c}Thứ ba, đây là một mô hình. Nó cố ý đơn giản hơn thực tế, nên hãy dùng nó để nghĩ, đừng dùng nó để kết tội.
+> cot
+a | nhom | Bức ảnh ghép | Không phải một người, không phải một hội kín
+b | bat | Không cần thông đồng | Dữ liệu tương tự dẫn tới quyết định tương tự
+c | bando | Một mô hình | Dùng để nghĩ cho rõ, không dùng để kết tội
+
+@canh 5 | Thực hành và bài sau
+Phần thực hành hôm nay là một bài tập viết lại câu. {a}Bạn tìm một nhận định về cổ phiếu có nhắc tới cá mập, tay to hay đội lái. {b}Gạch chân phần nào là dữ kiện đo được. {c}Khoanh tròn phần nào là câu chuyện. {d}Rồi viết lại thành một câu có thể kiểm tra vào tuần sau. {:than_thien}Để đối chiếu, {e}bạn mở app, vào trang Phương pháp Wyckoff và xem đúng mã đó. Bài sau, {f}ta gọi đúng tên của công cụ này: một mô hình tư duy. {:vui}Hẹn gặp bạn ở bài 2.3.
+> viec Viết lại một nhận định có chữ cá mập
+a | Câu gốc | Chép nguyên văn
+b | Dữ kiện đo được | Gạch chân
+c | Câu chuyện | Khoanh tròn
+d | Câu viết lại | Kiểm tra được tuần sau
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, mở đúng mã đó
+> ghi f | Bài sau · 2.3 | sach
+f | ? | Mô hình tư duy là gì, dùng thế nào?
+> luuy f

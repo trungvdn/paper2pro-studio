@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-10",
+ "title": "Composite Man nhìn chi phí cơ hội",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Khoản chi không có hóa đơn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Chi phí cơ hội là gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Một trăm tỷ, hai cơ hội",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Vì sao ta hay bỏ qua",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Tiền mặt cũng là một lựa chọn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Tiền mặt cho bạn quyền chọn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Câu hỏi khó hơn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Ba ứng viên cho một khoản tiền",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "So sánh cho công bằng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Nhìn lại cả phần hai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-11",
+ "title": "Bằng chứng: mọi quyết định bắt đầu từ đây",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Khối lượng tăng gấp bốn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Bằng chứng là gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Mười loại bằng chứng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bằng chứng không phải kết luận",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Tách thành hai cột",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Đầu vào sai, đầu ra sai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Bốn câu kiểm tra chất lượng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Phiên khối lượng gấp bốn",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Hai cách giải thích",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Cần thêm bằng chứng nào",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

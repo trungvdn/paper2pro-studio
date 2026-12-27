@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-19",
+ "title": "Vì sao ta hay bán muộn",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Câu nói quen thuộc nhất",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Sợ mất mát là gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Giai đoạn một và hai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Giai đoạn ba, bốn, năm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Phần lớn thiệt hại đã xảy ra",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Không gắn cái tôi với cổ phiếu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Năm lý do bán",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Câu hỏi cắt ngang cảm xúc",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Viết điểm bán khi còn bình tĩnh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "So hai người trên cùng biểu đồ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

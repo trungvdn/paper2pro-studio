@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-12",
+ "title": "Giả thuyết: giữ nhiều khả năng cùng lúc",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Thám tử và người qua đường",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Bằng chứng không tự ra quyết định",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Ba câu chuyện cho cùng dữ kiện",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Chia một trăm phần trăm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Vì sao không được xóa số 10",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Đừng yêu giả thuyết của mình",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Làm điều ngược lại",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Chia xác suất cho một biểu đồ",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một cách chia, và lý do",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Viết sẵn điều bác bỏ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

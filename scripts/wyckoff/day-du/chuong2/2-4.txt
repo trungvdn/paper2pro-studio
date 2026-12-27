@@ -1,0 +1,172 @@
+@bai 2.4 | Vì sao mọi nhà đầu tư đều cần Composite Man
+@canh 0 | Tôi chỉ có vài trăm triệu
+Có một thắc mắc rất thật, mà nhiều người ngại nói ra. {a}Tôi chỉ đầu tư vài trăm triệu đồng. {b}Tôi mua bán xong trong một phút, giá chẳng nhúc nhích. {:hoai_nghi}Vậy tại sao {c}tôi phải suy nghĩ như một người quản lý hàng tỷ đô la? Nghe có vẻ vô lý, giống như đi xe máy mà phải học lái tàu thủy. {:nghiem_tuc}Câu trả lời là: {d}bạn không cần có số vốn giống Composite Man. Bạn chỉ cần học cách ông ấy suy nghĩ. {:than_thien}Vì con tàu đó đang đi cùng một luồng nước với bạn.
+> hang
+> ghi a | Một thắc mắc rất thật | nguoi | den
+a | • | Tôi chỉ có vài trăm triệu đồng
+b | • | Mua bán xong trong một phút
+b | • | Giá chẳng nhúc nhích
+> cau c | Vậy tại sao | Tôi phải nghĩ như người quản lý hàng tỷ đô la? | vang
+> /hang
+> cau d co=38 | Câu trả lời | Không cần có vốn giống ông ấy. Chỉ cần học cách ông ấy suy nghĩ.
+
+@canh 0 | Bài này học gì
+Sau bài học này, bạn sẽ có ba lý do rất cụ thể. {a}Lý do thứ nhất: thị trường phản ứng với dòng tiền lớn, nên muốn hiểu thị trường thì phải hiểu dòng tiền đó. {b}Lý do thứ hai: góc nhìn quyết định việc bạn dùng công cụ ra sao. {c}Lý do thứ ba: những câu hỏi của người quản lý quỹ áp dụng được cho mọi tài khoản. {:than_thien}Đây là {d}bài cuối của phần một. Hết bài này, ta sẽ bước hẳn vào bên trong đầu của Composite Man.
+> cot cao=310
+a | nuoc | Hiểu dòng tiền | Giá phản ứng với lượng vốn lớn
+b | mat | Góc nhìn đi trước | Rồi mới tới chỉ báo và mô hình
+c | viet | Bộ câu hỏi dùng chung | Tài khoản nào cũng áp dụng được
+> dai d
+
+@canh 1 | Con thuyền nhỏ trên sông lớn
+Hãy nghĩ về một con thuyền nhỏ trên một con sông lớn. {a}Con thuyền không làm nước chảy nhanh hơn hay chậm hơn. {b}Nhưng nước chảy thì con thuyền phải trôi theo. {:nghiem_tuc}Người lái thuyền giỏi {c}không cần tạo ra dòng nước. Họ chỉ cần biết nước đang chảy về đâu, chỗ nào xoáy, chỗ nào cạn. Tài khoản cá nhân cũng vậy. {d}Bạn không làm giá thay đổi, nhưng giá thay đổi thì tài khoản bạn thay đổi theo. {:than_thien}Vậy nên hiểu dòng nước không phải là việc của tàu lớn. Nó là {e}việc sống còn của thuyền nhỏ.
+> bang cot=1fr,1fr dem=20 Trên sông | Trên thị trường
+a | Thuyền nhỏ không làm nước đổi dòng | Lệnh của bạn không làm giá thay đổi
+b,d | Nước chảy thì thuyền trôi theo | Giá thay đổi thì tài khoản thay đổi theo
+c | Người lái giỏi biết nước chảy về đâu | +Người đọc giỏi biết vốn lớn đang làm gì
+> cau e | Vì thế | Hiểu dòng nước là việc sống còn của thuyền nhỏ
+
+@canh 1 | So một lệnh nhỏ với cả ngày giao dịch
+Ta đặt hai con số cạnh nhau cho dễ thấy. {a}Giả sử một cổ phiếu mỗi ngày có 100 tỷ đồng được giao dịch. {b}Lệnh của bạn là 100 triệu đồng, tức là {c}một phần nghìn. Nếu ngày hôm đó là một mét, thì phần của bạn dài đúng một milimét. {d}Còn một quỹ mua 15 tỷ đồng trong ngày thì chiếm 15 phần trăm. {:nghiem_tuc}Khi họ mua, {e}giá phải tính tới họ. Đó là lý do ta nhìn thị trường qua mắt người có vốn lớn, vì chính họ để lại dấu vết trên giá.
+> thanh nhan=340 cao=70 Phần trong 100 tỷ đồng giao dịch một ngày | 20 | 0 | Số giả định, để so sánh quy mô
+c | Bạn, 100 triệu đồng | 0.1 | 0,1%
+d | Một quỹ, 15 tỷ đồng | 15 | 15%
+> hang
+> ghi a | Cả ngày | gio | den
+a | • | 100 tỷ đồng được giao dịch
+b | • | Lệnh của bạn: 100 triệu đồng
+> cau e | Khi họ mua | Giá phải tính tới họ
+> /hang
+
+@canh 1 | Lợi thế mà vốn lớn không có
+Nói đến đây, có thể bạn thấy hơi buồn. {:vui}Nhưng vốn nhỏ có những lợi thế mà quỹ lớn phải ghen tị. {a}Bạn mua đủ hàng trong một phút, họ mất vài tháng. {b}Bạn đổi ý lúc nào cũng được, họ phải họp. {c}Bạn được phép không làm gì cả, không ai bắt báo cáo mỗi quý. {d}Bạn được chọn cả những doanh nghiệp nhỏ mà quỹ không vào nổi. {:nghiem_tuc}Người có lợi thế nhất là {e}người suy nghĩ như vốn lớn, nhưng di chuyển như vốn nhỏ. Đó chính là mục tiêu của chương này.
+> bang cot=430,1fr,1fr dem=13 Việc | Vốn nhỏ | Vốn rất lớn
+a | Mua đủ lượng cần | +Một phút | -Vài tháng
+b | Đổi ý | +Ngay lập tức | -Phải họp, phải trình
+c | Đứng ngoài | +Lúc nào cũng được | -Phải báo cáo mỗi quý
+d | Doanh nghiệp nhỏ | +Mua được | -Không vào nổi
+> cau e | Mục tiêu của chương | Suy nghĩ như vốn lớn, di chuyển như vốn nhỏ
+
+@canh 1 | Học nhiều công cụ mà vẫn loay hoay
+Lý do thứ hai nằm ở cách ta học. {a}Nhiều người dành hàng trăm giờ học chỉ báo kỹ thuật, {b}mẫu hình nến, {c}rồi mô hình giá. Học rất nghiêm túc. {:lo_lang}Nhưng tài khoản vẫn không khá hơn. {:nghiem_tuc}Không phải vì công cụ sai. {d}Một chiếc kính hiển vi tốt đến đâu cũng vô ích, nếu ta soi nhầm chỗ. {e}Góc nhìn cho ta biết cần soi vào đâu. Công cụ chỉ giúp soi rõ hơn. Vì thế, {f}hãy đổi góc nhìn trước, rồi mới thêm công cụ.
+> the cot=3 cao=140
+a | nhip | Chỉ báo kỹ thuật | Hàng trăm giờ học | den
+b | nen | Mẫu hình nến | Thuộc hàng chục tên gọi | den
+c | tang | Mô hình giá | Vẽ kín biểu đồ | den
+> hang
+> cau d | Kính hiển vi | Tốt đến đâu cũng vô ích, nếu soi nhầm chỗ | vang
+> ghi e | Phân vai | mat
+e | 1 | Góc nhìn: cần soi vào đâu
+e | 2 | Công cụ: soi cho rõ hơn
+> /hang
+> cau f | Thứ tự học | Đổi góc nhìn trước, thêm công cụ sau
+
+@canh 1 | Cùng một phiên, hai góc nhìn
+Lấy một ví dụ nhỏ. {a}Một cổ phiếu giảm 3% với khối lượng thấp. {b}Người chỉ nhìn chỉ báo sẽ nói: đường này cắt đường kia, tín hiệu xấu. {c}Người đổi góc nhìn sẽ hỏi: khối lượng thấp thế này, có nhiều người thật sự muốn bán không? {:nghiem_tuc}Người thứ hai không chắc chắn đúng. Nhưng {d}họ đang hỏi về cung và cầu, tức là về nguyên nhân. Còn người thứ nhất đang hỏi về một đường kẻ được tính ra từ giá, tức là {e}hỏi lại chính cái mình vừa nhìn thấy.
+> so
+a | -3% | Giá trong phiên | số giả định | do
+a | Thấp | Khối lượng | so với các phiên trước | den
+> hang
+> ghi b | Chỉ nhìn chỉ báo | nhip | do
+b | • | Đường này cắt đường kia
+e | • | Hỏi lại chính cái mình vừa thấy
+> ghi c | Đổi góc nhìn | can
+c | • | Có nhiều người thật sự muốn bán không?
+d | • | Hỏi về cung và cầu, tức là nguyên nhân
+> /hang
+
+@canh 1 | Sáu câu hỏi dùng được cho mọi tài khoản
+Lý do thứ ba thực tế nhất. Một người quản lý danh mục ở quỹ lớn, hay một hệ thống phân tích bằng AI, đều phải trả lời những câu giống nhau. {a}Tôi đang quản lý bao nhiêu vốn? {b}Tôi cần nắm bao nhiêu cổ phiếu? {c}Thanh khoản hiện tại có đủ không? {d}Rủi ro lớn nhất là gì? {e}Nếu dồn tiền vào đây, tôi bỏ lỡ điều gì? {f}Khi nào nên thay đổi tỷ trọng? {:than_thien}Bạn thử thay chữ quỹ bằng chữ tài khoản của tôi mà xem. Không câu nào mất ý nghĩa.
+> the cot=2 cao=124 phong=1.22
+a | vi | Vốn | Tôi đang quản lý bao nhiêu?
+b | kho | Số lượng | Tôi cần nắm bao nhiêu cổ phiếu?
+c | nuoc | Thanh khoản | Hiện tại có đủ không?
+d | rui | Rủi ro | Điều lớn nhất có thể xảy ra?
+e | can | Chi phí cơ hội | Dồn tiền vào đây thì bỏ lỡ gì?
+f | banh | Tỷ trọng | Khi nào nên thay đổi?
+
+@canh 2 | Trả lời thử với 300 triệu đồng
+Ta trả lời thử sáu câu với một tài khoản giả định. {a}Vốn 300 triệu đồng. {b}Muốn dành 20 phần trăm cho một cổ phiếu, tức 60 triệu. Giá đang là 30 nghìn, nên {c}cần 2 nghìn cổ phiếu. {d}Mỗi ngày mã này khớp 500 nghìn cổ phiếu, nên thanh khoản quá đủ. {:nghiem_tuc}Ba câu đầu trôi qua rất nhanh, vì vốn của bạn nhỏ. {e}Vậy ba câu sau thì sao: rủi ro lớn nhất, điều bỏ lỡ, và lúc nào đổi tỷ trọng? Bạn dừng lại và nghĩ thử xem câu nào khó nhất.
+> bang cot=300,1fr dem=14 Câu hỏi | Trả lời
+a | Vốn | 300 triệu đồng
+b | Dành cho mã này | 20%, tức 60 triệu đồng
+c | Số lượng | +60 triệu : 30 nghìn = 2.000 cổ phiếu
+d | Thanh khoản | +Khớp 500.000 mỗi ngày, quá đủ
+||
+> ghi e | Ba câu còn lại | hoi | do
+e | 4 | Rủi ro lớn nhất?
+e | 5 | Bỏ lỡ điều gì?
+e | 6 | Khi nào đổi tỷ trọng?
+> nghi e | Câu nào khó nhất với bạn?
+
+@canh 2 | Phần khó giống hệt nhau
+Câu khó với bạn cũng chính là câu khó với quỹ lớn. {a}Rủi ro lớn nhất: doanh nghiệp này nợ nhiều, nếu lãi suất tăng thì lợi nhuận giảm. {b}Nếu giá về 27 nghìn, giảm 10 phần trăm, bạn mất 6 triệu, {c}tức 2 phần trăm tài khoản. {d}Điều bỏ lỡ: 60 triệu này không còn dùng được cho cơ hội khác. {e}Lúc đổi tỷ trọng: khi lý do mua ban đầu không còn đúng nữa. {:nghiem_tuc}Bạn thấy không, {f}vốn nhỏ chỉ làm ba câu đầu dễ đi. Ba câu sau thì ai cũng phải nghĩ như nhau.
+> bang cot=300,1fr dem=15 Câu hỏi | Trả lời
+a | Rủi ro lớn nhất | -Nợ nhiều, lãi suất tăng thì lợi nhuận giảm
+b,c | Nếu giá giảm 10% | -Mất 6 triệu, bằng 2% tài khoản
+d | Điều bỏ lỡ | 60 triệu không dùng được cho việc khác
+e | Đổi tỷ trọng khi | *Lý do mua ban đầu không còn đúng
+> cau f | Nhận ra | Vốn nhỏ chỉ làm ba câu đầu dễ đi. Ba câu sau ai cũng phải nghĩ như nhau.
+
+@canh 2 | Nhìn lại cả phần một
+Ta ghép bốn bài đầu của chương lại. {a}Bài 2.1: Wyckoff thấy những chuyển động lặp lại, và tạo ra một nhân vật tổng hợp. {b}Bài 2.2: nhân vật đó không có thật, đó là bức ảnh ghép của nhiều tổ chức. {c}Bài 2.3: ông là một mô hình tư duy, giúp ta bắt đầu từ danh mục thay vì từ giá. {d}Và bài 2.4: cách nghĩ đó dùng được cho mọi số vốn. {:nghiem_tuc}Tóm lại một câu: {e}Composite Man không phải là người khác. Đó là cách bạn chọn để suy nghĩ.
+> buoc co=30
+a | xua | 2.1 · Một nhân vật tổng hợp | Từ những chuyển động lặp lại
+b | nhom | 2.2 · Không có thật | Bức ảnh ghép của nhiều tổ chức
+c | nao | 2.3 · Một mô hình tư duy | Bắt đầu từ danh mục, không từ giá
+d | vi | 2.4 · Dùng cho mọi số vốn | Suy nghĩ như vốn lớn
+||
+> cau e co=36 | Tóm lại một câu | Composite Man là cách bạn chọn để suy nghĩ | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh để kết thúc phần một của chương. Một người có 100 triệu đồng nên học điều gì từ Composite Man? {a}A, cách chia lệnh mua trong nhiều tháng để không đẩy giá. {b}B, cách đặt câu hỏi về số lượng, rủi ro và chi phí cơ hội. {c}C, cách mua thật nhiều để làm giá tăng. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Người có 100 triệu đồng nên học điều gì từ Composite Man? | B
+a | A | Cách chia lệnh trong nhiều tháng để không đẩy giá
+b | B | Cách đặt câu hỏi về số lượng, rủi ro, chi phí cơ hội
+c | C | Cách mua thật nhiều để làm giá tăng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án đúng cho câu hỏi này {r}là B. {b}Bạn học cách nghĩ, không phải bắt chước cách làm. {a}Đáp án A giải quyết một vấn đề bạn không có, vì lệnh 100 triệu gần như không đẩy được giá. {c}Đáp án C vừa không làm nổi, vừa không nên làm, vì cố tình làm giá là vi phạm pháp luật. {:than_thien}Hãy nhớ câu này: suy nghĩ như vốn lớn, di chuyển như vốn nhỏ.
+> dap Người có 100 triệu đồng nên học điều gì từ Composite Man? | B | r
+a | A | Cách chia lệnh trong nhiều tháng để không đẩy giá | Vấn đề đó bạn không có
+b | B | Cách đặt câu hỏi về số lượng, rủi ro, chi phí cơ hội | Học cách nghĩ, không bắt chước cách làm
+c | C | Cách mua thật nhiều để làm giá tăng | Cố tình làm giá là vi phạm pháp luật
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Phần này có ba hiểu nhầm đáng nói. {a}Hiểu nhầm thứ nhất: vốn nhỏ thì luôn chịu thiệt. {b}Vốn nhỏ vào ra nhanh, và được quyền đứng ngoài. Đó là lợi thế thật. {c}Hiểu nhầm thứ hai: phải làm theo quỹ lớn, họ mua gì mình mua nấy. {d}Bạn không biết lý do của họ, cũng không biết lúc nào họ bán. {e}Hiểu nhầm thứ ba: đợi có nhiều tiền rồi mới cần quản lý danh mục. {f}Thói quen tốt nên tập từ lúc còn ít tiền, vì lúc đó học phí rẻ nhất.
+> nham
+a | b | Vốn nhỏ thì luôn chịu thiệt | Vào ra nhanh, được quyền đứng ngoài
+c | d | Quỹ lớn mua gì mình mua nấy | Bạn không biết lý do và lúc nào họ bán
+e | f | Nhiều tiền mới cần quản lý danh mục | Tập từ lúc ít tiền, học phí rẻ nhất
+
+@canh 4 | Xem trên app
+Bạn có thể trả lời đủ sáu câu hỏi ngay trên app Paper2Pro. {a}Trang Phương pháp Wyckoff cho bạn phần cung cầu và thanh khoản của một mã. {b}Tab Phân tích cơ bản cho bạn phần rủi ro của doanh nghiệp. {c}Còn trang Đầu tư giả lập, tab Tài sản, cho bạn biết vốn đang chia ra sao. {:nghiem_tuc}Ba nơi, sáu câu trả lời. {:than_thien}Lần đầu bạn sẽ mất khoảng {d}mười lăm phút. Đến lần thứ mười, bạn chỉ mất ba phút, và khi đó cách nghĩ này đã là của bạn.
+> bang cot=560,1fr dem=20 Nơi xem trên app | Trả lời câu hỏi nào
+a | Phương pháp Wyckoff | +Cung cầu, thanh khoản
+b | Phân tích cơ bản | -Rủi ro của doanh nghiệp
+c | Đầu tư giả lập, tab Tài sản | *Vốn, số lượng, tỷ trọng
+> so
+d | 15 phút | Lần đầu tiên | chậm mà kỹ | den
+d | 3 phút | Lần thứ mười | đã thành thói quen
+
+@canh 5 | Ba điều cần nhớ
+Ba điều cần nhớ sau bài học này. {a}Thứ nhất, bạn không làm giá thay đổi, nhưng giá thay đổi thì tài khoản bạn thay đổi theo. Vì vậy cần hiểu dòng tiền lớn. {b}Thứ hai, đổi góc nhìn trước, rồi mới thêm công cụ. {c}Thứ ba, sáu câu hỏi về vốn, số lượng, thanh khoản, rủi ro, chi phí cơ hội và tỷ trọng dùng được cho mọi tài khoản.
+> cot
+a | nuoc | Hiểu dòng tiền | Giá thay đổi thì tài khoản của bạn thay đổi theo
+b | mat | Góc nhìn đi trước | Rồi mới thêm công cụ
+c | viet | Sáu câu hỏi | Dùng được cho mọi tài khoản, lớn hay nhỏ
+
+@canh 5 | Thực hành và bài sau
+Phần thực hành hôm nay, bạn trả lời đủ sáu câu cho một mã. {a}Chọn một mã bạn đang quan tâm. Ghi vốn, {b}số lượng cần mua, {c}và thanh khoản mỗi ngày. {d}Rồi ghi rủi ro lớn nhất, {e}và lúc nào bạn sẽ đổi tỷ trọng. Câu nào chưa trả lời được thì để trống, {f}đó là chỗ cần học tiếp. Sang phần hai, ta ngồi hẳn vào ghế của Composite Man, và phát hiện ra một điều lạ: {g}thứ đầu tiên ông nhìn không phải là giá. {:vui}Hẹn gặp bạn ở bài 2.5.
+> viec Sáu câu hỏi cho một mã bạn quan tâm
+a | Vốn | Tổng số tiền
+b | Số lượng | Bao nhiêu cổ phiếu
+c | Thanh khoản | Khớp mỗi ngày
+d | Rủi ro lớn nhất | Một câu
+e | Đổi tỷ trọng khi | Một điều kiện
+||
+> ghi f | Để trống cũng được | viet | den
+f | → | Đó là chỗ cần học tiếp
+> ghi g | Bài sau · 2.5 | sach
+g | ? | Thứ đầu tiên ông nhìn không phải là giá?
+> luuy g

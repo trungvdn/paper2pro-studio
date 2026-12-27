@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-5",
+ "title": "Composite Man không bắt đầu từ giá",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Con số đầu tiên bạn nhìn mỗi sáng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Giá là kết quả của một cuộc giằng co",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Giá phản ánh, không tạo ra",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Phần nổi của tảng băng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Một phiên tăng 5%",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Năm câu hỏi phía sau con số 5%",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Cùng 5%, hai nguyên nhân",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Bạn cần thêm điều gì",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Những phiên tiếp theo trả lời",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Viết lại một câu nhận xét",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

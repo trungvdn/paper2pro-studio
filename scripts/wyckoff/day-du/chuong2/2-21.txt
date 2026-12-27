@@ -1,0 +1,173 @@
+@bai 2.21 | Đừng đoán Composite Man
+@canh 0 | Câu hỏi hấp dẫn nhất
+Học tới đây, có một câu hỏi chắc đã nhiều lần hiện ra trong đầu bạn. {a}Composite Man đang làm gì nhỉ? {:than_thien}Nghe rất hợp lý. Ta đã học về ông ấy suốt hai mươi bài cơ mà. {:nghiem_tuc}Vậy mà tài liệu gốc lại nói, {b}đây là một câu hỏi rất nguy hiểm. {:hoai_nghi}Vì sao một câu hỏi lại nguy hiểm? {c}Vì nó mời ta trả lời bằng trí tưởng tượng. {d}Hôm nay, ta đổi nó thành một câu hỏi khác, an toàn hơn và hữu ích hơn nhiều.
+> cau a co=40 | Câu hỏi hấp dẫn nhất | Composite Man đang làm gì nhỉ?
+> hang
+> cau b | Tài liệu gốc nói | Đây là một câu hỏi rất nguy hiểm | do
+> cau c | Vì sao | Nó mời ta trả lời bằng trí tưởng tượng | do
+> /hang
+> cau d | Hôm nay | Đổi thành một câu hỏi an toàn hơn, và hữu ích hơn | vang
+
+@canh 0 | Bài này học gì
+Ta mở phần cuối của chương, phần học cách nghĩ như Composite Man. {a}Bạn sẽ biết điều gì ta quan sát được, và điều gì mãi mãi nằm ngoài tầm mắt. {b}Bạn sẽ nhận ra cái bẫy nhân cách hóa, khi ta coi thị trường như một con người có ý đồ. {c}Và bạn sẽ có một bảng dịch, để đổi câu chuyện hấp dẫn thành câu hỏi kiểm tra được. {:than_thien}Phần này có {d}bốn bài, và sau đó là hết chương hai.
+> cot cao=310
+a | mat | Thấy và không thấy | Điều gì nằm ngoài tầm mắt
+b | nguoi | Bẫy nhân cách hóa | Coi thị trường như một con người
+c | dich | Bảng dịch | Từ câu chuyện sang câu hỏi kiểm tra được
+> dai d
+
+@canh 1 | Những điều ta không thể biết
+Hãy thật lòng với nhau về những điều ta không biết. {a}Một quỹ đầu tư hôm nay đang mua hay đang bán? Không biết. {b}Một quỹ phòng hộ vừa đổi chiến lược chưa? Không biết. {c}Một quỹ ETF sẽ cơ cấu lại danh mục ra sao? Lịch thì có khi được công bố, nhưng giao dịch thật thì ta không thấy trước. {d}Một giám đốc đầu tư, tức CIO, đã sẵn sàng giải ngân chưa? {:nghiem_tuc}Cũng không biết. {e}Cố đoán, thì ta rơi vào bẫy của trí tưởng tượng.
+> bang cot=1fr,320 dem=18 Câu hỏi | Ta biết không?
+a | Một quỹ đang mua hay đang bán? | -Không
+b | Một quỹ phòng hộ vừa đổi chiến lược chưa? | -Không
+c | Một quỹ ETF sẽ mua bán thật thế nào? | -Không thấy trước
+d | Một giám đốc đầu tư đã sẵn sàng giải ngân chưa? | -Không
+> cau e | Cố đoán thì | Rơi vào bẫy của trí tưởng tượng | do
+
+@canh 1 | Những điều ta quan sát được
+Bù lại, có những thứ nằm ngay trước mắt, và ai cũng xem được. {a}Giá. {b}Khối lượng. {c}Thanh khoản. {d}Báo cáo tài chính. {e}Dữ liệu vĩ mô. {f}Và hành vi chung của thị trường. {:nghiem_tuc}Thứ tự ở đây rất quan trọng. {g}Từ bằng chứng, ta xây giả thuyết. Không phải ngược lại. {:hoai_nghi}Ngược lại là thế nào? Là tin trước rằng có người đang gom, {h}rồi đi nhặt những cây nến trông giống như vậy.
+> the cot=2 cao=100 co=27
+a | nen | Giá | Ai cũng xem được
+b | vol | Khối lượng | Ai cũng xem được
+c | nuoc | Thanh khoản | Mua bán dễ hay khó
+d | sach | Báo cáo tài chính | Từ doanh nghiệp
+e | nha | Dữ liệu vĩ mô | Lãi suất, tỷ giá, CPI
+f | nhom | Hành vi thị trường | Nhìn chung cả đám đông
+> hang
+> cau g | Đúng thứ tự | Từ bằng chứng, xây giả thuyết
+> cau h | Ngược thứ tự | Tin trước, rồi đi nhặt nến cho khớp | do
+> /hang
+
+@canh 1 | Bẫy nhân cách hóa
+Có ba câu bạn sẽ gặp rất nhiều trên các diễn đàn. {a}Composite Man đang lừa nhà đầu tư nhỏ. {b}Composite Man đang săn lệnh cắt lỗ. {c}Composite Man đang cố tình kéo giá. {:hoai_nghi}Ba câu này đúng hay sai? {:nghiem_tuc}{d}Có thể đúng, có thể sai. {e}Quan trọng hơn, ta không có bằng chứng để khẳng định. {:than_thien}Coi thị trường như một con người có ý đồ thì kể chuyện rất hay, nhưng {f}ra quyết định bằng chuyện hay thì rất tốn tiền.
+> hang
+> cau a | Câu 1 | Composite Man đang lừa nhà đầu tư nhỏ! | do
+> cau b | Câu 2 | Composite Man đang săn lệnh cắt lỗ! | do
+> cau c | Câu 3 | Composite Man đang cố tình kéo giá! | do
+> /hang
+> hang
+> ghi d | Đúng hay sai? | hoi | den
+d | ? | Có thể đúng, có thể sai
+e | • | Không có bằng chứng để khẳng định
+> cau f | Hậu quả | Ra quyết định bằng chuyện hay thì rất tốn tiền | vang
+> /hang
+
+@canh 1 | Vì sao câu chuyện lại hấp dẫn
+Ta mê những câu chuyện có nhân vật, và đó là điều rất tự nhiên. {a}Có người lừa, có người bị lừa, thì mọi thứ dễ hiểu hẳn. {b}Hơn nữa, nó còn làm ta nhẹ lòng. {:hoai_nghi}Tôi lỗ, vì tôi bị săn. {:nghiem_tuc}Nhưng câu chuyện đó lấy đi của bạn một thứ quý: {c}quyền sửa sai. {d}Nếu lỗi là của người khác, thì bạn không có gì để sửa. {e}Nếu lỗi là vì đặt mức cắt lỗ ở chỗ quá đông người đặt, thì lần sau bạn đặt khác đi được.
+> hang
+> ghi a | Vì sao câu chuyện hấp dẫn | sach | den
+a | • | Có nhân vật, nên dễ hiểu
+b | • | Làm ta nhẹ lòng: tôi lỗ vì tôi bị săn
+> cau c | Nhưng nó lấy đi | Quyền sửa sai | do
+> /hang
+> bang cot=1fr,1fr dem=19 Cách kể | Bạn sửa được gì?
+d | Tôi bị săn | -Không có gì để sửa
+e | Tôi đặt cắt lỗ ở chỗ quá đông người đặt | +Lần sau đặt khác đi
+
+@canh 1 | Từ ai sang điều gì
+Bây giờ tới sự thay đổi rất nhỏ, mà cực kỳ quan trọng. {a}Thay vì hỏi: ai đang thao túng thị trường? {b}Hãy hỏi: điều gì đang xảy ra với lực mua và lực bán? {c}Thay vì hỏi: Composite Man đang mua, đúng không? {d}Hãy hỏi: những bằng chứng hiện tại có phù hợp với giả thuyết tích lũy không? {:nghiem_tuc}Để ý nhé, {e}câu bên trái chỉ có thể tin hoặc không tin. Câu bên phải thì có thể kiểm tra.
+> bang cot=1fr,1fr dem=24 Thay vì hỏi | Hãy hỏi
+a,b | -Ai đang thao túng thị trường? | +Điều gì đang xảy ra với lực mua và lực bán?
+c,d | -Composite Man đang mua, đúng không? | +Bằng chứng có phù hợp với giả thuyết tích lũy không?
+> cau e | Khác nhau ở đâu | Câu bên trái chỉ có thể tin hoặc không tin. Câu bên phải thì có thể kiểm tra. | vang
+
+@canh 1 | Vậy học về ông để làm gì
+Có thể bạn đang thắc mắc: {:hoai_nghi}không được đoán ông ấy, vậy hai mươi bài vừa rồi để làm gì? {:nghiem_tuc}Câu hỏi rất hay. {a}Ta không học để nhìn thấy ông ấy ngoài kia. {b}Ta học để mượn cách ông ấy nghĩ. {c}Giống như người học cờ xem lại ván của kiện tướng. {d}Họ không đoán hôm nay kiện tướng ăn gì. {:than_thien}Họ hỏi: vì sao nước đi này hợp lý? {e}Bài sau, ta sẽ làm đúng điều đó.
+> hang
+> cau a | Không phải để | Nhìn thấy ông ấy ngoài kia | do
+> cau b | Mà là để | Mượn cách ông ấy nghĩ
+> /hang
+> hang
+> ghi c | Giống như người học cờ | nao
+c | • | Xem lại ván của kiện tướng
+d | ✕ | Không đoán kiện tướng ăn gì
+d | ✓ | Hỏi vì sao nước đi này hợp lý
+> cau e | Bài sau | Ta sẽ làm đúng điều đó | vang
+> /hang
+
+@canh 2 | Dịch một câu chuyện
+Ta tập dịch trên biểu đồ của bài 2.11. {a}Giá trong vùng 32 đến 35 nghìn, một phiên khối lượng gấp bốn, giá gần như đứng yên. {b}Trên diễn đàn, có người viết: tay to đang gom, chuẩn bị kéo! {:hoai_nghi}Bạn hãy dừng lại, {c}dịch câu đó thành một giả thuyết, kèm một điều kiện để kiểm tra. Viết ra giấy cho dễ nhé.
+> nen vol4 hien=phien
+a | vung | 32 | 35
+a | sang | phien
+a | nhan | phien-9 | vol | gấp 4 lần | den
+||
+> cau b | Trên diễn đàn | Tay to đang gom, chuẩn bị kéo! | do
+> ghi c | Dịch thành | dich
+c | 1 | Một giả thuyết
+c | 2 | Một điều kiện để kiểm tra
+> nghi c | Viết câu của bạn
+
+@canh 2 | Bản dịch
+Đây là một cách dịch. {a}Giả thuyết: ở vùng này, lực mua đang đỡ được lực bán. {b}Kiểm tra: nếu đúng, thì trong hai tuần tới, giá không thủng 32, và những phiên giảm có khối lượng nhỏ dần. {c}Nếu giá thủng 32 với khối lượng lớn, giả thuyết sai. {:nghiem_tuc}Bạn thấy không, {d}không còn tay to nào trong câu cả. {:vui}Mà lại dùng được. Câu trên diễn đàn, {e}dù giá đi hướng nào, người viết cũng có cách để nói mình đúng.
+> bang cot=300,1fr dem=22 Phần | Bản dịch
+a | Giả thuyết | Ở vùng này, lực mua đang đỡ được lực bán
+b | Nếu đúng | +Hai tuần tới không thủng 32, phiên giảm có khối lượng nhỏ dần
+c | Nếu sai | -Thủng 32 với khối lượng lớn
+> hang
+> cau d | Bản dịch | Không còn tay to nào trong câu, mà lại dùng được
+> cau e | Câu trên diễn đàn | Giá đi hướng nào cũng có cách để nói mình đúng | do
+> /hang
+
+@canh 2 | Dịch thêm ba câu
+Ta dịch thêm ba câu cho quen tay. {a}Họ đang rũ hàng. {b}Dịch: giá giảm, nhưng khối lượng có nhỏ dần, và giá có quay lại vùng cũ không? {c}Họ đang xả. {d}Dịch: giá có dừng tăng, trong khi khối lượng vẫn rất lớn không? {e}Họ bỏ mã này rồi. {f}Dịch: thanh khoản có giảm nhiều tuần liền không? {:nghiem_tuc}Công thức rất đơn giản: {g}bỏ chữ họ đi, thay bằng thứ đo được.
+> bang cot=1fr,1.7fr dem=20 Câu chuyện | Câu hỏi đo được
+a,b | -Họ đang rũ hàng | +Khối lượng có nhỏ dần, và giá có quay lại vùng cũ không?
+c,d | -Họ đang xả | +Giá có dừng tăng, trong khi khối lượng vẫn rất lớn không?
+e,f | -Họ bỏ mã này rồi | +Thanh khoản có giảm nhiều tuần liền không?
+> cau g | Công thức | Bỏ chữ họ đi, thay bằng thứ đo được | vang
+
+@canh 3 | Câu hỏi nhanh
+Bạn sẵn sàng cho câu hỏi nhanh của bài này chưa? Câu hỏi nào dưới đây kiểm tra được bằng dữ liệu? {a}A, bằng chứng hiện tại có phù hợp với giả thuyết tích lũy không? {b}B, cá mập đang nghĩ gì? {c}C, ai đứng sau cú giảm hôm qua? {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Câu hỏi nào kiểm tra được bằng dữ liệu? | A
+a | A | Bằng chứng có phù hợp với giả thuyết tích lũy không?
+b | B | Cá mập đang nghĩ gì?
+c | C | Ai đứng sau cú giảm hôm qua?
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án kiểm tra được bằng dữ liệu {r}là A. {a}Bạn có thể liệt kê bằng chứng ủng hộ, bằng chứng chống lại, rồi cập nhật mức tin cậy. {b}Đáp án B cần đọc được suy nghĩ của người khác. {c}Đáp án C đi tìm một nhân vật, trong khi một cú giảm có thể chỉ là {:nghiem_tuc}rất nhiều người cùng bán vì những lý do khác nhau.
+> dap Câu hỏi nào kiểm tra được bằng dữ liệu? | A | r
+a | A | Bằng chứng có phù hợp với giả thuyết tích lũy không? | Liệt kê được, cập nhật được
+b | B | Cá mập đang nghĩ gì? | Cần đọc được suy nghĩ của người khác
+c | C | Ai đứng sau cú giảm hôm qua? | Có thể chỉ là rất nhiều người cùng bán
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm cần gỡ ở bài này. {a}Hiểu nhầm thứ nhất: thị trường hoàn toàn không có thao túng. {b}Có những vụ việc thật, và cơ quan quản lý xử lý. Nhưng đó là việc cần chứng cứ, không phải lời giải thích cho mọi cây nến. {c}Hiểu nhầm thứ hai: không đoán được thì không phân tích được. {d}Ta phân tích bằng chứng, không phân tích ý đồ. {e}Hiểu nhầm thứ ba: người khẳng định chắc chắn là người giỏi. {f}Hãy hỏi họ: điều gì sẽ chứng minh anh chị sai?
+> nham
+a | b | Thị trường hoàn toàn không có thao túng | Có vụ việc thật, nhưng cần chứng cứ
+c | d | Không đoán được thì không phân tích được | Phân tích bằng chứng, không phân tích ý đồ
+e | f | Người nói chắc chắn là người giỏi | Hãy hỏi: điều gì chứng minh anh chị sai?
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, tab Hỏi Agent là chỗ rất hợp để tập đặt câu hỏi. {a}Vào trang Phương pháp Wyckoff, {b}nhập mã, {c}mở tab Hỏi Agent. {d}Đừng hỏi cá mập đang làm gì. {e}Hãy hỏi: bằng chứng nào ủng hộ, bằng chứng nào chống lại giả thuyết tích lũy ở mã này? {:nghiem_tuc}Rồi đối chiếu câu trả lời với tab Tổng quan. {:than_thien}Hỏi tốt, thì {f}dù hỏi người hay hỏi máy, câu trả lời cũng tốt hơn.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Tab Hỏi Agent
+> hang
+> cau d | Đừng hỏi | Cá mập đang làm gì? | do
+> cau e | Hãy hỏi | Bằng chứng nào ủng hộ, bằng chứng nào chống lại giả thuyết tích lũy?
+> /hang
+> cau f | Hỏi tốt thì | Dù hỏi người hay hỏi máy, câu trả lời cũng tốt hơn | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều gói lại bài đừng đoán Composite Man. {a}Thứ nhất, không ai biết người khác đang nghĩ gì, ta chỉ quan sát được bằng chứng. {b}Thứ hai, đừng biến thị trường thành một nhân vật, vì chuyện hay thì khó kiểm tra. {c}Thứ ba, đổi câu hỏi ai đang làm, thành câu hỏi điều gì đang xảy ra.
+> cot
+a | mat | Chỉ thấy bằng chứng | Không thấy suy nghĩ của ai
+b | nguoi | Đừng nhân cách hóa | Chuyện hay thì khó kiểm tra
+c | dich | Đổi câu hỏi | Từ ai đang làm, sang điều gì đang xảy ra
+
+@canh 5 | Thực hành và bài sau
+Phần thực hành hôm nay khá vui, bạn làm người phiên dịch. {a}Tìm ba bình luận trên mạng có chữ cá mập, tay to, hoặc họ. {b}Dịch mỗi câu thành một câu hỏi đo được. {c}Thêm một điều kiện chứng minh câu đó sai. {d}Rồi thử hỏi một câu {e}trong tab Hỏi Agent trên app. Bài sau, ta làm điều thú vị nhất của cả chương: {f}ngồi vào ghế của Composite Man. {:vui}Hẹn gặp bạn ở bài 2.22.
+> viec Làm người phiên dịch
+a | Tìm | Ba bình luận có chữ cá mập, tay to, họ
+b | Dịch | Thành ba câu hỏi đo được
+c | Thêm | Điều kiện chứng minh câu đó sai
+d | Thử hỏi | Một câu trên app
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, tab Hỏi Agent
+> ghi f | Bài sau · 2.22 | sach
+f | ? | Ngồi vào ghế của Composite Man thì thấy gì?
+> luuy f

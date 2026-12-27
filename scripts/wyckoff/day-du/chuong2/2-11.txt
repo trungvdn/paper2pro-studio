@@ -1,0 +1,199 @@
+@bai 2.11 | Bằng chứng: mọi quyết định bắt đầu từ đây
+@canh 0 | Khối lượng tăng gấp bốn
+Một người bạn gọi cho bạn, giọng rất phấn khích. {a}Cổ phiếu này hôm nay khối lượng tăng 300 phần trăm! {b}Dòng tiền thông minh đang mua, vào nhanh thôi! {:hoai_nghi}Trong hai câu đó, có một câu là sự thật, và một câu là suy đoán. Bạn phân biệt được không? {c}Câu thứ nhất đo được, ai mở biểu đồ cũng thấy như nhau. {d}Câu thứ hai thì không ai đo được cả. {:nghiem_tuc}Hai câu đứng cạnh nhau, {e}nghe như một, và rất nhiều tiền đã mất ở khoảng trống giữa hai câu đó.
+> hang
+> cau a co=34 | Câu thứ nhất | Hôm nay khối lượng tăng 300%! 
+> cau b co=34 | Câu thứ hai | Dòng tiền thông minh đang mua! | do
+> /hang
+> hang
+> ghi c | Sự thật | dung
+c | ✓ | Đo được, ai mở biểu đồ cũng thấy như nhau
+> ghi d | Suy đoán | hoi | do
+d | ? | Không ai đo được cả
+> /hang
+> cau e | Khoảng trống nguy hiểm | Hai câu đứng cạnh nhau, nghe như một | vang
+
+@canh 0 | Bài này học gì
+Ta bước vào phần ba của chương: Composite Man ra quyết định như thế nào. {a}Hôm nay, bạn sẽ biết điều gì được gọi là bằng chứng, và điều gì thì không. {b}Bạn sẽ tập tách bằng chứng khỏi cách giải thích, bằng một bảng hai cột. {c}Và bạn sẽ biết cách kiểm tra chất lượng của một bằng chứng, trước khi dựa vào nó. {:than_thien}Phần này có {d}sáu bài, là sáu bước nối tiếp nhau. Bước đầu tiên mà lỏng, thì năm bước sau đều lung lay.
+> cot cao=310
+a | mat | Bằng chứng là gì | Dữ kiện khách quan, không phải ý kiến
+b | can | Tách hai cột | Nhìn thấy một bên, giải thích một bên
+c | loc | Kiểm tra chất lượng | Trước khi dựa vào nó
+> dai d
+
+@canh 1 | Bằng chứng là gì
+Composite Man không bắt đầu bằng niềm tin. Ông bắt đầu bằng bằng chứng, {a}tiếng Anh là Evidence. {b}Đó là tất cả những dữ kiện khách quan mà thị trường đang cung cấp. {:nghiem_tuc}Có một phép thử rất đơn giản. {c}Đưa cùng một dữ kiện cho hai người ghét nhau. {d}Nếu cả hai đều phải gật đầu là đúng, thì đó là bằng chứng. {e}Nếu họ bắt đầu cãi nhau, thì đó là ý kiến. {:vui}Bạn cứ thử với câu: giá đóng cửa hôm nay là 25 nghìn. Không ai cãi được.
+> cau b | Bằng chứng, Evidence | Tất cả những dữ kiện khách quan mà thị trường đang cung cấp
+> hang
+> dong Phép thử hai người ghét nhau | xanh
+c | Đưa cùng một dữ kiện
+d | Cả hai đều gật đầu
+d | Bằng chứng
+> dong Nếu họ cãi nhau | do
+c | Đưa cùng một dữ kiện
+e | Mỗi người nói một kiểu
+e | Ý kiến
+> /hang
+> ghi a | Nhớ tên gọi | sach | den
+a | • | Trong các bài sau, Evidence và bằng chứng là một
+
+@canh 1 | Mười loại bằng chứng
+Bằng chứng không chỉ nằm trên biểu đồ. {a}Từ thị trường, ta có giá, khối lượng, và dòng tiền. {b}Từ doanh nghiệp, ta có kết quả kinh doanh và lợi nhuận. {c}Từ nền kinh tế, ta có lãi suất, tỷ giá, chỉ số giá tiêu dùng, viết tắt là CPI, {d}và chỉ số nhà quản trị mua hàng, viết tắt là PMI. {e}Cuối cùng là tin tức. {:nghiem_tuc}Với tin tức cần cẩn thận hơn. {f}Phần sự kiện trong bản tin là bằng chứng. Phần bình luận của người viết thì không.
+> bang cot=300,1fr dem=19 co=30 Nguồn | Bằng chứng
+a | Thị trường | Giá, khối lượng, dòng tiền
+b | Doanh nghiệp | Kết quả kinh doanh, lợi nhuận
+c,d | Nền kinh tế | Lãi suất, tỷ giá, CPI, PMI
+e | Tin tức | *Chỉ phần sự kiện
+> hang
+> ghi c | CPI | phantram | den
+c | • | Chỉ số giá tiêu dùng
+> ghi d | PMI | nha | den
+d | • | Chỉ số nhà quản trị mua hàng
+> cau f | Với tin tức | Phần bình luận không phải bằng chứng | do
+> /hang
+
+@canh 1 | Bằng chứng không phải kết luận
+Quay lại câu chuyện khối lượng tăng 300 phần trăm. {a}Khối lượng lớn, đó là bằng chứng. {b}Dòng tiền thông minh đang mua, đó là cách giải thích, tiếng Anh là Interpretation. {:hoai_nghi}Vì sao không phải kết luận? {c}Vì mỗi cổ phiếu được mua cũng là một cổ phiếu được bán. {d}Khối lượng lớn chỉ cho biết có rất nhiều người trao tay. {:nghiem_tuc}Có thể là tổ chức mua. {e}Cũng có thể là tổ chức bán. {f}Cũng có thể chỉ là một thỏa thuận chuyển nhượng.
+> chuoi
+a | Khối lượng tăng 300%
+b | Cách giải thích
+b | Dòng tiền thông minh đang mua?
+> hang
+> ghi c | Điều chắc chắn | dung
+c | ✓ | Mỗi cổ phiếu được mua cũng là một cổ phiếu được bán
+d | ✓ | Có rất nhiều người trao tay
+> ghi e | Điều chưa biết | hoi | do
+d | ? | Tổ chức đang mua?
+e | ? | Tổ chức đang bán?
+f | ? | Một thỏa thuận chuyển nhượng?
+> /hang
+
+@canh 1 | Tách thành hai cột
+Vì vậy Composite Man luôn tách hai thứ ra hai cột. {a}Cột trái: tôi nhìn thấy gì. Cột phải: tôi nghĩ nó có nghĩa gì. {c}Giá giảm về 20 lần thứ ba. Tôi nghĩ: có người mua ở vùng này. {d}Lợi nhuận quý giảm 15 phần trăm. Tôi nghĩ: doanh nghiệp đang gặp khó. {e}Lãi suất giảm nửa điểm. Tôi nghĩ: tiền có thể chảy vào cổ phiếu. {:nghiem_tuc}Cột trái không đổi, còn {f}cột phải thì được phép sai, và được phép sửa.
+> bang cot=1fr,1fr dem=22 co=32 Tôi nhìn thấy | Tôi nghĩ nó có nghĩa là
+c | *Giá giảm về 20 lần thứ ba | ~Có người mua ở vùng này
+d | *Lợi nhuận quý giảm 15% | ~Doanh nghiệp đang gặp khó
+e | *Lãi suất giảm nửa điểm | ~Tiền có thể chảy vào cổ phiếu
+> hang
+> cau a | Cột trái | Không đổi
+> cau f | Cột phải | Được phép sai, và được phép sửa | vang
+> /hang
+
+@canh 1 | Đầu vào sai, đầu ra sai
+Chất lượng của quyết định phụ thuộc vào chất lượng của bằng chứng. Hãy nghĩ tới người nấu ăn. {b}Đầu bếp giỏi đến mấy, mà nguyên liệu hỏng, thì món ăn cũng hỏng. {:nghiem_tuc}Trong sáu bước ra quyết định, {c}bằng chứng nằm ở bước một. Nếu nó sai, thì {d}giả thuyết sai, mức tin cậy sai, và số tiền bỏ ra cũng sai. {e}Đó là lý do người quản lý danh mục dành rất nhiều thời gian để nghiên cứu, xác minh, và kiểm tra dữ liệu, trước khi nói một câu kết luận.
+> chuoi do
+c | Bằng chứng sai
+d | Giả thuyết sai
+d | Mức tin cậy sai
+d | Số tiền sai
+> hang
+> cau b | Giống như nấu ăn | Đầu bếp giỏi mà nguyên liệu hỏng thì món ăn cũng hỏng | vang
+> ghi e | Họ dành nhiều thời gian để | soi
+e | 1 | Nghiên cứu
+e | 2 | Xác minh
+e | 3 | Kiểm tra dữ liệu
+> /hang
+
+@canh 1 | Bốn câu kiểm tra chất lượng
+Bạn có thể kiểm tra nhanh một bằng chứng bằng bốn câu hỏi. {a}Một, nguồn ở đâu? Báo cáo chính thức, hay một ảnh chụp màn hình không rõ ai gửi? {b}Hai, còn mới không? Con số của quý trước có thể đã cũ. {c}Ba, so với cái gì? Khối lượng tăng 300 phần trăm so với hôm qua, hay so với trung bình 20 phiên? {d}Bốn, có bị bỏ sót gì không? {:nghiem_tuc}Câu thứ ba bị quên nhiều nhất. {e}Một con số đứng một mình thì gần như không nói lên điều gì.
+> the cot=2 cao=165 phong=1.2
+a | sach | Nguồn ở đâu? | Báo cáo chính thức, hay ảnh chụp không rõ ai gửi
+b | gio | Còn mới không? | Con số của quý trước có thể đã cũ
+c | can | So với cái gì? | Hôm qua, hay trung bình 20 phiên?
+d | soi | Có bỏ sót gì không? | Tìm cả điều trái ý mình
+> cau e | Câu bị quên nhiều nhất | So với cái gì? Một con số đứng một mình gần như không nói lên điều gì. | vang
+
+@canh 2 | Phiên khối lượng gấp bốn
+Ta mở biểu đồ mô phỏng của câu chuyện đầu bài. {a}Cổ phiếu đi ngang trong vùng 32 đến 35 nghìn. {b}Hôm nay khối lượng gấp bốn lần trung bình 20 phiên, tức là tăng 300 phần trăm. {c}Nhưng giá đóng cửa gần như đứng yên, chỉ tăng một chút. {:hoai_nghi}Bạn hãy dừng lại, và {d}viết ra ba điều nhìn thấy, rồi hai cách giải thích khác nhau. Nhớ nhé, hai cách, không phải một.
+> nen vol4 hien=truoc
+a | vung | 32 | 35
+b | chay | phien | 0.5
+b | nhan | phien-9 | vol | gấp 4 lần | den
+b | sang | phien
+c | nhan | phien-6 | 35.3 | giá gần như đứng yên | den
+||
+> ghi a | Dữ liệu trên màn hình | mat | den
+a | • | Vùng 32 đến 35
+b | • | Khối lượng gấp 4 lần trung bình
+c | • | Giá đóng cửa gần như đứng yên
+> nghi d | Ba điều nhìn thấy, hai cách giải thích?
+
+@canh 2 | Hai cách giải thích
+Ba điều nhìn thấy: {a}vùng 32 đến 35, khối lượng gấp bốn, giá gần như không đổi. {b}Cách giải thích thứ nhất: có rất nhiều người bán, nhưng một lực mua lớn đã đỡ hết, nên giá không giảm. {c}Cách giải thích thứ hai: có rất nhiều người mua, nhưng một lực bán lớn đã chặn lại, nên giá không tăng. {:bat_ngo}Cùng một phiên, hai câu chuyện trái ngược. {:nghiem_tuc}Bằng chứng lúc này {d}chưa đủ để chọn. Ta chỉ biết chắc một điều: ở đây vừa có một cuộc giằng co rất lớn.
+> cau a | Nhìn thấy | Vùng 32 đến 35, khối lượng gấp bốn, giá gần như không đổi | den
+> hang
+> ghi b | Giải thích thứ nhất | mua
+b | • | Rất nhiều người bán
+b | • | Lực mua lớn đỡ hết, nên giá không giảm
+> ghi c | Giải thích thứ hai | tien | do
+c | • | Rất nhiều người mua
+c | • | Lực bán lớn chặn lại, nên giá không tăng
+> /hang
+> cau d | Chỉ biết chắc | Vừa có một cuộc giằng co rất lớn | vang
+
+@canh 2 | Cần thêm bằng chứng nào
+Khi bằng chứng chưa đủ, việc đúng là {a}liệt kê thứ cần tìm thêm. {b}Bằng chứng thứ nhất: các phiên sau, giá rời khỏi vùng này về phía nào? {c}Thứ hai: khi giá lùi xuống, khối lượng lớn hay nhỏ? {d}Thứ ba: có tin gì về doanh nghiệp, hoặc giao dịch thỏa thuận trong ngày không? {:than_thien}Bạn thấy đấy, chưa có kết luận nào, {e}mà bạn đã có một danh sách việc rất rõ. Người gọi điện lúc nãy thì chỉ có một cảm xúc rất mạnh.
+> buoc co=32
+b | toi | Giá rời vùng này về phía nào? | Trong các phiên sau
+c | vol | Khi giá lùi, khối lượng lớn hay nhỏ? | Xem người bán có vội không
+d | tin | Có tin gì không? | Doanh nghiệp, giao dịch thỏa thuận
+||
+> ghi a | Khi bằng chứng chưa đủ | viet | den
+a | → | Liệt kê thứ cần tìm thêm
+> cau e | Kết quả | Chưa có kết luận, nhưng có một danh sách việc rất rõ
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh của bài bằng chứng, bạn thử nhé. Trong ba câu sau, câu nào là bằng chứng? {a}A, tổ chức đang gom hàng ở vùng giá này. {b}B, năm phiên gần nhất, khối lượng thấp hơn trung bình 20 phiên. {c}C, cổ phiếu này sắp vào đợt tăng mạnh. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trong ba câu sau, câu nào là bằng chứng? | B
+a | A | Tổ chức đang gom hàng ở vùng giá này
+b | B | Năm phiên gần nhất, khối lượng thấp hơn trung bình 20 phiên
+c | C | Cổ phiếu này sắp vào đợt tăng mạnh
+
+@canh 3 | Đáp án câu hỏi nhanh
+Câu duy nhất là bằng chứng {r}là B. {b}Nó đo được, có thứ để so sánh, và ai kiểm tra cũng ra cùng một kết quả. {a}Câu A là cách giải thích, có thể đúng, có thể sai. {c}Câu C là dự đoán, còn xa bằng chứng hơn nữa. {:than_thien}Mẹo nhỏ: khi nghe một nhận định, bạn hãy hỏi, câu này đo bằng cách nào? Nếu không đo được, hãy xếp nó sang cột phải.
+> dap Trong ba câu sau, câu nào là bằng chứng? | B | r
+a | A | Tổ chức đang gom hàng ở vùng giá này | Là cách giải thích, có thể đúng, có thể sai
+b | B | Năm phiên gần nhất, khối lượng thấp hơn trung bình 20 phiên | Đo được, có thứ để so sánh
+c | C | Cổ phiếu này sắp vào đợt tăng mạnh | Là dự đoán
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về bằng chứng. {a}Hiểu nhầm thứ nhất: càng nhiều bằng chứng càng tốt. {b}Mười dữ kiện cùng nói một ý thì chỉ tính là một. Cần những dữ kiện độc lập với nhau. {c}Hiểu nhầm thứ hai: chuyên gia nói thì là bằng chứng. {d}Lời chuyên gia vẫn là cách giải thích, bạn hãy hỏi dữ kiện phía sau. {e}Hiểu nhầm thứ ba: không có bằng chứng ngược nghĩa là mình đúng. {f}Có thể chỉ vì bạn chưa đi tìm.
+> nham
+a | b | Càng nhiều bằng chứng càng tốt | Mười dữ kiện cùng một ý chỉ tính là một
+c | d | Chuyên gia nói thì là bằng chứng | Vẫn là giải thích, hãy hỏi dữ kiện phía sau
+e | f | Không thấy bằng chứng ngược là mình đúng | Có thể chỉ vì bạn chưa đi tìm
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, phần bằng chứng được trình bày riêng. {a}Bạn vào trang Phương pháp Wyckoff, {b}nhập một mã, {c}mở tab Tổng quan. {d}Ở đó có những điều đang ủng hộ, {e}và những điều phản biện. {:nghiem_tuc}Hãy đọc phần phản biện trước. {f}Rồi với mỗi dòng, bạn tự hỏi: đây là thứ nhìn thấy, hay là thứ suy ra? {:than_thien}Tập phân loại mười dòng như vậy, mắt bạn sẽ bắt đầu tự tách hai cột, kể cả khi đọc báo.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Tab Tổng quan
+> hang
+> ghi d | Đang ủng hộ | dung
+d | ✓ | Đọc sau
+> ghi e | Phản biện | canh | do
+e | ✕ | Đọc trước
+> /hang
+> cau f | Với mỗi dòng, tự hỏi | Đây là thứ nhìn thấy, hay là thứ suy ra? | vang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều bạn cần mang sang bài sau. {a}Thứ nhất, bằng chứng là dữ kiện đo được, ai kiểm tra cũng ra cùng kết quả. {b}Thứ hai, luôn tách hai cột: nhìn thấy, và giải thích. Cột giải thích được phép sai. {c}Thứ ba, trước khi dựa vào một con số, hãy hỏi nguồn ở đâu, còn mới không, so với cái gì, và có bỏ sót gì không.
+> cot
+a | do | Đo được | Ai kiểm tra cũng ra cùng một kết quả
+b | can | Hai cột | Nhìn thấy, và giải thích
+c | loc | Bốn câu kiểm tra | Nguồn, độ mới, so với gì, bỏ sót gì
+
+@canh 5 | Thực hành và bài sau
+Phần thực hành là bảng hai cột của riêng bạn. {a}Trên app, vào trang Phương pháp Wyckoff, mở mã DEMO. {b}Viết năm dữ kiện vào cột trái, trong đó {c}có ít nhất một dữ kiện bạn không thích. {d}Với mỗi dòng, viết một cách giải thích ở cột phải. {e}Rồi khoanh tròn dòng nào còn thiếu thứ để so sánh. Bài sau, ta dùng năm dữ kiện này để {f}dựng lên nhiều giả thuyết cùng lúc, và tập không yêu cái nào cả. {:vui}Hẹn gặp bạn ở bài 2.12.
+> viec Bảng hai cột cho mã DEMO
+b | Cột trái | Năm dữ kiện nhìn thấy
+c | Trong đó | Một dữ kiện bạn không thích
+d | Cột phải | Một cách giải thích mỗi dòng
+e | Khoanh tròn | Dòng thiếu thứ để so sánh
+||
+> ghi a | Trên app Paper2Pro | viet | den
+a | → | Phương pháp Wyckoff, mã DEMO
+> ghi f | Bài sau · 2.12 | sach
+f | ? | Làm sao giữ nhiều giả thuyết cùng lúc?
+> luuy f

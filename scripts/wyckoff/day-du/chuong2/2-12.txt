@@ -1,0 +1,176 @@
+@bai 2.12 | Giả thuyết: giữ nhiều khả năng cùng lúc
+@canh 0 | Thám tử và người qua đường
+Trong một vụ mất trộm, người qua đường nhìn thấy một chiếc găng tay, và nói ngay: {a}chắc chắn là người làm vườn! {:nghiem_tuc}Thám tử cũng nhìn chiếc găng tay đó, nhưng lại viết ra ba cái tên. {b}Người làm vườn, {c}người giao hàng, {d}và chính chủ nhà. {:hoai_nghi}Vì sao thám tử không chọn luôn một người? {e}Vì chọn sớm thì sẽ chỉ còn thấy những gì khớp với lựa chọn đó. Trên thị trường, người qua đường và thám tử {f}cùng nhìn một biểu đồ. Hôm nay, ta tập làm thám tử.
+> hang
+> ghi a | Người qua đường | nguoi | do
+a | ! | Chắc chắn là người làm vườn!
+> ghi b | Thám tử viết ra ba cái tên | soi
+b | 1 | Người làm vườn
+c | 2 | Người giao hàng
+d | 3 | Chính chủ nhà
+> /hang
+> cau e | Vì sao không chọn luôn | Chọn sớm thì chỉ còn thấy những gì khớp với lựa chọn đó | vang
+> cau f | Trên thị trường | Hai người cùng nhìn một biểu đồ
+
+@canh 0 | Bài này học gì
+Bước thứ hai trong quy trình là dựng giả thuyết. {a}Bạn sẽ hiểu vì sao bằng chứng không tự biến thành quyết định. {b}Bạn sẽ tập dựng ba giả thuyết từ cùng một bộ bằng chứng, và chia xác suất cho chúng. {c}Và phần khó nhất: tập đi tìm bằng chứng chống lại chính ý kiến của mình. {:than_thien}Đây là {d}bài thứ hai trong sáu bài của phần ba. Hãy mang theo bảng hai cột của bài trước.
+> cot cao=310
+a | toi | Bằng chứng chưa phải quyết định | Còn một bước ở giữa
+b | lop | Ba giả thuyết | Cùng bằng chứng, chia xác suất
+c | bua | Tự bác bỏ | Tìm bằng chứng chống lại chính mình
+> dai d
+
+@canh 1 | Bằng chứng không tự ra quyết định
+Giả sử bạn có ba bằng chứng. {a}Lượng bán đang giảm. {b}Khối lượng chung đang nhỏ dần. {c}Lực mua có vẻ tốt hơn trước. {:vui}Nhiều người sẽ nói ngay: vậy thì mua! {:nghiem_tuc}Nhưng từ ba dữ kiện đó tới chữ mua, {d}có một bước bị nhảy qua. Bước đó là câu hỏi: những dữ kiện này có thể đến từ những câu chuyện nào? {e}Mỗi câu chuyện hợp lý được gọi là một giả thuyết, tiếng Anh là Hypothesis.
+> hang
+> ghi a | Ba bằng chứng | mat | den
+a | 1 | Lượng bán đang giảm
+b | 2 | Khối lượng nhỏ dần
+c | 3 | Lực mua có vẻ tốt hơn
+> cau d | Bước bị nhảy qua | Những dữ kiện này có thể đến từ những câu chuyện nào? | vang
+> /hang
+> cau e co=34 | Giả thuyết, Hypothesis | Một câu chuyện hợp lý, có thể giải thích các bằng chứng đang có
+
+@canh 1 | Ba câu chuyện cho cùng dữ kiện
+Với ba bằng chứng vừa rồi, ta có thể dựng ba giả thuyết. {a}Giả thuyết A: tích lũy, tức là có dòng vốn lớn đang mua dần. {b}Giả thuyết B: đi ngang bình thường, không có ai đặc biệt, chỉ là thị trường chưa có lý do để đi đâu. {c}Giả thuyết C: bẫy tăng giá, tiếng Anh là Bull Trap, giá nhích lên rồi quay đầu giảm. {:nghiem_tuc}Cả ba {d}đều giải thích được dữ kiện hiện có. Chính vì vậy, ta chưa có quyền xóa cái nào.
+> phac cao=440
+a | A | Tích lũy | Dòng vốn lớn đang mua dần | xanh | vuot
+b | B | Đi ngang bình thường | Thị trường chưa có lý do để đi đâu | den | ngang
+c | C | Bẫy tăng giá | Nhích lên rồi quay đầu giảm | do | bay
+> cau d | Cả ba | Đều giải thích được dữ kiện hiện có, nên chưa có quyền xóa cái nào | vang
+
+@canh 1 | Chia một trăm phần trăm
+Ba giả thuyết không cần ngang nhau. {a}Dựa vào bằng chứng, bạn chia 100 phần trăm cho chúng. {b}Ví dụ, tích lũy 65 phần trăm. {c}Đi ngang bình thường 25. {d}Bẫy tăng giá 10. {:hoai_nghi}Có người hỏi: sao biết là 65 mà không phải 60? {:nghiem_tuc}Không ai biết chính xác. {e}Con số này là cách để bạn nói thật với chính mình rằng mình tin đến đâu. {:than_thien}Khi có bằng chứng mới, các con số sẽ dịch chuyển, và tổng vẫn là 100.
+> chia b
+65 | A · Tích lũy | xanh
+25 | B · Đi ngang | den
+10 | C · Bẫy tăng giá | do
+> hang
+> ghi a | Cách chia | banh | den
+a | • | Tổng luôn là 100%
+b | • | Giả thuyết hợp bằng chứng nhất: 65%
+c | • | Kế tiếp: 25%
+d | • | Ít khả năng, nhưng không bằng không: 10%
+> cau e | Con số để làm gì | Nói thật với chính mình rằng mình tin đến đâu | vang
+> /hang
+
+@canh 1 | Vì sao không được xóa số 10
+Có một chi tiết nhỏ mà rất quan trọng: giả thuyết C vẫn có 10 phần trăm, chứ không phải số không. {a}Mười phần trăm nghĩa là cứ mười lần như vậy, có một lần nó xảy ra. {:lo_lang}{b}Nếu bạn xóa nó đi, thì ngày nó tới, bạn sẽ ngạc nhiên, và không biết phải làm gì. {:nghiem_tuc}Giữ lại 10 phần trăm {c}buộc bạn viết sẵn một dòng: nếu là bẫy tăng giá, tôi sẽ làm thế này. {:than_thien}Giống như mang áo mưa trong cốp xe. Cả năm chỉ dùng vài lần.
+> hang
+> luoi o=66 a | 10 | 10 | Xác suất 10% đổi thành số lần
+a | 9 | 9 lần không xảy ra | xanh
+a | 1 | 1 lần xảy ra | do
+> /hang
+> hang
+> ghi b | Nếu xóa đi | canh | do
+b | ✕ | Ngày nó tới, bạn ngạc nhiên và không biết làm gì
+> ghi c | Nếu giữ lại | dung
+c | ✓ | Có sẵn một dòng: nếu là bẫy tăng giá, tôi sẽ...
+> /hang
+
+@canh 1 | Đừng yêu giả thuyết của mình
+Đây là phần khó nhất của bài. {a}Sau khi tin vào một kịch bản, ta rất dễ đi tìm mọi thứ để chứng minh mình đúng. {b}Đọc mười bài báo, chỉ nhớ hai bài khen. {c}Vào nhóm chat, chỉ đọc tin nhắn của người cùng ý. {:nghiem_tuc}Đó là một thiên kiến rất phổ biến, gọi là thiên kiến xác nhận, {d}và người thông minh cũng mắc, có khi còn mắc nặng hơn. {:hoai_nghi}Vì sao? {e}Vì người thông minh tìm lý do giỏi hơn.
+> hang
+> dong Thiên kiến xác nhận | do
+a | Tin vào một kịch bản
+b | Chỉ nhớ hai bài báo khen
+c | Chỉ đọc người cùng ý
+c | Càng tin hơn
+> ghi d | Ai cũng mắc | nao | den
+d | • | Người thông minh cũng mắc
+e | • | Có khi nặng hơn, vì tìm lý do giỏi hơn
+> /hang
+
+@canh 1 | Làm điều ngược lại
+Composite Man làm ngược lại. {a}Ông luôn cố tìm bằng chứng để bác bỏ giả thuyết của chính mình. {:hoai_nghi}Nghe kỳ lạ nhỉ? {b}Hãy nghĩ tới một cây cầu mới. Kỹ sư không đứng khen cây cầu. {c}Họ cho xe nặng chạy qua, cố làm nó hỏng. {d}Cầu chịu được, thì người ta mới dám cho xe khách đi. {:nghiem_tuc}Giả thuyết cũng thế. {e}Nếu nó vẫn đứng vững sau nhiều lần bị kiểm tra, thì mức tin cậy của nó mới tăng lên.
+> bang cot=1fr,1fr dem=20 co=30 Kiểm tra một cây cầu | Kiểm tra một giả thuyết
+b | Không đứng khen cây cầu | Không chỉ tìm tin ủng hộ
+c | Cho xe nặng chạy qua | *Tìm bằng chứng để bác bỏ
+d,e | Cầu chịu được, mới cho xe khách đi | +Vẫn đứng vững, mức tin cậy mới tăng
+> cau a | Composite Man | Luôn cố tìm bằng chứng để bác bỏ giả thuyết của chính mình
+
+@canh 2 | Chia xác suất cho một biểu đồ
+Ta tập trên một biểu đồ mô phỏng. {a}Giá đi ngang trong vùng 18 đến 20 nghìn, khoảng bốn tháng. {b}Khối lượng nhỏ dần. {c}Đáy của những lần giảm gần đây có vẻ cao hơn một chút. {:hoai_nghi}Bạn hãy dừng lại, {d}chia 100 phần trăm cho ba giả thuyết: tích lũy, đi ngang bình thường, và sắp giảm tiếp. Không có đáp án chuẩn đâu, nhưng bạn cần một lý do cho mỗi con số.
+> nen gom hien=ba
+a | vung | 18 | 20
+b | nhan | hai+10 | vol | nhỏ dần | den
+c | nhan | hai+13 | 17.75 | đáy cao hơn một chút | xanh
+||
+> ghi a | Bằng chứng | mat | den
+a | 1 | Vùng 18 đến 20, bốn tháng
+b | 2 | Khối lượng nhỏ dần
+c | 3 | Đáy gần đây cao hơn một chút
+> nghi d | Chia 100% cho ba giả thuyết
+
+@canh 2 | Một cách chia, và lý do
+Đây là một cách chia để bạn tham khảo. {a}Tích lũy: 50 phần trăm, vì khối lượng bán nhỏ dần, và đáy cao hơn một chút. {b}Đi ngang bình thường: 35 phần trăm, vì chưa có phiên nào vượt khỏi vùng. {c}Giảm tiếp: 15 phần trăm, vì trước đó giá đang trong xu hướng giảm. {:nghiem_tuc}Bạn có thể ra con số khác, và điều đó ổn. {d}Quan trọng là mỗi con số đều có một chữ vì đứng sau.
+> bang cot=360,190,1fr dem=20 co=31 Giả thuyết | Xác suất | Vì
+a | Tích lũy | +50% | Khối lượng bán nhỏ dần, đáy cao hơn một chút
+b | Đi ngang bình thường | *35% | Chưa có phiên nào vượt khỏi vùng
+c | Giảm tiếp | -15% | Trước đó giá đang trong xu hướng giảm
+> cau d | Quan trọng nhất | Mỗi con số đều có một chữ vì đứng sau | vang
+
+@canh 2 | Viết sẵn điều bác bỏ
+Bước cuối, với mỗi giả thuyết, bạn viết một điều sẽ bác bỏ nó. {a}Tích lũy bị bác bỏ, nếu giá thủng 18 với khối lượng lớn, và không quay lại được. {b}Đi ngang bình thường bị bác bỏ, nếu giá vượt 20 với khối lượng lớn, và giữ được. {c}Giảm tiếp bị bác bỏ, nếu giá vượt 20, rồi lùi về mà không ai bán. {:nghiem_tuc}Bây giờ, {d}thị trường đi hướng nào thì bạn cũng học được điều gì đó. Không còn chuyện bất ngờ.
+> bang cot=360,1fr dem=22 co=31 Giả thuyết | Bị bác bỏ nếu
+a | Tích lũy | -Thủng 18 với khối lượng lớn, không quay lại được
+b | Đi ngang bình thường | -Vượt 20 với khối lượng lớn, và giữ được
+c | Giảm tiếp | -Vượt 20, rồi lùi về mà không ai bán
+> cau d | Khi đã viết sẵn | Thị trường đi hướng nào, bạn cũng học được điều gì đó
+
+@canh 3 | Câu hỏi nhanh
+Bạn trả lời giúp tôi câu hỏi nhanh này. Bạn tin 65 phần trăm rằng cổ phiếu đang được tích lũy. Việc nào nên làm tiếp theo? {a}A, tìm thêm các bài viết đồng ý với mình cho yên tâm. {b}B, tìm dữ kiện có thể chứng minh mình sai. {c}C, xóa hai giả thuyết còn lại cho đỡ rối. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Bạn tin 65% rằng cổ phiếu đang được tích lũy. Việc nào nên làm tiếp theo? | B
+a | A | Tìm thêm các bài viết đồng ý với mình
+b | B | Tìm dữ kiện có thể chứng minh mình sai
+c | C | Xóa hai giả thuyết còn lại cho đỡ rối
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án đúng của câu vừa rồi {r}là B. {b}Tìm không thấy, thì mức tin cậy tăng một cách xứng đáng. Tìm thấy, thì bạn vừa tránh được một khoản lỗ. {a}Đáp án A chỉ làm bạn dễ chịu hơn, chứ không làm bạn đúng hơn. {c}Đáp án C bỏ đi 35 phần trăm khả năng, mà vẫn có thể xảy ra. {:vui}Đi tìm chỗ mình sai là việc lời cả hai đầu.
+> dap Bạn tin 65% rằng cổ phiếu đang được tích lũy. Việc nào nên làm tiếp theo? | B | r
+a | A | Tìm thêm các bài viết đồng ý với mình | Dễ chịu hơn, không đúng hơn
+b | B | Tìm dữ kiện có thể chứng minh mình sai | Tìm thấy hay không đều có lợi
+c | C | Xóa hai giả thuyết còn lại cho đỡ rối | Bỏ đi 35% khả năng vẫn có thể xảy ra
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về giả thuyết. {a}Hiểu nhầm thứ nhất: nhiều giả thuyết nghĩa là thiếu quyết đoán. {b}Bạn vẫn quyết định được, chỉ là quyết định có tính cả phần chưa biết. {c}Hiểu nhầm thứ hai: càng nhiều giả thuyết càng tốt. {d}Ba là đủ cho hầu hết trường hợp. Mười cái thì không ai theo dõi nổi. {e}Hiểu nhầm thứ ba: giả thuyết 65 phần trăm mà sai, tức là mình kém. {f}Nó vốn đã có 35 phần trăm để sai rồi.
+> nham
+a | b | Nhiều giả thuyết là thiếu quyết đoán | Vẫn quyết định được, có tính phần chưa biết
+c | d | Càng nhiều giả thuyết càng tốt | Ba là đủ cho hầu hết trường hợp
+e | f | Tin 65% mà sai là mình kém | Nó vốn đã có 35% để sai
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, tab Kịch bản được dựng theo đúng cách nghĩ này. {a}Vào trang Phương pháp Wyckoff, {b}nhập mã, {c}chọn tab Kịch bản. {d}Ba hướng được đặt cạnh nhau, mỗi hướng có điều kiện xác nhận và điều kiện vô hiệu. {:nghiem_tuc}Bạn hãy tự chia 100 phần trăm cho ba hướng, trước khi đọc kỹ. {e}Đọc xong, bạn chia lại lần nữa. {:than_thien}Nếu hai lần chia khác nhau, bạn vừa thấy tận mắt bằng chứng làm thay đổi suy nghĩ của mình.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Tab Kịch bản
+> hang
+> ghi d | Mỗi hướng có | lop
+d | ✓ | Điều kiện xác nhận
+d | ✕ | Điều kiện vô hiệu
+> ghi e | Bài tập nhỏ | but | den
+d | 1 | Chia 100% trước khi đọc kỹ
+e | 2 | Đọc xong, chia lại lần nữa
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ghi lại ba điều của bài giả thuyết. {a}Thứ nhất, giữa bằng chứng và quyết định luôn có một bước: dựng nhiều giả thuyết. {b}Thứ hai, chia 100 phần trăm cho các giả thuyết, và không xóa khả năng nhỏ. {c}Thứ ba, hãy đi tìm bằng chứng chống lại ý kiến của mình. Giả thuyết chịu được kiểm tra mới đáng tin hơn.
+> cot
+a | lop | Nhiều giả thuyết | Một bước giữa bằng chứng và quyết định
+b | banh | Chia 100% | Không xóa khả năng nhỏ
+c | bua | Tự bác bỏ | Chịu được kiểm tra mới đáng tin hơn
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành này cần một tờ giấy và mười phút. {a}Lấy năm dữ kiện bạn đã viết ở bài trước. {b}Dựng ba giả thuyết, đặt tên A, B, C. {c}Chia 100 phần trăm, mỗi con số kèm một chữ vì. {d}Viết điều sẽ bác bỏ từng cái. {e}Rồi mở tab Kịch bản trên app để đối chiếu. Bài sau, ta xem {f}chuyện gì xảy ra với con số 65 khi thị trường đưa ra bằng chứng mới. {:vui}Hẹn gặp bạn ở bài 2.13.
+> viec Ba giả thuyết từ năm dữ kiện
+a | Dữ kiện | Năm dòng của bài trước
+b | Giả thuyết | A, B, C
+c | Xác suất | Cộng lại 100%, có chữ vì
+d | Bị bác bỏ nếu | Một điều cho mỗi giả thuyết
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, tab Kịch bản
+> ghi f | Bài sau · 2.13 | sach
+f | ? | Có bằng chứng mới thì con số 65 đổi ra sao?
+> luuy f

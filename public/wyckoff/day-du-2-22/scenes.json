@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-22",
+ "title": "Hãy trở thành Composite Man",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Ngồi vào chiếc ghế khác",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Tình huống một: đi ngang ba tháng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Tình huống hai: giá tăng mạnh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Tình huống ba: giá giảm mạnh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Đổi tư duy, không đổi công cụ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Câu mở đầu cho mọi lần phân tích",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Vì sao đóng vai lại có tác dụng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Bạn là giám đốc đầu tư",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Một lời giải thích hợp lý",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Khi giá rời vùng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

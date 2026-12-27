@@ -1,0 +1,97 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-23",
+ "title": "Khung tư duy bảy bước",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Từ hai mươi hai bài thành một trang giấy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Bước một: quan sát",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Bước hai: gom bằng chứng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Bước ba: dựng giả thuyết",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Bước bốn: mức tin cậy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Bước năm: phân bổ vốn",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Bước sáu và bước bảy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Cả khung trên một hình",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene10",
+   "title": "Làm mẫu: bước một tới bước ba",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene11",
+   "title": "Làm mẫu: bước ba tới bước năm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Làm mẫu: bước sáu và bảy",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene13",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene14",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene18",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

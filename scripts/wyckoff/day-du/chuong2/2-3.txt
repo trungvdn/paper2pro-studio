@@ -1,0 +1,194 @@
+@bai 2.3 | Composite Man là một mô hình tư duy
+@canh 0 | Ba người nhìn một căn nhà
+Ba người cùng đứng trước một căn nhà cũ. {a}Người mua nhà nhìn màu sơn và khu bếp. {b}Kỹ sư nhìn vết nứt trên tường, rồi cúi xuống xem móng. {c}Kiến trúc sư nhìn hướng nắng và lối đi. {:bat_ngo}Cùng một căn nhà, mà ba người thấy ba thứ khác nhau. {:nghiem_tuc}Không phải vì mắt họ khác nhau, mà vì {d}trong đầu họ có ba khuôn mẫu khác nhau để quan sát. Khuôn mẫu đó có tên tiếng Anh là Mental Model, tức mô hình tư duy. Và Composite Man {e}chính là một khuôn mẫu như vậy, dành cho người nhìn thị trường.
+> cot cao=300 so=khong
+a | tim | Người mua nhà | Nhìn màu sơn, khu bếp
+b | xay | Kỹ sư | Nhìn vết nứt, rồi nhìn móng
+c | laban | Kiến trúc sư | Nhìn hướng nắng, lối đi
+> hang
+> cau d | Khác nhau ở đâu? | Ở khuôn mẫu trong đầu, không phải ở đôi mắt | den
+> cau e | Composite Man | Một khuôn mẫu để nhìn thị trường
+> /hang
+
+@canh 0 | Bài này học gì
+Bài 2.3 là bài quan trọng nhất trong phần đầu của chương. {a}Trước hết, bạn sẽ hiểu mô hình tư duy là gì, qua những nghề rất quen thuộc. {b}Tiếp theo, bạn sẽ thấy bộ câu hỏi thay đổi ra sao khi đổi khuôn mẫu. {c}Cuối cùng, bạn sẽ chuyển từ lối nghĩ bắt đầu bằng giá, sang lối nghĩ bắt đầu bằng danh mục. {:than_thien}Bài này là {d}bài thứ ba của phần một. Ta không học thêm sự kiện nào trên biểu đồ. Ta chỉ thay cặp kính đang đeo.
+> cot cao=310
+a | nao | Mô hình tư duy là gì | Qua bác sĩ, kỹ sư và kiến trúc sư
+b | hoi | Bộ câu hỏi mới | Từ ba câu quen thuộc sang năm câu khác
+c | banh | Bắt đầu từ danh mục | Giá đứng ở cuối, không đứng ở đầu
+> dai d
+
+@canh 1 | Mô hình tư duy là gì
+Ta định nghĩa thật gọn. {a}Mô hình tư duy là một khuôn mẫu giúp ta quan sát và giải thích thế giới. Bạn đang dùng nó mỗi ngày mà không để ý. {b}Thấy mây đen, bạn mang áo mưa. {c}Thấy quán đông, bạn đoán món ăn ngon. {:nghiem_tuc}Khuôn mẫu giúp bạn đi từ {d}thứ nhìn thấy tới thứ không nhìn thấy, rất nhanh. {:hoai_nghi}Nhưng nhanh thì cũng có lúc sai. Quán đông có thể vì hôm nay giảm giá. Vậy nên, một người dùng khuôn mẫu giỏi {e}luôn nhớ rằng mình đang suy ra, chứ không phải đang nhìn thấy.
+> cau a | Mô hình tư duy | Khuôn mẫu giúp ta quan sát và giải thích thế giới
+> bang cot=1fr,1fr,1fr dem=17 Nhìn thấy | Suy ra | Có thể sai khi
+b | Mây đen | +Mang áo mưa | ~Gió thổi mây đi
+c | Quán đông | +Món ăn ngon | ~Hôm nay giảm giá
+> hang
+> ghi d | Khuôn mẫu làm gì | nao
+d | • | Đi nhanh từ thứ nhìn thấy tới thứ không nhìn thấy
+> ghi e | Cần nhớ | canh | do
+e | • | Mình đang suy ra, không phải đang nhìn thấy
+> /hang
+
+@canh 1 | Nhìn nguyên nhân, không dừng ở hiện tượng
+Hãy xem ba nghề dùng khuôn mẫu ra sao. {a}Bệnh nhân nói: tôi bị sốt. Bác sĩ không chữa cơn sốt, bác sĩ hỏi vì sao sốt. {b}Máy chủ bị chậm. Kỹ sư không chỉ khởi động lại, kỹ sư tìm chỗ nghẽn. {c}Căn phòng tối. Kiến trúc sư không chỉ lắp thêm đèn, họ xem lại cửa sổ. {:nghiem_tuc}Điểm chung là {d}họ không dừng ở hiện tượng, họ đi tìm nguyên nhân phía sau. Trên thị trường, hiện tượng là {e}giá tăng hay giá giảm. Còn nguyên nhân là cung, cầu, và mục tiêu của những người đang mua bán.
+> bang cot=300,1fr,1fr dem=15 Nghề | Hiện tượng | Câu hỏi đi tìm nguyên nhân
+a | Bác sĩ | Bệnh nhân bị sốt | +Vì sao lại sốt?
+b | Kỹ sư | Máy chủ bị chậm | +Nghẽn ở đâu?
+c | Kiến trúc sư | Căn phòng tối | +Cửa sổ đặt đúng chỗ chưa?
+e | Người đọc thị trường | Giá tăng, giá giảm | *Ai cần mua, ai cần bán, để làm gì?
+> cau d | Điểm chung | Không dừng ở hiện tượng, đi tìm nguyên nhân phía sau
+
+@canh 1 | Ba câu hỏi quen thuộc
+Bây giờ ta nhìn lại những câu mình hay hỏi khi mở bảng giá. {a}Hôm nay giá tăng hay giảm? {b}Có nên mua không? {c}Có nên bán không? {:than_thien}Những câu này rất tự nhiên, ai mới đầu tư cũng hỏi, và không có gì đáng xấu hổ. {:nghiem_tuc}Nhưng cả ba câu có chung một điểm yếu: {d}chúng chỉ chờ một câu trả lời có hoặc không. {e}Không câu nào nhắc tới số tiền, không câu nào nhắc tới thời gian, và không câu nào nhắc tới chuyện nếu sai thì sao.
+> buoc co=36 cach=18
+a | hoi | Hôm nay giá tăng hay giảm? | | den
+b | hoi | Có nên mua không? | | den
+c | hoi | Có nên bán không? | | den
+||
+> cau d | Điểm yếu chung | Chỉ chờ một câu trả lời có hoặc không | do
+> ghi e | Không câu nào nhắc tới | canh | do
+e | ✕ | Số tiền
+e | ✕ | Thời gian
+e | ✕ | Nếu sai thì sao
+
+@canh 1 | Năm câu hỏi của Composite Man
+Cùng mở mã cổ phiếu đó, Composite Man hỏi năm câu khác hẳn. {a}Doanh nghiệp này có đáng để sở hữu không? {b}Tôi cần bao nhiêu cổ phiếu? {c}Thanh khoản hiện tại có đủ để xây dựng vị thế không? {d}Nguồn cung, tức lượng người muốn bán, đang mạnh hay yếu? {e}Nếu tôi mua quá nhanh, giá vốn sẽ thay đổi thế nào? {:nghiem_tuc}Bạn để ý xem: {f}câu có nên mua không thậm chí còn không xuất hiện. Nó sẽ tự có câu trả lời, sau khi năm câu kia được trả lời xong.
+> buoc co=31 cach=10
+a | nha | Doanh nghiệp có đáng để sở hữu không?
+b | kho | Tôi cần bao nhiêu cổ phiếu?
+c | nuoc | Thanh khoản có đủ để xây vị thế không?
+d | can | Nguồn cung đang mạnh hay yếu?
+e | gio | Mua quá nhanh thì giá vốn đổi thế nào?
+||
+> cau f | Câu không xuất hiện | Có nên mua không? | vang
+> ghi f | Vì sao | den | den
+f | • | Trả lời xong năm câu kia thì câu này tự có đáp án
+
+@canh 1 | Bắt đầu từ giá
+Ta vẽ hai lối nghĩ thành hai con đường. Con đường thứ nhất {a}bắt đầu từ giá. Giá tăng, {b}cảm xúc xuất hiện: vui, tiếc, sợ lỡ. Rồi cảm xúc {c}dẫn tới hành động: mua. {:nghiem_tuc}Con đường này rất ngắn, chỉ có ba bước, nên rất nhanh. Vấn đề là {d}giá đổi từng phút, nên cảm xúc cũng đổi từng phút, và hành động cũng đổi theo. {:lo_lang}Cuối ngày, người đi con đường này thường rất mệt, {e}mà không giải thích được vì sao mình đã mua.
+> dong co=34 dem=20 Bắt đầu từ giá | do
+a | Giá
+b | Cảm xúc
+c | Hành động
+||
+> ghi d | Vấn đề | canh | do
+d | • | Giá đổi từng phút
+d | • | Cảm xúc đổi theo
+d | • | Hành động cũng đổi theo
+> cau e | Cuối ngày | Rất mệt, mà không giải thích được vì sao đã mua | do
+
+@canh 1 | Bắt đầu từ danh mục
+Con đường thứ hai đi theo chiều ngược lại. {a}Bắt đầu từ danh mục: tôi đang có gì, còn bao nhiêu tiền? {b}Rồi tới mục tiêu đầu tư: tôi cần gì, trong bao lâu? {c}Từ đó mới có quyết định: mã này có hợp không, bao nhiêu thì vừa? {d}Cuối cùng mới tới giá: mức nào thì tôi chấp nhận? {:nghiem_tuc}Giá vẫn ở đó, vẫn quan trọng, nhưng {e}nó không còn là điểm xuất phát. Nó chỉ là một trong nhiều con số trong việc quản lý cả danh mục.
+> hang cach=40
+> dong co=30 dem=13 Bắt đầu từ danh mục | xanh
+a | Danh mục
+b | Mục tiêu đầu tư
+c | Quyết định
+d | Giá
+> buoc co=28 cach=12
+a | vi | Tôi đang có gì, còn bao nhiêu tiền?
+b | dich | Tôi cần gì, trong bao lâu?
+c | can | Mã này hợp không, bao nhiêu thì vừa?
+d | xu | Mức giá nào tôi chấp nhận?
+> /hang
+> cau e | Thay đổi quan trọng nhất | Giá không còn là điểm xuất phát, chỉ là một con số trong nhiều con số
+
+@canh 2 | Cùng một tin nhắn lúc mười giờ
+Ta thử hai con đường trên cùng một tình huống giả định. {a}Mười giờ sáng, một người bạn nhắn: mã này đang tăng 4%, vào nhanh đi. {b}Bạn đang có 200 triệu đồng, trong đó 150 triệu đã nằm trong ba cổ phiếu, {c}cả ba đều là ngân hàng. {d}Mã được nhắn tới cũng là một ngân hàng. {:hoai_nghi}Đi theo con đường thứ nhất, bạn sẽ làm gì? {e}Đi theo con đường thứ hai, bạn sẽ hỏi câu gì đầu tiên? Dừng lại vài giây và tự trả lời.
+> cau a | Tin nhắn lúc 10 giờ | Mã này đang tăng 4%, vào nhanh đi! | vang
+> bang cot=430,1fr dem=15 Tài khoản của bạn | Con số giả định
+b | Tổng số tiền | 200 triệu đồng
+b | Đã đầu tư | 150 triệu đồng, ba cổ phiếu
+c | Ngành của ba cổ phiếu | *Đều là ngân hàng
+d | Mã được nhắn tới | -Cũng là ngân hàng
+||
+> nghi e | Câu hỏi đầu tiên của bạn là gì?
+
+@canh 2 | Hai con đường, hai kết quả
+Theo con đường thứ nhất, {a}bạn thấy 4%, thấy tiếc, và mua. Nhanh gọn. Theo con đường thứ hai, câu đầu tiên là: {b}danh mục của tôi đang thế nào? {c}Ba phần tư số tiền đã nằm trong một ngành. Mua thêm một ngân hàng nữa, {d}thì khi ngành này gặp chuyện, cả tài khoản cùng đau một lúc. {:nghiem_tuc}Vậy là {e}bạn có câu trả lời trước khi cần nhìn tới con số 4%. Có thể mã đó vẫn tăng tiếp. Nhưng {f}bạn từ chối vì một lý do rõ ràng, chứ không phải vì nhát.
+> chia c
+75 | Ngân hàng, 150 triệu | do
+25 | Tiền mặt, 50 triệu | den
+> hang
+> ghi a | Bắt đầu từ giá | giam | do
+a | 1 | Thấy tăng 4%
+a | 2 | Thấy tiếc, và mua
+> ghi b | Bắt đầu từ danh mục | banh
+b | 1 | Danh mục của tôi đang thế nào?
+d | 2 | Thêm một ngân hàng: ngành gặp chuyện là đau cả tài khoản
+e | 3 | Có câu trả lời trước khi nhìn tới 4%
+> /hang
+> cau f | Khác biệt | Từ chối vì một lý do rõ ràng, không phải vì nhát
+
+@canh 2 | Khuôn mẫu cũng có giới hạn
+Trước khi đi tiếp, ta cần công bằng với khuôn mẫu này. {a}Có những điều Composite Man giúp rất tốt: nhắc ta nghĩ tới quy mô, thời gian, và người ở phía bên kia của lệnh. {b}Cũng có những điều ông không giúp được: ông không cho biết ngày mai giá đi đâu, không đọc thay bạn báo cáo tài chính. {:hoai_nghi}Và có một cái bẫy: {c}cầm búa trong tay thì nhìn gì cũng ra cái đinh. {:nghiem_tuc}Nếu phiên nào bạn cũng thấy bàn tay của Composite Man, {d}thì khuôn mẫu đang dùng bạn, chứ không phải bạn dùng nó.
+> hang
+> ghi a | Giúp tốt | dung
+a | ✓ | Nghĩ tới quy mô và thời gian
+a | ✓ | Nghĩ tới người ở phía bên kia của lệnh
+> ghi b | Không giúp được | sai | do
+b | ✕ | Biết ngày mai giá đi đâu
+b | ✕ | Đọc thay bạn báo cáo tài chính
+> /hang
+> hang
+> cau c | Cái bẫy | Cầm búa trong tay thì nhìn gì cũng ra cái đinh | vang
+> cau d | Dấu hiệu dùng quá tay | Phiên nào cũng thấy bàn tay của Composite Man | do
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Mời bạn thử sức với một câu hỏi nhanh. Trong lối nghĩ bắt đầu từ danh mục, giá cổ phiếu đóng vai trò gì? {a}A, giá không còn quan trọng nữa. {b}B, giá là một trong nhiều con số, được xét sau mục tiêu. {c}C, giá là điều phải xem đầu tiên mỗi sáng. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Trong lối nghĩ bắt đầu từ danh mục, giá cổ phiếu đóng vai trò gì? | B
+a | A | Giá không còn quan trọng nữa
+b | B | Một trong nhiều con số, xét sau mục tiêu
+c | C | Điều phải xem đầu tiên mỗi sáng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Ở câu này, đáp án đúng {r}là B. {b}Giá vẫn cần thiết, vì nó quyết định bạn được lời hay lỗ bao nhiêu, nhưng nó đứng sau câu hỏi mình cần gì. {a}Đáp án A đi quá xa. Bỏ qua giá thì mua đắt lúc nào không hay. {c}Đáp án C chính là con đường ba bước ta vừa bàn. {:than_thien}Nếu bạn đang có thói quen mở bảng giá trước khi rửa mặt, thì bài này viết cho bạn đấy.
+> dap Trong lối nghĩ bắt đầu từ danh mục, giá cổ phiếu đóng vai trò gì? | B | r
+a | A | Giá không còn quan trọng nữa | Bỏ qua giá thì mua đắt lúc nào không hay
+b | B | Một trong nhiều con số, xét sau mục tiêu | Cần thiết, nhưng đứng sau câu hỏi mình cần gì
+c | C | Điều phải xem đầu tiên mỗi sáng | Chính là con đường giá, cảm xúc, hành động
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm khi mới nghe tới mô hình tư duy. {a}Hiểu nhầm thứ nhất: đây là lý thuyết suông, không dùng được. {b}Bạn vừa dùng nó để từ chối một lệnh mua, chỉ với một câu hỏi. {c}Hiểu nhầm thứ hai: có khuôn mẫu rồi thì không cần dữ liệu. {d}Khuôn mẫu chỉ giúp đặt câu hỏi, còn câu trả lời phải lấy từ dữ liệu. {e}Hiểu nhầm thứ ba: chỉ cần một khuôn mẫu là đủ. {f}Người giỏi có nhiều khuôn mẫu, và biết lúc nào nên cất bớt đi.
+> nham
+a | b | Lý thuyết suông, không dùng được | Bạn vừa dùng nó để từ chối một lệnh mua
+c | d | Có khuôn mẫu thì không cần dữ liệu | Khuôn mẫu đặt câu hỏi, dữ liệu trả lời
+e | f | Một khuôn mẫu là đủ | Người giỏi có nhiều, và biết lúc nào nên cất bớt
+
+@canh 4 | Xem trên app
+Bạn có thể tập đi con đường thứ hai với tiền ảo. {a}Mở app Paper2Pro, vào trang Đầu tư giả lập, {b}rồi chọn tab Danh mục trước, khoan vào bảng giá. {c}Ở đó bạn thấy từng mã đang giữ, và tỷ trọng của mỗi mã. {:nghiem_tuc}Hãy trả lời hai câu: {d}mã nào đang chiếm nhiều tiền nhất, và {e}nếu mã đó giảm một phần năm, cả tài khoản mất bao nhiêu? {:than_thien}Trả lời xong hai câu đó rồi, bạn hãy sang bảng giá. Bạn sẽ thấy mình nhìn các con số khác đi.
+> app
+a | Đầu tư giả lập
+b | Tab Danh mục
+c | Xem tỷ trọng từng mã
+> hang
+> ghi d | Câu thứ nhất | banh
+d | 1 | Mã nào đang chiếm nhiều tiền nhất?
+> ghi e | Câu thứ hai | rui | do
+e | 2 | Mã đó giảm một phần năm thì mất bao nhiêu?
+> /hang
+> cau e | Thứ tự | Danh mục trước, bảng giá sau | vang
+
+@canh 5 | Ba điều cần nhớ
+Ta khép lại bài học bằng ba điều. {a}Thứ nhất, mô hình tư duy là khuôn mẫu giúp ta đi từ hiện tượng tới nguyên nhân, và nó có thể sai. {b}Thứ hai, Composite Man thay ba câu hỏi có hay không, bằng năm câu hỏi về giá trị, số lượng, thanh khoản, nguồn cung và giá vốn. {c}Thứ ba, thay đổi lớn nhất là điểm xuất phát: bắt đầu từ danh mục, và để giá đứng ở cuối.
+> cot
+a | nao | Một khuôn mẫu | Đi từ hiện tượng tới nguyên nhân, và có thể sai
+b | hoi | Năm câu hỏi mới | Giá trị, số lượng, thanh khoản, nguồn cung, giá vốn
+c | banh | Điểm xuất phát mới | Bắt đầu từ danh mục, để giá đứng ở cuối
+
+@canh 5 | Thực hành và bài sau
+Bài tập lần này làm trong một ngày giao dịch. {a}Buổi sáng, trước khi xem giá, bạn ghi ra ba dòng: đang có gì, {b}cần gì, {c}còn bao nhiêu tiền. {d}Trong ngày, mỗi lần muốn bấm mua hoặc bán, bạn đánh dấu xem ý muốn đó bắt đầu từ giá, hay từ danh mục. {e}Có thể làm ngay trên trang Đầu tư giả lập của app. Bài sau, ta trả lời một câu rất thật: {f}tôi chỉ có vài trăm triệu, sao phải nghĩ như người quản lý quỹ? {:vui}Hẹn gặp bạn ở bài 2.4.
+> viec Một ngày bắt đầu từ danh mục
+a | Đang có gì | Các mã và tỷ trọng
+b | Cần gì | Mục tiêu, thời gian
+c | Còn bao nhiêu tiền | Số tiền mặt
+d | Mỗi lần muốn bấm lệnh | Từ giá hay từ danh mục?
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Trang Đầu tư giả lập, tab Danh mục
+> ghi f | Bài sau · 2.4 | sach
+f | ? | Vốn nhỏ, sao phải nghĩ như người quản lý quỹ?
+> luuy f

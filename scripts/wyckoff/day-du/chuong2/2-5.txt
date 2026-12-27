@@ -1,0 +1,185 @@
+@bai 2.5 | Composite Man không bắt đầu từ giá
+@canh 0 | Con số đầu tiên bạn nhìn mỗi sáng
+Chín giờ sáng, bạn mở ứng dụng chứng khoán. {:hoai_nghi}Mắt bạn nhìn vào đâu đầu tiên? Gần như ai cũng nhìn vào giá. {a}Hôm nay tăng bao nhiêu? {b}Còn cách đỉnh bao xa? {c}Đã vượt đường trung bình 20 phiên chưa? {:than_thien}Điều đó hoàn toàn tự nhiên, vì giá là thông tin dễ thấy nhất, được in to nhất, và đổi màu liên tục. {:nghiem_tuc}Nhưng Composite Man lại mở đầu bằng một câu khác. {d}Ông hỏi: giá đang phản ánh điều gì? Chỉ khác vài chữ, mà cả buổi sáng của bạn sẽ khác.
+> buoc co=34 cach=16
+a | tang | Hôm nay tăng bao nhiêu? | | den
+b | nui | Còn cách đỉnh bao xa? | | den
+c | nhip | Vượt đường trung bình 20 phiên chưa? | | den
+||
+> cau d | Composite Man hỏi | Giá đang phản ánh điều gì?
+> ghi d | Khác ở đâu | den | den
+d | • | Ba câu kia hỏi về con số
+d | • | Câu này hỏi về nguyên nhân
+
+@canh 0 | Bài này học gì
+Ta bắt đầu phần hai của chương: Composite Man suy nghĩ như thế nào. {a}Trong bài đầu, bạn sẽ hiểu vì sao giá là kết quả, chứ không phải nguyên nhân. {b}Bạn sẽ tập năm câu hỏi để đi từ một phiên tăng giá, về tới điều đứng phía sau. {c}Và bạn sẽ thấy cùng một mức tăng 5%, có thể mang hai ý nghĩa trái ngược. {:than_thien}Phần này có {d}sáu bài, mỗi bài là một thứ Composite Man nhìn. Hôm nay là thứ ông không vội nhìn.
+> cot cao=310
+a | do | Giá là kết quả | Nguyên nhân nằm ở cung và cầu
+b | hoi | Năm câu hỏi | Từ một phiên tăng về tới nguyên nhân
+c | can | Một mức tăng, hai ý nghĩa | Cùng 5% nhưng câu chuyện khác nhau
+> dai d
+
+@canh 1 | Giá là kết quả của một cuộc giằng co
+Hãy hình dung một trận kéo co. {a}Một bên là phe cầu, những người muốn mua. {b}Một bên là phe cung, những người muốn bán. {c}Giá chính là chiếc khăn đỏ buộc ở giữa sợi dây. {:nghiem_tuc}Khăn dịch sang trái hay sang phải là do hai đội kéo. {d}Chiếc khăn không tự kéo được ai cả. Trong phương pháp Wyckoff, giá luôn được xem như vậy: {e}kết quả cuối cùng của cuộc giằng co giữa cung và cầu. {:vui}Nếu chỉ chăm chăm nhìn chiếc khăn, bạn sẽ không biết đội nào đang mệt.
+> the cot=3 cao=170
+a | mua | Phe cầu | Những người muốn mua
+c | co | Chiếc khăn ở giữa | Chính là giá | den
+b | tien | Phe cung | Những người muốn bán | do
+> cau e | Theo Wyckoff | Giá là kết quả cuối cùng của cuộc giằng co giữa cung và cầu
+> cau d | Lưu ý | Chiếc khăn không tự kéo được ai cả | vang
+
+@canh 1 | Giá phản ánh, không tạo ra
+Từ hình ảnh đó, ta có ba câu rất dễ nhầm. {a}Giá không tạo ra xu hướng, giá phản ánh xu hướng. {b}Giá không tạo ra tâm lý, giá phản ánh tâm lý. {c}Giá không tạo ra chu kỳ thị trường, giá phản ánh tiến trình của một chiến dịch đầu tư, tức là quá trình mua vào, nắm giữ rồi bán ra của dòng vốn lớn. {:hoai_nghi}Có bạn sẽ nói: nhưng giá tăng làm người ta hưng phấn mà? {:nghiem_tuc}Đúng, {d}giá có tác động ngược lại tới tâm lý. Nhưng cú đẩy đầu tiên luôn đến từ lệnh mua và lệnh bán.
+> bang cot=300,1fr,1fr dem=18 Về điều gì | Dễ nhầm | Hiểu đúng
+a | Xu hướng | -Giá tạo ra xu hướng | +Giá phản ánh xu hướng
+b | Tâm lý | -Giá tạo ra tâm lý | +Giá phản ánh tâm lý
+c | Chu kỳ | -Giá tạo ra chu kỳ | +Giá phản ánh một chiến dịch đầu tư
+> cau d | Có tác động ngược lại | Nhưng cú đẩy đầu tiên luôn đến từ lệnh mua và lệnh bán | den
+
+@canh 1 | Phần nổi của tảng băng
+Có một hình ảnh khác giúp bạn nhớ lâu hơn: tảng băng trôi. {a}Phần nổi trên mặt nước là giá. Ai cũng thấy. {:nghiem_tuc}Phần chìm bên dưới lớn hơn rất nhiều. {b}Ở đó có lượng hàng mà tổ chức đang nắm, {c}có thanh khoản, {d}có rủi ro, {e}có lợi nhuận kỳ vọng, và {f}có chi phí cơ hội. Năm thứ này chính là năm bài tiếp theo của chúng ta. {:lo_lang}Con tàu nào chỉ tránh phần nổi, thì vẫn có thể đâm vào phần chìm.
+> tangbang
+a | Giá
+b | Lượng hàng nắm giữ
+c | Thanh khoản
+d | Rủi ro
+e | Lợi nhuận kỳ vọng
+f | Chi phí cơ hội
+||
+> ghi a | Ai cũng thấy | mat | den
+a | • | Giá, in to và đổi màu liên tục
+> ghi b | Ít người hỏi | soi
+b | • | Năm thứ nằm dưới mặt nước
+f | • | Cũng là năm bài tiếp theo
+
+@canh 1 | Một phiên tăng 5%
+Ta vào một ví dụ cụ thể. {a}Cổ phiếu này đi ngang hơn một tháng, trong vùng từ 24 đến 26 nghìn đồng. {b}Hôm nay giá đóng cửa ở 27,3, tăng 5% so với hôm qua. {c}Khối lượng cũng lớn hẳn lên. {:vui}Phản ứng tự nhiên nhất là: {d}cổ phiếu mạnh quá! {:nghiem_tuc}Câu đó không sai, nhưng nó dừng lại ở chiếc khăn đỏ. {e}Nó mô tả điều đã xảy ra, và không nói gì về lý do.
+> nen tang5 hien=phien-1
+a | vung | 24 | 26
+b | chay | phien | 0.5
+b | nhan | phien-7 | 27.35 | +5% | xanh
+c | sang | phien
+c | nhan | phien-9 | vol | khối lượng lớn | den
+||
+> ghi a | Nhìn thấy | mat | den
+a | • | Hơn một tháng trong vùng 24 đến 26
+b | • | Hôm nay đóng cửa 27,3
+c | • | Khối lượng lớn hẳn lên
+> cau d | Phản ứng tự nhiên | Cổ phiếu mạnh quá! | vang
+> cau e | Còn thiếu | Mới tả điều đã xảy ra, chưa nói lý do | do
+
+@canh 1 | Năm câu hỏi phía sau con số 5%
+Cũng phiên đó, Composite Man đặt ra năm câu hỏi. {a}Một, điều gì khiến giá tăng? {b}Hai, có người mua mới xuất hiện, hay chỉ là người bán đã cạn? {c}Ba, đây là khởi đầu một đợt tăng thật, hay chỉ là người bán khống phải mua trả lại? {d}Bốn, khối lượng có xác nhận không? {e}Và năm, phiên này có làm thay đổi giả thuyết hiện tại của tôi không? {:nghiem_tuc}Bạn thấy không, {f}câu cuối cùng quan trọng nhất. Vì nó giả định rằng bạn đã có sẵn một giả thuyết, từ trước khi giá tăng.
+> buoc co=30 cach=10
+a | hoi | Điều gì khiến giá tăng?
+b | can | Người mua mới, hay người bán đã cạn?
+c | lap | Đợt tăng thật, hay bán khống mua trả lại?
+d | vol | Khối lượng có xác nhận không?
+e | nao | Có làm thay đổi giả thuyết của tôi không?
+||
+> cau f | Câu quan trọng nhất | Câu thứ năm | vang
+> ghi f | Vì sao | den | den
+f | • | Nó đòi bạn phải có giả thuyết từ trước khi giá tăng
+
+@canh 1 | Cùng 5%, hai nguyên nhân
+Vì sao phải hỏi kỹ như vậy? Vì cùng tăng 5%, nhưng có thể do hai tình huống rất khác. {a}Tình huống thứ nhất, người mua mới vào thật sự. Khối lượng lớn, và những phiên sau giá giữ được trên vùng cũ. {c}Tình huống thứ hai, người bán tạm nghỉ, nên chỉ cần ít lệnh mua là giá nhảy lên. Khối lượng nhỏ, và khi người bán quay lại, giá rơi về chỗ cũ. {:nghiem_tuc}Trên bảng điện, {e}cả hai đều hiện một con số màu xanh giống hệt nhau.
+> phac cao=400
+a | Tình huống 1 | Người mua mới vào thật | Khối lượng lớn, giữ được trên vùng cũ | xanh | vuot
+c | Tình huống 2 | Người bán chỉ tạm nghỉ | Khối lượng nhỏ, rồi rơi về chỗ cũ | do | bay
+> cau e | Trên bảng điện | Cả hai đều là một con số màu xanh giống hệt nhau | vang
+
+@canh 2 | Bạn cần thêm điều gì
+Quay lại cổ phiếu vừa tăng 5%. {a}Bạn đã biết: có một vùng đi ngang, một phiên tăng và khối lượng lớn. {b}Khối lượng phiên này gấp khoảng 2,4 lần trung bình của các phiên trước. {:hoai_nghi}Bây giờ tôi hỏi bạn: {c}muốn phân biệt hai tình huống vừa rồi, bạn cần nhìn thêm điều gì trong vài phiên tới? Hãy dừng lại, và nghĩ ra ít nhất một điều cụ thể có thể kiểm tra được.
+> nen tang5 hien=phien
+a | vung | 24 | 26
+b | sang | phien
+b | nhan | phien-10 | vol | gấp 2,4 lần | den
+||
+> ghi a | Đã biết | dung
+a | ✓ | Vùng đi ngang 24 đến 26
+a | ✓ | Một phiên tăng 5%
+b | ✓ | Khối lượng gấp 2,4 lần
+> nghi c | Vài phiên tới, bạn cần nhìn thêm điều gì?
+
+@canh 2 | Những phiên tiếp theo trả lời
+Điều cần nhìn là {a}giá có giữ được trên vùng cũ hay không, và khối lượng khi giá lùi lại. {b}Ta cho biểu đồ chạy tiếp. Bốn phiên sau, giá lùi nhẹ, nhưng {c}không rơi trở lại dưới 26. {d}Khối lượng lúc lùi nhỏ đi nhiều, tức là không mấy ai vội bán. {:nghiem_tuc}Các dữ kiện này nghiêng về tình huống thứ nhất. {e}Nghiêng về, chứ chưa phải chứng minh. {:than_thien}Nếu giá rơi trở lại vùng cũ với khối lượng lớn, ta sẽ phải nói ngược lại, và điều đó hoàn toàn bình thường.
+> nen tang5 hien=phien
+b | chay | phien+4 | 1.6
+c | muc | 26 | mép cũ 26 | xanh | duoi | 715
+d | nhan | phien-6 | vol | lùi, khối lượng nhỏ | den
+e | chay | phien+10 | 1.8
+||
+> ghi a | Cần nhìn | soi | den
+a | • | Giá có giữ được trên vùng cũ?
+a | • | Khối lượng khi giá lùi lại
+> ghi c | Dữ kiện mới | dung
+c | ✓ | Không rơi trở lại dưới 26
+d | ✓ | Khối lượng lúc lùi nhỏ đi nhiều
+> cau e | Nói cho đúng | Nghiêng về tình huống một, chưa phải chứng minh | vang
+
+@canh 2 | Viết lại một câu nhận xét
+Giờ ta viết lại nhận xét ban đầu. {a}Bản cũ: cổ phiếu mạnh quá, tăng 5% rồi. Bản mới gồm ba phần. {c}Dữ kiện: giá vượt 26 với khối lượng 2,4 lần, bốn phiên sau vẫn giữ được. {d}Cách giải thích: có thể có người mua mới, và người bán không nhiều. {e}Điều kiện đổi ý: nếu giá đóng cửa trở lại dưới 26. {:vui}Bản mới dài hơn hai dòng. {:nghiem_tuc}Nhưng nó {f}cho bạn biết phải làm gì tuần sau, còn bản cũ thì chỉ cho bạn một cảm giác.
+> cau a | Bản cũ | Cổ phiếu mạnh quá, tăng 5% rồi | do
+> bang cot=360,1fr dem=17 Bản mới | Nội dung
+c | Dữ kiện | *Vượt 26, khối lượng 2,4 lần, bốn phiên sau vẫn giữ được
+d | Cách giải thích | Có thể có người mua mới, người bán không nhiều
+e | Điều kiện đổi ý | -Giá đóng cửa trở lại dưới 26
+> cau f | Khác nhau | Bản mới cho biết tuần sau phải làm gì, bản cũ chỉ cho một cảm giác
+
+@canh 3 | Câu hỏi nhanh
+Kiểm tra lại một chút với câu hỏi nhanh. Một cổ phiếu tăng 5% với khối lượng rất nhỏ. Cách nói nào trung thực nhất? {a}A, cổ phiếu rất mạnh, dòng tiền đang vào. {b}B, giá tăng, nhưng chưa có dấu hiệu nhiều người mua thật sự. {c}C, cổ phiếu yếu, chắc chắn sẽ giảm. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Cổ phiếu tăng 5% với khối lượng rất nhỏ. Cách nói nào trung thực nhất? | B
+a | A | Cổ phiếu rất mạnh, dòng tiền đang vào
+b | B | Giá tăng, chưa có dấu hiệu nhiều người mua thật sự
+c | C | Cổ phiếu yếu, chắc chắn sẽ giảm
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án đúng trong trường hợp này {r}là B. {b}Nó mô tả đúng điều nhìn thấy, và để ngỏ phần chưa biết. {a}Đáp án A nói dòng tiền đang vào, trong khi khối lượng nhỏ thì chưa có gì để nói vậy. {c}Đáp án C lại nhảy sang phía ngược lại. Khối lượng nhỏ có thể vì người bán đã cạn, và khi đó giá vẫn đi tiếp được. {:than_thien}Bạn không cần phải có kết luận mỗi ngày.
+> dap Cổ phiếu tăng 5% với khối lượng rất nhỏ. Cách nói nào trung thực nhất? | B | r
+a | A | Cổ phiếu rất mạnh, dòng tiền đang vào | Khối lượng nhỏ chưa cho phép nói vậy
+b | B | Giá tăng, chưa có dấu hiệu nhiều người mua thật sự | Tả đúng điều thấy, để ngỏ phần chưa biết
+c | C | Cổ phiếu yếu, chắc chắn sẽ giảm | Người bán cạn thì giá vẫn đi tiếp được
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm quanh chuyện nhìn giá. {a}Hiểu nhầm thứ nhất: không bắt đầu từ giá, tức là bỏ qua giá. {b}Vẫn phải nhìn giá, chỉ là hỏi thêm một câu vì sao. {c}Hiểu nhầm thứ hai: chỉ báo cho biết nguyên nhân. {d}Đa số chỉ báo quen thuộc được tính ra từ giá, nên chúng cũng là kết quả. {e}Hiểu nhầm thứ ba: phiên tăng nào cũng cần một lý do. {f}Có những phiên chỉ là dao động ngẫu nhiên, và câu trả lời đúng là: tôi chưa biết.
+> nham
+a | b | Không bắt đầu từ giá là bỏ qua giá | Vẫn nhìn giá, chỉ hỏi thêm một câu vì sao
+c | d | Chỉ báo cho biết nguyên nhân | Đa số được tính ra từ giá, nên cũng là kết quả
+e | f | Phiên tăng nào cũng cần một lý do | Có phiên chỉ là ngẫu nhiên: tôi chưa biết
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro có sẵn chỗ để tập thói quen này. {a}Bạn vào trang Phương pháp Wyckoff, {b}nhập một mã, {c}rồi tìm phiên tăng mạnh nhất trong ba tháng gần đây. {d}Che phần nhận định của hệ thống lại, và tự viết ba dòng: dữ kiện, cách giải thích, điều kiện đổi ý. {e}Sau đó mới mở tab Tổng quan để đối chiếu. {:nghiem_tuc}Đừng lo khi khác nhau. Chỗ khác nhau chính là chỗ bạn học được nhiều nhất.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Phiên tăng mạnh nhất ba tháng
+> hang
+> ghi d | Tự viết trước | but
+d | 1 | Dữ kiện
+d | 2 | Cách giải thích
+d | 3 | Điều kiện đổi ý
+> ghi e | Rồi mới đối chiếu | mat | den
+e | → | Mở tab Tổng quan
+e | • | Chỗ khác nhau là chỗ học được nhiều nhất
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Trước khi sang bài mới, bạn ghi lại ba điều. {a}Thứ nhất, giá là kết quả của cuộc giằng co giữa cung và cầu, giống chiếc khăn đỏ trên sợi dây. {b}Thứ hai, thay vì hỏi giá tăng bao nhiêu, hãy hỏi giá đang phản ánh điều gì. {c}Thứ ba, cùng một mức tăng có thể có hai nguyên nhân trái ngược, và những phiên sau sẽ giúp bạn phân biệt.
+> cot
+a | co | Giá là kết quả | Chiếc khăn đỏ trên sợi dây kéo co
+b | hoi | Đổi câu hỏi | Giá đang phản ánh điều gì?
+c | gio | Chờ thêm dữ kiện | Những phiên sau giúp phân biệt nguyên nhân
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành hôm nay gói trong ba dòng chữ. {a}Trên app, bạn vào trang Phương pháp Wyckoff, mở mã DEMO, tìm một phiên tăng mạnh. {b}Dòng một ghi dữ kiện: giá, khối lượng, vị trí. {c}Dòng hai ghi một cách giải thích, bắt đầu bằng chữ có thể. {d}Dòng ba ghi điều kiện khiến bạn đổi ý. Bài sau, ta lặn xuống phần chìm của tảng băng, {e}gặp thứ quan trọng nhất với Composite Man: lượng hàng ông đang nắm trong tay. {:vui}Hẹn gặp bạn ở bài 2.6.
+> viec Ba dòng cho một phiên tăng mạnh
+b | Dữ kiện | Giá, khối lượng, vị trí
+c | Cách giải thích | Có thể...
+d | Điều kiện đổi ý | Nếu...
+||
+> ghi a | Trên app Paper2Pro | viet | den
+a | → | Phương pháp Wyckoff, mã DEMO
+a | → | Tìm một phiên tăng mạnh
+> ghi e | Bài sau · 2.6 | sach
+e | ? | Composite Man đang nắm bao nhiêu hàng?
+> luuy e

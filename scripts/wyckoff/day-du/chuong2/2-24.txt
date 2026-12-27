@@ -1,0 +1,166 @@
+@bai 2.24 | Tổng kết chương: Composite Man trong bạn
+@canh 0 | Người đàn ông ở đầu chương
+Hai mươi ba bài trước, ta gặp một nhân vật tên là Composite Man. {:hoai_nghi}Lúc đó, có lẽ bạn đã tưởng tượng ra {a}một người đàn ông bí ẩn, ngồi trong căn phòng tối, điều khiển cả thị trường. {:than_thien}Bây giờ, bạn nhìn lại hình ảnh ấy xem. {:nghiem_tuc}{b}Ông không phải nhân vật huyền bí. {c}Ông cũng không đại diện cho một nhóm bí mật nào. {d}Vậy ông là ai? Bài cuối cùng này, ta trả lời câu hỏi đó, và khép lại chương hai.
+> hang
+> cau a | Hình ảnh lúc đầu | Một người bí ẩn, ngồi trong căn phòng tối, điều khiển cả thị trường | do
+> ghi b | Bây giờ ta biết | mat
+b | ✕ | Không phải nhân vật huyền bí
+c | ✕ | Không đại diện cho một nhóm bí mật
+> /hang
+> cau d co=38 | Câu hỏi cuối cùng của chương | Vậy ông là ai? | vang
+
+@canh 0 | Bài này học gì
+Bài cuối chương thường nhẹ nhàng hơn một chút. {a}Bạn sẽ nhận ra Composite Man thật ra là một cách suy nghĩ. {b}Bạn sẽ đi lại năm phần của chương, mỗi phần chỉ giữ một câu. {c}Và bạn sẽ có một bài tự kiểm tra, để biết phần nào cần xem lại trước khi sang chương ba. {:than_thien}Đây là {d}bài thứ hai mươi tư, và cũng là vạch đích của chương hai. Chúc mừng bạn đã tới đây.
+> cot cao=310
+a | nao | Một cách suy nghĩ | Composite Man thật ra là ai
+b | sach | Năm phần, năm câu | Đi lại cả chương
+c | viet | Tự kiểm tra | Trước khi sang chương ba
+> dai d
+
+@canh 1 | Một mô hình tư duy
+Composite Man là một mô hình tư duy, tiếng Anh là {a}Mental Model. {b}Một cách suy nghĩ. {c}Một góc nhìn. {d}Một hệ thống ra quyết định. {:hoai_nghi}Mô hình thì dùng để làm gì? {:nghiem_tuc}Giống như tấm bản đồ. {e}Bản đồ không phải là thành phố, trên đó không có quán cà phê nào uống được. {:vui}Nhưng cầm nó, bạn không đi lạc. {f}Composite Man cũng vậy: không có thật, mà rất có ích.
+> cau a co=36 | Composite Man là | Một mô hình tư duy, Mental Model
+> cot cao=215 so=khong
+b | nao | Một cách suy nghĩ | Có thứ tự, có lý do
+c | mat | Một góc nhìn | Từ chiếc ghế của người quản lý vốn
+d | bando | Một hệ thống | Để ra quyết định
+> hang
+> cau e | Giống như tấm bản đồ | Không phải thành phố, nhưng cầm nó thì không đi lạc | den
+> cau f | Composite Man | Không có thật, mà rất có ích | vang
+> /hang
+
+@canh 1 | Phần một và phần hai
+Ta đi lại cả chương, mỗi phần một câu. {a}Phần một: Composite Man đại diện cho dòng vốn lớn, {b}và dòng vốn lớn thì có những giới hạn riêng, nên phải để lại dấu vết. {c}Phần hai: ông không bắt đầu từ giá. {d}Ông nghĩ về lượng hàng, thanh khoản, rủi ro, lợi nhuận kỳ vọng, và chi phí cơ hội. {:nghiem_tuc}Hai phần này cho bạn {e}một đôi mắt khác, để nhìn cùng một biểu đồ mà thấy nhiều hơn.
+> bang cot=260,1fr dem=22 Phần | Giữ lại một câu
+a,b | Phần một | Đại diện cho dòng vốn lớn, có giới hạn riêng, nên để lại dấu vết
+c,d | Phần hai | Không bắt đầu từ giá, mà từ lượng hàng, thanh khoản, rủi ro, kỳ vọng, cơ hội
+> cau e | Hai phần này cho bạn | Một đôi mắt khác, để nhìn cùng một biểu đồ mà thấy nhiều hơn
+
+@canh 1 | Phần ba, bốn và năm
+Phần ba: {a}sáu bước ra quyết định, từ bằng chứng tới học hỏi, và không bước nào cố đoán tương lai. {b}Phần bốn: hai hệ tư duy, một bên phản ứng với giá, một bên phản ứng với bằng chứng. {c}Phần năm: đừng đoán ông, hãy mượn cách ông nghĩ. {:nghiem_tuc}Ba phần này cho bạn {d}một đôi tay khác. {:than_thien}Vì nhìn thấy rồi, thì còn phải biết làm gì tiếp theo, bằng bao nhiêu tiền, và khi nào thì dừng.
+> bang cot=260,1fr dem=20 Phần | Giữ lại một câu
+a | Phần ba | Sáu bước ra quyết định, không bước nào cố đoán tương lai
+b | Phần bốn | Một bên phản ứng với giá, một bên phản ứng với bằng chứng
+c | Phần năm | Đừng đoán ông, hãy mượn cách ông nghĩ
+> cau d | Ba phần này cho bạn | Một đôi tay khác: biết làm gì tiếp theo, bằng bao nhiêu tiền, và khi nào dừng
+
+@canh 1 | Câu quan trọng nhất của chương
+Nếu chỉ được giữ lại một câu của chương hai, tôi sẽ giữ câu này. {a}Đừng cố tìm Composite Man ngoài thị trường. {b}Hãy xây dựng Composite Man trong chính cách bạn suy nghĩ. {:nghiem_tuc}Khi đó, bạn không nhìn thị trường bằng cảm xúc nữa. {c}Bạn nhìn bằng bằng chứng, {d}giả thuyết, {e}mức tin cậy, {f}và phân bổ vốn. {:than_thien}Cảm xúc vẫn còn đó thôi, ai cũng có. Chỉ là {g}nó không còn cầm lái.
+> cau a co=36 | Đừng | Cố tìm Composite Man ngoài thị trường | do
+> cau b co=36 | Hãy | Xây dựng Composite Man trong chính cách bạn suy nghĩ
+> chuoi
+c | Bằng chứng
+d | Giả thuyết
+e | Mức tin cậy
+f | Phân bổ vốn
+> cau g | Còn cảm xúc? | Vẫn còn đó, nhưng không còn cầm lái | vang
+
+@canh 1 | Giá trị lớn nhất của Wyckoff
+Có một điều nữa mà tài liệu gốc nhấn mạnh. {a}Giá trị lớn nhất của phương pháp Wyckoff không nằm ở việc nhận ra dòng tiền thông minh. {b}Nó nằm ở việc giúp bạn xây một hệ thống tư duy, {c}có thể thích nghi khi thị trường thay đổi. {:hoai_nghi}Vì sao chữ thích nghi lại quan trọng? {:nghiem_tuc}Vì thị trường năm sau sẽ khác năm nay. {d}Một mẹo cố định rồi sẽ cũ. {e}Một cách nghĩ biết tự sửa thì không.
+> hang
+> cau a | Không nằm ở | Nhận ra dòng tiền thông minh | do
+> cau b | Mà nằm ở | Xây một hệ thống tư duy
+> /hang
+> hang
+> ghi d | Một mẹo cố định | gio | do
+d | • | Thị trường đổi thì mẹo cũ
+> ghi e | Một cách nghĩ biết tự sửa | vong
+c | • | Thích nghi khi thị trường thay đổi
+e | • | Không cũ đi
+> /hang
+
+@canh 1 | Bạn đã đổi như thế nào
+Hãy so những câu hỏi của bạn, trước và sau chương này. {a}Trước đây: có nên mua không? {b}Bây giờ: bằng chứng có gì, và nên bỏ bao nhiêu? {c}Trước đây: giá sẽ tăng chứ? {d}Bây giờ: có những khả năng nào, và mỗi khả năng bao nhiêu phần trăm? {e}Trước đây: có phải tay to đang vào không? {f}Bây giờ: điều gì sẽ cho tôi biết là tôi sai? {:vui}Cùng một người hỏi, mà khác hẳn, đúng không?
+> bang cot=1fr,1.3fr dem=23 Trước chương này | Bây giờ
+a,b | ~Có nên mua không? | +Bằng chứng có gì, và nên bỏ bao nhiêu?
+c,d | ~Giá sẽ tăng chứ? | +Có những khả năng nào, mỗi khả năng bao nhiêu phần trăm?
+e,f | ~Có phải tay to đang vào không? | +Điều gì sẽ cho tôi biết là tôi sai?
+
+@canh 2 | Bài tập cuối chương
+Bây giờ là bài tập cuối cùng của chương, trên một chu kỳ mô phỏng đầy đủ. {a}Giá đi ngang ở vùng thấp, {b}tăng lên, {c}rồi đi ngang ở vùng cao. {:hoai_nghi}Bạn dừng lại, và ngồi vào chiếc ghế của giám đốc đầu tư. {d}Ở vùng cao này, bạn đặt câu hỏi gì, và cần thấy bằng chứng nào? Viết ra ít nhất hai câu hỏi, trước khi nghe tiếp.
+> nen chuKy hien=ngang1
+a | chay | het1 | 0.6
+b | chay | dinh | 1.2
+c | chay | het2 | 1.2
+||
+> ghi a | Bạn thấy | mat | den
+a | 1 | Đi ngang ở vùng thấp
+b | 2 | Tăng lên
+c | 3 | Đi ngang ở vùng cao
+> nghi d | Hai câu hỏi của giám đốc đầu tư?
+
+@canh 2 | Những câu hỏi hay
+Có rất nhiều câu hỏi hay, đây là vài ví dụ. {a}Ở vùng này, mỗi lần giá lên thì khối lượng ra sao, giá có đi xa được không? {b}Nếu mình đang có lượng hàng lớn, đây có phải nơi đủ người mua để bán bớt? {c}Lợi nhuận kỳ vọng còn lại, có xứng với rủi ro không? {d}Có cơ hội nào khác tốt hơn không? {:nghiem_tuc}Bạn để ý xem, {e}không câu nào cần biết ngày mai giá đi đâu.
+> buoc co=31
+a | vol | Giá lên thì khối lượng ra sao? | Có đi xa được không?
+b | kho | Đây có phải nơi đủ người mua? | Nếu đang có lượng hàng lớn
+c | can | Kỳ vọng còn lại có xứng với rủi ro? | Phần còn lại, không phải phần đã qua
+d | xu | Có cơ hội nào tốt hơn không? | Chi phí cơ hội
+||
+> cau e | Để ý | Không câu nào cần biết ngày mai giá đi đâu | vang
+
+@canh 2 | Tự kiểm tra trước chương ba
+Trước khi sang chương mới, bạn tự kiểm tra bằng năm câu. Trả lời được trơn tru thì đánh dấu, còn ngập ngừng thì xem lại bài tương ứng. {a}Vì sao dòng vốn lớn không mua xong trong một ngày? Bài 2.6 và 2.7. {b}Lợi nhuận kỳ vọng tính thế nào? Bài 2.9. {c}Bằng chứng khác giải thích ở đâu? Bài 2.11. {d}Khi hai giới hạn vốn khác nhau thì lấy số nào? Bài 2.14. {e}Bảy bước là gì? Bài 2.23.
+> bang cot=1fr,320 dem=19 Tự hỏi | Xem lại
+a | Vì sao dòng vốn lớn không mua xong trong một ngày? | Bài 2.6, 2.7
+b | Lợi nhuận kỳ vọng tính thế nào? | Bài 2.9
+c | Bằng chứng khác giải thích ở đâu? | Bài 2.11
+d | Hai giới hạn vốn khác nhau thì lấy số nào? | Bài 2.14
+e | Bảy bước là gì? | Bài 2.23
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh cuối cùng của chương hai, mời bạn. Composite Man là gì? {a}A, một nhóm nhà đầu tư lớn đang bí mật điều khiển thị trường. {b}B, một chỉ báo kỹ thuật để tìm điểm mua. {c}C, một mô hình tư duy, giúp ta ra quyết định theo bằng chứng. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Composite Man là gì? | C
+a | A | Một nhóm lớn đang bí mật điều khiển thị trường
+b | B | Một chỉ báo kỹ thuật để tìm điểm mua
+c | C | Một mô hình tư duy, giúp ra quyết định theo bằng chứng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án cuối cùng của chương hai {r}là C. {c}Một cách suy nghĩ, mà bạn có thể mượn và luyện mỗi ngày. {a}Đáp án A biến ông thành một câu chuyện, và lấy đi quyền sửa sai của bạn. {b}Đáp án B tìm một đường tắt, trong khi giá trị nằm ở cả quá trình. {:vui}Nếu bạn trả lời được câu này bằng lời của chính mình, thì chương hai đã xong việc của nó.
+> dap Composite Man là gì? | C | r
+a | A | Một nhóm lớn đang bí mật điều khiển thị trường | Thành một câu chuyện, mất quyền sửa sai
+b | B | Một chỉ báo kỹ thuật để tìm điểm mua | Giá trị nằm ở cả quá trình
+c | C | Một mô hình tư duy, giúp ra quyết định theo bằng chứng | Có thể mượn và luyện mỗi ngày
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm hay mang theo khi rời chương này. {a}Hiểu nhầm thứ nhất: học xong là hết cảm xúc. {b}Cảm xúc vẫn tới. Quy trình giúp bạn không quyết định trong lúc nó tới. {c}Hiểu nhầm thứ hai: phải thuộc hết mới được thực hành. {d}Thực hành bằng tiền ảo ngay, rồi quay lại đọc sẽ hiểu nhanh hơn. {e}Hiểu nhầm thứ ba: đã có khung tư duy thì không cần học biểu đồ. {f}Khung cần bằng chứng, và chương sau sẽ dạy bạn đọc bằng chứng.
+> nham
+a | b | Học xong là hết cảm xúc | Cảm xúc vẫn tới, quy trình giữ quyết định lại
+c | d | Phải thuộc hết mới được thực hành | Thực hành tiền ảo ngay, rồi đọc lại
+e | f | Có khung thì không cần học biểu đồ | Khung cần bằng chứng, chương sau sẽ dạy
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn có thể ôn lại chương hai theo cách riêng. {a}Mở trang Khóa học, khóa Phương pháp Wyckoff. {b}Bài nào chưa chắc, đọc lại phần chữ, và làm phần câu hỏi. {c}Sau đó mở trang Phương pháp Wyckoff, lấy một mã, {d}điền phiếu bảy bước của bài trước. {:nghiem_tuc}Nếu điền được mà không cần mở lại bài, {:vui}thì bạn đã sẵn sàng cho chương ba.
+> app
+a | Khóa học
+a | Phương pháp Wyckoff
+b | Bài chưa chắc
+> hang
+> ghi b | Ôn lại | sach | den
+b | • | Đọc lại phần chữ
+b | • | Làm phần câu hỏi
+> ghi c | Áp dụng | nen
+c | • | Trang Phương pháp Wyckoff, lấy một mã
+d | • | Điền phiếu bảy bước
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Ba điều cuối cùng của chương hai. {a}Thứ nhất, Composite Man là một mô hình tư duy, không phải một người. {b}Thứ hai, bắt đầu bằng quan sát và bằng chứng, đừng bắt đầu bằng niềm tin hay câu chuyện. {c}Thứ ba, ta không học để đoán đúng nhiều nhất, ta học để ra những quyết định ngày càng tốt hơn, trong một thế giới không ai biết chắc ngày mai.
+> cot
+a | nao | Một mô hình tư duy | Không phải một người
+b | mat | Bắt đầu bằng bằng chứng | Không bằng niềm tin hay câu chuyện
+c | tang | Quyết định tốt dần lên | Không phải đoán đúng nhiều nhất
+
+@canh 5 | Thực hành và chương sau
+Phần thực hành cuối chương, bạn viết cho chính mình. {a}Viết một câu: với tôi, Composite Man là gì? {b}Viết hai thói quen cũ bạn muốn bỏ. {c}Viết một thói quen mới sẽ giữ trong ba mươi ngày. {d}Dán tờ giấy đó cạnh màn hình, {e}rồi mở app, làm một phiếu bảy bước. Ở chương ba, ta học ba định luật của Wyckoff, mở đầu bằng một câu hỏi lớn: {f}thị trường có thật sự ngẫu nhiên không? {:vui}Cảm ơn bạn đã đi hết chương hai. Hẹn gặp lại ở chương ba.
+> viec Tờ giấy dán cạnh màn hình
+a | Với tôi, Composite Man là | Một câu của bạn
+b | Muốn bỏ | Hai thói quen cũ
+c | Sẽ giữ 30 ngày | Một thói quen mới
+d | Đặt ở đâu | Cạnh màn hình
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, phiếu bảy bước
+> ghi f | Chương sau · 3.1 | sach
+f | ? | Thị trường có thật sự ngẫu nhiên không?
+> luuy f

@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-6",
+ "title": "Composite Man nhìn Inventory",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Cùng một phiên tăng, hai cảm xúc",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Inventory là gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Vì sao quan trọng hơn giá",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Trạng thái một: mới có 10%",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Trạng thái hai: đã có 90%",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Trạng thái ba: đã quá nhiều",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Hành động phụ thuộc lượng hàng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Đọc một đoạn đi ngang dài",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Suy luận từ khối lượng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Phiên trả lời",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

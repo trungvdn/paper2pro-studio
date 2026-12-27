@@ -1,0 +1,177 @@
+@bai 2.9 | Composite Man nhìn lợi nhuận kỳ vọng
+@canh 0 | Hai cơ hội trên bàn
+Trên bàn có hai cơ hội đầu tư. {a}Cơ hội A hứa hẹn lãi 50 phần trăm. {b}Cơ hội B chỉ có 20 phần trăm. {:hoai_nghi}Bạn chọn cái nào? Khoan đã, còn một con số nữa. {c}Cơ hội A có xác suất thành công 20 phần trăm. {d}Cơ hội B có xác suất thành công 80 phần trăm. {:bat_ngo}Bây giờ bạn còn chọn như lúc nãy không? {:nghiem_tuc}Con số đầu tiên luôn được in rất to trên quảng cáo. {e}Con số thứ hai mới là thứ Composite Man đi tìm.
+> bang cot=1fr,1fr,1fr dem=26 co=38 Cơ hội | Lãi nếu thành công | Xác suất thành công
+a,c | A | +50% | -20%
+b,d | B | *20% | +80%
+> cau e | Con số thứ hai | Mới là thứ Composite Man đi tìm | vang
+
+@canh 0 | Bài này học gì
+Sau bài này, bạn biết cách so sánh hai cơ hội cho công bằng. {a}Trước hết, hiểu đúng lợi nhuận kỳ vọng là gì, và nó không phải là lời hứa. {b}Sau đó, tự tính được nó bằng một công thức có đúng hai phép nhân. {c}Rồi nhìn ra điểm yếu của con số này, để không tin nó quá mức. {:than_thien}Đây là {d}bài thứ năm của phần hai. Bài trước ta tính phần có thể mất, hôm nay ta tính phần có thể được, và cộng hai phần lại.
+> cot cao=310
+a | phantram | Hiểu đúng khái niệm | Là một ước tính, không phải lời hứa
+b | tinh | Tự tính được | Hai phép nhân, rồi cộng lại
+c | canh | Biết điểm yếu | Để không tin con số quá mức
+> dai d
+
+@canh 1 | Kỳ vọng không phải lời hứa
+Chữ kỳ vọng trong tiếng Việt rất dễ gây hiểu nhầm. {:nghiem_tuc}{a}Lợi nhuận kỳ vọng, tiếng Anh là Expected Return, không có nghĩa là chắc chắn sẽ kiếm được 30 phần trăm. {b}Nó trả lời một câu hỏi khác: với thông tin hiện tại, nếu tôi lặp lại quyết định này rất nhiều lần, thì trung bình mỗi lần tôi được bao nhiêu? {:than_thien}Giống như {c}dự báo thời tiết nói 70 phần trăm có mưa. Hôm nay có thể vẫn nắng. Nhưng {d}nếu mười ngày như vậy đều mang ô, bạn sẽ đúng nhiều hơn sai.
+> hang
+> cau a | Không phải | Chắc chắn sẽ kiếm được 30% | do
+> cau b | Mà là | Nếu lặp lại rất nhiều lần, trung bình mỗi lần được bao nhiêu?
+> /hang
+> hang
+> ghi c | Giống dự báo thời tiết | nuoc | den
+c | • | 70% có mưa, hôm nay vẫn có thể nắng
+> ghi d | Nhưng về lâu dài | dung
+d | ✓ | Mười ngày như vậy đều mang ô, đúng nhiều hơn sai
+> /hang
+
+@canh 1 | Công thức hai phép nhân
+Công thức rất ngắn. {a}Lấy xác suất thắng, nhân với số tiền được khi thắng. {b}Trừ đi xác suất thua, nhân với số tiền mất khi thua. {:nghiem_tuc}Bạn chú ý vế thứ hai. {c}Rất nhiều người chỉ nhớ vế đầu, tức là chỉ tính phần được. {:hoai_nghi}Trong ví dụ mở bài cũng vậy, ta mới biết phần lãi, {d}chưa ai nói nếu thua thì mất bao nhiêu. {:nghiem_tuc}Thiếu con số đó, mọi phép so sánh đều chưa xong.
+> bang cot=360,1fr dem=26 co=34 Phần | Cách tính
+a | Phần được | +Xác suất thắng × số tiền được
+b | Phần mất | -Xác suất thua × số tiền mất
+b | Kỳ vọng | *Phần được trừ phần mất
+> hang
+> ghi c | Hay bị quên | canh | do
+c | ✕ | Chỉ tính vế đầu, tức là chỉ tính phần được
+> cau d | Ví dụ mở bài còn thiếu | Nếu thua thì mất bao nhiêu? | vang
+> /hang
+
+@canh 1 | Tính cho cơ hội A và B
+Ta thêm giả định cho đủ: {a}nếu thua, cả hai đều mất 10 phần trăm. {b}Cơ hội A: 20 phần trăm nhân 50, được 10. {c}Trừ đi 80 phần trăm nhân 10, là 8. {d}Còn lại 2 phần trăm. {e}Cơ hội B: 80 phần trăm nhân 20, được 16. {f}Trừ đi 20 phần trăm nhân 10, là 2. {g}Còn lại 14 phần trăm. {:bat_ngo}Cơ hội trông kém hấp dẫn hơn, {h}lại có kỳ vọng cao gấp bảy lần.
+> bang cot=230,1fr,1fr,1fr dem=22 co=32 Cơ hội | Phần được | Phần mất | Kỳ vọng
+b,d | A | 20% × 50% = 10% | 80% × 10% = 8% | *+2%
+e,g | B | 80% × 20% = 16% | 20% × 10% = 2% | ++14%
+> hang
+> ghi a | Giả định thêm | tinh | den
+a | • | Nếu thua, cả hai đều mất 10%
+c | • | A mất nhiều lần hơn
+f | • | B ít khi phải trả khoản lỗ
+> cau h | Kết quả | Cơ hội trông kém hấp dẫn hơn lại có kỳ vọng cao gấp bảy lần
+> /hang
+
+@canh 1 | Vì sao ta hay chọn A
+Vậy vì sao nhiều người vẫn chọn A? {a}Vì con số 50 phần trăm tạo ra một hình ảnh rất rõ. Ta thấy ngay số tiền lãi, thấy luôn cả việc sẽ tiêu gì. {b}Còn xác suất 20 phần trăm thì mờ nhạt, khó hình dung. {:than_thien}Tờ vé số cũng hoạt động theo cách đó. {c}Giải thưởng thì in to, còn cơ hội trúng thì ít ai nhắc. {:nghiem_tuc}Mẹo nhỏ để chống lại: {d}hãy đổi phần trăm thành số lần. 20 phần trăm nghĩa là làm mười lần, thì tám lần thua.
+> hang
+> ghi a | Dễ hình dung | mat
+a | ✓ | 50%: thấy ngay số tiền lãi
+> ghi b | Khó hình dung | hoi | do
+b | ✕ | 20%: mờ nhạt, dễ bỏ qua
+> /hang
+> luoi o=66 d | 10 | 10 | Xác suất 20% đổi thành số lần
+d | 2 | 2 lần thắng | xanh
+d | 8 | 8 lần thua | do
+> cau c | Tờ vé số | Giải thưởng in to, cơ hội trúng thì ít ai nhắc | vang
+
+@canh 1 | Xác suất lấy ở đâu ra
+Câu hỏi khó nhất là đây. {:hoai_nghi}Con số 20 hay 80 phần trăm từ đâu mà có? {a}Nó không có sẵn ở đâu cả, và không ai đưa cho bạn con số chính xác. {:nghiem_tuc}Nó là một ước lượng, dựa trên ba thứ: {b}bằng chứng bạn đang có, {c}các giả thuyết bạn đặt ra, và {d}mức tin cậy cho từng giả thuyết. {:than_thien}Ba thứ này là ba bài đầu của phần ba. Lúc này, bạn chỉ cần nhớ: {e}ước lượng thô có suy nghĩ vẫn hơn là không ước lượng gì.
+> chuoi
+b | Bằng chứng
+c | Giả thuyết
+d | Mức tin cậy
+d | Xác suất ước lượng
+> hang
+> cau a | Sự thật | Không ai đưa cho bạn con số chính xác | den
+> cau e | Nhớ rằng | Ước lượng thô có suy nghĩ vẫn hơn là không ước lượng gì
+> /hang
+
+@canh 1 | Vì sao cần nhiều kịch bản
+Ngoài đời, ít khi chỉ có thắng và thua. {a}Vì vậy, Composite Man chia tương lai thành vài kịch bản. {b}Kịch bản tốt, xác suất 30 phần trăm, lãi 40. {c}Kịch bản bình thường, 50 phần trăm, lãi 5. {d}Kịch bản xấu, 20 phần trăm, lỗ 25. {:nghiem_tuc}Nhân từng dòng rồi cộng lại: {e}12, cộng 2,5, trừ 5, bằng 9,5 phần trăm. {f}Ba xác suất phải cộng lại đúng bằng 100. Nếu không, bạn đang quên một khả năng nào đó.
+> bang cot=360,1fr,1fr,1fr dem=17 Kịch bản | Xác suất | Kết quả | Đóng góp
+b,e | Tốt | 30% | Lãi 40% | ++12%
+c,e | Bình thường | 50% | Lãi 5% | ++2,5%
+d,e | Xấu | 20% | Lỗ 25% | -−5%
+f,e | Cộng lại | 100% |  | *+9,5%
+> hang
+> cau a | Cách làm | Chia tương lai thành vài kịch bản | den
+> cau f | Tự kiểm tra | Ba xác suất phải cộng lại đúng bằng 100%
+> /hang
+
+@canh 2 | Bài tập có bẫy
+Đến lượt bạn. {a}Cơ hội C: xác suất thắng 90 phần trăm, lãi 5 phần trăm. {b}Nhưng nếu thua, mất 60 phần trăm. {c}Cơ hội D: xác suất thắng 40 phần trăm, lãi 30 phần trăm. {d}Nếu thua, mất 10 phần trăm. {:hoai_nghi}Nghe qua thì C rất an toàn, vì thắng tới chín lần trong mười. {e}Bạn thử tính kỳ vọng của từng cơ hội, rồi mới chọn. Tôi chờ bạn vài giây.
+> bang cot=200,1fr,1fr,1fr dem=26 co=32 Cơ hội | Xác suất thắng | Lãi nếu thắng | Lỗ nếu thua
+a,b | C | +90% | 5% | -−60%
+c,d | D | 40% | 30% | *−10%
+> nghi e | Tính kỳ vọng của C và D, rồi mới chọn
+
+@canh 2 | Cái bẫy của tỷ lệ thắng
+Ta tính nhé. {a}Cơ hội C: 90 phần trăm nhân 5, được 4,5. {b}Trừ 10 phần trăm nhân 60, là 6. {:lo_lang}{c}Kết quả là âm 1,5 phần trăm. {d}Cơ hội D: 40 phần trăm nhân 30, được 12. {e}Trừ 60 phần trăm nhân 10, là 6. {f}Kết quả là dương 6 phần trăm. {:nghiem_tuc}Cơ hội thắng chín lần trong mười, {g}lại làm bạn nghèo đi về lâu dài. Vì chỉ một lần thua đã lấy đi hơn mười lần thắng.
+> bang cot=200,1fr,1fr,1fr dem=22 co=32 Cơ hội | Phần được | Phần mất | Kỳ vọng
+a,c | C | 90% × 5% = 4,5% | 10% × 60% = 6% | -−1,5%
+d,f | D | 40% × 30% = 12% | 60% × 10% = 6% | ++6%
+> hang
+> ghi b | Cơ hội C | canh | do
+b | • | Một lần thua lấy đi hơn mười lần thắng
+> ghi e | Cơ hội D | dung
+e | • | Thua nhiều lần hơn, nhưng mỗi lần thua nhỏ
+> /hang
+> cau g | Cái bẫy | Tỷ lệ thắng cao vẫn có thể làm bạn nghèo đi | vang
+
+@canh 2 | Giới hạn của phép tính
+Trước khi bạn mang công thức này đi khắp nơi, có vài lời nhắc. {a}Thứ nhất, kỳ vọng chỉ đúng khi lặp lại nhiều lần. Một lần thì chuyện gì cũng có thể xảy ra. {b}Thứ hai, xác suất là ước lượng của bạn, nên hãy thử đổi nó đi một chút. {c}Với cơ hội B, nếu xác suất chỉ là 60, thay vì 80, thì kỳ vọng còn 8 phần trăm. {:nghiem_tuc}Vẫn dương, vậy là khá vững. {d}Nếu chỉ lệch một chút mà từ dương thành âm, thì cơ hội đó quá mong manh.
+> thanh nhan=330 cao=50 Cơ hội B khi xác suất thắng thay đổi | 17 | c | Lãi 20% nếu thắng, lỗ 10% nếu thua
+c | Thắng 80% | 14 | kỳ vọng +14%
+c | Thắng 60% | 8 | kỳ vọng +8%
+d | Thắng 40% | 2 | kỳ vọng +2% | den
+> hang
+> ghi a | Lời nhắc thứ nhất | lap | den
+a | • | Chỉ đúng khi lặp lại nhiều lần
+> ghi b | Lời nhắc thứ hai | sua | den
+b | • | Thử đổi xác suất đi một chút
+> /hang
+> cau d | Quá mong manh | Lệch một chút mà từ dương thành âm | do
+
+@canh 3 | Câu hỏi nhanh
+Ta dừng ở câu hỏi nhanh của bài lợi nhuận kỳ vọng. Một cơ hội có xác suất thắng 50 phần trăm, thắng thì lãi 20, thua thì lỗ 10. Lợi nhuận kỳ vọng là bao nhiêu? {a}A, 20 phần trăm. {b}B, 5 phần trăm. {c}C, 0 phần trăm, vì thắng thua ngang nhau. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Xác suất thắng 50%, thắng lãi 20%, thua lỗ 10%. Lợi nhuận kỳ vọng là bao nhiêu? | B
+a | A | 20%
+b | B | 5%
+c | C | 0%, vì thắng thua ngang nhau
+
+@canh 3 | Đáp án câu hỏi nhanh
+Lần này, đáp án đúng {r}là B. {b}50 phần trăm nhân 20 là 10, trừ 50 phần trăm nhân 10 là 5, còn lại 5. {a}Đáp án A chỉ nhìn phần lãi khi thắng. {c}Đáp án C thì quên rằng số tiền thắng lớn gấp đôi số tiền thua. {:nghiem_tuc}Đây là một ý rất quan trọng: chỉ cần thắng một nửa số lần, bạn vẫn có thể có lãi, miễn là lúc thắng được nhiều hơn lúc thua.
+> dap Xác suất thắng 50%, thắng lãi 20%, thua lỗ 10%. Lợi nhuận kỳ vọng là bao nhiêu? | B | r
+a | A | 20% | Chỉ nhìn phần lãi khi thắng
+b | B | 5% | 50% × 20% trừ 50% × 10%
+c | C | 0%, vì thắng thua ngang nhau | Quên rằng thắng được gấp đôi lúc thua
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về lợi nhuận kỳ vọng. {a}Hiểu nhầm thứ nhất: kỳ vọng 14 phần trăm là năm nay sẽ lãi 14 phần trăm. {b}Đó là trung bình của rất nhiều lần, không phải kết quả của một lần. {c}Hiểu nhầm thứ hai: tỷ lệ thắng càng cao càng tốt. {d}Còn phải xem thua thì mất bao nhiêu. {e}Hiểu nhầm thứ ba: kỳ vọng dương thì bỏ hết tiền vào. {f}Kỳ vọng dương vẫn có thể thua nhiều lần liên tiếp, nên bài trước về rủi ro luôn đi kèm.
+> nham
+a | b | Kỳ vọng 14% là năm nay sẽ lãi 14% | Đó là trung bình của rất nhiều lần
+c | d | Tỷ lệ thắng càng cao càng tốt | Còn phải xem thua thì mất bao nhiêu
+e | f | Kỳ vọng dương thì bỏ hết tiền vào | Vẫn có thể thua nhiều lần liên tiếp
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn đã có sẵn khung ba kịch bản. {a}Vào trang Phương pháp Wyckoff, {b}nhập một mã, {c}chọn tab Kịch bản. {d}Bạn sẽ thấy ba hướng: tăng giá, đi ngang và giảm giá. {e}Với mỗi hướng, bạn tự ghi hai con số: xác suất theo ước lượng của bạn, và kết quả nếu nó xảy ra. {:nghiem_tuc}Rồi nhân và cộng. {:than_thien}Con số cuối cùng không quan trọng bằng việc bạn đã nghĩ đủ cả ba hướng.
+> app
+a | Phương pháp Wyckoff
+b | Nhập một mã
+c | Tab Kịch bản
+> bang cot=1fr,1fr,1fr dem=18 Hướng trên app | Xác suất bạn ước lượng | Kết quả nếu xảy ra
+d,e | Tăng giá | ~... % | ~Lãi ... %
+d,e | Đi ngang | ~... % | ~Gần 0%
+d,e | Giảm giá | ~... % | ~Lỗ ... %
+
+@canh 5 | Ba điều cần nhớ
+Từ bài này, bạn mang theo ba điều. {a}Thứ nhất, lợi nhuận kỳ vọng là trung bình của nhiều lần, không phải lời hứa cho một lần. {b}Thứ hai, luôn tính đủ hai vế: phần được và phần mất, mỗi vế nhân với xác suất của nó. {c}Thứ ba, xác suất là ước lượng, nên hãy thử đổi nó đi một chút, xem kết luận có còn đứng vững không.
+> cot
+a | lap | Trung bình nhiều lần | Không phải lời hứa cho một lần
+b | tinh | Tính đủ hai vế | Phần được và phần mất, nhân với xác suất
+c | sua | Thử đổi xác suất | Xem kết luận có còn đứng vững không
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành, bạn chọn một mã đang định mua. {a}Viết ba kịch bản: tốt, bình thường, xấu. {b}Ghi xác suất cho từng kịch bản, sao cho cộng lại bằng 100. {c}Ghi kết quả nếu nó xảy ra. {d}Nhân, cộng, rồi thử giảm xác suất của kịch bản tốt đi 10 điểm. {e}Bạn có thể dựa vào tab Kịch bản trên app để viết. Bài sau khép lại phần hai, với một loại chi phí không ai gửi hóa đơn: {f}chi phí cơ hội. {:vui}Hẹn gặp bạn ở bài 2.10.
+> viec Ba kịch bản cho một mã định mua
+a | Kịch bản | Tốt, bình thường, xấu
+b | Xác suất | Cộng lại bằng 100%
+c | Kết quả | Lãi hoặc lỗ bao nhiêu
+d | Thử lại | Giảm kịch bản tốt 10 điểm
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Phương pháp Wyckoff, tab Kịch bản
+> ghi f | Bài sau · 2.10 | sach
+f | ? | Chi phí nào không ai gửi hóa đơn?
+> luuy f

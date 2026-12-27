@@ -1,0 +1,179 @@
+@bai 2.15 | Theo dõi: mua xong mới là bắt đầu
+@canh 0 | Ba tuần nghiên cứu, ba tháng im lặng
+Có một nhà đầu tư dành ba tuần để nghiên cứu một doanh nghiệp. {a}Đọc báo cáo tài chính, vẽ biểu đồ, hỏi bạn bè trong ngành, rất nghiêm túc. {b}Rồi bấm nút mua. {:nghiem_tuc}Và từ hôm đó, {c}ba tháng liền, người ấy không mở lại tập ghi chép lần nào. {:hoai_nghi}Đến khi nhớ ra, thì lợi nhuận quý đã giảm, giá đã rời khỏi vùng cũ. {d}Nghiên cứu lúc đầu có sai không? Không. Nó chỉ {e}đã cũ. Hôm nay ta học cách giữ cho một quyết định luôn còn tươi.
+> chuoi
+a | Ba tuần nghiên cứu
+b | Bấm nút mua
+c | Ba tháng im lặng
+> hang
+> cau d | Nghiên cứu lúc đầu có sai không? | Không | den
+> cau e | Vậy vấn đề là gì? | Nó đã cũ | do
+> /hang
+
+@canh 0 | Bài này học gì
+Bước thứ năm của quy trình là theo dõi, tiếng Anh là Monitoring. {a}Bạn sẽ biết bảy thứ mà người quản lý danh mục nhìn lại sau khi mua. {b}Bạn sẽ thấy cách một thông tin mới đi ngược lên, làm thay đổi mức tin cậy và số tiền. {c}Và bạn sẽ có một lịch theo dõi đủ nhẹ để làm được nhiều năm, thay vì nhìn bảng giá cả ngày. {:than_thien}Đây là {d}bài thứ năm trong sáu bài của phần ba, sắp về đích rồi.
+> cot cao=310
+a | mat | Bảy thứ cần nhìn lại | Sau khi đã mua
+b | vong | Tin mới đi ngược lên | Đổi mức tin cậy và số tiền
+c | lich | Một lịch đủ nhẹ | Làm được nhiều năm
+> dai d
+
+@canh 1 | Mua chưa phải là xong
+Rất nhiều người nghĩ quyết định đầu tư có hai bước: {a}mua, {b}rồi xong. {:nghiem_tuc}Với Composite Man, lúc mua xong {c}thì quyết định mới chỉ bắt đầu. {d}Hãy nghĩ tới người trồng cây. Gieo hạt xong, họ đâu có đóng cổng vườn, rồi ba tháng sau quay lại hái quả. {e}Họ xem đất có khô không, lá có sâu không, sắp có bão không. {:than_thien}Không phải vì lo lắng, mà vì cái cây đang sống. {f}Vị thế của bạn cũng vậy.
+> hang
+> dong Cách nghĩ hay gặp | do
+a | Mua
+b | Xong
+> dong Composite Man | xanh
+c | Mua
+c | Quyết định mới bắt đầu
+> /hang
+> hang
+> ghi d | Người trồng cây xem lại | mam
+e | • | Đất có khô không?
+e | • | Lá có sâu không?
+e | • | Sắp có bão không?
+> cau f | Vì cái cây đang sống | Vị thế của bạn cũng vậy | vang
+> /hang
+
+@canh 1 | Bảy thứ cần nhìn lại
+Vậy cụ thể nhìn lại những gì? Có bảy thứ. {a}Một, bằng chứng mới có gì khác trước. {b}Hai là lực bán, và {c}ba là lực mua, còn cân bằng như cũ không. {d}Bốn, chu kỳ thị trường đang ở đâu. {e}Năm, kinh tế vĩ mô, như lãi suất và tỷ giá. {f}Sáu, kết quả kinh doanh từng quý. {g}Bảy, thanh khoản, để biết lúc cần ra có ra được không. {:nghiem_tuc}Bảy thứ này không cần xem mỗi ngày. Mỗi thứ {h}có một nhịp riêng.
+> the cot=2 cao=100 co=27
+a | mat | Bằng chứng mới | Có gì khác trước?
+b | giam | Lực bán, Supply | Còn như cũ không?
+c | tang | Lực mua, Demand | Còn như cũ không?
+d | vong | Chu kỳ thị trường | Đang ở đâu?
+e | nha | Kinh tế vĩ mô | Lãi suất, tỷ giá
+f | sach | Kết quả kinh doanh | Từng quý
+g | nuoc | Thanh khoản | Cần ra có ra được không?
+h | gio | Nhịp riêng | Không cần xem mỗi ngày
+
+@canh 1 | Mỗi thứ một nhịp
+Nhịp hợp lý là thế nào? Đây là một gợi ý cho người có công việc khác ban ngày. {a}Mỗi ngày, chỉ hai phút sau giờ giao dịch: giá có chạm mức vô hiệu không. {b}Mỗi tuần, hai mươi phút: xem lại lực mua, lực bán, và thị trường chung. {c}Mỗi quý, một buổi tối: đọc kết quả kinh doanh. {d}Và ngay lập tức, chỉ khi có sự kiện lớn. {:nghiem_tuc}Cộng lại, {e}mỗi tháng khoảng hai tiếng. Ít hơn rất nhiều so với việc nhìn bảng điện suốt phiên.
+> bang cot=260,300,1fr dem=19 Nhịp | Thời gian | Xem gì
+a | Mỗi ngày | 2 phút | Giá có chạm mức vô hiệu không?
+b | Mỗi tuần | 20 phút | Lực mua, lực bán, thị trường chung
+c | Mỗi quý | Một buổi tối | Kết quả kinh doanh
+d | Ngay lập tức | *Khi có sự kiện lớn | Đọc lại lý do mua
+> cau e | Cộng lại | Mỗi tháng khoảng hai tiếng, ít hơn nhiều so với nhìn bảng điện suốt phiên
+
+@canh 1 | Tin mới đi ngược lên
+Khi có thông tin mới, ta không nhảy thẳng tới nút bán. {a}Thông tin mới trở thành bằng chứng mới. {b}Bằng chứng mới làm ta nhìn lại giả thuyết. {c}Giả thuyết đổi thì mức tin cậy đổi. {d}Mức tin cậy đổi thì số tiền mới đổi. {:nghiem_tuc}Cả chuỗi này có khi chỉ mất năm phút. {:hoai_nghi}Nhưng nếu bỏ qua, thì chuyện gì xảy ra? {e}Tin xấu, rồi hoảng, rồi bán. {f}Ba bước, và không có bước nào là suy nghĩ.
+> chuoi
+a | Bằng chứng mới
+b | Nhìn lại giả thuyết
+c | Mức tin cậy đổi
+d | Số tiền đổi
+> chuoi do
+e | Tin xấu
+e | Hoảng
+e | Bán
+> cau f | Đường tắt | Ba bước, và không có bước nào là suy nghĩ | do
+
+@canh 1 | Đúng hôm nay, chưa chắc ba tháng sau
+Có một câu rất đáng ghi lại. {a}Một quyết định đúng hôm nay, không đảm bảo vẫn đúng sau ba tháng. {:hoai_nghi}Vậy có nghĩa là lúc đầu mình sai? {:nghiem_tuc}Không. {b}Hôm nay trời nắng, bạn ra khỏi nhà không mang ô, đó là quyết định đúng. {c}Chiều mây đen kéo tới, mà vẫn không tìm chỗ trú, {d}thì cái sai nằm ở buổi chiều. {:than_thien}Hiểu điều này, bạn sẽ {e}đổi ý nhẹ nhàng hơn, vì đổi ý không có nghĩa là tự nhận mình đã sai từ đầu.
+> cau a co=34 | Câu đáng ghi lại | Một quyết định đúng hôm nay, không đảm bảo vẫn đúng sau ba tháng
+> bang cot=260,1fr,1fr dem=19 Thời điểm | Bằng chứng | Quyết định
+b | Buổi sáng | Trời nắng | +Không mang ô: hợp lý
+c,d | Buổi chiều | Mây đen kéo tới | -Vẫn không tìm chỗ trú: sai ở đây
+> cau e | Nhờ vậy | Đổi ý không có nghĩa là tự nhận mình đã sai từ đầu | vang
+
+@canh 1 | Theo dõi khác với canh giá
+Cũng cần phân biệt hai việc trông rất giống nhau. {a}Canh giá là nhìn con số nhảy, {b}mười phút một lần, và để cảm xúc nhảy theo. {c}Theo dõi là đi tìm câu trả lời cho một câu hỏi đã viết sẵn: {d}lý do mua của tôi còn đúng không? {:nghiem_tuc}Người canh giá thì mệt, mà vẫn bỏ sót điều quan trọng. {e}Người theo dõi thì nhẹ nhàng, vì họ biết chính xác mình đang tìm gì. {:vui}Cùng một chiếc điện thoại, hai cách dùng.
+> bang cot=300,1fr,1fr dem=20 So sánh | Canh giá | Theo dõi
+a,c | Nhìn vào | -Con số đang nhảy | +Câu hỏi đã viết sẵn
+b,d | Câu hỏi | -Hôm nay lên hay xuống? | +Lý do mua còn đúng không?
+e | Kết quả | -Mệt, mà vẫn bỏ sót | +Nhẹ nhàng, biết mình tìm gì
+
+@canh 2 | Theo dõi một vị thế
+Ta tập theo dõi trên một mã mô phỏng. {a}Bạn mua ở 30 nghìn, vì tin rằng lực mua đang mạnh hơn lực bán. {b}Giá lên tới 33 nghìn 500, mọi thứ rất đẹp. {c}Sau đó, giá thử vượt lên hai lần, tới gần 34 nghìn, nhưng {d}đều không giữ được. {:hoai_nghi}Bạn vẫn đang lãi. Bạn dừng lại và {e}trả lời: có bằng chứng mới nào không? Mức tin cậy nên đổi thế nào?
+> nen theoDoi hien=mua
+a | nhan | mua | 29.0 | mua 30 | xanh
+b | chay | cao | 1.2
+c | chay | t2+1 | 2
+c | sang | t1
+d | sang | t2
+d | nhan | t1-3 | 34.6 | hai lần không giữ được | do
+||
+> ghi a | Lý do mua đã viết | viet | den
+a | • | Lực mua đang mạnh hơn lực bán
+> ghi b | Đến lúc này | tien
+b | • | Đang lãi hơn 10%
+> nghi e | Có bằng chứng mới nào không?
+
+@canh 2 | Đọc bằng chứng mới
+Có, và nó không ủng hộ bạn. {a}Hai lần giá thử lên đều bị đẩy xuống, tức là ở vùng gần 34 có rất nhiều người bán. {b}Lý do mua là lực mua mạnh hơn lực bán. Lúc này, ở vùng giá này, {c}điều đó không còn rõ ràng. {:nghiem_tuc}Nên một cách làm hợp lý là {d}hạ mức tin cậy, ví dụ từ 65 xuống 45, giảm bớt một phần, và {e}viết sẵn: nếu thủng 32 nghìn 500 với khối lượng lớn, tôi sẽ thoát phần còn lại.
+> cau a | Bằng chứng mới | Vùng gần 34 có rất nhiều người bán | do
+> hang
+> ghi b | So với lý do mua | can | den
+b | • | Lý do: lực mua mạnh hơn lực bán
+c | ? | Ở vùng giá này, không còn rõ ràng
+> ghi d | Cập nhật | vong
+d | 1 | Mức tin cậy: từ 65 xuống 45
+d | 2 | Giảm bớt một phần
+> /hang
+> cau e | Viết sẵn cho bước sau | Nếu thủng 32,5 với khối lượng lớn, tôi sẽ thoát phần còn lại | vang
+
+@canh 2 | Chuyện xảy ra sau đó
+Ít lâu sau, trong ví dụ này, {a}giá thủng 32 nghìn 500 với khối lượng lớn. {b}Người có theo dõi đã giảm bớt từ trước, và làm theo dòng đã viết. {c}Người không theo dõi thì đang ngạc nhiên. {:nghiem_tuc}Cũng phải nói cho công bằng: có những lần giá không thủng, mà quay lên, và người đã giảm bớt sẽ lãi ít hơn. {:than_thien}Đó là cái giá của việc quản lý rủi ro. {e}Ta chấp nhận nó một cách có chủ ý.
+> nen theoDoi hien=thung-1
+- | nhan | mua | 29.0 | mua 30 | xanh
+- | muc | 32.5 | 32,5 đã viết sẵn | do | duoi
+a | chay | thung+4 | 1.4
+a | sang | thung
+||
+> ghi b | Có theo dõi | dung
+b | ✓ | Đã giảm bớt, làm theo dòng đã viết
+> ghi c | Không theo dõi | hoi | do
+c | ? | Đang ngạc nhiên
+> cau e | Cho công bằng | Có lần giá quay lên, và bạn lãi ít hơn. Đó là cái giá của quản lý rủi ro. | vang
+
+@canh 3 | Câu hỏi nhanh
+Bạn sẵn sàng cho câu hỏi nhanh về theo dõi chưa? Bạn mua một cổ phiếu vì lợi nhuận đang tăng đều. Việc theo dõi nào sát với lý do mua nhất? {a}A, đọc kết quả kinh doanh mỗi quý. {b}B, xem giá mười phút một lần. {c}C, hỏi nhóm chat xem mọi người còn giữ không. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Mua vì lợi nhuận đang tăng đều. Việc theo dõi nào sát với lý do mua nhất? | A
+a | A | Đọc kết quả kinh doanh mỗi quý
+b | B | Xem giá mười phút một lần
+c | C | Hỏi nhóm chat xem mọi người còn giữ không
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án sát với lý do mua {r}là A. {a}Lý do nằm ở lợi nhuận, thì phải xem lại lợi nhuận. {b}Đáp án B cho rất nhiều con số, nhưng không con số nào nói về lý do đó. {c}Đáp án C cho bạn biết người khác đang cảm thấy gì, chứ không cho biết doanh nghiệp đang ra sao. {:than_thien}Quy tắc rất gọn: mua vì điều gì, thì theo dõi điều đó.
+> dap Mua vì lợi nhuận đang tăng đều. Việc theo dõi nào sát với lý do mua nhất? | A | r
+a | A | Đọc kết quả kinh doanh mỗi quý | Mua vì điều gì, theo dõi điều đó
+b | B | Xem giá mười phút một lần | Không con số nào nói về lý do mua
+c | C | Hỏi nhóm chat xem mọi người còn giữ không | Chỉ biết người khác cảm thấy gì
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về theo dõi. {a}Hiểu nhầm thứ nhất: đầu tư dài hạn thì không cần theo dõi. {b}Càng giữ lâu, càng có nhiều thời gian để mọi thứ thay đổi. {c}Hiểu nhầm thứ hai: theo dõi nhiều thì phải giao dịch nhiều. {d}Phần lớn các lần xem lại sẽ kết thúc bằng ba chữ: không đổi gì. {e}Hiểu nhầm thứ ba: chỉ cần theo dõi mã đang lỗ. {f}Mã đang lãi cũng có thể đã mất lý do để giữ.
+> nham
+a | b | Đầu tư dài hạn thì không cần theo dõi | Giữ càng lâu, càng nhiều điều thay đổi
+c | d | Theo dõi nhiều thì giao dịch nhiều | Phần lớn kết thúc bằng: không đổi gì
+e | f | Chỉ cần theo dõi mã đang lỗ | Mã đang lãi cũng có thể mất lý do giữ
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn có thể đi theo ba điểm dừng mỗi tuần. {a}Điểm một, trang Đầu tư giả lập, tab Danh mục: có mã nào sát mức vô hiệu không. {b}Điểm hai, trang Phương pháp Wyckoff: mỗi mã đang giữ, đọc lại những điều phản biện. {c}Điểm ba, trang Thị trường: bối cảnh chung có đổi không. {:nghiem_tuc}Sau ba điểm dừng, {d}viết một dòng cho mỗi mã: lý do mua còn đúng, hay đã khác. {:than_thien}Hai mươi phút là đủ.
+> buoc co=32
+a | vi | Đầu tư giả lập, tab Danh mục | Có mã nào sát mức vô hiệu không?
+b | soi | Phương pháp Wyckoff | Mỗi mã, đọc lại những điều phản biện
+c | laban | Thị trường | Bối cảnh chung có đổi không?
+> cau d | Kết thúc bằng một dòng cho mỗi mã | Lý do mua còn đúng, hay đã khác?
+
+@canh 5 | Ba điều cần nhớ
+Ta gom bài theo dõi lại thành ba điều. {a}Thứ nhất, mua xong là lúc quyết định bắt đầu, không phải kết thúc. {b}Thứ hai, thông tin mới đi theo thứ tự: bằng chứng, giả thuyết, mức tin cậy, rồi mới tới số tiền. {c}Thứ ba, theo dõi đúng thứ đã khiến bạn mua, theo một nhịp đủ nhẹ để giữ được lâu dài.
+> cot
+a | mam | Mua là bắt đầu | Quyết định còn tiếp tục sống
+b | vong | Đi đúng thứ tự | Bằng chứng, giả thuyết, tin cậy, số tiền
+c | lich | Nhịp đủ nhẹ | Theo dõi đúng thứ đã khiến bạn mua
+
+@canh 5 | Thực hành và bài sau
+Phần thực hành hôm nay là lập một lịch theo dõi. {a}Chọn một mã bạn đang giữ, thật hoặc giả lập. {b}Viết lại lý do mua, đúng một câu. {c}Bên dưới, ghi thứ cần xem mỗi tuần, và thứ cần xem mỗi quý. {d}Đặt một lời nhắc vào tối chủ nhật. {e}Rồi làm lần đầu tiên ngay hôm nay trên app. Bài sau là bước cuối cùng: {f}làm sao để mỗi quyết định, dù lãi hay lỗ, đều dạy ta một điều? {:vui}Hẹn gặp bạn ở bài 2.16.
+> viec Lịch theo dõi cho một mã
+a | Mã | Đang giữ, thật hoặc giả lập
+b | Lý do mua | Đúng một câu
+c | Mỗi tuần, mỗi quý | Xem gì?
+d | Lời nhắc | Tối chủ nhật
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Đầu tư giả lập, tab Danh mục
+> ghi f | Bài sau · 2.16 | sach
+f | ? | Lãi hay lỗ thì học được điều gì?
+> luuy f

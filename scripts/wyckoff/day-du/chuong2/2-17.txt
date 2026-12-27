@@ -1,0 +1,191 @@
+@bai 2.17 | Hai hệ tư duy khác nhau
+@canh 0 | Cùng một cổ phiếu tăng 8 phần trăm
+Chín giờ sáng, hai người ngồi cạnh nhau trong một quán cà phê, cùng nhìn một màn hình. {a}Một cổ phiếu vừa tăng 8 phần trăm. {b}Người thứ nhất nói: giá đang rất mạnh! {c}Người thứ hai im lặng một lúc, rồi hỏi: điều gì khiến giá tăng? {:hoai_nghi}Cùng một con số, mà hai câu nói ấy dẫn tới hai ngày rất khác nhau. {:nghiem_tuc}{d}Một người nhìn hiện tượng, {e}một người tìm nguyên nhân. Hôm nay ta đặt hai cách nghĩ này cạnh nhau, để thấy chúng tách ra từ đâu.
+> so
+a | +8% | Một cổ phiếu | cùng một màn hình
+> hang
+> cau b co=34 | Người thứ nhất | Giá đang rất mạnh! | do
+> cau c co=34 | Người thứ hai | Điều gì khiến giá tăng?
+> /hang
+> hang
+> ghi d | Nhìn hiện tượng | mat | do
+d | • | Bắt đầu từ con số trên màn hình
+> ghi e | Tìm nguyên nhân | soi
+e | • | Bắt đầu từ câu hỏi vì sao
+> /hang
+
+@canh 0 | Bài này học gì
+Ta mở phần bốn của chương: Composite Man và nhà đầu tư cá nhân. {a}Bạn sẽ thấy hai chuỗi suy nghĩ, một chuỗi bắt đầu từ giá, một chuỗi bắt đầu từ mục tiêu. {b}Bạn sẽ nhận ra hai ngôn ngữ mà hai người đang dùng. {c}Và bạn sẽ có một cách nhỏ để chuyển từ hệ này sang hệ kia. {:than_thien}Nói trước một điều: {d}phần này có bốn bài, và không bài nào để nói ai thông minh hơn. Ta so sánh cách nghĩ, không so sánh con người.
+> cot cao=310
+a | toi | Hai chuỗi suy nghĩ | Từ giá, và từ mục tiêu
+b | nhom | Hai ngôn ngữ | Nghe là biết đang ở hệ nào
+c | sua | Cách chuyển hệ | Một việc nhỏ mỗi lần
+> dai d
+
+@canh 1 | Nhìn ngoài thì giống hệt nhau
+Nếu chỉ nhìn vào lệnh giao dịch, bạn khó mà phân biệt được ai với ai. {a}Cả hai đều mua, đều bán, {b}đều có lúc chờ đợi, chốt lời, cắt lỗ. {:hoai_nghi}Vậy khác nhau ở đâu? Ở số tiền chăng? {c}Không hẳn. Ở công nghệ? Cũng không phải điều chính. {:nghiem_tuc}Theo tài liệu gốc, điều tạo ra khác biệt là {d}quá trình ra quyết định, tức là những gì diễn ra trong đầu, trước khi ngón tay bấm nút.
+> hang
+> ghi a | Bề ngoài, cả hai đều | nhom | den
+a | • | Mua, bán
+b | • | Chờ đợi
+b | • | Chốt lời, cắt lỗ
+> ghi c | Khác biệt chính không phải | sai | do
+c | ✕ | Vốn
+c | ✕ | Công nghệ
+c | ✕ | Thông tin
+> /hang
+> cau d co=36 | Điều tạo ra khác biệt | Quá trình ra quyết định, những gì diễn ra trước khi bấm nút
+
+@canh 1 | Chuỗi bắt đầu từ giá
+Với nhiều nhà đầu tư cá nhân, giá là trung tâm của mọi quyết định. {a}Giá tăng, {b}rồi thấy tin tốt, {c}rồi muốn mua, {d}rồi hy vọng, {e}rồi mua. {:nghiem_tuc}Chiều ngược lại cũng vậy. {f}Giá giảm, lo lắng, sợ hãi, rồi bán. {:hoai_nghi}Bạn có để ý không? {g}Điểm khởi đầu luôn là biến động giá, và ở giữa là cảm xúc. {:than_thien}Đây không phải chuyện đáng xấu hổ. Bộ não con người vốn được làm ra để phản ứng nhanh.
+> chuoi do
+a | Giá tăng
+b | Tin tốt
+c | Muốn mua
+d | Hy vọng
+e | Mua
+> chuoi do
+f | Giá giảm
+f | Lo lắng
+f | Sợ hãi
+f | Bán
+> cau g | Để ý | Khởi đầu luôn là biến động giá, và ở giữa là cảm xúc | vang
+
+@canh 1 | Chuỗi bắt đầu từ mục tiêu
+Composite Man thì bắt đầu ở một chỗ khác hẳn. {a}Tôi cần xây dựng một vị thế. {b}Thanh khoản hiện tại đã đủ chưa? {c}Nguồn cung còn lớn không? {d}Nếu mua bây giờ, giá vốn sẽ thay đổi thế nào? {e}Trả lời xong, ông mới quyết định hành động. {:nghiem_tuc}Giữa giá và quyết định, {f}có cả một quá trình suy luận. {:than_thien}Bạn không cần quỹ lớn để làm điều này. Bạn chỉ cần viết mục tiêu ra trước, khi chưa mở bảng giá.
+> buoc co=31 cach=12
+a | co | Tôi cần xây dựng một vị thế | Mục tiêu đứng đầu
+b | nuoc | Thanh khoản hiện tại đủ chưa? | Có mua được không?
+c | kho | Nguồn cung còn lớn không? | Có ai còn muốn bán nhiều không?
+d | tinh | Giá vốn sẽ thay đổi thế nào? | Nếu mua ngay bây giờ
+e | dung | Mới quyết định hành động | Bước cuối cùng
+||
+> cau f | Giữa giá và quyết định | Có cả một quá trình suy luận | vang
+
+@canh 1 | Hai ngôn ngữ
+Bạn có thể nhận ra một người đang ở hệ nào, chỉ bằng cách nghe họ nói. {a}Hệ thứ nhất hay nói: giá đẹp, biểu đồ đẹp, vừa phá đỉnh, {b}RSI cao, MACD cắt lên. {c}Hệ thứ hai hay nói: lượng hàng, thanh khoản, rủi ro, {d}lợi nhuận kỳ vọng, phân bổ vốn, chi phí cơ hội. {:nghiem_tuc}Các chỉ báo như RSI và MACD {e}không sai. Chúng chỉ mô tả giá theo một cách khác. {:hoai_nghi}Còn câu tôi có thể mất bao nhiêu, thì chúng không trả lời giúp bạn.
+> hang
+> ghi a | Ngôn ngữ của giá | vol | do
+a | • | Giá đẹp, biểu đồ đẹp
+a | • | Vừa phá đỉnh
+b | • | RSI cao, MACD cắt lên
+> ghi c | Ngôn ngữ của danh mục | vi
+c | • | Lượng hàng, thanh khoản, rủi ro
+d | • | Lợi nhuận kỳ vọng
+d | • | Phân bổ vốn, chi phí cơ hội
+> /hang
+> cau e | Về các chỉ báo | Không sai, chỉ là một cách khác để mô tả giá. Chúng không cho biết bạn có thể mất bao nhiêu. | vang
+
+@canh 1 | Hai hệ điều hành
+Tài liệu gốc gọi đây là hai hệ điều hành. {a}Hệ thứ nhất: giá, cảm xúc, quyết định. Ba bước, và rất nhanh. {b}Hệ thứ hai: bằng chứng, giả thuyết, mức tin cậy, phân bổ vốn. {:nghiem_tuc}Vì sao gọi là hệ điều hành? {c}Hãy nghĩ tới điện thoại. Bạn cài thêm bao nhiêu ứng dụng cũng được, {d}nhưng nếu hệ điều hành lỗi, thì ứng dụng nào cũng chạy sai. {:than_thien}Học thêm chỉ báo là cài thêm ứng dụng. Phần này nói về thứ nằm bên dưới.
+> chuoi do
+a | Giá
+a | Cảm xúc
+a | Quyết định
+> chuoi
+b | Bằng chứng
+b | Giả thuyết
+b | Mức tin cậy
+b | Phân bổ vốn
+> hang
+> ghi c | Giống chiếc điện thoại | lop | den
+c | • | Thêm chỉ báo là cài thêm ứng dụng
+> cau d | Nhưng nếu hệ điều hành lỗi | Ứng dụng nào cũng chạy sai | vang
+> /hang
+
+@canh 1 | Phiên bản cho nhà đầu tư cá nhân
+Có bạn sẽ thắc mắc: tôi có vài chục triệu, nghĩ như quỹ lớn thì được gì? {:nghiem_tuc}Bạn được {a}phần cách nghĩ, mà không phải gánh phần khó. {b}Quỹ lớn lo mua không đủ hàng. Bạn thì mua xong trong một phút. {c}Quỹ lớn lo bán ra làm sập giá. Bạn thì không. {:vui}Thế là bạn có một lợi thế thật sự: {d}nhỏ và linh hoạt. {:than_thien}Chỉ thiếu một thứ, là một quy trình. Mà quy trình thì {e}không tốn tiền.
+> bang cot=360,1fr,1fr dem=20 So sánh | Quỹ lớn | Bạn
+b | Mua đủ hàng | -Mất nhiều tuần | +Xong trong một phút
+c | Bán ra | -Dễ làm sập giá | +Gần như không ảnh hưởng
+d | Kích thước | Nặng, chậm | +Nhỏ và linh hoạt
+e | Quy trình | +Có sẵn | *Tự xây được, không tốn tiền
+> cau a | Nghĩ như quỹ lớn | Lấy phần cách nghĩ, mà không phải gánh phần khó
+
+@canh 2 | Thử dịch sang hệ kia
+Trở lại cổ phiếu tăng 8 phần trăm, trên biểu đồ mô phỏng. {a}Trước đó, giá đi ngang trong vùng 23,8 đến 25,4 nghìn. {b}Hôm nay giá đi từ 25 lên 27 nghìn, khối lượng lớn. {:nghiem_tuc}Hệ thứ nhất nói: giá mạnh quá, mua thôi. {:hoai_nghi}Bạn hãy dừng lại, {c}dịch sang hệ thứ hai bằng ba câu hỏi: mục tiêu của tôi là gì, bằng chứng nói gì, và nếu sai thì tôi mất bao nhiêu?
+> nen tang8 hien=truoc
+a | vung | 23.8 | 25.4
+b | chay | phien | 0.7
+b | nhan | truoc-6 | 27.2 | từ 25 lên 27 | xanh
+b | sang | phien
+||
+> cau b | Hệ thứ nhất nói | Giá mạnh quá, mua thôi! | do
+> ghi c | Ba câu của hệ thứ hai | hoi
+c | 1 | Mục tiêu của tôi là gì?
+c | 2 | Bằng chứng nói gì?
+c | 3 | Nếu sai, tôi mất bao nhiêu?
+> nghi c | Trả lời ba câu hỏi
+
+@canh 2 | Ba câu trả lời
+Mục tiêu: {a}giả sử tôi tìm vị thế giữ vài tháng, không phải vài ngày. {b}Bằng chứng: giá vừa rời một vùng đi ngang dài, với khối lượng lớn. Đáng chú ý, nhưng mới có một phiên. {c}Nếu sai: vùng cũ có mép trên ở 25,4. Mua ở 27, mà giá quay lại dưới 25,4, thì mất khoảng 6 phần trăm. {:nghiem_tuc}Vậy là {d}chưa vội được, nhưng cũng không bỏ qua. {:than_thien}Bạn đã có một con số, thay vì một cảm giác.
+> bang cot=320,1fr dem=22 Câu hỏi | Trả lời
+a | Mục tiêu | Vị thế giữ vài tháng, không phải vài ngày
+b | Bằng chứng | Rời vùng đi ngang dài, khối lượng lớn, nhưng mới một phiên
+c | Nếu sai | -Mua 27, về dưới 25,4: mất khoảng 6%
+> cau d | Kết luận tạm | Chưa vội, nhưng cũng không bỏ qua. Bạn có một con số, thay vì một cảm giác. | vang
+
+@canh 2 | Theo dõi thêm vài phiên
+Những phiên sau, giá trong ví dụ này lùi lại một chút, {a}về gần mép vùng cũ, với khối lượng nhỏ hơn. {b}Người ở hệ thứ nhất, mua lúc 27 nghìn, giờ đang lo lắng. {c}Người ở hệ thứ hai lại có thêm một bằng chứng: lúc giá lùi, ít người muốn bán. {:nghiem_tuc}Cùng một diễn biến, một bên thấy sợ, một bên thấy rõ hơn. {d}Không phải vì ai giỏi hơn, mà vì một bên {:than_thien}đã biết trước mình đang chờ xem điều gì.
+> nen tang8 hien=phien
+- | muc | 25.4 | mép vùng cũ 25,4 | den | | 330
+a | chay | lui | 1.4
+a | nhan | lui-1 | vol | nhỏ hơn | den
+||
+> ghi b | Hệ thứ nhất | tim | do
+b | • | Mua lúc 27, giờ đang lo lắng
+> ghi c | Hệ thứ hai | mat
+c | • | Thêm bằng chứng: lúc giá lùi, ít người muốn bán
+> cau d | Khác nhau ở đâu | Một bên đã biết trước mình đang chờ xem điều gì | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh đầu tiên của phần bốn đây. Trong ba câu nói sau, câu nào bắt đầu từ mục tiêu và bằng chứng? {a}A, mã này tăng ba phiên rồi, chắc còn lên nữa. {b}B, tôi cần thêm một mã cho vài tháng, thanh khoản mã này có đủ không? {c}C, biểu đồ đẹp quá, mua một ít cho vui. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Câu nào bắt đầu từ mục tiêu và bằng chứng? | B
+a | A | Tăng ba phiên rồi, chắc còn lên nữa
+b | B | Tôi cần một mã cho vài tháng, thanh khoản có đủ không?
+c | C | Biểu đồ đẹp quá, mua một ít cho vui
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án của câu hỏi này {r}là B. {b}Câu đó có mục tiêu đứng trước, rồi mới tới một câu hỏi đo được. {a}Câu A bắt đầu từ giá đã tăng. {c}Câu C bắt đầu từ cảm giác thích. {:than_thien}Bạn thử để ý câu đầu tiên bật ra trong đầu mình, mỗi khi mở bảng giá. Câu đó cho biết hôm nay bạn đang chạy hệ điều hành nào.
+> dap Câu nào bắt đầu từ mục tiêu và bằng chứng? | B | r
+a | A | Tăng ba phiên rồi, chắc còn lên nữa | Bắt đầu từ giá đã tăng
+b | B | Tôi cần một mã cho vài tháng, thanh khoản có đủ không? | Mục tiêu trước, rồi câu hỏi đo được
+c | C | Biểu đồ đẹp quá, mua một ít cho vui | Bắt đầu từ cảm giác thích
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về hai hệ tư duy. {a}Hiểu nhầm thứ nhất: cứ là nhà đầu tư cá nhân thì nghĩ theo cảm xúc. {b}Đây là cách nghĩ, không phải loại người. Người chuyên nghiệp cũng có lúc rơi vào. {c}Hiểu nhầm thứ hai: hệ thứ hai không cần nhìn giá. {d}Vẫn nhìn, nhưng giá là một bằng chứng, không phải điểm bắt đầu. {e}Hiểu nhầm thứ ba: nghĩ kỹ thì sẽ luôn chậm chân. {f}Quy trình quen rồi, đi hết chỉ mất vài phút.
+> nham
+a | b | Cá nhân thì nghĩ theo cảm xúc | Đây là cách nghĩ, không phải loại người
+c | d | Hệ thứ hai không cần nhìn giá | Giá là một bằng chứng, không phải điểm bắt đầu
+e | f | Nghĩ kỹ thì luôn chậm chân | Quen rồi thì chỉ mất vài phút
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn có thể tập đổi thứ tự như sau. {a}Đừng mở bảng giá đầu tiên. {b}Mở trang Đầu tư giả lập, tab Danh mục trước: mình đang có gì, đang thiếu gì? {c}Viết một câu mục tiêu. {d}Rồi mới sang trang Phương pháp Wyckoff, đọc bằng chứng của mã. {e}Bảng giá để cuối cùng. {:nghiem_tuc}Vẫn những trang đó thôi, {:than_thien}chỉ đổi thứ tự. Mà thứ tự lại quyết định câu hỏi đầu tiên trong đầu bạn.
+> buoc co=32
+b | vi | Đầu tư giả lập, tab Danh mục | Mình đang có gì, đang thiếu gì?
+c | viet | Viết một câu mục tiêu | Trước khi nhìn giá
+d | soi | Phương pháp Wyckoff | Đọc bằng chứng của mã
+e | vol | Tab Bảng giá | Để cuối cùng
+||
+> cau a | Đổi thứ tự | Đừng mở bảng giá đầu tiên | do
+
+@canh 5 | Ba điều cần nhớ
+Mang theo ba điều này sang các bài tiếp theo của phần bốn nhé. {a}Thứ nhất, một chuỗi bắt đầu từ giá và cảm xúc, chuỗi kia bắt đầu từ mục tiêu và bằng chứng. {b}Thứ hai, nghe ngôn ngữ mình đang dùng, bạn sẽ biết mình ở hệ nào. {c}Thứ ba, đây là khác biệt về cách nghĩ, nên ai cũng học được, với số vốn nào cũng được.
+> cot
+a | toi | Hai điểm bắt đầu | Giá và cảm xúc, hay mục tiêu và bằng chứng
+b | nhom | Nghe ngôn ngữ | Biết mình đang ở hệ nào
+c | mam | Ai cũng học được | Với số vốn nào cũng được
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành của phần bốn bắt đầu bằng việc nghe lại chính mình. {a}Ngày mai, lúc mở bảng giá, ghi lại câu đầu tiên bạn nghĩ tới. {b}Đánh dấu: câu đó thuộc hệ một, hay hệ hai? {c}Nếu là hệ một, viết lại nó thành một câu hỏi có mục tiêu. {d}Làm trong năm ngày, {e}và đọc bằng chứng của mã đó trên app. Bài sau, ta mổ xẻ một hiện tượng rất phổ biến: {f}vì sao nhiều người luôn mua muộn? {:vui}Hẹn gặp bạn ở bài 2.18.
+> viec Nghe lại câu đầu tiên trong đầu
+a | Khi mở bảng giá | Ghi câu đầu tiên bạn nghĩ tới
+b | Đánh dấu | Hệ một, hay hệ hai?
+c | Nếu là hệ một | Viết lại thành câu hỏi có mục tiêu
+d | Thời gian | Năm ngày
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Trang Phương pháp Wyckoff
+> ghi f | Bài sau · 2.18 | sach
+f | ? | Vì sao nhiều người luôn mua muộn?
+> luuy f

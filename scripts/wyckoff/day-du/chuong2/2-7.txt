@@ -1,0 +1,167 @@
+@bai 2.7 | Composite Man nhìn thanh khoản
+@canh 0 | Có tiền mà không mua được
+Một người quản lý quỹ vừa tìm được một doanh nghiệp rất tốt. {a}Báo cáo đẹp, giá hợp lý, ban lãnh đạo đáng tin. {:vui}Người đó muốn mua 80 triệu cổ phiếu, và tiền đã sẵn sàng. {:hoai_nghi}Rồi người đó nhìn xuống một con số nhỏ dưới biểu đồ, và im lặng. {b}Mỗi ngày, cổ phiếu này chỉ có 2 triệu đơn vị được mua bán. {:nghiem_tuc}Có tiền, có niềm tin, {c}mà không thể mua ngay được. Con số nhỏ đó gọi là thanh khoản, và nó có thể làm hỏng cả một ý tưởng đầu tư rất hay.
+> so
+a | 80 triệu | Cần mua | cổ phiếu, tiền đã sẵn sàng
+b | 2 triệu | Giao dịch mỗi ngày | cổ phiếu, cả thị trường | do
+> hang
+> ghi a | Doanh nghiệp | nha
+a | ✓ | Báo cáo đẹp, giá hợp lý, lãnh đạo đáng tin
+> cau c | Vấn đề | Có tiền, có niềm tin, mà không thể mua ngay | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Bài 2.7 nói về thứ quyết định tốc độ của mọi dòng vốn lớn. {a}Bạn sẽ hiểu thanh khoản là gì, bằng một ví dụ rất đời thường. {b}Bạn sẽ tự tính được một quỹ cần bao nhiêu phiên để mua đủ hàng. {c}Và bạn sẽ thấy vì sao thanh khoản cao hay thấp dẫn tới hai chiến lược khác hẳn nhau. {:than_thien}Đây là {d}bài thứ ba của phần hai. Bài trước là lượng hàng cần có, bài này là con đường để có nó.
+> cot cao=310
+a | nuoc | Thanh khoản là gì | Mua bán được bao nhiêu mà giá không chạy
+b | tinh | Phép tính số phiên | Cần mua chia cho mỗi ngày mua được
+c | bando | Hai chiến lược | Thanh khoản thấp và thanh khoản cao
+> dai d
+
+@canh 1 | Thanh khoản là gì
+Hãy tưởng tượng bạn cần mua trứng ở một phiên chợ quê. {a}Mua mười quả thì rất dễ, giá niêm yết sao thì trả vậy. {b}Nhưng nếu bạn cần mười nghìn quả ngay trong sáng nay, {:lo_lang}cả chợ không đủ. Người bán thấy bạn cần gấp, {c}giá trứng tăng theo từng rổ. {:nghiem_tuc}Thanh khoản cũng như vậy. {d}Đó là khả năng mua hoặc bán một lượng cổ phiếu mà không làm giá thay đổi nhiều. Chợ càng đông, trứng càng nhiều, thì thanh khoản càng cao.
+> cau d | Thanh khoản | Khả năng mua hoặc bán một lượng cổ phiếu mà không làm giá thay đổi nhiều
+> bang cot=1fr,1fr,1fr dem=20 Đi chợ mua trứng | Chuyện gì xảy ra | Giá
+a | 10 quả | +Mua được ngay | Giữ nguyên
+b,c | 10.000 quả, trong một buổi sáng | -Cả chợ không đủ | -Tăng theo từng rổ
+
+@canh 1 | Phép tính đầu tiên
+Quay lại quỹ muốn mua 80 triệu cổ phiếu. {a}Mỗi ngày cả thị trường khớp 2 triệu. {b}Nếu quỹ mua hết mọi cổ phiếu được bán ra, cũng cần 40 phiên. {:nghiem_tuc}Mà không ai mua hết được cả chợ. {c}Giả sử quỹ chỉ dám lấy một phần năm lượng giao dịch, tức 400 nghìn cổ phiếu mỗi ngày. {:bat_ngo}Khi đó {d}cần tới 200 phiên, tức khoảng mười tháng. {e}Mười tháng để thực hiện một quyết định, mà nhà đầu tư cá nhân chỉ cần một phút.
+> thanh nhan=430 cao=66 Số phiên để mua đủ 80 triệu cổ phiếu | 230 | a | Khớp 2 triệu cổ phiếu mỗi ngày
+b | Mua hết cả thị trường | 40 | 40 phiên | den
+d | Mua 1/5 lượng giao dịch | 200 | 200 phiên
+> hang
+> ghi c | Giả định thực tế hơn | tinh | den
+c | • | Mỗi ngày lấy 1/5, tức 400 nghìn cổ phiếu
+d | • | 80 triệu : 400 nghìn = 200 phiên
+> cau e | Khoảng mười tháng | Để thực hiện một quyết định mà cá nhân chỉ cần một phút | vang
+> /hang
+
+@canh 1 | Nếu cố mua thật nhanh
+Vậy sao không cố mua nhanh hơn? {a}Vì lệnh bán ở mỗi mức giá là có hạn. {b}Ở giá 20 nghìn, có thể chỉ có 300 nghìn cổ phiếu đang chờ bán. Mua hết số đó, {c}bạn phải trả 20,1. Mua tiếp, {d}phải trả 20,2. {e}Rồi 20,3. {:nghiem_tuc}Cứ thế, chính lệnh mua của quỹ đẩy giá lên. Hiện tượng này gọi là {f}tác động giá. Chi phí này không ghi trong biểu phí nào cả, nhưng với quỹ lớn, nó thường đắt hơn cả phí giao dịch.
+> thanh nhan=300 cao=52 Lượng đang chờ bán ở từng mức giá | 340 | a | Số giả định, nghìn cổ phiếu
+b | 20,0 nghìn đồng | 300 | 300 nghìn
+c | 20,1 nghìn đồng | 220 | 220 nghìn
+d | 20,2 nghìn đồng | 260 | 260 nghìn | den
+e | 20,3 nghìn đồng | 180 | 180 nghìn | do
+> cau f | Tác động giá | Chính lệnh mua đẩy giá lên, nên càng mua nhanh giá vốn càng cao | do
+
+@canh 1 | Bốn điều ông luôn kiểm tra
+Vì vậy, trước khi mua, Composite Man luôn kiểm tra bốn điều. {a}Một, thanh khoản hiện tại: hôm nay khớp được bao nhiêu? {b}Hai, khối lượng trung bình: con số hôm nay là bình thường, hay chỉ là một ngày đặc biệt? {c}Ba, khả năng hấp thụ: nếu tôi mua thêm, thị trường có đủ người bán không? {d}Bốn, tác động của lệnh: tôi mua chừng này thì giá nhích lên mấy bước? {:nghiem_tuc}Chỉ khi cả bốn đều chấp nhận được, {e}ông mới tính tới chuyện bắt đầu.
+> the cot=2 cao=170 phong=1.2
+a | nuoc | Thanh khoản hiện tại | Hôm nay khớp được bao nhiêu?
+b | nhip | Khối lượng trung bình | Bình thường, hay chỉ là một ngày đặc biệt?
+c | can | Khả năng hấp thụ | Mua thêm thì có đủ người bán không?
+d | tang | Tác động của lệnh | Mua chừng này thì giá nhích mấy bước?
+> cau e | Chỉ khi cả bốn đều chấp nhận được | Ông mới tính tới chuyện bắt đầu
+
+@canh 1 | Thanh khoản quyết định chiến lược
+Từ đây, ta hiểu vì sao có những đoạn tích lũy rất dài. {a}Khi thanh khoản thấp, quá trình mua vào, tiếng Anh là Accumulation, phải kéo dài. {b}Mỗi ngày chỉ lấy được một ít, nên cần kiên nhẫn nhiều tháng. {c}Khi thanh khoản cao, {d}quỹ xây vị thế nhanh hơn, và đoạn đi ngang có thể ngắn hơn nhiều. {:nghiem_tuc}Do đó, {e}cùng một doanh nghiệp, hai quỹ có thể chọn hai thời điểm giải ngân khác nhau. Quỹ nhỏ vào trong một tuần, quỹ lớn phải bắt đầu từ nửa năm trước.
+> hang
+> dong Thanh khoản thấp | do
+a | Mỗi ngày mua được ít
+b | Cần nhiều tháng
+b | Đoạn đi ngang dài
+> dong Thanh khoản cao | xanh
+c | Mỗi ngày mua được nhiều
+d | Cần ít thời gian hơn
+d | Đoạn đi ngang ngắn hơn
+> /hang
+> cau e | Cùng một doanh nghiệp | Hai quỹ có thể chọn hai thời điểm giải ngân khác nhau
+
+@canh 1 | Lối vào và lối ra
+Có một điều nhiều người quên: thanh khoản cần cho cả lúc bán. {a}Hãy nghĩ tới một rạp hát chỉ có một cửa nhỏ. {b}Khán giả vào lần lượt trong một giờ, rất trật tự. {:lo_lang}Nhưng khi có người hô cháy, {c}tất cả đều muốn ra trong một phút. {:nghiem_tuc}Cái cửa vẫn vậy, nhưng nhu cầu ra lớn hơn hẳn. Cổ phiếu ít thanh khoản cũng thế. {d}Lúc bình yên thì bán được, lúc có tin xấu thì không còn ai mua. Vì vậy, {e}trước khi hỏi mua được không, Composite Man hỏi: khi cần thì tôi ra bằng cách nào?
+> bang cot=360,1fr,1fr dem=20 Rạp hát một cửa nhỏ | Bình thường | Khi có chuyện
+b,c | Khán giả | +Vào lần lượt trong một giờ | -Đều muốn ra trong một phút
+d | Cổ phiếu ít thanh khoản | +Vẫn bán được | -Không còn ai mua
+> hang
+> cau a | Cái cửa vẫn vậy | Chỉ có nhu cầu ra là lớn hơn hẳn | den
+> cau e | Câu hỏi trước tiên | Khi cần thì tôi ra bằng cách nào? | vang
+> /hang
+
+@canh 2 | Đến lượt bạn tính
+Ta làm một phép tính với số khác. {a}Một quỹ muốn mua 12 triệu cổ phiếu. {b}Khối lượng trung bình mỗi ngày là 3 triệu. {c}Quỹ chỉ muốn chiếm tối đa 20 phần trăm lượng giao dịch, để không đẩy giá. {:hoai_nghi}Bạn cầm bút lên nhé. {d}Mỗi ngày quỹ mua được bao nhiêu, và cần bao nhiêu phiên? Bạn hãy tính trước khi nghe tiếp.
+> bang cot=560,1fr dem=20 Dữ kiện | Con số giả định
+a | Cần mua | *12 triệu cổ phiếu
+b | Khối lượng trung bình mỗi ngày | *3 triệu cổ phiếu
+c | Tỷ lệ tối đa được chiếm | *20%
+||
+> ghi d | Cần tính | tinh
+d | 1 | Mỗi ngày mua được bao nhiêu?
+d | 2 | Cần bao nhiêu phiên?
+> nghi d | Tính trước khi nghe tiếp nhé
+
+@canh 2 | Lời giải từng bước
+Bước một, {a}20 phần trăm của 3 triệu là 600 nghìn cổ phiếu mỗi ngày. {b}Bước hai, lấy 12 triệu chia cho 600 nghìn, được 20 phiên. {c}Mỗi tháng có khoảng 20 đến 22 phiên, nên quỹ cần chừng một tháng. {:nghiem_tuc}Bây giờ, {d}nếu thanh khoản giảm một nửa, còn 1,5 triệu mỗi ngày, thì {e}thời gian tăng gấp đôi, thành 40 phiên. {:than_thien}Bạn thấy đấy, chỉ một con số thay đổi, mà kế hoạch một tháng biến thành hai tháng.
+> bang cot=620,1fr dem=17 Phép tính | Kết quả
+a | 20% × 3 triệu | *600 nghìn cổ phiếu mỗi ngày
+b | 12 triệu : 600 nghìn | +20 phiên
+c | Tính ra thời gian | Khoảng một tháng
+d,e | Nếu thanh khoản còn một nửa | -40 phiên, khoảng hai tháng
+> cau e | Nhận ra | Một con số thay đổi, kế hoạch một tháng biến thành hai tháng | vang
+
+@canh 2 | Áp dụng cho tài khoản nhỏ
+Có thể bạn nghĩ: tôi mua vài nghìn cổ phiếu thì cần gì phép tính này. {:nghiem_tuc}Vẫn cần, chỉ là theo một cách khác. {a}Giả sử bạn nắm 10 nghìn cổ phiếu của một mã rất ít giao dịch, {b}mỗi ngày chỉ khớp 20 nghìn. {c}Bạn đang nắm bằng một nửa lượng giao dịch cả ngày. {:lo_lang}Nếu có tin xấu, {d}bạn khó bán hết trong một phiên. {e}Một quy tắc an toàn dễ nhớ: lượng bạn nắm nên nhỏ hơn 1 phần trăm khối lượng trung bình mỗi ngày.
+> chia a
+50 | Bạn nắm: 10 nghìn | do
+50 | Phần còn lại của một ngày giao dịch | den
+> hang
+> ghi c | Tình huống | canh | do
+b | • | Mỗi ngày chỉ khớp 20 nghìn cổ phiếu
+c | • | Bạn nắm bằng một nửa cả ngày
+d | • | Có tin xấu thì khó bán hết trong một phiên
+> cau e | Quy tắc dễ nhớ | Lượng nắm giữ nên nhỏ hơn 1% khối lượng trung bình mỗi ngày
+> /hang
+
+@canh 3 | Câu hỏi nhanh
+Bạn đã sẵn sàng cho câu hỏi nhanh về thanh khoản chưa? Một quỹ lớn rất thích một doanh nghiệp, nhưng cổ phiếu có thanh khoản rất thấp. Quỹ nhiều khả năng làm gì? {a}A, mua thật nhanh trước khi người khác biết. {b}B, mua chậm trong nhiều tháng, hoặc bỏ qua. {c}C, vẫn mua đủ trong một ngày, vì giá không quan trọng. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Quỹ lớn thích một doanh nghiệp, nhưng thanh khoản rất thấp. Quỹ nhiều khả năng làm gì? | B
+a | A | Mua thật nhanh trước khi người khác biết
+b | B | Mua chậm trong nhiều tháng, hoặc bỏ qua
+c | C | Mua đủ trong một ngày, giá không quan trọng
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án hợp lý hơn cả {r}là B. {b}Mua chậm để không tự đẩy giá, còn nếu lối ra quá hẹp thì bỏ qua cũng là một quyết định tốt. {a}Đáp án A khiến giá vốn tăng vọt, vì chính quỹ là người đẩy giá. {c}Đáp án C thì trong một ngày không đủ người bán, mà giá vốn thì luôn quan trọng. {:than_thien}Đó cũng là lý do có những doanh nghiệp rất tốt, nhưng bạn không thấy quỹ lớn nào nhắc tới.
+> dap Quỹ lớn thích một doanh nghiệp, nhưng thanh khoản rất thấp. Quỹ nhiều khả năng làm gì? | B | r
+a | A | Mua thật nhanh trước khi người khác biết | Chính quỹ đẩy giá, giá vốn tăng vọt
+b | B | Mua chậm trong nhiều tháng, hoặc bỏ qua | Không tự đẩy giá, và phải tính cả lối ra
+c | C | Mua đủ trong một ngày, giá không quan trọng | Không đủ người bán, giá vốn luôn quan trọng
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về thanh khoản rất phổ biến. {a}Hiểu nhầm thứ nhất: thanh khoản cao nghĩa là cổ phiếu tốt. {b}Nó chỉ cho biết dễ mua dễ bán, không nói gì về doanh nghiệp. {c}Hiểu nhầm thứ hai: một ngày khối lượng lớn là thanh khoản đã cao. {d}Phải nhìn trung bình nhiều phiên, vì một ngày có thể là ngoại lệ. {e}Hiểu nhầm thứ ba: mua được thì bán được. {f}Lúc hoảng loạn, người mua biến mất rất nhanh. Lối ra luôn cần được tính trước.
+> nham
+a | b | Thanh khoản cao là cổ phiếu tốt | Chỉ cho biết dễ mua, dễ bán
+c | d | Một ngày khối lượng lớn là đủ | Phải nhìn trung bình nhiều phiên
+e | f | Mua được thì bán được | Lúc hoảng loạn, người mua biến mất rất nhanh
+
+@canh 4 | Xem trên app
+Con số này có sẵn trên app Paper2Pro. {a}Mở trang của một mã, tab Phân tích cơ bản, {b}bạn sẽ thấy dòng khối lượng trung bình 20 phiên, viết tắt là KLTB 20 phiên. {c}Lấy số cổ phiếu bạn định mua, chia cho con số đó. {d}Dưới 1 phần trăm thì khá thoải mái. {e}Trên 10 phần trăm thì cần nghĩ lại về lối ra. {:nghiem_tuc}Phép chia này chỉ mất mười giây, mà nhiều người đầu tư nhiều năm vẫn chưa từng làm.
+> app
+a | Mở một mã
+a | Phân tích cơ bản
+b | KLTB 20 phiên
+> bang cot=700,1fr dem=20 Số cổ phiếu định mua : KLTB 20 phiên | Cách nhìn
+d | Dưới 1% | +Khá thoải mái
+e | Trên 10% | -Nghĩ lại về lối ra
+> cau c | Phép chia mười giây | Số định mua chia cho khối lượng trung bình mỗi ngày | vang
+
+@canh 5 | Ba điều cần nhớ
+Tóm lại bài thanh khoản, bạn cần nhớ ba điều. {a}Thứ nhất, thanh khoản là khả năng mua bán mà không làm giá chạy. {b}Thứ hai, số phiên cần thiết bằng lượng cần mua, chia cho lượng mua được mỗi ngày. {c}Thứ ba, thanh khoản quyết định chiến lược: thấp thì phải kiên nhẫn, và lúc nào cũng phải nghĩ tới lối ra trước lối vào.
+> cot
+a | nuoc | Mua bán mà giá không chạy | Chợ càng đông, thanh khoản càng cao
+b | tinh | Tính được số phiên | Lượng cần mua chia lượng mua được mỗi ngày
+c | xe | Nghĩ tới lối ra | Thanh khoản quyết định chiến lược
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành lần này chỉ cần một phép chia. {a}Trên app, bạn mở hai mã: một mã lớn quen thuộc, và một mã nhỏ. {b}Ghi khối lượng trung bình 20 phiên của từng mã. {c}Giả sử cần mua 1 triệu cổ phiếu, mỗi ngày lấy tối đa một phần năm, {d}hãy tính số phiên cho mỗi mã. Con số chênh nhau sẽ khiến bạn bất ngờ. Bài sau, ta gặp câu hỏi mà Composite Man luôn đặt trước lợi nhuận: {e}nếu tôi sai, tôi mất bao nhiêu? {:vui}Hẹn gặp bạn ở bài 2.8.
+> viec Số phiên để mua 1 triệu cổ phiếu
+b | KLTB 20 phiên | Mã lớn và mã nhỏ
+c | Mỗi ngày mua được | 1/5 của KLTB
+d | Số phiên | 1 triệu chia số trên
+||
+> ghi a | Trên app Paper2Pro | viet | den
+a | → | Một mã lớn quen thuộc
+a | → | Một mã nhỏ
+> ghi e | Bài sau · 2.8 | sach
+e | ? | Nếu tôi sai, tôi mất bao nhiêu?
+> luuy e

@@ -1,0 +1,163 @@
+@bai 2.8 | Composite Man nhìn rủi ro
+@canh 0 | Hai câu hỏi trước khi mua
+Trước khi mua một cổ phiếu, bạn thường hỏi gì? {a}Đa số chúng ta hỏi: cổ phiếu này có tăng không? {:than_thien}Đó là câu hỏi của hy vọng, và rất dễ hiểu. {:nghiem_tuc}Composite Man mở đầu bằng một câu khác, nghe hơi lạnh lùng. {b}Nếu tôi sai, thì tôi mất bao nhiêu? {:hoai_nghi}Bạn thử tự hỏi câu đó với cổ phiếu mình đang giữ xem. {c}Nếu không trả lời được ngay bằng một con số, thì bài học hôm nay {d}rất đáng để bạn dành ra tám phút.
+> hang
+> cau a co=38 | Câu hỏi của hy vọng | Cổ phiếu này có tăng không? | den
+> cau b co=38 | Câu hỏi của Composite Man | Nếu tôi sai, thì tôi mất bao nhiêu?
+> /hang
+> ghi c | Thử ngay với cổ phiếu bạn đang giữ | hoi | do
+c | ? | Có trả lời được ngay bằng một con số không?
+d | → | Nếu chưa, đây là bài dành cho bạn
+
+@canh 0 | Bài này học gì
+Hôm nay ta tập trả lời câu hỏi đó cho thật cụ thể. {a}Phần đầu, vì sao người quản lý vốn lớn luôn xét rủi ro trước lợi nhuận. {b}Phần giữa, bốn câu hỏi bắt đầu bằng chữ nếu, để tìm ra điều có thể làm mình sai. {c}Phần cuối, cách biến rủi ro thành một con số tiền, và một giới hạn. {:than_thien}Đây là {d}bài thứ tư trong phần hai, cũng là bài mà tôi mong bạn dùng nhiều nhất ngoài đời.
+> cot cao=310
+a | rui | Rủi ro đi trước | Vì sao xét trước lợi nhuận
+b | hoi | Bốn câu hỏi nếu | Tìm ra điều có thể làm mình sai
+c | tinh | Thành con số | Mất bao nhiêu tiền, giới hạn ở đâu
+> dai d
+
+@canh 1 | Vì sao rủi ro đi trước
+Có một phép tính đơn giản giải thích tất cả. {a}Bạn có 100 triệu, và mất 10 phần trăm. Còn 90 triệu. Để về lại 100, bạn cần lãi khoảng 11 phần trăm. {b}Mất 20 phần trăm, cần lãi 25 phần trăm. {:lo_lang}{c}Mất 50 phần trăm, thì cần lãi tới 100 phần trăm, tức là phải nhân đôi số tiền còn lại. {:nghiem_tuc}Lỗ càng sâu, đường về càng dốc. Vì thế {d}giữ cho khoản lỗ nhỏ quan trọng hơn việc tìm một khoản lãi lớn.
+> thanh nhan=330 cao=62 Cần lãi bao nhiêu để về lại 100 triệu | 112 | 0 | Lỗ càng sâu, đường về càng dốc
+a | Lỗ 10%, còn 90 triệu | 11.1 | khoảng 11%
+b | Lỗ 20%, còn 80 triệu | 25 | 25% | den
+c | Lỗ 50%, còn 50 triệu | 100 | 100% | do
+> cau d | Vì thế | Giữ cho khoản lỗ nhỏ quan trọng hơn việc tìm một khoản lãi lớn
+
+@canh 1 | Người leo núi giỏi
+Hãy nghĩ tới những người leo núi chuyên nghiệp. {a}Trước chuyến đi, họ không nói nhiều về cảnh đẹp trên đỉnh. {b}Họ kiểm tra dây, xem dự báo thời tiết, và thống nhất một giờ quay về. {c}Dù đang rất gần đỉnh, tới giờ đó là phải quay xuống. {:nghiem_tuc}Họ không bi quan. Họ làm vậy để còn được leo thêm nhiều ngọn núi nữa. Composite Man cũng giống như thế. {e}Ông bàn về rủi ro trước, vì ông muốn còn ở lại thị trường trong hai mươi năm tới.
+> bang cot=1fr,1fr dem=20 Người leo núi | Composite Man
+b | Kiểm tra dây an toàn | Tính số tiền có thể mất
+b | Xem dự báo thời tiết | Xem thị trường chung, doanh nghiệp
+c | Thống nhất giờ quay về | *Viết trước điều kiện thoát ra
+> hang
+> cau a | Không nói nhiều về | Cảnh đẹp trên đỉnh | den
+> cau e | Không phải bi quan | Để còn được leo thêm nhiều ngọn núi nữa
+> /hang
+
+@canh 1 | Câu nếu thứ nhất và thứ hai
+Bây giờ ta đi qua bốn câu hỏi bắt đầu bằng chữ nếu. {a}Câu thứ nhất: điều gì khiến giả thuyết hiện tại của tôi sai? {b}Ví dụ bạn nghĩ người bán đã cạn, thì điều làm bạn sai là khối lượng bán bất ngờ tăng trở lại. {c}Câu thứ hai: nếu nguồn cung bất ngờ tăng mạnh thì sao? {d}Một cổ đông lớn muốn bán, hoặc một đợt phát hành cổ phiếu mới, đều có thể làm hàng nhiều lên trong vài tuần. {:nghiem_tuc}Hai câu này {e}nhìn vào chính cổ phiếu đó.
+> bang cot=520,1fr dem=24 Câu hỏi | Ví dụ
+a,b | 1. Điều gì khiến giả thuyết của tôi sai? | -Khối lượng bán bất ngờ tăng trở lại
+c,d | 2. Nếu nguồn cung bất ngờ tăng mạnh? | -Cổ đông lớn bán ra, phát hành cổ phiếu mới
+> cau e | Hai câu này | Nhìn vào chính cổ phiếu đó | den
+
+@canh 1 | Câu nếu thứ ba và thứ tư
+Hai câu sau nhìn rộng hơn. {a}Câu thứ ba: nếu thị trường chung đảo chiều thì sao? {b}Khi cả thị trường giảm mạnh, phần lớn cổ phiếu giảm theo, kể cả doanh nghiệp tốt. {c}Câu thứ tư: nếu doanh nghiệp công bố kết quả kinh doanh kém thì sao? {d}Ngày công bố thường được biết trước, nên bạn có thể chuẩn bị trước. {:nghiem_tuc}Bạn không cần trả lời thật hoàn hảo. {e}Chỉ cần mỗi câu có một dòng: nếu điều đó xảy ra, tôi sẽ làm gì.
+> bang cot=520,1fr dem=24 Câu hỏi | Điều cần biết
+a,b | 3. Nếu thị trường chung đảo chiều? | -Phần lớn cổ phiếu giảm theo, kể cả doanh nghiệp tốt
+c,d | 4. Nếu kết quả kinh doanh kém? | *Ngày công bố thường biết trước, chuẩn bị được
+> cau e | Mỗi câu một dòng | Nếu điều đó xảy ra, tôi sẽ làm gì? | vang
+
+@canh 1 | Không có khoản đầu tư nào không rủi ro
+Trả lời bốn câu đó rồi, bạn sẽ nhận ra một sự thật. {a}Không có cổ phiếu nào chắc chắn tăng. {b}Không có phương pháp nào luôn đúng, kể cả Wyckoff. {c}Không có dự đoán hoàn hảo. {:nghiem_tuc}Mọi khoản đầu tư đều có xác suất sai. {:lo_lang}Nếu có ai nói với bạn rằng một khoản đầu tư {d}vừa lãi cao, vừa không có rủi ro, thì đó là lúc nên cẩn thận nhất. {:nghiem_tuc}Rủi ro không phải thứ để trốn tránh. {e}Rủi ro là thứ để quản lý.
+> the cot=3 cao=130
+a | sai | Cổ phiếu chắc chắn tăng | Không tồn tại | do
+b | sai | Phương pháp luôn đúng | Không tồn tại, kể cả Wyckoff | do
+c | sai | Dự đoán hoàn hảo | Không tồn tại | do
+> hang
+> cau d | Cẩn thận nhất khi nghe | Lãi cao mà không có rủi ro | do
+> cau e | Cách nghĩ đúng | Rủi ro không phải thứ để trốn. Rủi ro là thứ để quản lý.
+> /hang
+
+@canh 1 | Ba cách quản lý rủi ro
+Quản lý bằng cách nào? Có ba nút để bạn điều chỉnh. {a}Nút thứ nhất là số tiền: bỏ ít hơn thì mất ít hơn. {b}Nút thứ hai là mức thoát ra: đặt trước một mức giá, tới đó thì thừa nhận mình sai. {c}Nút thứ ba là phân tán: không để một mã, một ngành quyết định cả tài khoản. {:nghiem_tuc}Bạn để ý, {d}không nút nào điều khiển được thị trường. Cả ba đều nằm trong tay bạn, và cả ba đều phải chỉnh trước khi mua, chứ không phải sau khi lỗ.
+> cot cao=350
+a | vi | Số tiền | Bỏ ít hơn thì mất ít hơn
+b | co | Mức thoát ra | Tới mức giá đó thì thừa nhận mình sai
+c | banh | Phân tán | Không để một mã, một ngành quyết định tất cả
+> cau d | Cả ba nút | Nằm trong tay bạn, và phải chỉnh trước khi mua | vang
+
+@canh 2 | Biến rủi ro thành con số
+Ta làm một ví dụ với số giả định. {a}Tài khoản của bạn có 200 triệu đồng. {b}Bạn muốn mua một mã ở giá 40 nghìn. {c}Mức vô hiệu, tức là mức giá cho biết bạn đã sai, là 36 nghìn. {d}Bạn tự đặt giới hạn: mỗi lần sai chỉ được mất tối đa 1 phần trăm tài khoản. {:hoai_nghi}Vậy {e}bạn được mua tối đa bao nhiêu cổ phiếu? Hãy dừng lại và thử tính. Gợi ý: tính số tiền được phép mất trước.
+> bang cot=560,1fr dem=17 Dữ kiện | Con số giả định
+a | Tài khoản | 200 triệu đồng
+b | Giá mua | 40.000 đồng
+c | Mức vô hiệu | -36.000 đồng
+d | Được mất tối đa mỗi lần sai | *1% tài khoản
+||
+> ghi e | Gợi ý | den | den
+e | 1 | Tính số tiền được phép mất
+e | 2 | Rồi mới tính số cổ phiếu
+> nghi e | Mua tối đa bao nhiêu cổ phiếu?
+
+@canh 2 | Lời giải và ý nghĩa
+Bước một, {a}1 phần trăm của 200 triệu là 2 triệu đồng. Đó là số tiền tối đa bạn chấp nhận mất. {b}Bước hai, mỗi cổ phiếu có thể mất 40 trừ 36, là 4 nghìn đồng. {c}Bước ba, 2 triệu chia 4 nghìn, được 500 cổ phiếu. {d}Số tiền mua là 20 triệu, bằng 10 phần trăm tài khoản. {:nghiem_tuc}Bạn thấy điều đặc biệt chưa? {e}Số cổ phiếu được tính ra từ khoản lỗ chấp nhận được, chứ không phải từ mức độ thích.
+> bang cot=560,1fr dem=17 Phép tính | Kết quả
+a | 1% × 200 triệu | -Được mất tối đa 2 triệu đồng
+b | 40.000 − 36.000 | Mỗi cổ phiếu có thể mất 4.000 đồng
+c | 2 triệu : 4.000 | +500 cổ phiếu
+d | 500 × 40.000 | *20 triệu đồng, bằng 10% tài khoản
+> cau e | Điều đặc biệt | Số cổ phiếu được tính từ khoản lỗ chấp nhận được, không phải từ mức độ thích | vang
+
+@canh 2 | Khi con số khó chịu
+Giả sử tính ra 500 cổ phiếu, mà bạn đang muốn mua 3 nghìn. {:hoai_nghi}Bạn sẽ thấy khó chịu, và rất muốn sửa con số. {a}Cách sửa thứ nhất: hạ mức vô hiệu xuống cho xa hơn. {:nghiem_tuc}Nhưng mức đó phải đến từ biểu đồ, không đến từ mong muốn. {b}Cách sửa thứ hai: nâng giới hạn từ 1 lên 6 phần trăm. Khi đó, {c}chỉ cần sai năm lần liên tiếp, bạn mất hơn một phần tư tài khoản. {:than_thien}Khi con số làm bạn khó chịu, {d}có lẽ nó đang làm đúng việc của nó.
+> hang
+> ghi a | Cách sửa thứ nhất | co | do
+a | ✕ | Hạ mức vô hiệu xuống cho xa hơn
+a | • | Mức đó phải đến từ biểu đồ, không từ mong muốn
+> ghi b | Cách sửa thứ hai | rui | do
+b | ✕ | Nâng giới hạn từ 1% lên 6%
+c | • | Sai năm lần liền: mất hơn 1/4 tài khoản
+> /hang
+> thanh nhan=430 cao=48 Tài khoản còn lại sau năm lần sai liên tiếp | 110 | c | Lỗ tính trên số tiền còn lại
+c | Mỗi lần mất 1% | 95.1 | khoảng 95%
+c | Mỗi lần mất 6% | 73.4 | khoảng 73% | do
+> cau d | Khi con số làm bạn khó chịu | Có lẽ nó đang làm đúng việc của nó
+
+@canh 3 | Câu hỏi nhanh
+Ta kiểm tra lại cách nghĩ bằng câu hỏi nhanh. Theo cách nghĩ của Composite Man, câu nào nên được trả lời đầu tiên? {a}A, cổ phiếu này có thể tăng bao nhiêu? {b}B, nếu tôi sai thì sẽ mất bao nhiêu? {c}C, mọi người đang nói gì về cổ phiếu này? {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Theo Composite Man, câu nào nên được trả lời đầu tiên? | B
+a | A | Cổ phiếu này có thể tăng bao nhiêu?
+b | B | Nếu tôi sai thì sẽ mất bao nhiêu?
+c | C | Mọi người đang nói gì về cổ phiếu này?
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án đúng, chắc bạn cũng đoán được, {r}là B. {b}Biết mình có thể mất bao nhiêu rồi, bạn mới tính được nên bỏ bao nhiêu tiền. {a}Đáp án A vẫn cần, nhưng đứng thứ hai, và đó chính là chủ đề của bài sau. {c}Đáp án C là thứ dễ khiến ta bỏ qua cả hai câu kia. {:nghiem_tuc}Thứ tự này không làm bạn giàu nhanh. Nó giúp bạn ở lại đủ lâu để học.
+> dap Theo Composite Man, câu nào nên được trả lời đầu tiên? | B | r
+a | A | Cổ phiếu này có thể tăng bao nhiêu? | Vẫn cần, nhưng đứng thứ hai
+b | B | Nếu tôi sai thì sẽ mất bao nhiêu? | Biết rồi mới tính được nên bỏ bao nhiêu tiền
+c | C | Mọi người đang nói gì về cổ phiếu này? | Dễ khiến ta bỏ qua cả hai câu kia
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về rủi ro cần gỡ. {a}Hiểu nhầm thứ nhất: nghĩ về rủi ro là bi quan. {b}Đó là điều kiện để dám hành động, vì bạn đã biết trước trường hợp xấu. {c}Hiểu nhầm thứ hai: đặt mức thoát ra là chắc chắn chỉ mất đúng chừng đó. {d}Giá có thể nhảy qua mức đó, hoặc thiếu người mua, nên bạn có thể mất nhiều hơn. {e}Hiểu nhầm thứ ba: chưa bán là chưa lỗ. {f}Tài khoản của bạn đã nhỏ đi rồi, dù bạn có bấm nút hay không.
+> nham
+a | b | Nghĩ về rủi ro là bi quan | Đó là điều kiện để dám hành động
+c | d | Đặt mức thoát là chỉ mất đúng chừng đó | Giá có thể nhảy qua, hoặc thiếu người mua
+e | f | Chưa bán là chưa lỗ | Tài khoản đã nhỏ đi rồi
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn có thể gắn mức vô hiệu vào từng vị thế. {a}Mở trang Đầu tư giả lập, tab Danh mục, {b}chọn một mã đang giữ, {c}rồi đặt trước mức chốt lỗ. {:nghiem_tuc}Sau đó sang trang Phương pháp Wyckoff, tab Kịch bản, {d}đọc phần điều kiện vô hiệu của từng hướng, để xem mức bạn đặt có dựa trên cấu trúc giá không. {:than_thien}Tập bằng tiền ảo trước, để khi dùng tiền thật, tay bạn đã quen.
+> app
+a | Đầu tư giả lập
+a | Tab Danh mục
+b | Chọn một mã
+c | Đặt mức chốt lỗ
+> hang
+> ghi d | Đối chiếu | soi | den
+d | → | Phương pháp Wyckoff, tab Kịch bản
+d | • | Đọc điều kiện vô hiệu của từng hướng
+> cau d | Tự hỏi | Mức mình đặt có dựa trên cấu trúc giá không?
+> /hang
+
+@canh 5 | Ba điều cần nhớ
+Bài học về rủi ro để lại cho bạn ba điều. {a}Thứ nhất, hỏi mình có thể mất bao nhiêu, trước khi hỏi có thể lãi bao nhiêu. {b}Thứ hai, dùng bốn câu hỏi bắt đầu bằng chữ nếu, để tìm ra điều có thể làm mình sai. {c}Thứ ba, rủi ro được quản lý bằng số tiền, mức thoát ra và phân tán, và cả ba phải có trước khi mua.
+> cot
+a | rui | Mất trước, lãi sau | Lỗ càng sâu, đường về càng dốc
+b | hoi | Bốn câu hỏi nếu | Giả thuyết, nguồn cung, thị trường, doanh nghiệp
+c | khien | Ba nút điều chỉnh | Số tiền, mức thoát ra, phân tán
+
+@canh 5 | Thực hành và bài sau
+Phần thực hành này nên làm ngay trong hôm nay. {a}Chọn một mã bạn đang giữ, thật hay giả lập đều được. {b}Ghi giá mua, {c}mức vô hiệu, {d}rồi nhân với số cổ phiếu để ra số tiền có thể mất. {e}Chia cho tổng tài khoản, xem là bao nhiêu phần trăm. {:nghiem_tuc}Nếu trên 2 phần trăm, bạn hãy nghĩ lại về số lượng. Bài sau, ta mới bước sang phần dễ chịu hơn: {f}lợi nhuận kỳ vọng, và vì sao cơ hội lãi 50 phần trăm có thể kém cơ hội lãi 20. {:vui}Hẹn gặp bạn ở bài 2.9.
+> viec Nếu tôi sai, tôi mất bao nhiêu?
+b | Giá mua | Một mã đang giữ
+c | Mức vô hiệu | Từ biểu đồ
+d | Số tiền có thể mất | Chênh lệch × số cổ phiếu
+e | So với tài khoản | Bao nhiêu phần trăm?
+||
+> ghi a | Trên app Paper2Pro | viet | den
+a | → | Đầu tư giả lập, tab Danh mục
+> ghi f | Bài sau · 2.9 | sach
+f | ? | Lãi 50% có thể kém lãi 20%?
+> luuy f

@@ -1,0 +1,185 @@
+@bai 2.13 | Mức tin cậy luôn thay đổi
+@canh 0 | Từ 45 lên 65, rồi xuống 15
+Có một nhà quản lý quỹ ghi lại suy nghĩ của mình mỗi ngày bằng đúng một con số. {a}Thứ hai, người đó viết: 45 phần trăm. {b}Hôm sau, viết: 65 phần trăm. {c}Ba ngày sau nữa, chỉ còn 15 phần trăm. {:hoai_nghi}Nhìn từ ngoài, có người sẽ chê: sao thay đổi ý kiến như chong chóng vậy? {:nghiem_tuc}Nhưng người đó không hề lung lay. {d}Thị trường đưa ra bằng chứng mới, và con số đi theo bằng chứng. Hôm nay, ta học cách thay đổi ý kiến {e}một cách có kỷ luật.
+> tin cao=390 Mức tin cậy vào giả thuyết tích lũy
+a | 45 | Thứ hai | den
+b | 65 | Hôm sau | xanh
+c | 15 | Ba ngày sau | do
+> hang
+> cau d | Lý do | Con số đi theo bằng chứng
+> cau e | Điều sẽ học | Thay đổi ý kiến một cách có kỷ luật | vang
+> /hang
+
+@canh 0 | Bài này học gì
+Bước thứ ba của quy trình là mức tin cậy, tiếng Anh là Confidence. {a}Bạn sẽ rời khỏi lối nghĩ chỉ có đúng hoặc sai, để chuyển sang một thang từ 0 đến 100. {b}Bạn sẽ đi cùng một giả thuyết qua ba lần cập nhật, trên cùng một biểu đồ. {c}Và bạn sẽ biết khi nào nên đổi nhiều, khi nào chỉ nên đổi ít. {:than_thien}Bài này là {d}bài thứ ba của phần ba, và có lẽ là bài thay đổi cách nghĩ của bạn nhiều nhất.
+> cot cao=310
+a | do | Thang từ 0 đến 100 | Thay cho đúng hoặc sai
+b | vong | Ba lần cập nhật | Trên cùng một biểu đồ
+c | can | Đổi nhiều hay đổi ít | Tùy sức nặng của bằng chứng
+> dai d
+
+@canh 1 | Rời khỏi đúng hoặc sai
+Phần lớn chúng ta lớn lên với những bài kiểm tra có đáp án. {a}Đúng, hoặc sai. {b}Vì thế khi nhìn một cổ phiếu, ta cũng muốn có một câu trả lời như vậy: tăng, hoặc giảm. {:nghiem_tuc}Composite Man dùng một chiếc thước khác. {c}Ở đầu này là 0 phần trăm, ở đầu kia là 100 phần trăm, và {d}hầu như mọi thứ đều nằm ở giữa. {e}Không có gì chắc chắn, chỉ có mức độ tin cậy khác nhau.
+> hang
+> ghi a | Bài kiểm tra ở trường | sach | den
+a | • | Chỉ có đúng, hoặc sai
+b | • | Nên ta cũng hỏi: tăng, hay giảm?
+> cau c | Chiếc thước của Composite Man | Từ 0% đến 100%
+> /hang
+> chia d
+10 | Rất nghi ngờ | do
+80 | Hầu như mọi thứ nằm ở đây | den
+10 | Rất tin | xanh
+> cau e | Không có gì chắc chắn | Chỉ có mức độ tin cậy khác nhau
+
+@canh 1 | Mức tin cậy nói về điều gì
+Ta cần nói rõ con số này là gì, và không là gì. {a}Mức tin cậy là mức độ bạn tin vào một giả thuyết, với bằng chứng đang có hôm nay. {b}Nó không phải là lời hứa giá sẽ tăng 65 phần trăm. {c}Nó cũng không phải là mức độ bạn yêu thích doanh nghiệp. {:hoai_nghi}Bạn có thể rất thích một công ty, {d}mà mức tin cậy vào giả thuyết giá đang được tích lũy chỉ có 30. {:nghiem_tuc}Hai chuyện đó khác nhau hoàn toàn, và người mới rất hay trộn chúng lại.
+> cau a | Mức tin cậy, Confidence | Bạn tin vào một giả thuyết đến đâu, với bằng chứng đang có hôm nay
+> hang
+> ghi b | Không phải | sai | do
+b | ✕ | Lời hứa giá sẽ tăng 65%
+c | ✕ | Mức độ yêu thích doanh nghiệp
+> ghi d | Hoàn toàn có thể | can | den
+d | • | Rất thích công ty
+d | • | Mà mức tin cậy vào giả thuyết chỉ có 30%
+> /hang
+
+@canh 1 | Ngày thứ nhất: 45 phần trăm
+Bây giờ ta đi cùng một cổ phiếu mô phỏng. {a}Giá giảm về, rồi đi ngang trong vùng 40 đến 44 nghìn. {b}Khối lượng nhỏ dần, nhưng chưa có dấu hiệu nào rõ ràng. {:nghiem_tuc}Bạn đặt giả thuyết: ở đây có thể đang được tích lũy. {c}Mức tin cậy ban đầu: 45 phần trăm. {:hoai_nghi}Vì sao chưa tới một nửa? {d}Vì trước đó xu hướng là giảm, và ta mới thấy người bán bớt vội, chưa thấy người mua mạnh.
+> nen tinCay hien=nay
+a | vung | 40 | 44
+b | nhan | nay-8 | vol | nhỏ dần | den
+||
+> so
+c | 45% | Mức tin cậy | tích lũy | den
+> ghi d | Vì sao chưa tới một nửa | hoi | den
+d | • | Xu hướng trước đó là giảm
+d | • | Người bán bớt vội
+d | • | Chưa thấy người mua mạnh
+
+@canh 1 | Ngày thứ hai: 65 phần trăm
+Hôm sau, xuất hiện một phiên đáng chú ý. {a}Giá xuống sát 40, rồi bật lên, đóng cửa gần mức cao nhất phiên. {b}Khối lượng gấp đôi trung bình. {:nghiem_tuc}Đây là một phiên hấp thụ, nghĩa là {c}người bán ra rất nhiều, nhưng có người sẵn sàng mua hết. {d}Bằng chứng này ủng hộ giả thuyết tích lũy, nên mức tin cậy tăng từ 45 lên 65. {:hoai_nghi}Sao không lên hẳn 90? {e}Vì mới có một phiên. Một phiên đẹp chưa làm nên một xu hướng.
+> nen tinCay hien=nay
+- | vung | 40 | 44
+a | chay | hap | 0.5
+a | nhan | hap-9 | 44.6 | phiên hấp thụ | xanh
+b | sang | hap
+b | nhan | hap-7 | vol | gấp 2 lần | den
+||
+> so
+d | 65% | Mức tin cậy | tăng từ 45%
+> ghi c | Hấp thụ nghĩa là | nuoc
+c | • | Người bán ra rất nhiều
+c | • | Có người sẵn sàng mua hết
+> cau e | Vì sao không phải 90% | Một phiên đẹp chưa làm nên một xu hướng | vang
+
+@canh 1 | Ba ngày sau: 15 phần trăm
+Rồi ba ngày sau, chuyện khác hẳn xảy ra. {a}Giá thủng 40, là đáy của cả vùng, {b}với khối lượng gấp hơn hai lần trung bình. {:lo_lang}Nếu thật sự có người mua lớn ở đây, họ đã không để chuyện này xảy ra dễ dàng như vậy. {:nghiem_tuc}{c}Mức tin cậy giảm từ 65 xuống 15. {d}Composite Man không bảo vệ quan điểm của mình. Ông không tìm lý do để nói rằng đây chỉ là rũ bỏ. {e}Ông cập nhật con số.
+> nen tinCay hien=hap
+- | muc | 40 | đáy vùng 40 | do | duoi
+a | chay | thung | 1
+a | nhan | thung-8 | 38.75 | thủng đáy vùng | do
+b | sang | thung
+b | chay | thung+4 | 1.2
+||
+> so
+c | 15% | Mức tin cậy | giảm từ 65% | do
+> ghi d | Ông không làm | sai | do
+d | ✕ | Bảo vệ quan điểm của mình
+d | ✕ | Tìm lý do rằng chỉ là rũ bỏ
+> cau e | Ông làm | Cập nhật con số
+
+@canh 1 | Một biến số, không phải một tấm bằng
+Nhìn lại cả ba lần, bạn thấy điều gì? {a}45, {b}65, {c}rồi 15. {:nghiem_tuc}Mức tin cậy không phải thứ tính một lần rồi treo lên tường. {d}Nó được cập nhật sau mỗi bằng chứng mới. {e}Nhiều người lại đi theo con đường khác: tin tưởng, rồi hy vọng. {:lo_lang}Khi giá giảm, họ không giảm mức tin cậy, mà tăng mức hy vọng. {f}Hy vọng thì không có con số nào để kiểm tra cả.
+> tin cao=270 Cùng một giả thuyết, ba lần cập nhật
+a | 45 | Vùng đi ngang | den
+b | 65 | Phiên hấp thụ | xanh
+c | 15 | Thủng đáy | do
+> hang
+> dong co=24 dem=6 Con đường nên đi | xanh
+d | Bằng chứng mới
+d | Cập nhật mức tin cậy
+> dong co=24 dem=6 Con đường hay gặp | do
+e | Tin tưởng
+f | Hy vọng, không có gì để kiểm tra
+> /hang
+
+@canh 2 | Đổi nhiều hay đổi ít
+Câu hỏi thực tế là đổi bao nhiêu thì vừa? {a}Hãy tự hỏi: nếu giả thuyết của tôi sai, thì tôi có hay gặp dữ kiện này không? {b}Một phiên giảm nhẹ, khối lượng nhỏ, thì giả thuyết đúng hay sai cũng gặp. Vậy chỉ đổi chút ít. {c}Giá thủng đáy vùng với khối lượng lớn, thì khi giả thuyết đúng rất hiếm gặp. {d}Vậy phải đổi nhiều. {:nghiem_tuc}Nói ngắn gọn, {e}bằng chứng càng khó xảy ra khi mình đúng, thì mình càng phải nghe nó.
+> cau a | Câu hỏi để biết đổi bao nhiêu | Nếu giả thuyết của tôi sai, tôi có hay gặp dữ kiện này không?
+> bang cot=1fr,1fr,300 dem=18 Bằng chứng | Khi giả thuyết đúng | Nên đổi
+b | Giảm nhẹ, khối lượng nhỏ | Đúng hay sai cũng gặp | *Chút ít
+c,d | Thủng đáy, khối lượng lớn | -Rất hiếm gặp | -Nhiều
+> cau e | Nói ngắn gọn | Bằng chứng càng khó xảy ra khi mình đúng, mình càng phải nghe nó | vang
+
+@canh 2 | Đến lượt bạn cập nhật
+Bạn thử nhé. {a}Mức tin cậy của bạn vào giả thuyết tích lũy đang là 60 phần trăm. Có ba tin mới. {b}Tin thứ nhất: hôm nay giá giảm 1 phần trăm, khối lượng rất nhỏ. {c}Tin thứ hai: doanh nghiệp báo lợi nhuận giảm một nửa. {d}Tin thứ ba: một người trên mạng nói mã này sắp giảm mạnh. {:hoai_nghi}Với mỗi tin, {e}bạn sẽ đổi con số 60 nhiều, ít, hay không đổi? Dừng lại, và quyết định từng tin một.
+> bang cot=90,1fr,300 dem=19 Tin | Nội dung | Đổi con số 60%?
+b | 1 | Giá giảm 1%, khối lượng rất nhỏ | ~?
+c | 2 | Lợi nhuận giảm một nửa | ~?
+d | 3 | Một người trên mạng nói sắp giảm mạnh | ~?
+> hang
+> cau a | Đang ở | 60% tin vào giả thuyết tích lũy | den
+> nghi e | Nhiều, ít, hay không đổi?
+> /hang
+
+@canh 2 | Một cách trả lời
+Tin thứ nhất, {a}gần như không đổi. Giảm nhẹ với khối lượng nhỏ là chuyện bình thường, thậm chí cho thấy ít người muốn bán. {b}Tin thứ hai, giảm đáng kể, có thể xuống quanh 35. Đây là bằng chứng thật, có nguồn chính thức, và ảnh hưởng tới lý do mua. {c}Tin thứ ba, không đổi. Một ý kiến không kèm dữ kiện {:nghiem_tuc}thì chưa phải bằng chứng. {:than_thien}Bạn thấy đấy, {d}tin làm ta lo nhất chưa chắc là tin nặng nhất.
+> bang cot=1fr,280,1fr dem=20 Tin mới | Con số mới | Vì sao
+a | Giá giảm 1%, khối lượng rất nhỏ | *Khoảng 60% | Chuyện bình thường, ít người muốn bán
+b | Lợi nhuận giảm một nửa | -Khoảng 35% | Có nguồn chính thức, chạm vào lý do mua
+c | Một người trên mạng nói sắp giảm | *Vẫn 60% | Ý kiến không kèm dữ kiện
+> cau d | Nhận ra | Tin làm ta lo nhất chưa chắc là tin nặng nhất | vang
+
+@canh 3 | Câu hỏi nhanh
+Ta củng cố bài mức tin cậy bằng câu hỏi nhanh. Mức tin cậy của bạn đang là 70 phần trăm, thì giá thủng đáy vùng với khối lượng rất lớn. Bạn nên làm gì? {a}A, giữ nguyên 70, vì đã nghiên cứu rất kỹ. {b}B, hạ mức tin cậy xuống, và xem lại số tiền đang bỏ ra. {c}C, tăng lên 90, vì giá đang rẻ hơn. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Mức tin cậy 70%, rồi giá thủng đáy vùng với khối lượng rất lớn. Bạn nên làm gì? | B
+a | A | Giữ nguyên 70%, vì đã nghiên cứu rất kỹ
+b | B | Hạ mức tin cậy, xem lại số tiền đang bỏ ra
+c | C | Tăng lên 90%, vì giá đang rẻ hơn
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án đúng trong tình huống đó {r}là B. {b}Bằng chứng mới rất nặng, và nó chống lại giả thuyết. {a}Đáp án A nhầm công sức đã bỏ ra với bằng chứng. Nghiên cứu kỹ đến mấy cũng không làm đáy vùng còn nguyên. {c}Đáp án C nhầm giữa rẻ hơn và đúng hơn. {:nghiem_tuc}Giá thấp hơn chỉ hấp dẫn, khi lý do mua vẫn còn đứng vững.
+> dap Mức tin cậy 70%, rồi giá thủng đáy vùng với khối lượng rất lớn. Bạn nên làm gì? | B | r
+a | A | Giữ nguyên 70%, vì đã nghiên cứu rất kỹ | Công sức bỏ ra không phải là bằng chứng
+b | B | Hạ mức tin cậy, xem lại số tiền đang bỏ ra | Bằng chứng mới rất nặng, và chống lại giả thuyết
+c | C | Tăng lên 90%, vì giá đang rẻ hơn | Rẻ hơn không có nghĩa là đúng hơn
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về mức tin cậy. {a}Hiểu nhầm thứ nhất: đổi ý là thiếu bản lĩnh. {b}Không đổi ý khi bằng chứng đã đổi mới là điều nguy hiểm. {c}Hiểu nhầm thứ hai: phải đổi con số mỗi ngày. {d}Chỉ đổi khi có bằng chứng mới. Có những tuần, con số đứng yên. {e}Hiểu nhầm thứ ba: con số phải thật chính xác. {f}Chỉ cần thấp, trung bình hay cao, là đã đủ cho phần lớn quyết định.
+> nham
+a | b | Đổi ý là thiếu bản lĩnh | Không đổi khi bằng chứng đã đổi mới nguy hiểm
+c | d | Phải đổi con số mỗi ngày | Chỉ đổi khi có bằng chứng mới
+e | f | Con số phải thật chính xác | Thấp, trung bình, cao là đã đủ dùng
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn có thể tập cập nhật như sau. {a}Vào trang Phương pháp Wyckoff, {b}chọn một mã, {c}ghi mức tin cậy của bạn cho hướng tăng giá ở tab Kịch bản. {d}Một tuần sau quay lại, đọc phần bằng chứng mới, {e}rồi viết con số mới ngay bên cạnh con số cũ, kèm một dòng lý do. {:nghiem_tuc}Đừng xóa con số cũ. {:than_thien}Sau hai tháng, bạn sẽ có một dãy số kể lại chính xác mình đã nghĩ gì.
+> app
+a | Phương pháp Wyckoff
+b | Chọn một mã
+c | Tab Kịch bản
+> bang cot=300,1fr,2fr dem=18 Tuần | Mức tin cậy | Lý do thay đổi
+c | Tuần này | *Con số thứ nhất | ~Dựa trên bằng chứng đang có
+d,e | Tuần sau | +Con số mới | ~Một dòng: bằng chứng nào đã đổi?
+> cau e | Lưu ý | Đừng xóa con số cũ | vang
+
+@canh 5 | Ba điều cần nhớ
+Có ba điều cần nhớ về mức tin cậy. {a}Thứ nhất, thay câu hỏi đúng hay sai, bằng câu hỏi tin đến mức nào. {b}Thứ hai, con số phải đi theo bằng chứng, lên cũng được, xuống cũng được. {c}Thứ ba, đổi nhiều hay ít là tùy sức nặng của bằng chứng, không tùy cảm xúc của ngày hôm đó.
+> cot
+a | do | Tin đến mức nào? | Thay cho câu hỏi đúng hay sai
+b | vong | Đi theo bằng chứng | Lên cũng được, xuống cũng được
+c | can | Tùy sức nặng | Không tùy cảm xúc của ngày hôm đó
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành kéo dài một tuần, mỗi ngày một phút. {a}Chọn một giả thuyết bạn đã dựng ở bài trước. {b}Hôm nay, ghi mức tin cậy. {c}Mỗi ngày, xem có bằng chứng mới không. Nếu có, đổi con số và {d}viết một dòng lý do. Nếu không, viết chữ giữ nguyên. {e}Dùng trang Phương pháp Wyckoff trên app để theo dõi. Bài sau, ta biến {f}con số này thành số tiền: tin 25, 60, hay 90 phần trăm thì bỏ bao nhiêu vốn? {:vui}Hẹn gặp bạn ở bài 2.14.
+> viec Một tuần cập nhật mức tin cậy
+a | Giả thuyết | Lấy từ bài trước
+b | Hôm nay | Con số đầu tiên
+c | Mỗi ngày | Có bằng chứng mới không?
+d | Lý do | Một dòng, hoặc giữ nguyên
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Trang Phương pháp Wyckoff
+> ghi f | Bài sau · 2.14 | sach
+f | ? | Tin 25, 60 hay 90% thì bỏ bao nhiêu vốn?
+> luuy f

@@ -1,0 +1,180 @@
+@bai 2.22 | Hãy trở thành Composite Man
+@canh 0 | Ngồi vào chiếc ghế khác
+Bài trước ta nói: đừng đoán Composite Man. {:hoai_nghi}Vậy thì làm gì bây giờ? {:nghiem_tuc}Câu trả lời của tài liệu gốc rất thú vị: {a}hãy sử dụng chính cách nghĩ của ông. {b}Bạn không đứng ngoài cửa sổ nhìn vào, {c}bạn mở cửa, và ngồi vào chiếc ghế đó. {:vui}Trước mặt bạn là một quỹ giả định 500 tỷ, một danh mục, và rất nhiều người đang chờ quyết định. {:hoai_nghi}{d}Từ chiếc ghế ấy, cùng một biểu đồ, bạn có thấy khác không?
+> cau a co=40 | Câu trả lời của tài liệu gốc | Hãy sử dụng chính cách nghĩ của Composite Man
+> hang
+> ghi b | Đứng ngoài cửa sổ | mat | do
+b | ? | Đoán xem ông ấy đang làm gì
+> ghi c | Ngồi vào chiếc ghế | nguoi
+c | • | Một quỹ giả định 500 tỷ
+c | • | Một danh mục
+> /hang
+> cau d | Từ chiếc ghế ấy | Cùng một biểu đồ, bạn có thấy khác không? | vang
+
+@canh 0 | Bài này học gì
+Đây là bài có nhiều thực hành nhất của phần cuối. {a}Bạn sẽ đi qua ba tình huống: đi ngang, tăng mạnh, giảm mạnh, và đổi câu hỏi cho từng cái. {b}Bạn sẽ học một câu mở đầu, dùng trước mọi lần phân tích. {c}Và bạn sẽ thử vai giám đốc đầu tư, trên một biểu đồ hoàn chỉnh từ đầu tới cuối. {:than_thien}Đây là {d}bài thứ hai trong bốn bài của phần năm. Bạn chuẩn bị giấy bút nhé.
+> cot cao=310
+a | dich | Ba tình huống | Đi ngang, tăng mạnh, giảm mạnh
+b | viet | Một câu mở đầu | Dùng trước mọi lần phân tích
+c | nguoi | Đóng vai | Trên một biểu đồ trọn vẹn
+> dai d
+
+@canh 1 | Tình huống một: đi ngang ba tháng
+Tình huống đầu tiên, một cổ phiếu đi ngang ba tháng. {a}Câu hỏi quen thuộc: bao giờ mới tăng? {:hoai_nghi}Câu này ai trả lời được? Không ai cả. {:nghiem_tuc}Từ chiếc ghế của giám đốc đầu tư, câu hỏi là: {b}nếu mình là CIO, mình đã gom đủ lượng hàng chưa? {c}Câu hỏi này kéo theo những việc cụ thể: {d}lượng bán còn nhiều không, mỗi ngày mua được bao nhiêu, {e}và mua thêm thì giá có chạy không. Toàn những thứ có thể tìm bằng chứng.
+> nen gom hien=hai
+a | vung | 18 | 20
+||
+> cau a | Câu hỏi quen thuộc | Bao giờ mới tăng? | do
+> cau b | Câu hỏi của CIO | Nếu là mình, mình đã gom đủ lượng hàng chưa?
+> ghi c | Việc cụ thể để tìm | soi | den
+d | • | Lượng bán còn nhiều không?
+d | • | Mỗi ngày mua được bao nhiêu?
+e | • | Mua thêm thì giá có chạy không?
+
+@canh 1 | Tình huống hai: giá tăng mạnh
+Tình huống thứ hai, giá vừa tăng rất mạnh. {a}Câu hỏi quen thuộc: có nên vào ngay không, kẻo lỡ? {b}Đó là nỗi sợ bỏ lỡ, hay được gọi tắt là FOMO. {:nghiem_tuc}Câu hỏi của giám đốc đầu tư: {c}đợt tăng này mới bắt đầu, hay đã có dấu hiệu phân phối? {d}Nếu tôi đang có hàng, đây là lúc giữ, hay là lúc có đủ người mua để bán bớt? {:hoai_nghi}Bạn thấy lạ không? {:than_thien}Khi mọi người hỏi cách vào, {e}thì chiếc ghế đó hỏi cách ra.
+> nen chuKy hien=het1
+b | chay | dinh-6 | 1.6
+||
+> cau a | Câu hỏi quen thuộc | Có nên vào ngay không, kẻo lỡ? | do
+> cau c | Câu hỏi của CIO | Mới bắt đầu, hay đã có dấu hiệu phân phối?
+> ghi d | Nếu đang có hàng | kho | den
+d | ? | Lúc giữ, hay lúc bán bớt?
+> cau e | Để ý | Mọi người hỏi cách vào, chiếc ghế đó hỏi cách ra | vang
+
+@canh 1 | Tình huống ba: giá giảm mạnh
+Tình huống thứ ba khó chịu nhất: giá giảm mạnh. {a}Câu hỏi quen thuộc: có nên cắt lỗ không? {:nghiem_tuc}Câu hỏi của giám đốc đầu tư gồm hai phần. {b}Bằng chứng nào vừa thay đổi? {c}Và mức tin cậy của mình nên điều chỉnh bao nhiêu? {:hoai_nghi}Khác nhau ở đâu? {d}Câu đầu bắt bạn chọn có hoặc không, ngay lúc đang sợ. {e}Câu sau cho bạn một việc để làm, {:than_thien}và khi làm xong, câu trả lời thường tự hiện ra.
+> nen banMuon hien=mua
+a | chay | g2 | 1.3
+||
+> cau a | Câu hỏi quen thuộc | Có nên cắt lỗ không? | do
+> ghi b | Câu hỏi của CIO | mat
+b | 1 | Bằng chứng nào vừa thay đổi?
+c | 2 | Mức tin cậy nên điều chỉnh bao nhiêu?
+> cau d | Câu đầu | Bắt chọn có hoặc không, ngay lúc đang sợ | den
+> cau e | Câu sau | Cho bạn một việc để làm | vang
+
+@canh 1 | Đổi tư duy, không đổi công cụ
+Ta đặt ba tình huống cạnh nhau. {a}Đi ngang: từ bao giờ mới tăng, sang đã đủ hàng chưa. {b}Tăng mạnh: từ có nên vào không, sang đang ở giai đoạn nào. {c}Giảm mạnh: từ có nên cắt không, sang bằng chứng nào vừa đổi. {:nghiem_tuc}Biểu đồ vẫn vậy, khối lượng vẫn vậy, app vẫn vậy. {d}Đây là đổi cách nghĩ, không phải đổi công cụ. {:vui}Tin tốt là, {e}không phải mua thêm gì cả.
+> bang cot=250,1fr,1.3fr dem=22 Tình huống | Câu hỏi quen thuộc | Câu hỏi của CIO
+a | Đi ngang | -Bao giờ mới tăng? | +Mình đã gom đủ hàng chưa?
+b | Tăng mạnh | -Có nên vào ngay không? | +Mới bắt đầu, hay đã phân phối?
+c | Giảm mạnh | -Có nên cắt lỗ không? | +Bằng chứng nào vừa đổi?
+> hang
+> cau d | Đây là | Đổi cách nghĩ, không phải đổi công cụ
+> cau e | Tin tốt | Không phải mua thêm gì cả | vang
+> /hang
+
+@canh 1 | Câu mở đầu cho mọi lần phân tích
+Mọi quyết định đều bắt đầu bằng một vai trò. {a}Bài tập rất đơn giản: trước mỗi lần phân tích, tự hỏi một câu. {b}Nếu mình là giám đốc đầu tư của quỹ này, mình sẽ nghĩ gì? {:nghiem_tuc}Câu hỏi đó buộc ta làm năm việc. {c}Bỏ qua cảm xúc ngắn hạn. {d}Nghĩ tới cả danh mục, thay vì một mã. {e}Nghĩ tới thanh khoản, {f}tới phân bổ vốn, {g}và tới rủi ro. {:than_thien}Năm việc này, bạn đã học đủ cả rồi.
+> cau b co=36 | Câu mở đầu | Nếu mình là giám đốc đầu tư của quỹ này, mình sẽ nghĩ gì?
+> hang
+> ghi c | Câu này buộc ta | nao
+c | 1 | Bỏ qua cảm xúc ngắn hạn
+d | 2 | Nghĩ tới cả danh mục
+e | 3 | Nghĩ tới thanh khoản
+> ghi f | Và | can
+f | 4 | Nghĩ tới phân bổ vốn
+g | 5 | Nghĩ tới rủi ro
+> cau a | Khi nào dùng | Trước mỗi lần phân tích | vang
+> /hang
+
+@canh 1 | Vì sao đóng vai lại có tác dụng
+Nghe như trò chơi, nhưng việc đóng vai có lý do của nó. {a}Khi nghĩ về tiền của mình, ta nghĩ bằng nỗi lo. {b}Khi nghĩ cho một quỹ có nhiều người gửi tiền, ta phải giải thích được. {:nghiem_tuc}Chỉ riêng chuyện phải giải thích, {c}đã làm nhiều quyết định bốc đồng tự biến mất. {:hoai_nghi}Bạn thử nhé: {d}tôi mua vì thấy nó tăng ghê quá. Bạn có dám viết câu đó vào báo cáo gửi nhà đầu tư không? {:vui}Chắc là không.
+> hang
+> ghi a | Nghĩ về tiền của mình | tim | do
+a | • | Nghĩ bằng nỗi lo
+> ghi b | Nghĩ cho nhiều người gửi tiền | nhom
+b | • | Phải giải thích được
+> /hang
+> cau c | Chỉ riêng chuyện phải giải thích | Đã làm nhiều quyết định bốc đồng tự biến mất
+> cau d | Bạn có dám viết vào báo cáo? | Tôi mua vì thấy nó tăng ghê quá! | do
+
+@canh 2 | Bạn là giám đốc đầu tư
+Bây giờ bạn ngồi vào ghế. {a}Quỹ giả định của bạn muốn có một vị thế lớn ở mã này. {b}Sáu tuần đầu, giá đi ngang trong vùng 18 đến 20 nghìn, lượng bán còn khá nhiều. {c}Những tuần sau, khối lượng nhỏ dần, giá vẫn trong vùng. {:hoai_nghi}Dừng lại và quyết định: {d}bạn mua nhanh hơn, mua chậm lại, hay ngừng mua? Nhớ là phải giải thích được cho nhà đầu tư của quỹ.
+> nen gom hien=mot
+b | vung | 18 | 20
+c | chay | ba | 1.6
+c | nhan | hai+8 | vol | nhỏ dần | den
+||
+> cau a | Vai của bạn | Giám đốc đầu tư, muốn có một vị thế lớn
+> ghi b | Bạn thấy | mat | den
+b | • | Lúc đầu lượng bán còn khá nhiều
+c | • | Về sau khối lượng nhỏ dần
+> nghi d | Nhanh hơn, chậm lại, hay ngừng?
+
+@canh 2 | Một lời giải thích hợp lý
+Không có đáp án duy nhất, nhưng đây là một cách giải thích được. {a}Lượng bán nhỏ dần, nghĩa là mua thêm nhiều sẽ khó hơn, và dễ đẩy giá lên. {b}Nếu đã gần đủ hàng, thì mua chậm lại, và chờ. {c}Nếu mới có một nửa, thì phải cân nhắc: chấp nhận giá cao hơn, hay chấp nhận vị thế nhỏ hơn. {:nghiem_tuc}Để ý xem, {d}câu trả lời phụ thuộc vào lượng hàng đang có, {:than_thien}chứ không phải vào việc đoán ngày mai giá đi đâu.
+> buoc co=31
+a | nuoc | Lượng bán nhỏ dần | Mua thêm nhiều sẽ khó hơn, dễ đẩy giá lên
+b | dung | Nếu đã gần đủ hàng | Mua chậm lại, và chờ
+c | can | Nếu mới có một nửa | Chịu giá cao hơn, hay vị thế nhỏ hơn?
+||
+> cau d | Câu trả lời phụ thuộc vào | Lượng hàng đang có, không phải việc đoán ngày mai giá đi đâu | vang
+
+@canh 2 | Khi giá rời vùng
+Rồi một ngày, giá vượt 20 nghìn, với khối lượng lớn. {a}Người đứng ngoài hỏi: vào ngay chứ? {b}Còn bạn, từ chiếc ghế kia, có ba câu hỏi khác. {c}Vị thế của mình đủ chưa? {d}Kịch bản này có trong những giả thuyết đã viết không? {e}Và điều gì sẽ cho mình biết là mình sai? {:nghiem_tuc}Bạn vẫn không biết ngày mai giá đi đâu. {:than_thien}Nhưng bạn biết {f}mình sẽ làm gì trong từng trường hợp. Đó là khác biệt của chiếc ghế.
+> nen gom hien=ba
+- | vung | 18 | 20
+a | chay | vuot+22 | 1.4
+a | sang | vuot
+||
+> cau a | Người đứng ngoài hỏi | Vào ngay chứ? | do
+> ghi b | Ba câu hỏi của bạn | nguoi
+c | 1 | Vị thế của mình đủ chưa?
+d | 2 | Kịch bản này đã viết ra chưa?
+e | 3 | Điều gì cho mình biết là mình sai?
+> cau f | Khác biệt | Biết mình sẽ làm gì trong từng trường hợp | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh cho người vừa ngồi vào ghế giám đốc. Cổ phiếu bạn đang giữ giảm 7 phần trăm trong một phiên. Câu hỏi đầu tiên nên là gì? {a}A, ngày mai nó có hồi không? {b}B, có ai trong nhóm bán chưa? {c}C, bằng chứng nào vừa thay đổi, và mức tin cậy nên là bao nhiêu? {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Mã đang giữ giảm 7% trong một phiên. Câu hỏi đầu tiên nên là gì? | C
+a | A | Ngày mai nó có hồi không?
+b | B | Có ai trong nhóm bán chưa?
+c | C | Bằng chứng nào vừa đổi, mức tin cậy nên là bao nhiêu?
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án phù hợp với chiếc ghế giám đốc {r}là C. {c}Có khi bạn tìm ra tin xấu thật, và giảm bớt vị thế. Có khi cả thị trường cùng giảm, và lý do mua vẫn nguyên. {a}Đáp án A thì không ai trả lời được. {b}Đáp án B hỏi người khác thay cho bằng chứng. {:than_thien}Câu C không hứa bạn sẽ đúng, nhưng nó đưa bạn tới một hành động có lý do.
+> dap Mã đang giữ giảm 7% trong một phiên. Câu hỏi đầu tiên nên là gì? | C | r
+a | A | Ngày mai nó có hồi không? | Không ai trả lời được
+b | B | Có ai trong nhóm bán chưa? | Hỏi người khác thay cho bằng chứng
+c | C | Bằng chứng nào vừa đổi, mức tin cậy nên là bao nhiêu? | Đưa tới một hành động có lý do
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm khi tập đóng vai. {a}Hiểu nhầm thứ nhất: phải giao dịch giống hệt quỹ lớn. {b}Bạn mượn cách nghĩ, còn cách mua bán thì theo số vốn của mình. {c}Hiểu nhầm thứ hai: đóng vai rồi thì phân tích sẽ luôn đúng. {d}Quỹ thật cũng sai thường xuyên. Khác ở chỗ họ có kế hoạch cho lúc sai. {e}Hiểu nhầm thứ ba: phải giỏi rồi mới đóng vai được. {f}Ngược lại, đóng vai là cách để luyện.
+> nham
+a | b | Phải giao dịch giống hệt quỹ lớn | Mượn cách nghĩ, mua bán theo vốn của mình
+c | d | Đóng vai rồi thì luôn đúng | Quỹ thật cũng sai, nhưng có kế hoạch
+e | f | Phải giỏi rồi mới đóng vai được | Đóng vai là cách để luyện
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, trang Đầu tư giả lập chính là quỹ nhỏ của bạn. {a}Mở tab Tài sản, xem toàn cảnh trước. {b}Mở tab Danh mục, xem từng vị thế. {c}Rồi viết một báo cáo ba dòng, như gửi cho nhà đầu tư. {d}Tuần này tôi giữ gì, và vì sao. {e}Bằng chứng nào vừa đổi. {f}Tuần tới tôi sẽ làm gì nếu tôi sai. {:nghiem_tuc}Tiền là tiền ảo, {:than_thien}nhưng ba dòng đó thì rèn đúng thứ mà chiếc ghế kia đòi hỏi.
+> app
+a | Đầu tư giả lập
+a | Tab Tài sản
+b | Tab Danh mục
+> ghi c | Báo cáo ba dòng, như gửi cho nhà đầu tư | viet
+d | 1 | Tuần này tôi giữ gì, và vì sao?
+e | 2 | Bằng chứng nào vừa đổi?
+f | 3 | Tuần tới tôi sẽ làm gì nếu tôi sai?
+
+@canh 5 | Ba điều cần nhớ
+Rời chiếc ghế giám đốc, bạn mang theo ba điều. {a}Thứ nhất, đừng đoán Composite Man, hãy mượn cách ông nghĩ. {b}Thứ hai, trước mỗi lần phân tích, hỏi: nếu mình là giám đốc đầu tư, mình sẽ nghĩ gì? {c}Thứ ba, đổi câu hỏi đòi dự đoán, thành câu hỏi có thể tìm bằng chứng.
+> cot
+a | nguoi | Mượn cách nghĩ | Thay cho việc đoán
+b | hoi | Một câu mở đầu | Nếu mình là giám đốc đầu tư?
+c | dich | Đổi câu hỏi | Từ dự đoán, sang tìm bằng chứng
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành là một ngày làm giám đốc. {a}Chọn một mã đang đi ngang, tăng mạnh, hoặc giảm mạnh. {b}Viết câu hỏi quen thuộc bật ra đầu tiên. {c}Bên dưới, viết câu hỏi của giám đốc đầu tư. {d}Trả lời câu thứ hai bằng ba bằng chứng. {e}Tất cả đều có trên trang Phương pháp Wyckoff. Bài sau, ta gom mọi thứ của chương này {f}vào một khung bảy bước. {:vui}Hẹn gặp bạn ở bài 2.23.
+> viec Một ngày làm giám đốc đầu tư
+a | Chọn một mã | Đi ngang, tăng mạnh hoặc giảm mạnh
+b | Câu quen thuộc | Viết ra, không cần ngại
+c | Câu của giám đốc | Viết ngay bên dưới
+d | Trả lời | Bằng ba bằng chứng
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Trang Phương pháp Wyckoff
+> ghi f | Bài sau · 2.23 | sach
+f | ? | Cả chương gom lại thành mấy bước?
+> luuy f

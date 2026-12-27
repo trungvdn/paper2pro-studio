@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-13",
+ "title": "Mức tin cậy luôn thay đổi",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Từ 45 lên 65, rồi xuống 15",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Rời khỏi đúng hoặc sai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Mức tin cậy nói về điều gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Ngày thứ nhất: 45 phần trăm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Ngày thứ hai: 65 phần trăm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Ba ngày sau: 15 phần trăm",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Một biến số, không phải một tấm bằng",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Đổi nhiều hay đổi ít",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene10",
+   "title": "Đến lượt bạn cập nhật",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene11",
+   "title": "Một cách trả lời",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

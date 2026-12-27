@@ -1,0 +1,92 @@
+{
+ "course": "wyckoff",
+ "lesson": "2-8",
+ "title": "Composite Man nhìn rủi ro",
+ "scenes": [
+  {
+   "id": "scene1",
+   "title": "Hai câu hỏi trước khi mua",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene2",
+   "title": "Bài này học gì",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene3",
+   "title": "Vì sao rủi ro đi trước",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene4",
+   "title": "Người leo núi giỏi",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene5",
+   "title": "Câu nếu thứ nhất và thứ hai",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene6",
+   "title": "Câu nếu thứ ba và thứ tư",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene7",
+   "title": "Không có khoản đầu tư nào không rủi ro",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene8",
+   "title": "Ba cách quản lý rủi ro",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene9",
+   "title": "Biến rủi ro thành con số",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene10",
+   "title": "Lời giải và ý nghĩa",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene11",
+   "title": "Khi con số khó chịu",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene12",
+   "title": "Câu hỏi nhanh",
+   "padAfter": 6.0
+  },
+  {
+   "id": "scene13",
+   "title": "Đáp án câu hỏi nhanh",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene14",
+   "title": "Ba hiểu nhầm thường gặp",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene15",
+   "title": "Xem trên app",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene16",
+   "title": "Ba điều cần nhớ",
+   "padAfter": 1.0
+  },
+  {
+   "id": "scene17",
+   "title": "Thực hành và bài sau",
+   "padAfter": 1.0
+  }
+ ]
+}

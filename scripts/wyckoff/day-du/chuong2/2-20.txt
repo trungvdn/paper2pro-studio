@@ -1,0 +1,180 @@
+@bai 2.20 | Composite Man kiếm tiền từ đâu
+@canh 0 | Câu trả lời ai cũng biết
+Nếu hỏi mười người rằng nhà đầu tư lớn kiếm tiền bằng cách nào, chắc cả mười sẽ trả lời: {a}mua thấp, bán cao. {:than_thien}Điều này đúng. {:hoai_nghi}Nhưng có đủ không? {b}Nó giống như hỏi quán phở kiếm tiền bằng cách nào, rồi trả lời: {c}bán đắt hơn tiền nguyên liệu. {:vui}Đúng, mà không giúp ai mở được quán phở cả. {:nghiem_tuc}Câu hỏi thật sự là: {d}điều gì khiến họ làm được chuyện đó, hết lần này tới lần khác?
+> hang
+> cau a | Nhà đầu tư lớn kiếm tiền thế nào? | Mua thấp, bán cao | den
+> cau b | Quán phở kiếm tiền thế nào? | Bán đắt hơn tiền nguyên liệu | den
+> /hang
+> ghi c | Nhận xét | dung
+c | ✓ | Đúng
+c | ✕ | Mà không giúp ai mở được quán phở
+> cau d co=36 | Câu hỏi thật sự | Điều gì khiến họ làm được chuyện đó, hết lần này tới lần khác? | vang
+
+@canh 0 | Bài này học gì
+Bài này khép lại phần bốn, và tài liệu gốc gọi đây có lẽ là câu hỏi quan trọng nhất của cả chương. {a}Bạn sẽ gỡ một hiểu lầm: họ sống nhờ lấy tiền của nhà đầu tư cá nhân. {b}Bạn sẽ thấy vì sao thua sáu mươi lần trong một trăm mà vẫn có lãi. {c}Và bạn sẽ gặp nguồn lợi thế thật sự, nằm ở {d}thứ không hiện ra trên biểu đồ. {:than_thien}Tin vui là, thứ đó bạn cũng xây được.
+> cot cao=310
+a | nhom | Gỡ một hiểu lầm | Không sống nhờ lấy tiền của người khác
+b | phantram | Thua 60 lần vẫn lãi | Nhờ xác suất và kiểm soát
+c | khoa | Lợi thế thật sự | Không hiện ra trên biểu đồ
+> dai d
+
+@canh 1 | Không phải lấy tiền của người nhỏ
+Có một câu chuyện được kể rất nhiều: {a}tổ chức kiếm tiền bằng cách lấy tiền của nhà đầu tư cá nhân. {:nghiem_tuc}Tài liệu gốc nói thẳng, {b}điều này không chính xác. {c}Thị trường không phải lúc nào cũng là trò chơi có tổng bằng không, tức là người này được thì người kia phải mất. {d}Một doanh nghiệp lớn lên trong nhiều năm, thì {:vui}cả hai đều có thể cùng có lãi. {e}Chiếc bánh to ra, thì không cần giành phần của ai.
+> hang
+> cau a | Câu chuyện hay được kể | Tổ chức kiếm tiền bằng cách lấy tiền của cá nhân | do
+> cau b | Tài liệu gốc | Điều này không chính xác
+> /hang
+> hang
+> ghi c | Tổng bằng không | can | do
+c | • | Người này được, người kia phải mất
+c | • | Thị trường không phải lúc nào cũng vậy
+> ghi d | Khi doanh nghiệp lớn lên | tang
+d | • | Cả hai có thể cùng có lãi
+e | • | Chiếc bánh to ra
+> /hang
+
+@canh 1 | Nguồn thứ nhất: tài sản tăng giá trị
+Vậy nguồn lợi nhuận thứ nhất là gì? {a}Đó là sự gia tăng giá trị của tài sản. {b}Ví dụ, một doanh nghiệp lãi 100 tỷ, năm năm sau lãi 200 tỷ. {c}Nếu thị trường vẫn trả cùng một mức giá cho mỗi đồng lợi nhuận, thì cổ phiếu cũng gấp đôi. {:nghiem_tuc}Không ai bị lừa trong chuyện này. {d}Người mua sớm hưởng lợi vì đã bỏ vốn, và đã chịu rủi ro. {:hoai_nghi}Dĩ nhiên, {e}doanh nghiệp cũng có thể đi xuống.
+> cau a | Nguồn thứ nhất | Sự gia tăng giá trị của tài sản
+> thanh nhan=440 cao=62 Lợi nhuận của một doanh nghiệp giả định | 240 | b | Nếu thị trường vẫn trả cùng mức giá cho mỗi đồng lợi nhuận
+b | Hôm nay | 100 | 100 tỷ | den
+b | Năm năm sau | 200 | 200 tỷ
+> hang
+> ghi c | Khi đó | tang
+c | • | Giá cổ phiếu cũng gấp đôi
+d | • | Phần thưởng cho việc bỏ vốn và chịu rủi ro
+> ghi e | Nhưng nhớ rằng | canh | do
+e | • | Doanh nghiệp cũng có thể đi xuống
+> /hang
+
+@canh 1 | Nguồn thứ hai: xác suất
+Nguồn thứ hai là xác suất. {a}Composite Man biết không phải khoản nào cũng thành công. {b}Trong một trăm quyết định, giả sử {c}40 lần thắng, {d}60 lần thua. {:hoai_nghi}Nghe như một người thất bại, đúng không? {:nghiem_tuc}Nhưng ông vẫn có thể có lãi, nếu có hai điều kiện. {e}Khoản thắng đủ lớn. {f}Và khoản thua được kiểm soát. {:than_thien}Ông không cố thắng mọi lần. Ông cố để tổng của cả một trăm lần là số dương.
+> hang
+> luoi o=40 b | 100 | 20 | Một trăm quyết định
+c | 40 | 40 lần thắng | xanh
+d | 60 | 60 lần thua | do
+> /hang
+> hang
+> cau a | Composite Man biết | Không phải khoản nào cũng thành công | den
+> ghi e | Vẫn có lãi, nếu | dung
+e | 1 | Khoản thắng đủ lớn
+f | 2 | Khoản thua được kiểm soát
+> /hang
+
+@canh 1 | Nguồn thứ ba: quy trình
+Và đây mới là phần cốt lõi. {a}Nhiều người đi tìm cổ phiếu tốt. {b}Composite Man đi xây một quy trình ra quyết định tốt. {:nghiem_tuc}Cổ phiếu tốt thì cho bạn một lần lãi. {c}Quy trình tốt thì cho bạn những lần sau. {:hoai_nghi}Còn nhớ quán phở không? {d}Một hôm nước dùng ngon thì ai cũng gặp may được. {e}Ngày nào cũng ngon, thì phải có công thức, có người nếm, có ghi chép. {:than_thien}Khi quy trình tốt, {f}lợi nhuận chỉ là hệ quả.
+> hang
+> ghi a | Nhiều người đi tìm | soi | den
+a | • | Cổ phiếu tốt
+c | • | Cho một lần lãi
+> ghi b | Composite Man đi xây | nha
+b | • | Quy trình ra quyết định tốt
+c | • | Cho cả những lần sau
+> /hang
+> bang cot=1fr,1fr dem=17 Quán phở một hôm ngon | Quán phở ngày nào cũng ngon
+d,e | ~Có thể nhờ may | +Có công thức, có người nếm, có ghi chép
+> cau f | Khi quy trình tốt | Lợi nhuận chỉ là hệ quả | vang
+
+@canh 1 | Lợi thế thật sự
+Ta hay nghĩ lợi thế của người lớn là {a}nhiều tiền hơn, {b}nhiều thông tin hơn, {c}công nghệ tốt hơn. {:nghiem_tuc}Những thứ đó có ích. Nhưng theo tài liệu gốc, {d}lợi thế lớn nhất là khả năng liên tục đưa ra những quyết định có giá trị kỳ vọng dương. {:hoai_nghi}Bạn không thấy nó trên biểu đồ. {e}Bạn cũng không thấy nó sau một lần mua bán. {:than_thien}Nó chỉ hiện ra khi nhìn lại {f}sau rất nhiều lần.
+> hang
+> ghi a | Không phải lợi thế lớn nhất | sai | do
+a | • | Nhiều tiền hơn
+b | • | Nhiều thông tin hơn
+c | • | Công nghệ tốt hơn
+> cau d | Lợi thế lớn nhất | Liên tục đưa ra những quyết định có giá trị kỳ vọng dương
+> /hang
+> hang
+> cau e | Khó nhìn thấy | Không hiện trên biểu đồ, cũng không hiện sau một lần mua bán | den
+> cau f | Chỉ hiện ra | Khi nhìn lại, sau rất nhiều lần | vang
+> /hang
+
+@canh 1 | Hai điều kiện, đọc cho kỹ
+Trước khi tính, ta đọc lại hai điều kiện. {a}Khoản thắng đủ lớn, nghĩa là đừng vội chốt lãi chỉ vì sợ mất phần đang có. {b}Khoản thua được kiểm soát, nghĩa là đừng để một lần lỗ lớn xóa hết mười lần nhỏ. {:hoai_nghi}Bạn có thấy quen không? {:nghiem_tuc}Thói quen tự nhiên của ta thì ngược lại. {c}Lãi chút xíu đã bán, {d}lỗ sâu thì giữ. {e}Đó là công thức khiến thắng nhiều lần mà vẫn thua tiền.
+> bang cot=300,1fr,1fr dem=22 Khi | Hai điều kiện | Thói quen tự nhiên
+a,c | Đang lãi | +Để khoản thắng đủ lớn | -Lãi chút xíu đã bán
+b,d | Đang lỗ | +Kiểm soát khoản thua | -Lỗ sâu thì giữ
+> cau e | Hậu quả của thói quen tự nhiên | Thắng nhiều lần mà vẫn thua tiền | do
+
+@canh 2 | Tính cho một trăm quyết định
+Bây giờ ta kiểm tra bằng con số giả định. {a}Người thứ nhất: thắng 40 lần, mỗi lần lãi 15 phần trăm. Thua 60 lần, mỗi lần lỗ 5 phần trăm. {b}Người thứ hai: thắng 70 lần, mỗi lần lãi 4 phần trăm. Thua 30 lần, mỗi lần lỗ 15 phần trăm. {:hoai_nghi}Mỗi lần bỏ cùng một số tiền. {c}Ai có lãi sau một trăm lần? Bạn dừng lại và tính thử, chỉ cần nhân rồi trừ thôi.
+> bang cot=260,1fr,1fr dem=22 Người | Khi thắng | Khi thua
+a | Thứ nhất | 40 lần, mỗi lần +15% | 60 lần, mỗi lần -5%
+b | Thứ hai | +70 lần, mỗi lần +4% | 30 lần, mỗi lần -15%
+> nghi c | Ai có lãi sau 100 lần?
+
+@canh 2 | Lời giải
+Người thứ nhất: {a}40 nhân 15 là 600, trừ 60 nhân 5 là 300, còn cộng 300. Chia cho một trăm lần, trung bình mỗi lần được 3 phần trăm. {b}Người thứ hai: 70 nhân 4 là 280, trừ 30 nhân 15 là 450, còn âm 170. {:bat_ngo}Trung bình mỗi lần mất 1,7 phần trăm, {c}dù thắng tới bảy mươi lần. {:nghiem_tuc}Người thứ hai chắc hẳn vui hơn trong phần lớn các ngày. {d}Nhưng người thứ nhất mới là người còn tiền.
+> bang cot=230,1fr,1fr,260 dem=20 co=29 Người | Phần thắng | Phần thua | Trung bình mỗi lần
+a | Thứ nhất | 40 × 15 = 600 | 60 × 5 = 300 | ++3%
+b | Thứ hai | 70 × 4 = 280 | 30 × 15 = 450 | --1,7%
+> hang
+> cau c | Thắng 70 lần | Mà vẫn mất tiền | do
+> cau d | Cuối cùng | Người thua nhiều lần hơn mới là người còn tiền | vang
+> /hang
+
+@canh 2 | Kiểm tra lại chính mình
+Công thức này dùng được ngay cho bạn. {a}Lấy mười hoặc hai mươi thương vụ gần nhất. {b}Đếm số lần thắng, và tính lãi trung bình khi thắng. {c}Đếm số lần thua, và tính lỗ trung bình khi thua. {d}Nhân, rồi trừ. {:nghiem_tuc}Nếu ra số âm, {e}bạn không cần tìm cổ phiếu mới. Bạn cần sửa một trong hai con số trung bình. {:than_thien}Thường thì sửa phần lỗ dễ hơn, vì phần đó bạn quyết định được trước.
+> buoc co=32
+a | lich | Lấy 10 đến 20 thương vụ gần nhất | Thật hoặc giả lập
+b | tang | Số lần thắng × lãi trung bình | Phần thắng
+c | giam | Số lần thua × lỗ trung bình | Phần thua
+d | tinh | Lấy phần thắng trừ phần thua | Dương hay âm?
+||
+> cau e | Nếu ra số âm | Chưa cần tìm cổ phiếu mới. Hãy sửa một trong hai con số trung bình. | vang
+
+@canh 3 | Câu hỏi nhanh
+Câu hỏi nhanh khép lại phần bốn, mời bạn. Điều gì giúp một người thắng 40 lần, thua 60 lần, mà vẫn có lãi? {a}A, chọn được nhiều cổ phiếu nóng. {b}B, khoản thắng đủ lớn, và khoản thua được kiểm soát. {c}C, lần nào thua cũng gấp đôi số tiền để gỡ. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Điều gì giúp một người thắng 40, thua 60 mà vẫn có lãi? | B
+a | A | Chọn được nhiều cổ phiếu nóng
+b | B | Khoản thắng đủ lớn, khoản thua được kiểm soát
+c | C | Lần nào thua cũng gấp đôi số tiền để gỡ
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án đúng cho người thắng 40 lần ấy {r}là B. {b}Hai điều kiện đó cùng làm cho tổng của một trăm lần là số dương. {a}Đáp án A có thể đem lại vài lần lãi, nhưng không nói gì về những lần lỗ. {c}Đáp án C là con đường rất nhanh tới chỗ hết tiền, {:lo_lang}vì chỉ cần một chuỗi thua dài. {:than_thien}Bí quyết không nằm ở lần thắng nào cả. Nó nằm ở cách bạn thua.
+> dap Điều gì giúp một người thắng 40, thua 60 mà vẫn có lãi? | B | r
+a | A | Chọn được nhiều cổ phiếu nóng | Không nói gì về những lần lỗ
+b | B | Khoản thắng đủ lớn, khoản thua được kiểm soát | Tổng của 100 lần là số dương
+c | C | Lần nào thua cũng gấp đôi số tiền để gỡ | Chỉ cần một chuỗi thua dài là hết tiền
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm về nguồn lợi nhuận. {a}Hiểu nhầm thứ nhất: muốn có lãi thì phải thắng nhiều hơn thua. {b}Bạn vừa thấy ví dụ ngược lại. {c}Hiểu nhầm thứ hai: có quy trình tốt thì tháng nào cũng lãi. {d}Quy trình tốt vẫn có những chuỗi thua, có khi khá dài. {e}Hiểu nhầm thứ ba: phải có nhiều vốn mới có lợi thế. {f}Giá trị kỳ vọng dương không phụ thuộc vào số vốn.
+> nham
+a | b | Phải thắng nhiều hơn thua | Thắng 40, thua 60 vẫn có thể lãi
+c | d | Quy trình tốt thì tháng nào cũng lãi | Vẫn có những chuỗi thua, có khi khá dài
+e | f | Phải có nhiều vốn mới có lợi thế | Giá trị kỳ vọng không phụ thuộc số vốn
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro, bạn có dữ liệu để làm phép tính vừa rồi. {a}Mở trang Đầu tư giả lập, tab Lịch sử, {b}xem các thương vụ đã xong, lãi bao nhiêu, lỗ bao nhiêu. {c}Sang tab Tài sản, xem đường tài sản đặt cạnh VN-Index. {:nghiem_tuc}Đường này sẽ có lúc đi xuống. Điều đó bình thường. {d}Bạn chỉ cần tìm câu trả lời: hai con số trung bình của mình, {:than_thien}đang làm việc cho mình, hay chống lại mình?
+> app
+a | Đầu tư giả lập
+a | Tab Lịch sử
+c | Tab Tài sản
+> hang
+> ghi b | Tab Lịch sử | lich
+b | • | Từng thương vụ đã xong lãi, lỗ bao nhiêu
+> ghi c | Tab Tài sản | tang | den
+c | • | Đường tài sản, đặt cạnh VN-Index
+> /hang
+> cau d | Tìm câu trả lời | Hai con số trung bình đang làm việc cho mình, hay chống lại mình? | vang
+
+@canh 5 | Ba điều cần nhớ
+Khép lại phần bốn, ta giữ ba điều. {a}Thứ nhất, lợi nhuận đến từ tài sản lớn lên, từ xác suất, và từ quy trình, không phải từ việc lấy tiền của ai. {b}Thứ hai, thắng đủ lớn và thua có kiểm soát, quan trọng hơn thắng nhiều lần. {c}Thứ ba, một người phản ứng với giá, một người phản ứng với bằng chứng. Bạn được quyền chọn mình là người nào.
+> cot
+a | mam | Ba nguồn | Tài sản, xác suất, quy trình
+b | can | Lớn khi thắng, nhỏ khi thua | Quan trọng hơn số lần thắng
+c | mat | Phản ứng với bằng chứng | Bạn được quyền chọn
+
+@canh 5 | Thực hành và bài sau
+Phần thực hành này chỉ cần một chiếc máy tính bỏ túi. {a}Lấy mười thương vụ gần nhất trong tab Lịch sử. {b}Ghi số lần thắng, lãi trung bình. {c}Ghi số lần thua, lỗ trung bình. {d}Nhân, trừ, và viết một câu: tháng tới tôi sửa con số nào? {e}Chưa đủ mười lần, thì tập thêm trên trang Đầu tư giả lập. Bài sau mở sang phần cuối, với một lời khuyên hơi lạ: {f}đừng đoán Composite Man. {:vui}Hẹn gặp bạn ở bài 2.21.
+> viec Mười thương vụ gần nhất
+a | Lấy dữ liệu | Tab Lịch sử
+b | Khi thắng | Số lần, lãi trung bình
+c | Khi thua | Số lần, lỗ trung bình
+d | Tháng tới | Sửa con số nào?
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Đầu tư giả lập, tab Lịch sử
+> ghi f | Bài sau · 2.21 | sach
+f | ? | Vì sao đừng đoán Composite Man?
+> luuy f

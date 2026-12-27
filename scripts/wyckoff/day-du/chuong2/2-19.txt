@@ -1,0 +1,185 @@
+@bai 2.19 | Vì sao ta hay bán muộn
+@canh 0 | Câu nói quen thuộc nhất
+Có một câu mà gần như nhà đầu tư nào cũng từng nói với chính mình, ít nhất một lần. {a}Về lại giá vốn là tôi bán ngay. {:than_thien}Nghe rất hợp lý, đúng không? {:hoai_nghi}Nhưng bạn thử nghĩ xem, {b}thị trường có biết giá vốn của bạn là bao nhiêu không? {:nghiem_tuc}Không. {c}Con số đó chỉ quan trọng với một người duy nhất, là bạn. {d}Nếu mua muộn là vấn đề đầu tiên, thì bán muộn là vấn đề thứ hai, và hai chuyện này rất hay đi cùng nhau.
+> cau a co=38 | Câu quen thuộc nhất | Về lại giá vốn là tôi bán ngay!
+> hang
+> cau b | Thị trường có biết giá vốn của bạn? | Không | do
+> cau c | Con số đó quan trọng với ai? | Chỉ một người: bạn | den
+> /hang
+> chuoi do
+d | Mua muộn
+d | Bán muộn
+
+@canh 0 | Bài này học gì
+Bài ba của phần bốn nói về phía khó hơn: phía bán ra. {a}Bạn sẽ gặp một thiên kiến rất mạnh, có tên là sợ mất mát. {b}Bạn sẽ đi qua năm giai đoạn tâm lý khi một cổ phiếu giảm, trên biểu đồ. {c}Và bạn sẽ thấy năm lý do bán của Composite Man, để thay cho lý do duy nhất là không chịu nổi nữa. {:nghiem_tuc}Đây là {d}bài mà rất nhiều người sẽ thấy mình trong đó. Tôi mong bạn đọc nó thật nhẹ nhàng với bản thân.
+> cot cao=310
+a | tim | Sợ mất mát | Một thiên kiến rất mạnh
+b | giam | Năm giai đoạn | Tâm lý khi cổ phiếu giảm
+c | dung | Năm lý do bán | Thay cho không chịu nổi nữa
+> dai d
+
+@canh 1 | Sợ mất mát là gì
+Thiên kiến này trong tiếng Anh gọi là Loss Aversion. {b}Con người đau khi mất tiền, nhiều hơn vui khi kiếm được đúng số tiền đó. {:hoai_nghi}Thử nhé. {c}Hôm nay bạn nhặt được 500 nghìn, bạn vui đến tối. {d}Hôm nay bạn đánh rơi 500 nghìn, {:lo_lang}có khi bạn buồn đến cuối tuần. {:nghiem_tuc}Hai số tiền bằng nhau, mà hai cảm xúc thì không. {e}Vì thế, bán lỗ rất khó, vì đó là lúc cảm giác mất trở thành sự thật.
+> cau b | Sợ mất mát, Loss Aversion | Đau khi mất tiền, nhiều hơn vui khi kiếm được đúng số tiền đó
+> thanh nhan=420 cao=60 Cùng 500 nghìn đồng, cảm xúc khác nhau | 100 | b | Minh họa cho ý tưởng, không phải số đo
+c | Nhặt được 500 nghìn | 40 | vui đến tối
+d | Đánh rơi 500 nghìn | 88 | buồn đến cuối tuần | do
+> cau e | Vì thế bán lỗ rất khó | Đó là lúc cảm giác mất trở thành sự thật | do
+
+@canh 1 | Giai đoạn một và hai
+Bây giờ ta xem thiên kiến đó làm gì, trên một biểu đồ mô phỏng. {a}Bạn mua ở 50 nghìn. {b}Giá giảm nhẹ, còn khoảng 47 nghìn rưỡi. Bạn nói: {c}không sao, dao động thôi. {d}Giá giảm tiếp, còn 43. Bạn nói: {e}sẽ hồi thôi. {:hoai_nghi}Bạn có để ý chữ sẽ không? {:nghiem_tuc}Từ một nhận xét về hiện tại, bạn đã chuyển sang một lời hứa về tương lai, {f}mà không có bằng chứng nào mới.
+> nen banMuon hien=mua
+a | nhan | mua | 51.6 | mua 50 | xanh
+b | chay | g1 | 0.9
+d | chay | g2 | 0.9
+b | nhan | g1-4 | 45.3 | 1 | den
+d | nhan | g2-3 | 41 | 2 | den
+||
+> cau c | Giai đoạn 1: giảm nhẹ | Không sao, dao động thôi | den
+> cau e | Giai đoạn 2: giảm tiếp | Sẽ hồi thôi | vang
+> ghi f | Để ý chữ sẽ | canh | do
+f | • | Một lời hứa về tương lai
+f | • | Không có bằng chứng nào mới
+
+@canh 1 | Giai đoạn ba, bốn, năm
+Rồi giá giảm mạnh, {a}còn 37. Bạn nói: {b}không thể bán lúc này được, lỗ nhiều quá rồi. {:lo_lang}Giá giảm rất sâu, {c}còn 30. {d}Hoảng loạn. {:nghiem_tuc}Và đúng ở đó, {e}bạn bán. {f}Trong ví dụ này, giá hồi lên một chút ngay sau đấy. {:hoai_nghi}Vì sao lại bán đúng lúc tệ nhất? {g}Vì quyết định bán chỉ xuất hiện khi nỗi đau đã vượt quá sức chịu đựng, chứ không phải khi bằng chứng thay đổi.
+> nen banMuon hien=g2
+- | nhan | mua | 51.6 | mua 50 | xanh
+a | chay | g3 | 0.9
+c | chay | g4 | 0.9
+e | nhan | g4-8 | 28.6 | bán ở 30 | do
+f | chay | g4+6 | 1.2
+||
+> cau b | Giai đoạn 3: giảm mạnh | Không thể bán lúc này được | vang
+> cau d | Giai đoạn 4 và 5: rất sâu | Hoảng loạn, rồi bán | do
+> ghi g | Vì sao bán đúng lúc tệ nhất | nao | den
+g | • | Bán vì nỗi đau, không vì bằng chứng
+
+@canh 1 | Phần lớn thiệt hại đã xảy ra
+Ta nhìn lại bằng con số. {a}Ở giai đoạn một, lỗ 5 phần trăm. {b}Ở giai đoạn hai, 14. {c}Giai đoạn ba, 26. {d}Lúc bán, lỗ 40 phần trăm. {:nghiem_tuc}Nhớ lại bài 2.8 nhé: lỗ 5 phần trăm, chỉ cần lãi hơn 5 phần trăm để về lại. {e}Lỗ 40 phần trăm, cần lãi gần 67 phần trăm. {:hoai_nghi}Điều đáng tiếc không phải là lỗ. {f}Điều đáng tiếc là có ba lần dừng sớm hơn, và cả ba lần đều được trả lời bằng một câu tự an ủi.
+> thanh nhan=440 cao=58 Mức lỗ ở từng giai đoạn, giá mua 50 | 50 | a | Ví dụ mô phỏng
+a | Không sao, 47,5 | 5 | 5%
+b | Sẽ hồi thôi, 43 | 14 | 14% | den
+c | Không thể bán lúc này, 37 | 26 | 26% | do
+d | Bán ở 30 | 40 | 40% | do
+> hang
+> cau e | Để về lại vốn | Lỗ 40% cần lãi gần 67% | do
+> cau f | Điều đáng tiếc | Có ba lần dừng sớm hơn | vang
+> /hang
+
+@canh 1 | Không gắn cái tôi với cổ phiếu
+Composite Man xử lý chuyện này thế nào? {a}Ông không gắn cái tôi của mình với một khoản đầu tư. {b}Bằng chứng thay đổi, ông thay đổi giả thuyết. {c}Mức tin cậy giảm, ông giảm số tiền. {:nghiem_tuc}Đối với ông, {d}cắt lỗ không phải là thất bại. Đó là một quyết định quản trị rủi ro, {:than_thien}giống như xuống ga khi biết mình đi nhầm tàu. {e}Ngồi thêm ba ga nữa cũng không làm con tàu đổi hướng.
+> chuoi
+b | Bằng chứng thay đổi
+b | Đổi giả thuyết
+c | Mức tin cậy giảm
+c | Giảm số tiền
+> hang
+> ghi a | Composite Man | nao
+a | • | Không gắn cái tôi với một khoản đầu tư
+d | • | Cắt lỗ không phải thất bại
+d | • | Đó là một quyết định quản trị rủi ro
+> cau e | Giống như đi nhầm tàu | Ngồi thêm ba ga nữa cũng không làm con tàu đổi hướng | vang
+> /hang
+
+@canh 1 | Năm lý do bán
+Vậy ông bán vì điều gì? Có năm lý do. {a}Một, lượng hàng đã đủ lớn, và tới lúc phân phối. {b}Hai, rủi ro tăng lên. {c}Ba, lợi nhuận kỳ vọng giảm xuống. {d}Bốn, có cơ hội khác tốt hơn, tức là chi phí cơ hội. {e}Năm, giả thuyết không còn đúng. {:nghiem_tuc}Bạn tìm thử xem, {f}có lý do nào là vì sợ, hay vì lỗ nhiều quá không? {:than_thien}Và cũng không có lý do nào là vì đã về lại giá vốn.
+> the cot=2 cao=120 co=29
+a | kho | Lượng hàng đã đủ lớn | Tới lúc phân phối
+b | canh | Rủi ro tăng | Có thể mất nhiều hơn trước
+c | giam | Lợi nhuận kỳ vọng giảm | Phần còn lại không còn đáng
+d | can | Chi phí cơ hội | Có nơi khác tốt hơn
+e | sai | Giả thuyết không còn đúng | Lý do mua đã mất
+> cau f | Không có trong danh sách | Vì sợ, vì lỗ nhiều quá, hay vì đã về lại giá vốn | do
+
+@canh 2 | Câu hỏi cắt ngang cảm xúc
+Có một câu hỏi rất mạnh, giúp bạn thoát ra khỏi năm giai đoạn. {a}Nếu hôm nay tôi chưa có cổ phiếu này, mà có tiền mặt, tôi có mua nó không? {:nghiem_tuc}Câu này {b}xóa giá vốn ra khỏi đầu bạn. {c}Nếu câu trả lời là có, thì giữ là hợp lý. {d}Nếu là không, thì bạn đang giữ vì quá khứ. {:hoai_nghi}Bây giờ bạn dừng lại một chút. {e}Nghĩ tới mã đang lỗ nhất của bạn, và trả lời câu này thật lòng.
+> cau a co=36 | Câu hỏi cắt ngang | Nếu hôm nay tôi chưa có cổ phiếu này, mà có tiền mặt, tôi có mua nó không?
+> hang
+> ghi c | Nếu có | dung
+c | ✓ | Giữ là hợp lý
+> ghi d | Nếu không | sai | do
+d | ✕ | Bạn đang giữ vì quá khứ
+> ghi b | Tác dụng | loc | den
+b | • | Xóa giá vốn ra khỏi đầu
+> /hang
+> nghi e | Trả lời cho mã đang lỗ nhất của bạn
+
+@canh 2 | Viết điểm bán khi còn bình tĩnh
+Cách phòng tốt nhất vẫn là viết trước. Ta quay lại mã mua ở 50 nghìn. {a}Trước khi mua, viết ba dòng. {b}Dòng một: giá xuống dưới 46, tôi bán, vì cấu trúc đã hỏng. {c}Dòng hai: lợi nhuận quý giảm hơn 20 phần trăm, tôi xem lại, dù giá thế nào. {d}Dòng ba: sau sáu tháng không có gì đúng như dự kiến, tôi rút tiền ra. {:nghiem_tuc}Để ý nhé, {e}có một dòng về giá, một dòng về doanh nghiệp, và một dòng về thời gian.
+> bang cot=300,1fr,280 dem=22 Loại | Nếu xảy ra | Tôi sẽ
+b | Giá | Xuống dưới 46, cấu trúc đã hỏng | -Bán
+c | Doanh nghiệp | Lợi nhuận quý giảm hơn 20% | *Xem lại
+d | Thời gian | Sáu tháng không đúng như dự kiến | *Rút tiền ra
+> hang
+> cau a | Viết khi nào | Trước khi mua, lúc còn bình tĩnh
+> cau e | Ba loại dòng | Giá, doanh nghiệp, thời gian | vang
+> /hang
+
+@canh 2 | So hai người trên cùng biểu đồ
+Đặt hai người lên cùng biểu đồ. {a}Cả hai mua ở 50. {b}Người có ba dòng, bán ở khoảng 46, lỗ 8 phần trăm. {c}Người không ghi lại gì, bán ở 30, lỗ 40 phần trăm. {:nghiem_tuc}Cũng phải nói thật: {d}có những lần, giá xuống dưới 46 rồi quay lên, và người bán trước sẽ tiếc. {:than_thien}Nhưng tiếc 8 phần trăm thì tháng sau vẫn đầu tư tiếp được. {e}Mất 40 phần trăm thì nhiều người bỏ cuộc luôn.
+> nen banMuon hien=g4+6
+a | nhan | mua | 51.6 | mua 50 | xanh
+b | muc | 46 | 46 đã viết sẵn | xanh | | 640
+c | nhan | g4-8 | 28.6 | bán ở 30 | do
+||
+> hang
+> so
+b | -8% | Có ba dòng | bán ở 46 | den
+> so
+c | -40% | Không ghi gì | bán ở 30 | do
+> /hang
+> cau d | Nói thật | Có lần giá quay lên, và người bán trước sẽ tiếc | vang
+> cau e | Nhưng | Mất 40% thì nhiều người bỏ cuộc luôn | do
+
+@canh 3 | Câu hỏi nhanh
+Tới câu hỏi nhanh về chuyện bán ra rồi. Lý do nào sau đây là lý do bán của Composite Man? {a}A, giả thuyết ban đầu không còn đúng. {b}B, giá vừa về lại giá vốn. {c}C, không chịu nổi khi nhìn con số lỗ nữa. {:hoai_nghi}Bạn chọn đáp án nào?
+> hoi Lý do nào là lý do bán của Composite Man? | A
+a | A | Giả thuyết ban đầu không còn đúng
+b | B | Giá vừa về lại giá vốn
+c | C | Không chịu nổi khi nhìn con số lỗ
+
+@canh 3 | Đáp án câu hỏi nhanh
+Đáp án cho câu hỏi về lý do bán {r}là A. {a}Lý do mua mất đi, thì lý do giữ cũng mất. {b}Đáp án B chỉ có nghĩa với riêng bạn. Biết đâu lúc về giá vốn, cổ phiếu lại đang tốt lên. {c}Đáp án C là lúc cảm xúc quyết định thay. {:nghiem_tuc}Khi ấy, bạn không chọn thời điểm bán. Thời điểm bán chọn bạn.
+> dap Lý do nào là lý do bán của Composite Man? | A | r
+a | A | Giả thuyết ban đầu không còn đúng | Lý do mua mất đi, lý do giữ cũng mất
+b | B | Giá vừa về lại giá vốn | Chỉ có nghĩa với riêng bạn
+c | C | Không chịu nổi khi nhìn con số lỗ | Cảm xúc quyết định thay bạn
+
+@canh 4 | Ba hiểu nhầm thường gặp
+Có ba hiểu nhầm quanh chuyện bán ra. {a}Hiểu nhầm thứ nhất: cứ lỗ là phải cắt ngay. {b}Cắt khi lý do mua không còn, hoặc chạm mức đã viết. Dao động bình thường thì không cần. {c}Hiểu nhầm thứ hai: chưa bán thì chưa lỗ. {d}Tài sản của bạn đã nhỏ đi rồi, chỉ là chưa ký tên. {e}Hiểu nhầm thứ ba: bán xong giá lên là bán sai. {f}Chấm điểm bằng lý do lúc bán, không phải bằng giá tuần sau.
+> nham
+a | b | Cứ lỗ là phải cắt ngay | Cắt khi lý do mua mất, hoặc chạm mức đã viết
+c | d | Chưa bán thì chưa lỗ | Tài sản đã nhỏ đi rồi
+e | f | Bán xong giá lên là bán sai | Chấm bằng lý do lúc bán
+
+@canh 4 | Xem trên app
+Trên app Paper2Pro có vài chỗ giúp bạn bán theo lý do, thay vì theo cảm xúc. {a}Mở trang Đầu tư giả lập, tab Danh mục. {b}Mỗi mã có thể đặt sẵn mức chốt lỗ, chốt lãi, khi đầu óc còn bình tĩnh. {c}Sang trang Phương pháp Wyckoff, đọc điều kiện vô hiệu của mã đó. {:nghiem_tuc}Đến khi bán, {d}ghi lý do vào tab Lịch sử. {:than_thien}Sau mười lần, đếm xem có bao nhiêu lần bạn bán vì {e}một trong năm lý do của bài hôm nay.
+> buoc co=32
+b | khien | Tab Danh mục | Đặt sẵn mức chốt lỗ, chốt lãi khi còn bình tĩnh
+c | soi | Phương pháp Wyckoff | Đọc điều kiện vô hiệu của mã
+d | viet | Tab Lịch sử | Ghi lý do bán
+||
+> cau a | Bắt đầu từ | Đầu tư giả lập, tab Danh mục | den
+> cau e | Sau mười lần, đếm lại | Bao nhiêu lần bán vì một trong năm lý do? | vang
+
+@canh 5 | Ba điều cần nhớ
+Bài bán muộn để lại cho ta ba điều. {a}Thứ nhất, ta sợ mất hơn là thích được, nên rất dễ chần chừ khi lỗ. {b}Thứ hai, bán vì bằng chứng đổi, đừng bán vì nỗi đau vượt quá sức chịu. {c}Thứ ba, viết điểm bán trước khi mua, gồm giá, doanh nghiệp, và thời gian. Lúc ấy bạn bình tĩnh nhất.
+> cot
+a | tim | Sợ mất mát | Nên dễ chần chừ khi lỗ
+b | mat | Bán theo bằng chứng | Không theo nỗi đau
+c | viet | Viết trước khi mua | Giá, doanh nghiệp, thời gian
+
+@canh 5 | Thực hành và bài sau
+Bài thực hành lần này cần một chút can đảm. {a}Mở danh mục, chọn mã đang lỗ nhiều nhất. {b}Trả lời câu hỏi: nếu chưa có, hôm nay tôi có mua không? {c}Viết ba dòng điểm bán: giá, doanh nghiệp, thời gian. {d}Đặt mức chốt lỗ tương ứng {e}trên trang Đầu tư giả lập để tập. Bài sau khép lại phần bốn với một câu hỏi lớn: {f}rốt cuộc Composite Man kiếm tiền từ đâu? {:vui}Hẹn gặp bạn ở bài 2.20.
+> viec Mã đang lỗ nhiều nhất
+a | Chọn | Mã lỗ nhiều nhất
+b | Câu hỏi | Nếu chưa có, hôm nay có mua không?
+c | Ba dòng điểm bán | Giá, doanh nghiệp, thời gian
+d | Mức chốt lỗ | Đặt đúng như đã viết
+||
+> ghi e | Trên app Paper2Pro | viet | den
+e | → | Đầu tư giả lập, tab Danh mục
+> ghi f | Bài sau · 2.20 | sach
+f | ? | Composite Man kiếm tiền từ đâu?
+> luuy f
