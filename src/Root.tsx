@@ -48,6 +48,9 @@ import { WyckoffChuong1 } from "./compositions/mxh/WyckoffChuong1";
 import { V4C1Props, WyckoffChuong1V4 } from "./compositions/mxh/WyckoffChuong1V4";
 import { WyckoffV4HaiDay } from "./compositions/mxh/WyckoffV4HaiDay";
 import { GiaiMaWyckoff01 } from "./compositions/mxh/GiaiMaWyckoff01";
+import { CAY_NEN_DO_KHUNG, CayNenDo } from "./compositions/mxh/CayNenDo";
+import { CAY_NEN_DO_DOC_KHUNG, CayNenDoDoc } from "./compositions/mxh/CayNenDoDoc";
+import { CAY_NEN_DO_NGANG_CO, CAY_NEN_DO_NGANG_KHUNG, CayNenDoNgang } from "./compositions/mxh/CayNenDoNgang";
 import type { SeriesPreviewProps, SeriesVideoProps } from "./compositions/mxh/dola/kit";
 import { PAPER } from "./paper/look";
 import { CARTOON_VIDEO, calculateCartoonMetadata } from "./cartoon/timeline";
@@ -1126,6 +1129,10 @@ export const RemotionRoot: React.FC = () => (
       defaultProps={{ scenes: null } as SeriesVideoProps}
       calculateMetadata={GiaiMaWyckoff01.calculate}
     />
+    {/* Video vui "Cây nến đỏ": quay thao tác thật trên paper2pro.com (scripts/mxh/cay-nen-do/) */}
+    <Composition id="MXH-CayNenDo" component={CayNenDo} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={CAY_NEN_DO_KHUNG} defaultProps={{ vungAnToan: false }} />
+    <Composition id="MXH-CayNenDo-Doc" component={CayNenDoDoc} width={VIDEO.width} height={VIDEO.height} fps={VIDEO.fps} durationInFrames={CAY_NEN_DO_DOC_KHUNG} defaultProps={{ vungAnToan: false }} />
+    <Composition id="MXH-CayNenDo-Ngang" component={CayNenDoNgang} {...CAY_NEN_DO_NGANG_CO} fps={VIDEO.fps} durationInFrames={CAY_NEN_DO_NGANG_KHUNG} />
   </Folder>
   <Folder name="Tranh-ke-chuyen">
     {/* Phong cách Tranh kể chuyện: tranh hoạt hình toàn khung, phụ đề từng cụm chữ (src/cartoon/, docs/marketing.md) */}
